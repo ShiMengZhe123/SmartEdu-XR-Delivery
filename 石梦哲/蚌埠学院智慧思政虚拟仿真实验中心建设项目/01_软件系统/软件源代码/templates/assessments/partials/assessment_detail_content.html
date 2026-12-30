@@ -1,0 +1,76 @@
+<header class="record-heading assessment-record-heading">
+  <div>
+    <p class="section-index">{{ kind_label }} · {{ assessment.course.title }}</p>
+    <h1>{{ assessment.title }}</h1>
+    <p>{{ assessment.description|default:"未填写测评说明。" }}</p>
+    <div class="record-meta">
+      <span class="assessment-status status-{{ assessment.status }}">{{ assessment.get_status_display }}</span>
+      <span>{{ assessment.items.count }} 题 · {{ assessment.total_score }} 分</span>
+      <span>{{ assessment.classes.count }} 个授权班级</span>
+      {% if kind == "exam" %}<span>{{ assessment.duration_minutes }} 分钟 · {{ assessment.max_attempts }} 次机会</span>{% endif %}
+    </div>
+  </div>
+  <div class="record-actions">
+    {% if assessment.status == "draft" %}
+      {% if kind == "exam" %}<a class="button button-secondary" href="{% url 'assessments:exam_edit' assessment.pk %}">编辑草稿</a>{% else %}<a class="button button-secondary" href="{% url 'assessments:assignment_edit' assessment.pk %}">编辑草稿</a>{% endif %}
+      <form method="post" action="{% url 'assessments:assessment_publish' kind assessment.pk %}" data-confirm="确认发布该{{ kind_label }}吗？发布后题目快照和分值将保持不变。">{% csrf_token %}<button class="button button-primary" type="submit">发布{{ kind_label }}</button></form>
+    {% elif assessment.status == "published" %}
+      <form method="post" action="{% url 'assessments:assessment_close' kind assessment.pk %}" data-confirm="确认关闭该{{ kind_label }}吗？关闭后学生不能再开始新作答。">{% csrf_token %}<button class="button danger-button" type="submit">关闭{{ kind_label }}</button></form>
+    {% endif %}
+    <a class="button button-secondary" href="{% if kind == 'exam' %}{% url 'assessments:exam_list' %}{% else %}{% url 'assessments:assignment_list' %}{% endif %}">返回列表</a>
+  </div>
+</header>
+
+<div class="assessment-detail-grid">
+  <section class="content-block assessment-detail-main">
+    <div class="block-heading"><div><p class="section-index">题目结构</p><h2>试卷题目与分值</h2></div><span class="record-count">{{ assessment.total_score }} 分</span></div>
+    <div class="assessment-item-list">
+      {% for item in items %}
+        <article class="assessment-item">
+          <div class="assessment-item-head">
+            <span class="question-order">{{ forloop.counter|stringformat:"02d" }}</span>
+            <div><span class="assessment-badge">{{ item.get_question_type_display }}</span>{% if item.title|striptags != item.stem|striptags %}<h3>{{ item.title }}</h3>{% endif %}</div>
+            <strong>{{ item.score }} 分</strong>
+          </div>
+          <div class="assessment-stem">{{ item.stem|linebreaks }}</div>
+          {% if item.options %}
+            <ol class="assessment-options">
+              {% for option in item.options %}<li><span>{{ option.key }}</span>{{ option.text }}</li>{% endfor %}
+            </ol>
+          {% endif %}
+          {% if assessment.status == "draft" %}
+            <div class="assessment-item-tools">
+              <form method="post" action="{% url 'assessments:assessment_item_score' item.pk %}">{% csrf_token %}<label>本题分值 <input class="form-input" name="score" type="number" min="0.01" step="0.01" value="{{ item.score }}"></label><button class="button button-secondary button-small" type="submit">保存分值</button></form>
+              <form method="post" action="{% url 'assessments:assessment_item_move' item.pk 'up' %}">{% csrf_token %}<button class="link-button" type="submit">上移</button></form>
+              <form method="post" action="{% url 'assessments:assessment_item_move' item.pk 'down' %}">{% csrf_token %}<button class="link-button" type="submit">下移</button></form>
+            </div>
+          {% endif %}
+          <details class="answer-reference"><summary>查看标准答案与解析</summary><p><strong>标准答案：</strong>{{ item.correct_answer_display }}</p><p>{{ item.explanation|default:"未填写解析。" }}</p></details>
+        </article>
+      {% empty %}
+        <div class="mini-empty-state"><strong>尚未组题</strong><span>编辑草稿并至少选择一道题目后才能发布。</span></div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <aside class="content-block assessment-submission-panel">
+    <div class="block-heading"><div><p class="section-index">学生提交</p><h2>批阅队列</h2></div><span class="record-count">{{ submissions|length }} 份</span></div>
+    {% if submissions %}
+      <div class="submission-list">
+        {% for submission in submissions %}
+          <a href="{% url 'assessments:submission_grade' submission.pk %}">
+            <div><strong>{{ submission.student.display_name|default:submission.student.username }}</strong><span>{{ submission.student.username }} · 第 {{ submission.attempt_number }} 次</span></div>
+            <div><span class="assessment-status status-{{ submission.status }}">{{ submission.get_status_display }}</span>{% if submission.auto_submitted %}<small>超时提交</small>{% endif %}<b>{{ submission.total_score }}</b></div>
+          </a>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="mini-empty-state"><strong>暂无学生提交</strong><span>发布后，学生提交会进入这里。</span></div>
+    {% endif %}
+    <dl class="assessment-facts">
+      <div><dt>开放时间</dt><dd>{{ assessment.open_at|date:"Y年n月j日 H:i" }}</dd></div>
+      <div><dt>截止时间</dt><dd>{{ assessment.due_at|date:"Y年n月j日 H:i" }}</dd></div>
+      <div><dt>创建教师</dt><dd>{{ assessment.created_by.display_name|default:assessment.created_by.username }}</dd></div>
+    </dl>
+  </aside>
+</div>

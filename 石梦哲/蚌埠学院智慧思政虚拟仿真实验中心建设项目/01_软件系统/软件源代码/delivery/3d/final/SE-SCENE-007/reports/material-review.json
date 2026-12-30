@@ -1,0 +1,590 @@
+{
+  "source_sha256": "fb9fe3acaa0e465bd916930515ab3d2b8c4df255ccaee830e8ab7b4c670e1e5f",
+  "sha256": "f5d0ffaf92eedd4030eed8be95bc54e6e4fac19de51715b2754f6d355e31e950",
+  "bytes": 10868768,
+  "changes": [
+    {
+      "index": 0,
+      "name": "MAT_black_007",
+      "before": [
+        0.400000005960464,
+        0.680000007152557
+      ],
+      "after": [
+        0.0,
+        0.68
+      ]
+    },
+    {
+      "index": 1,
+      "name": "MAT_floor_007",
+      "before": [
+        0.400000005960464,
+        0.629999995231628
+      ],
+      "after": [
+        0.0,
+        0.63
+      ]
+    },
+    {
+      "index": 2,
+      "name": "MAT_brass_007",
+      "before": [
+        0.400000005960464,
+        0.340000003576279
+      ],
+      "after": [
+        0.85,
+        0.34
+      ]
+    },
+    {
+      "index": 3,
+      "name": "MAT_wall_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.82
+      ]
+    },
+    {
+      "index": 4,
+      "name": "MAT_wood_007",
+      "before": [
+        0.400000005960464,
+        0.550000011920929
+      ],
+      "after": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "index": 5,
+      "name": "ADV_M_CeilingWarm",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.85
+      ]
+    },
+    {
+      "index": 6,
+      "name": "MAT_light_007",
+      "before": [
+        0.400000005960464,
+        0.480000019073486
+      ],
+      "after": [
+        0.0,
+        0.48
+      ]
+    },
+    {
+      "index": 7,
+      "name": "ADV_M_CeilingBaffle",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.85
+      ]
+    },
+    {
+      "index": 10,
+      "name": "ADV_M_Light",
+      "before": [
+        0.400000005960464,
+        0.31622776389122
+      ],
+      "after": [
+        0.0,
+        0.48
+      ]
+    },
+    {
+      "index": 11,
+      "name": "ADV_M_Brass",
+      "before": [
+        0.400000005960464,
+        0.340000003576279
+      ],
+      "after": [
+        0.85,
+        0.34
+      ]
+    },
+    {
+      "index": 12,
+      "name": "ADV_M_Black",
+      "before": [
+        0.400000005960464,
+        0.680000007152557
+      ],
+      "after": [
+        0.0,
+        0.68
+      ]
+    },
+    {
+      "index": 14,
+      "name": "ADV_M_Stone",
+      "before": [
+        0.400000005960464,
+        0.31622776389122
+      ],
+      "after": [
+        0.0,
+        0.72
+      ]
+    },
+    {
+      "index": 17,
+      "name": "ADV_M_Green",
+      "before": [
+        0.400000005960464,
+        0.31622776389122
+      ],
+      "after": [
+        0.0,
+        0.66
+      ]
+    },
+    {
+      "index": 19,
+      "name": "ADV_M_Oak",
+      "before": [
+        0.400000005960464,
+        0.579999983310699
+      ],
+      "after": [
+        0.0,
+        0.58
+      ]
+    },
+    {
+      "index": 20,
+      "name": "MAT_steel_007",
+      "before": [
+        0.400000005960464,
+        0.370000004768372
+      ],
+      "after": [
+        0.85,
+        0.37
+      ]
+    },
+    {
+      "index": 21,
+      "name": "MAT_blue_007",
+      "before": [
+        0.400000005960464,
+        0.579999983310699
+      ],
+      "after": [
+        0.0,
+        0.58
+      ]
+    },
+    {
+      "index": 22,
+      "name": "MAT_paper_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.88
+      ]
+    },
+    {
+      "index": 23,
+      "name": "MAT_hero_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.74
+      ]
+    },
+    {
+      "index": 33,
+      "name": "ADV_M_Ivory",
+      "before": [
+        0.400000005960464,
+        0.650000035762787
+      ],
+      "after": [
+        0.0,
+        0.65
+      ]
+    },
+    {
+      "index": 37,
+      "name": "MAT_red_007",
+      "before": [
+        0.400000005960464,
+        0.650000035762787
+      ],
+      "after": [
+        0.0,
+        0.65
+      ]
+    },
+    {
+      "index": 38,
+      "name": "MAT_board_01_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 39,
+      "name": "MAT_board_02_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 40,
+      "name": "MAT_board_03_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 41,
+      "name": "MAT_board_04_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 42,
+      "name": "MAT_board_05_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 43,
+      "name": "MAT_board_06_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 44,
+      "name": "MAT_board_07_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 45,
+      "name": "MAT_board_08_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 46,
+      "name": "MAT_board_09_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 47,
+      "name": "MAT_board_10_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 48,
+      "name": "MAT_board_11_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 49,
+      "name": "MAT_board_12_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 50,
+      "name": "MAT_board_13_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 51,
+      "name": "MAT_board_14_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 52,
+      "name": "MAT_board_15_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 53,
+      "name": "MAT_board_16_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 54,
+      "name": "MAT_board_17_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 55,
+      "name": "MAT_board_18_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 56,
+      "name": "MAT_board_19_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 57,
+      "name": "MAT_board_20_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 58,
+      "name": "MAT_board_21_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 59,
+      "name": "MAT_board_22_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 60,
+      "name": "MAT_board_23_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 61,
+      "name": "MAT_board_24_007",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 66,
+      "name": "ADV_M_Red",
+      "before": [
+        0.400000005960464,
+        0.31622776389122
+      ],
+      "after": [
+        0.0,
+        0.65
+      ]
+    }
+  ],
+  "skipped": [
+    "ADV_M_Ivory1",
+    "ADV_M_Black1",
+    "ADV_M_Guide",
+    "ADV_M_WingsBlue",
+    "ADV_M_Brass2",
+    "ADV_M_LHSign_007_entry",
+    "CourtRole:DH_HAIR",
+    "CourtRole:DH_CLOTH",
+    "CourtRole:DH_ACCENT",
+    "CourtRole:DH_SKIN",
+    "CourtRole:DH_HAIR",
+    "CourtRole:DH_EYE",
+    "CourtRole:DH_SHOE",
+    "ADV_M_Teal",
+    "ADV_M_Water",
+    "ADV_M_Brass1",
+    "MAT_digital_007",
+    "MAT_glass_007",
+    "ADV_M_Glass001",
+    "ADV_M_WingsSteel",
+    "ADV_M_Oak1",
+    "ADV_M_WingsPaper",
+    "ADV_M_LHSign_007_civil",
+    "ADV_M_LHSign_007_criminal",
+    "ADV_M_LHSign_007_administrative",
+    "ADV_M_LHSign_007_evidence",
+    "ADV_M_LHSign_007_mediation",
+    "ADV_M_LHSign_007_campus",
+    "ADV_M_LHSign_007_privacy",
+    "WingGuide007:DH_HAIR",
+    "ADV_M_Jacket007",
+    "ADV_M_Jacket007",
+    "WingGuide007:DH_SKIN",
+    "WingGuide007:DH_HAIR",
+    "WingGuide007:DH_EYE",
+    "ADV_M_Black1",
+    "WingGuide007:DH_SHOE"
+  ],
+  "glass": [
+    "MAT_glass_007",
+    "ADV_M_Glass001"
+  ]
+}

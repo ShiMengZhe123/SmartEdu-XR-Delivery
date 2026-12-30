@@ -1,0 +1,493 @@
+{
+  "passed": 26,
+  "results": [
+    {
+      "file": "fbx/SE-SCENE-005-Final-Full.fbx",
+      "takes": [
+        "Take 001",
+        "satellite_deploy",
+        "satellite_disassembly",
+        "satellite_antenna",
+        "rocket_stages",
+        "rail_motion",
+        "robot_pick_place",
+        "conveyor_motion",
+        "wind_turbine",
+        "solar_tracker",
+        "research_explode",
+        "wing_005_door",
+        "wing_005_timeline",
+        "wing_005_precision",
+        "wing_005_vehicle",
+        "wing_005_manufacturing",
+        "wing_005_city",
+        "wing_005_communication",
+        "wing_005_guide_idle",
+        "wing_005_guide_welcome",
+        "wing_005_guide_point",
+        "wing_005_guide_nod",
+        "wing_005_guide_speak",
+        "wing_005_guide_finish"
+      ],
+      "mesh_count": 1153,
+      "uv_count": 1153,
+      "curve_count": 2,
+      "bounds_m": [
+        -15.3,
+        -0.2889999866485596,
+        -70.155,
+        15.3,
+        5.5,
+        20.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-005-Architecture.fbx",
+      "takes": [],
+      "mesh_count": 465,
+      "uv_count": 465,
+      "curve_count": 0,
+      "bounds_m": [
+        -15.3,
+        -0.28899999618530275,
+        -70.155,
+        15.3,
+        5.5,
+        20.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-005-Exhibition.fbx",
+      "takes": [],
+      "mesh_count": 688,
+      "uv_count": 688,
+      "curve_count": 0,
+      "bounds_m": [
+        -14.805,
+        -9.5367431640625e-09,
+        -65.555,
+        14.805,
+        4.811000001430512,
+        14.030000000000001
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-005-OrbitalStation.fbx",
+      "takes": [
+        "Take 001",
+        "satellite_deploy",
+        "satellite_disassembly",
+        "satellite_antenna"
+      ],
+      "mesh_count": 71,
+      "uv_count": 71,
+      "curve_count": 2,
+      "bounds_m": [
+        -10.73,
+        0.0,
+        2.0,
+        -2.875,
+        4.76600002861023,
+        7.6100000125885
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-005-Spacecraft.fbx",
+      "takes": [
+        "Take 001",
+        "rocket_stages"
+      ],
+      "mesh_count": 15,
+      "uv_count": 15,
+      "curve_count": 12,
+      "bounds_m": [
+        -8.029999542236329,
+        -9.5367431640625e-09,
+        -5.429999237060547,
+        -5.37,
+        4.2700000000000005,
+        -2.7700003051757807
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-005-RailVehicle.fbx",
+      "takes": [
+        "Take 001",
+        "rail_motion"
+      ],
+      "mesh_count": 57,
+      "uv_count": 57,
+      "curve_count": 9,
+      "bounds_m": [
+        -1.5499999999999998,
+        0.05500000000000002,
+        4.656500000476837,
+        6.45,
+        1.545,
+        6.943499999523162
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-005-RobotCell.fbx",
+      "takes": [
+        "Take 001",
+        "robot_pick_place",
+        "conveyor_motion"
+      ],
+      "mesh_count": 60,
+      "uv_count": 60,
+      "curve_count": 20,
+      "bounds_m": [
+        9.265,
+        0.0,
+        -8.095,
+        12.935,
+        2.5069999217987062,
+        -5.392999999523163
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-005-RenewableEnergy.fbx",
+      "takes": [
+        "Take 001",
+        "wind_turbine",
+        "solar_tracker"
+      ],
+      "mesh_count": 35,
+      "uv_count": 35,
+      "curve_count": 1,
+      "bounds_m": [
+        6.454071044921875,
+        0.0,
+        0.40000002899169923,
+        10.200000000000001,
+        4.0600000000000005,
+        2.12
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-005-ResearchBench.fbx",
+      "takes": [
+        "Take 001",
+        "research_explode"
+      ],
+      "mesh_count": 32,
+      "uv_count": 32,
+      "curve_count": 19,
+      "bounds_m": [
+        -3.3000000000000003,
+        0.0,
+        -8.75,
+        -0.1,
+        1.3485000038146973,
+        -7.45
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_科技创新实践馆立体门头.fbx",
+      "takes": [],
+      "mesh_count": 7,
+      "uv_count": 7,
+      "curve_count": 0,
+      "bounds_m": [
+        -3.5,
+        -0.153,
+        13.924999999999997,
+        3.5,
+        5.035,
+        20.875
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "takes": [
+        "Take 001",
+        "wing_005_door"
+      ],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 2,
+      "bounds_m": [
+        -2.021999969482422,
+        0.06,
+        13.97,
+        2.021999969482422,
+        2.9779999999999998,
+        14.030000000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/科技发展长廊.fbx",
+      "takes": [
+        "Take 001",
+        "wing_005_timeline"
+      ],
+      "mesh_count": 21,
+      "uv_count": 21,
+      "curve_count": 1,
+      "bounds_m": [
+        -10.850000000000003,
+        0.0,
+        -23.555000000000003,
+        -6.650000000000002,
+        3.04,
+        -20.845
+      ]
+    },
+    {
+      "file": "中文独立模型/精密机械实验区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_005_precision"
+      ],
+      "mesh_count": 17,
+      "uv_count": 17,
+      "curve_count": 2,
+      "bounds_m": [
+        6.3000000000000025,
+        0.0,
+        -23.555000000000003,
+        11.200000000000003,
+        3.04,
+        -20.51
+      ]
+    },
+    {
+      "file": "中文独立模型/新能源汽车区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_005_vehicle"
+      ],
+      "mesh_count": 32,
+      "uv_count": 32,
+      "curve_count": 1,
+      "bounds_m": [
+        -11.425000000000002,
+        0.0,
+        -37.555,
+        -6.075000000000003,
+        3.04,
+        -34.46
+      ]
+    },
+    {
+      "file": "中文独立模型/智能制造区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_005_manufacturing"
+      ],
+      "mesh_count": 42,
+      "uv_count": 42,
+      "curve_count": 3,
+      "bounds_m": [
+        6.200000000000003,
+        0.0,
+        -37.555,
+        11.300000000000002,
+        3.04,
+        -34.50000000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/智慧城市展区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_005_city"
+      ],
+      "mesh_count": 47,
+      "uv_count": 47,
+      "curve_count": 1,
+      "bounds_m": [
+        -11.100000000000003,
+        0.0,
+        -51.555,
+        -6.400000000000002,
+        3.04,
+        -48.58
+      ]
+    },
+    {
+      "file": "中文独立模型/现代通信展区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_005_communication"
+      ],
+      "mesh_count": 29,
+      "uv_count": 29,
+      "curve_count": 1,
+      "bounds_m": [
+        6.450000000000003,
+        0.0,
+        -51.555,
+        11.050000000000002,
+        3.04,
+        -48.845
+      ]
+    },
+    {
+      "file": "中文独立模型/综合仿真实训区.fbx",
+      "takes": [],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 0,
+      "bounds_m": [
+        -10.750000000000002,
+        0.0,
+        -65.555,
+        -6.750000000000003,
+        3.04,
+        -62.845
+      ]
+    },
+    {
+      "file": "中文独立模型/航天科技大厅.fbx",
+      "takes": [
+        "Take 001",
+        "rocket_stages"
+      ],
+      "mesh_count": 15,
+      "uv_count": 15,
+      "curve_count": 12,
+      "bounds_m": [
+        -8.029999542236329,
+        -9.5367431640625e-09,
+        -5.429999237060547,
+        -5.37,
+        4.2700000000000005,
+        -2.7700003051757807
+      ]
+    },
+    {
+      "file": "中文独立模型/空间站体验区.fbx",
+      "takes": [
+        "Take 001",
+        "satellite_deploy",
+        "satellite_disassembly",
+        "satellite_antenna"
+      ],
+      "mesh_count": 71,
+      "uv_count": 71,
+      "curve_count": 2,
+      "bounds_m": [
+        -10.73,
+        0.0,
+        2.0,
+        -2.875,
+        4.76600002861023,
+        7.6100000125885
+      ]
+    },
+    {
+      "file": "中文独立模型/工业机器人区.fbx",
+      "takes": [
+        "Take 001",
+        "robot_pick_place",
+        "conveyor_motion"
+      ],
+      "mesh_count": 60,
+      "uv_count": 60,
+      "curve_count": 20,
+      "bounds_m": [
+        9.265,
+        0.0,
+        -8.095,
+        12.935,
+        2.5069999217987062,
+        -5.392999999523163
+      ]
+    },
+    {
+      "file": "中文独立模型/轨道交通展区.fbx",
+      "takes": [
+        "Take 001",
+        "rail_motion"
+      ],
+      "mesh_count": 57,
+      "uv_count": 57,
+      "curve_count": 9,
+      "bounds_m": [
+        -1.5499999999999998,
+        0.05500000000000002,
+        4.656500000476837,
+        6.45,
+        1.545,
+        6.943499999523162
+      ]
+    },
+    {
+      "file": "中文独立模型/智慧能源区.fbx",
+      "takes": [
+        "Take 001",
+        "wind_turbine",
+        "solar_tracker"
+      ],
+      "mesh_count": 35,
+      "uv_count": 35,
+      "curve_count": 1,
+      "bounds_m": [
+        6.454071044921875,
+        0.0,
+        0.40000002899169923,
+        10.200000000000001,
+        4.0600000000000005,
+        2.12
+      ]
+    },
+    {
+      "file": "中文独立模型/科研创新实验室.fbx",
+      "takes": [
+        "Take 001",
+        "research_explode"
+      ],
+      "mesh_count": 32,
+      "uv_count": 32,
+      "curve_count": 19,
+      "bounds_m": [
+        -3.3000000000000003,
+        0.0,
+        -8.75,
+        -0.1,
+        1.3485000038146973,
+        -7.45
+      ]
+    },
+    {
+      "file": "中文独立模型/人工智能展区.fbx",
+      "takes": [],
+      "mesh_count": 15,
+      "uv_count": 15,
+      "curve_count": 0,
+      "bounds_m": [
+        -11.845000000000002,
+        0.0,
+        8.600000000000001,
+        -8.755,
+        2.7,
+        9.920000000000002
+      ]
+    },
+    {
+      "file": "中文独立模型/数字人_科技讲解员.fbx",
+      "takes": [
+        "Take 001",
+        "wing_005_guide_idle",
+        "wing_005_guide_welcome",
+        "wing_005_guide_point",
+        "wing_005_guide_nod",
+        "wing_005_guide_speak",
+        "wing_005_guide_finish"
+      ],
+      "mesh_count": 20,
+      "uv_count": 20,
+      "curve_count": 2,
+      "bounds_m": [
+        3.127776578823169,
+        0.005,
+        10.51025929068116,
+        4.592220906627112,
+        1.8266005912780763,
+        10.970934233920467
+      ]
+    }
+  ]
+}

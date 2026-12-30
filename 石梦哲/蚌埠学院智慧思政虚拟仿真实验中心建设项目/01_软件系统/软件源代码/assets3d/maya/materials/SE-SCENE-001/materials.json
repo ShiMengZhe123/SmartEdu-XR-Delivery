@@ -1,0 +1,204 @@
+{
+  "sceneId": "SE-SCENE-001",
+  "materials": [
+    {
+      "name": "MAT_StoneFloor",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_ArchitecturalStone",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_WallLimestone",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_LightStone",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_WarmWhite",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_MuseumRed",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_DeepRed",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_CrimsonSculpture",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_RedInlay",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_VisitRoute",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_BrushedBrass",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_DarkBronze",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_Walnut",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_Upholstery",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_DisplayBlueBlack",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_Glass",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_RedGlass",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_FloorSeam",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_Soil",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_Plant",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_Ceiling",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": []
+    },
+    {
+      "name": "MAT_HeroInscription",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": [
+        "assets3d/maya/textures/SE-SCENE-001/hero_inscription.png"
+      ]
+    },
+    {
+      "name": "MAT_PanelTitle001",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": [
+        "assets3d/maya/textures/SE-SCENE-001/panel_01.png"
+      ]
+    },
+    {
+      "name": "MAT_PanelTitle002",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": [
+        "assets3d/maya/textures/SE-SCENE-001/panel_02.png"
+      ]
+    },
+    {
+      "name": "MAT_PanelTitle003",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": [
+        "assets3d/maya/textures/SE-SCENE-001/panel_03.png"
+      ]
+    },
+    {
+      "name": "MAT_PanelTitle004",
+      "type": "phong",
+      "source": "original SmartEdu XR procedural material",
+      "textureFiles": [
+        "assets3d/maya/textures/SE-SCENE-001/panel_04.png"
+      ]
+    }
+  ],
+  "textureAssets": [
+    {
+      "path": "assets3d/maya/textures/SE-SCENE-001/hero_inscription.png",
+      "bytes": 29890,
+      "sha256": "fc686eff19f080c2a13017bfa5c05edb6f9c46dbd9b31a6bf1e48303890139a3",
+      "license": "Original SmartEdu XR generated texture"
+    },
+    {
+      "path": "assets3d/maya/textures/SE-SCENE-001/panel_01.png",
+      "bytes": 16195,
+      "sha256": "38c906b9946ca655ed9ef5239f0613744fc88011ce2b0815cee0483b8c48fdec",
+      "license": "Original SmartEdu XR generated texture"
+    },
+    {
+      "path": "assets3d/maya/textures/SE-SCENE-001/panel_02.png",
+      "bytes": 13468,
+      "sha256": "601f6904b6f51c3d3043193fce2dcaa8ba6172b476453e8fdb2c27abd6878933",
+      "license": "Original SmartEdu XR generated texture"
+    },
+    {
+      "path": "assets3d/maya/textures/SE-SCENE-001/panel_03.png",
+      "bytes": 13113,
+      "sha256": "f775cd3ef6755ac7d45cfa3d74f003fb0789ac3da621b3e64b76d06d998c53f2",
+      "license": "Original SmartEdu XR generated texture"
+    },
+    {
+      "path": "assets3d/maya/textures/SE-SCENE-001/panel_04.png",
+      "bytes": 14308,
+      "sha256": "2a67b6349015370429e4912fd5298a7d3fc1fd342d1f5d4e9bfd27516f819c41",
+      "license": "Original SmartEdu XR generated texture"
+    }
+  ],
+  "notes": "No external textures or third-party material libraries are used."
+}

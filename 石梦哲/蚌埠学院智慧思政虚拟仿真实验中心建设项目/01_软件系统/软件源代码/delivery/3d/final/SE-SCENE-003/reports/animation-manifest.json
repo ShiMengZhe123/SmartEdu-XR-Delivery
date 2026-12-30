@@ -1,0 +1,1777 @@
+{
+  "scene_id": "SE-SCENE-003",
+  "title": "中国精神谱系馆",
+  "version": "Final-review",
+  "frame_rate": 24,
+  "unit": "m",
+  "model": {
+    "file": "model-source/SE-SCENE-003-Final.ma",
+    "sha256": "dd26beca6573e368fc08b4b06eeb788cc4228bb3ba2d91bdc9291d2b674a6df7",
+    "bytes": 7428518
+  },
+  "full_fbx": "fbx/SE-SCENE-003-Final-Full.fbx",
+  "runtime_glb": "glb/SE-SCENE-003-Final-Full.glb",
+  "runtime_sha256": "8e53003d368609ec5e241fc6bed0e7353d074afac81e7b380d8affb0f2077b99",
+  "static_split_source": "delivery/3d/SE-SCENE-003-V3-candidate",
+  "clips": [
+    {
+      "id": "spirit_network",
+      "title": "精神谱系知识网络",
+      "asset_id": "SpiralLantern",
+      "type": "object",
+      "start_frame": 1,
+      "end_frame": 97,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "003-spirallantern",
+      "teaching": "依次辨认中心关系图的节点，结合专题材料说明关联。",
+      "focus": {
+        "target": [
+          0.0,
+          1.479,
+          -1.4
+        ],
+        "position": [
+          1.146,
+          2.167,
+          3.144
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "精神谱系光廊"
+    },
+    {
+      "id": "spirit_exhibit_layers",
+      "title": "专题展墙分层",
+      "asset_id": "SpiritAlcove1",
+      "type": "object",
+      "start_frame": 106,
+      "end_frame": 202,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "003-spiritalcove1",
+      "teaching": "分别观察专题题签、正文与支撑构件。",
+      "focus": {
+        "target": [
+          -7.7,
+          1.423,
+          -8.5
+        ],
+        "position": [
+          -6.62,
+          2.071,
+          -4.172
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "伟大建党精神专题展区"
+    },
+    {
+      "id": "spirit_lighting",
+      "title": "主题灯光切换",
+      "asset_id": "SpiralLantern",
+      "type": "object",
+      "start_frame": 211,
+      "end_frame": 307,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "003-spirallantern",
+      "teaching": "比较灯带亮起前后展件阅读重点的变化。",
+      "focus": {
+        "target": [
+          0.0,
+          1.479,
+          -1.4
+        ],
+        "position": [
+          1.146,
+          2.167,
+          3.144
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "精神谱系光廊"
+    },
+    {
+      "id": "spirit_story",
+      "title": "人物故事导读",
+      "asset_id": "DigitalStation",
+      "type": "object",
+      "start_frame": 316,
+      "end_frame": 412,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "003-digitalstation",
+      "teaching": "依次阅读情境、行动和出处三项提示，使用可追溯材料整理故事。",
+      "focus": {
+        "target": [
+          -9.3,
+          1.35,
+          10.26
+        ],
+        "position": [
+          -8.373,
+          1.906,
+          14.088
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "数字互动台"
+    },
+    {
+      "id": "wing_003_door",
+      "title": "玻璃门开合",
+      "asset_id": "wg-doors",
+      "asset_title": "入口玻璃滑门",
+      "hotspot_id": "wg-doors",
+      "start_frame": 432,
+      "end_frame": 528,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [
+        "LH_003_door_west",
+        "LH_003_door_east"
+      ],
+      "focus": {
+        "position": [
+          0,
+          1.78,
+          18.65
+        ],
+        "target": [
+          0,
+          2.2,
+          15.19
+        ]
+      },
+      "teaching": "观察两扇玻璃门沿导轨分开并复位。",
+      "steps": [
+        "播放滑门",
+        "观察两侧导轨",
+        "复原门扇"
+      ]
+    },
+    {
+      "id": "wing_003_mountain",
+      "title": "井冈山精神专题结构演示",
+      "asset_id": "wg-mountain",
+      "asset_title": "井冈山精神专题",
+      "hotspot_id": "wg-mountain",
+      "start_frame": 540,
+      "end_frame": 636,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.21,
+          1.79,
+          -17.22
+        ],
+        "target": [
+          -8.21,
+          1.52,
+          -19.92
+        ]
+      },
+      "teaching": "分开等高层查看地形。建筑位置和比例为原创教学示意。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_003_march",
+      "title": "长征精神专题结构演示",
+      "asset_id": "wg-march",
+      "asset_title": "长征精神专题",
+      "hotspot_id": "wg-march",
+      "start_frame": 648,
+      "end_frame": 744,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.21,
+          1.79,
+          -17.22
+        ],
+        "target": [
+          8.21,
+          1.52,
+          -19.92
+        ]
+      },
+      "teaching": "移动索引指针，按顺序观察五个节点的相对位置。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_003_science",
+      "title": "两弹一星精神专题结构演示",
+      "asset_id": "wg-science",
+      "asset_title": "两弹一星精神专题",
+      "hotspot_id": "wg-science",
+      "start_frame": 756,
+      "end_frame": 852,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.21,
+          1.79,
+          -27.22
+        ],
+        "target": [
+          8.21,
+          1.52,
+          -29.92
+        ]
+      },
+      "teaching": "观察铰链和帆板展开。模型仅用于和平航天原理教学。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_003_ecology",
+      "title": "抗洪及生态奉献专题结构演示",
+      "asset_id": "wg-ecology",
+      "asset_title": "抗洪及生态奉献专题",
+      "hotspot_id": "wg-ecology",
+      "start_frame": 864,
+      "end_frame": 960,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.21,
+          1.79,
+          -37.220000000000006
+        ],
+        "target": [
+          -8.21,
+          1.52,
+          -39.92
+        ]
+      },
+      "teaching": "比较水闸开闭和河床结构，水位为教学示意。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_003_guide_idle",
+      "title": "待机",
+      "asset_id": "wg-guide",
+      "asset_title": "精神谱系讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 984,
+      "end_frame": 1032,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "中央装置可打开专题地图和图文。可带着一个问题前往两个专题比较。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.6,
+          1.6,
+          14.38
+        ],
+        "target": [
+          3.75,
+          1.25,
+          11.73
+        ]
+      }
+    },
+    {
+      "id": "wing_003_guide_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "wg-guide",
+      "asset_title": "精神谱系讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1041,
+      "end_frame": 1113,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "中央装置可打开专题地图和图文。可带着一个问题前往两个专题比较。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.6,
+          1.6,
+          14.38
+        ],
+        "target": [
+          3.75,
+          1.25,
+          11.73
+        ]
+      }
+    },
+    {
+      "id": "wing_003_guide_point",
+      "title": "指引展区",
+      "asset_id": "wg-guide",
+      "asset_title": "精神谱系讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1122,
+      "end_frame": 1182,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "中央装置可打开专题地图和图文。可带着一个问题前往两个专题比较。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.6,
+          1.6,
+          14.38
+        ],
+        "target": [
+          3.75,
+          1.25,
+          11.73
+        ]
+      }
+    },
+    {
+      "id": "wing_003_guide_nod",
+      "title": "点头",
+      "asset_id": "wg-guide",
+      "asset_title": "精神谱系讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1191,
+      "end_frame": 1231,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "中央装置可打开专题地图和图文。可带着一个问题前往两个专题比较。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.6,
+          1.6,
+          14.38
+        ],
+        "target": [
+          3.75,
+          1.25,
+          11.73
+        ]
+      }
+    },
+    {
+      "id": "wing_003_guide_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "wg-guide",
+      "asset_title": "精神谱系讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1240,
+      "end_frame": 1312,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "中央装置可打开专题地图和图文。可带着一个问题前往两个专题比较。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.6,
+          1.6,
+          14.38
+        ],
+        "target": [
+          3.75,
+          1.25,
+          11.73
+        ]
+      }
+    },
+    {
+      "id": "wing_003_guide_finish",
+      "title": "结束讲解",
+      "asset_id": "wg-guide",
+      "asset_title": "精神谱系讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1321,
+      "end_frame": 1369,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "中央装置可打开专题地图和图文。可带着一个问题前往两个专题比较。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.6,
+          1.6,
+          14.38
+        ],
+        "target": [
+          3.75,
+          1.25,
+          11.73
+        ]
+      }
+    }
+  ],
+  "split_fbx": [
+    {
+      "file": "fbx/SE-SCENE-003-Final-Full.fbx",
+      "key": "Full",
+      "takes": [
+        "spirit_network",
+        "spirit_exhibit_layers",
+        "spirit_lighting",
+        "spirit_story",
+        "wing_003_door",
+        "wing_003_mountain",
+        "wing_003_march",
+        "wing_003_science",
+        "wing_003_ecology",
+        "wing_003_guide_idle",
+        "wing_003_guide_welcome",
+        "wing_003_guide_point",
+        "wing_003_guide_nod",
+        "wing_003_guide_speak",
+        "wing_003_guide_finish"
+      ],
+      "sha256": "4b998b60da64e36eb7fb12474ca5220b475ec03b5c7a8d5e7593c02506e497dc",
+      "bytes": 12438256
+    },
+    {
+      "file": "fbx/SE-SCENE-003-Architecture.fbx",
+      "key": "Architecture",
+      "takes": [],
+      "sha256": "e149e9220c25075581817b4a99fcb156bf7caa1dfe2bdf2767394d5a5bb464b4",
+      "bytes": 3426176
+    },
+    {
+      "file": "fbx/SE-SCENE-003-Exhibition.fbx",
+      "key": "Exhibition",
+      "takes": [],
+      "sha256": "72a84692d7da84b9627a9f863919cd8d3ee1245ad293f606a6e1d4b412dced24",
+      "bytes": 7458352
+    },
+    {
+      "file": "fbx/SE-SCENE-003-SpiralLantern.fbx",
+      "key": "SpiralLantern",
+      "takes": [
+        "spirit_network",
+        "spirit_lighting"
+      ],
+      "sha256": "0f5416dd158828787b761f38f236e775c902e0172084f0ee2e68d6370ec29325",
+      "bytes": 626432
+    },
+    {
+      "file": "fbx/SE-SCENE-003-SpiritAlcove1.fbx",
+      "key": "SpiritAlcove1",
+      "takes": [
+        "spirit_exhibit_layers"
+      ],
+      "sha256": "17fe797fa38829063809e20fd302fce4b196ff9433def3115a50cdce9d520bd6",
+      "bytes": 783968
+    },
+    {
+      "file": "fbx/SE-SCENE-003-DigitalStation.fbx",
+      "key": "DigitalStation",
+      "takes": [
+        "spirit_story"
+      ],
+      "sha256": "1e7177badc4cc33f2eec409d49ac1922947497338f4629d0fda2ed7b9c43b039",
+      "bytes": 541024
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "title": "入口序厅",
+      "position": [
+        0,
+        2.05,
+        21.35
+      ],
+      "target": [
+        0,
+        3.61,
+        15.51
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "title": "井冈山精神专题",
+      "position": [
+        -8.21,
+        1.79,
+        -17.22
+      ],
+      "target": [
+        -8.21,
+        1.44,
+        -20.3
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_march",
+      "title": "长征精神专题",
+      "position": [
+        8.21,
+        1.79,
+        -17.22
+      ],
+      "target": [
+        8.21,
+        1.44,
+        -20.3
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "title": "延安精神专题",
+      "position": [
+        -8.21,
+        1.79,
+        -27.22
+      ],
+      "target": [
+        -8.21,
+        1.44,
+        -30.3
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_science",
+      "title": "两弹一星精神专题",
+      "position": [
+        8.21,
+        1.79,
+        -27.22
+      ],
+      "target": [
+        8.21,
+        1.44,
+        -30.3
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_ecology",
+      "title": "抗洪及生态奉献专题",
+      "position": [
+        -8.21,
+        1.79,
+        -37.220000000000006
+      ],
+      "target": [
+        -8.21,
+        1.44,
+        -40.300000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Digital",
+      "title": "精神传承实践区",
+      "position": [
+        8.21,
+        1.79,
+        -37.220000000000006
+      ],
+      "target": [
+        8.21,
+        1.44,
+        -40.300000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "title": "精神谱系中央大厅",
+      "position": [
+        3.051757813121725e-07,
+        1.85,
+        -4.859998931884766
+      ],
+      "target": [
+        3.051757813121725e-07,
+        1.4978542390923155,
+        -1.3999996185302734
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_foundation",
+      "title": "伟大建党精神专题",
+      "position": [
+        -10.7,
+        1.85,
+        -6.510000038146972
+      ],
+      "target": [
+        -7.7,
+        1.4225,
+        -8.5
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_xibaipo",
+      "title": "西柏坡精神专题",
+      "position": [
+        -10.7,
+        1.85,
+        -1.4100000381469733
+      ],
+      "target": [
+        -7.7,
+        1.4225,
+        -3.4000000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_volunteer",
+      "title": "雷锋精神专题",
+      "position": [
+        4.7,
+        1.85,
+        -1.4100000381469733
+      ],
+      "target": [
+        7.7,
+        1.4225,
+        -3.4000000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_newera",
+      "title": "新时代精神专题",
+      "position": [
+        -10.7,
+        1.85,
+        3.689999961853027
+      ],
+      "target": [
+        -7.7,
+        1.4225,
+        1.6999999999999995
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "title": "原馆及北翼俯视",
+      "position": [
+        54,
+        83,
+        80
+      ],
+      "target": [
+        0,
+        0,
+        -15.0
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Wing_Detail",
+      "title": "两弹一星精神专题特写",
+      "position": [
+        9.06,
+        2.14,
+        -26.53
+      ],
+      "target": [
+        8.21,
+        1.52,
+        -29.92
+      ],
+      "focal_length": 31
+    },
+    {
+      "name": "CAM_Wing_Guide",
+      "title": "精神谱系讲解员",
+      "position": [
+        4.6,
+        1.6,
+        14.38
+      ],
+      "target": [
+        3.75,
+        1.25,
+        11.73
+      ],
+      "focal_length": 40
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        6.2,
+        30
+      ],
+      "position": [
+        -14.0,
+        3.1,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        6.2,
+        30
+      ],
+      "position": [
+        14.0,
+        3.1,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        11.75,
+        6.2,
+        0.38
+      ],
+      "position": [
+        -8.125,
+        3.1,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        11.75,
+        6.2,
+        0.38
+      ],
+      "position": [
+        8.125,
+        3.1,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove1_005",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        -7.7,
+        1.4,
+        -8.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove2_006",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        7.7,
+        1.4,
+        -8.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove3_007",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        -7.7,
+        1.4,
+        -3.4000000000000004
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove4_008",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        7.7,
+        1.4,
+        -3.4000000000000004
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove5_009",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        -7.7,
+        1.4,
+        1.6999999999999993
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove6_010",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        7.7,
+        1.4,
+        1.6999999999999993
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiralLantern_011",
+      "size": [
+        3.9,
+        4.2,
+        3.9
+      ],
+      "position": [
+        0,
+        2.1,
+        -1.4
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_012",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        -10.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_013",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        -10.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_014",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        -6.3999999999999995
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_015",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        -6.3999999999999995
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_016",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        -2.1999999999999993
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_017",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        -2.1999999999999993
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_018",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        2.0000000000000018
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_019",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        2.0000000000000018
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_020",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        6.200000000000001
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_021",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        6.200000000000001
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_022",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        10.4
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_023",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        10.4
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_024",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -9.3,
+        1.35,
+        9.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_025",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -9.3,
+        0.54,
+        10.610000000000001
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_LH_WingOuterSide-14.0",
+      "position": [
+        -14.0,
+        2.4,
+        -30.0
+      ],
+      "size": [
+        0.32,
+        4.8,
+        30
+      ]
+    },
+    {
+      "name": "COL_LH_WingOuterSide14.0",
+      "position": [
+        14.0,
+        2.4,
+        -30.0
+      ],
+      "size": [
+        0.32,
+        4.8,
+        30
+      ]
+    },
+    {
+      "name": "COL_LH_WingNorth",
+      "position": [
+        0,
+        2.4,
+        -45.0
+      ],
+      "size": [
+        28,
+        4.8,
+        0.31
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier0",
+      "position": [
+        0,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        9.15,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier-13.05",
+      "position": [
+        -13.05,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier13.05",
+      "position": [
+        13.05,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_LH_003_mountain",
+      "position": [
+        -8.21,
+        0.45,
+        -20.3
+      ],
+      "size": [
+        4.9,
+        0.96,
+        2.25
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition0",
+      "position": [
+        -8.275,
+        1.65,
+        -25.0
+      ],
+      "size": [
+        11.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_003_march",
+      "position": [
+        8.21,
+        0.45,
+        -20.3
+      ],
+      "size": [
+        4.2,
+        0.96,
+        1.15
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition1",
+      "position": [
+        8.275,
+        1.65,
+        -25.0
+      ],
+      "size": [
+        11.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_yananrear",
+      "position": [
+        -8.21,
+        1.22,
+        -31.78
+      ],
+      "size": [
+        3.4,
+        2.5,
+        0.27
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition2",
+      "position": [
+        -8.275,
+        1.65,
+        -35.0
+      ],
+      "size": [
+        11.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_003_science",
+      "position": [
+        8.21,
+        0.45,
+        -30.3
+      ],
+      "size": [
+        5.6,
+        0.96,
+        1.15
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition3",
+      "position": [
+        8.275,
+        1.65,
+        -35.0
+      ],
+      "size": [
+        11.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_003_ecology",
+      "position": [
+        -8.21,
+        0.45,
+        -40.300000000000004
+      ],
+      "size": [
+        4.2,
+        0.96,
+        1.52
+      ]
+    },
+    {
+      "name": "COL_LH_LH_003_practice",
+      "position": [
+        8.21,
+        0.45,
+        -40.300000000000004
+      ],
+      "size": [
+        4,
+        0.96,
+        1.15
+      ]
+    }
+  ],
+  "fbx_reimport": {
+    "takes": [
+      "Take 001",
+      "spirit_network",
+      "spirit_exhibit_layers",
+      "spirit_lighting",
+      "spirit_story",
+      "wing_003_door",
+      "wing_003_mountain",
+      "wing_003_march",
+      "wing_003_science",
+      "wing_003_ecology",
+      "wing_003_guide_idle",
+      "wing_003_guide_welcome",
+      "wing_003_guide_point",
+      "wing_003_guide_nod",
+      "wing_003_guide_speak",
+      "wing_003_guide_finish"
+    ],
+    "mesh_count": 1057,
+    "uv_count": 1057,
+    "curve_count": 2,
+    "bounds_m": [
+      -14.3,
+      -0.2889999866485596,
+      -45.155,
+      14.3,
+      6.3,
+      21.875
+    ]
+  },
+  "glb_validation": {
+    "animations": {
+      "spirit_network": {
+        "channels": 18,
+        "duration_seconds": 4.0
+      },
+      "spirit_exhibit_layers": {
+        "channels": 6,
+        "duration_seconds": 4.0
+      },
+      "spirit_lighting": {
+        "channels": 21,
+        "duration_seconds": 4.0
+      },
+      "spirit_story": {
+        "channels": 6,
+        "duration_seconds": 4.0
+      },
+      "wing_003_door": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_003_mountain": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_003_march": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_003_science": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_003_ecology": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_003_guide_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "wing_003_guide_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_003_guide_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "wing_003_guide_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "wing_003_guide_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_003_guide_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      }
+    },
+    "nodes": 1145,
+    "meshes": 1056,
+    "materials": 74,
+    "images": 37,
+    "pbr_materials": 74,
+    "bytes": 8961484
+  },
+  "motion_validation": {
+    "spirit_network": {
+      "channels": 18,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "spirit_exhibit_layers": {
+      "channels": 6,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "spirit_lighting": {
+      "channels": 21,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "spirit_story": {
+      "channels": 6,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_003_door": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_003_mountain": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_003_march": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_003_science": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_003_ecology": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_003_guide_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "wing_003_guide_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_003_guide_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "wing_003_guide_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "wing_003_guide_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_003_guide_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    }
+  },
+  "mobile": {
+    "bytes": 7515688,
+    "textures_reduced": 33,
+    "desktop_texture_pixels": 57993728,
+    "mobile_texture_pixels": 15905792,
+    "geometry_profile": "same_meshes",
+    "max_texture_edge": 1024,
+    "file": "glb/SE-SCENE-003-Final-Mobile.glb",
+    "sha256": "17da7157011de862db2fe8a253cb0a9d1a4710d228e998dd60e58f0ee4dd5dd8"
+  },
+  "final_art": {
+    "shaders": [
+      "ADV_M_Black",
+      "ADV_M_Brass",
+      "ADV_M_CeilingBaffle",
+      "ADV_M_CeilingWarm",
+      "ADV_M_Oak",
+      "MAT_black_003",
+      "MAT_blue_003",
+      "MAT_board_01_003",
+      "MAT_board_02_003",
+      "MAT_board_03_003",
+      "MAT_board_04_003",
+      "MAT_board_05_003",
+      "MAT_board_06_003",
+      "MAT_board_07_003",
+      "MAT_board_08_003",
+      "MAT_board_09_003",
+      "MAT_board_10_003",
+      "MAT_board_11_003",
+      "MAT_board_12_003",
+      "MAT_board_13_003",
+      "MAT_board_14_003",
+      "MAT_board_15_003",
+      "MAT_board_16_003",
+      "MAT_board_17_003",
+      "MAT_board_18_003",
+      "MAT_board_19_003",
+      "MAT_board_20_003",
+      "MAT_board_21_003",
+      "MAT_board_22_003",
+      "MAT_board_23_003",
+      "MAT_board_24_003",
+      "MAT_brass_003",
+      "MAT_bronze_003",
+      "MAT_ceiling_003",
+      "MAT_clay_003",
+      "MAT_floor_003",
+      "MAT_green_003",
+      "MAT_hero_003",
+      "MAT_ink_003",
+      "MAT_light_003",
+      "MAT_orange_003",
+      "MAT_paper_003",
+      "MAT_porcelain_003",
+      "MAT_red_003",
+      "MAT_steel_003",
+      "MAT_stone_003",
+      "MAT_tile_003",
+      "MAT_timeline_003",
+      "MAT_wall_003",
+      "MAT_white_003",
+      "MAT_wood_003"
+    ],
+    "board_faces": [
+      "Board_01Face_0422",
+      "Board_02Face_0429",
+      "Board_03Face_0436",
+      "Board_04Face_0443",
+      "Board_05Face_0450",
+      "Board_06Face_0457",
+      "Board_07Face_0464",
+      "Board_08Face_0471",
+      "Board_09Face_0478",
+      "Board_10Face_0485",
+      "Board_11Face_0492",
+      "Board_12Face_0499",
+      "Board_13Face_0506",
+      "Board_14Face_0513",
+      "Board_15Face_0520",
+      "Board_16Face_0527",
+      "Board_17Face_0534",
+      "Board_18Face_0541",
+      "Board_19Face_0548",
+      "Board_20Face_0555",
+      "Board_21Face_0562",
+      "Board_22Face_0569",
+      "Board_23Face_0576",
+      "Board_24Face_0583"
+    ],
+    "featured_object": "SpiralLantern",
+    "feature_bounds": {
+      "center": [
+        3.051757813121725e-07,
+        1.4978542200188292,
+        -1.3999996185302734
+      ],
+      "extent": [
+        3.8199993896484377,
+        2.9957084400376583,
+        3.8199986267089843
+      ]
+    },
+    "motion_changes": {}
+  },
+  "independent_fbx": [
+    {
+      "key": "LH_003_portal",
+      "file": "中文独立模型/入口系统_中国精神谱系馆立体门头.fbx",
+      "sha256": "4e9dff6a3ce23edf29db7bac53ad4eedd2e77755451ad51127d700fc8df3e16a",
+      "bytes": 91280,
+      "takes": []
+    },
+    {
+      "key": "LH_003_doors",
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "sha256": "073f59a628350b9a09fa79c761a661ea718f31e8cb8685882b96d0a1aafa36c5",
+      "bytes": 91136,
+      "takes": [
+        "wing_003_door"
+      ]
+    },
+    {
+      "key": "LH_003_mountain",
+      "file": "中文独立模型/井冈山精神专题.fbx",
+      "sha256": "01975d3470499e7d08f178fae23716b80ef3f77b8b7086ecfa22355335c7c8c8",
+      "bytes": 226912,
+      "takes": [
+        "wing_003_mountain"
+      ]
+    },
+    {
+      "key": "LH_003_march",
+      "file": "中文独立模型/长征精神专题.fbx",
+      "sha256": "826e161e056d88fa32f09adc00bdda8e80874a90b1de6b9330ab6a0739ad56b8",
+      "bytes": 194640,
+      "takes": [
+        "wing_003_march"
+      ]
+    },
+    {
+      "key": "LH_003_yanan",
+      "file": "中文独立模型/延安精神专题.fbx",
+      "sha256": "77ae80a86b8b13115cd95a74d4ae1f8ba8f93c32bdb7e762f751856cdc011f06",
+      "bytes": 178080,
+      "takes": []
+    },
+    {
+      "key": "LH_003_science",
+      "file": "中文独立模型/两弹一星精神专题.fbx",
+      "sha256": "9a47edee447f3305707a0faee2a2e0dfcf0dfcc4794b66f34bf2c435e4ede124",
+      "bytes": 325824,
+      "takes": [
+        "wing_003_science"
+      ]
+    },
+    {
+      "key": "LH_003_ecology",
+      "file": "中文独立模型/抗洪及生态奉献专题.fbx",
+      "sha256": "fe95dd91cbc33e0c22767dd91a2e7ae3e3926e234f25264d035744ac6a8e657d",
+      "bytes": 175312,
+      "takes": [
+        "wing_003_ecology"
+      ]
+    },
+    {
+      "key": "LH_003_practice",
+      "file": "中文独立模型/精神传承实践区.fbx",
+      "sha256": "bfcf858119ff0133fd5b6a239c8fbf9b03028c6580ccfc4e30a4663fe8dfd8d4",
+      "bytes": 119120,
+      "takes": []
+    },
+    {
+      "key": "SpiralLantern",
+      "file": "中文独立模型/精神谱系中央大厅.fbx",
+      "sha256": "6dbd0a13b99504bc34beef22a0dd6cca5c7420397d690800ff93f37b6de158e3",
+      "bytes": 626432,
+      "takes": [
+        "spirit_network",
+        "spirit_lighting"
+      ]
+    },
+    {
+      "key": "SpiritAlcove1",
+      "file": "中文独立模型/伟大建党精神专题.fbx",
+      "sha256": "7985198bd813c74f01a261caf44b7488fd989d134179d0f9720cdfe1eff55ff4",
+      "bytes": 783872,
+      "takes": [
+        "spirit_exhibit_layers"
+      ]
+    },
+    {
+      "key": "SpiritAlcove3",
+      "file": "中文独立模型/西柏坡精神专题.fbx",
+      "sha256": "afa8c98a2ea68fee84ce989af11882645c39eb811731401b754e182da136b02f",
+      "bytes": 598128,
+      "takes": []
+    },
+    {
+      "key": "SpiritAlcove4",
+      "file": "中文独立模型/雷锋精神专题.fbx",
+      "sha256": "20ef3e9337ea02e36c1e4a4a6a98516e135d5712427650e0c05929d2ba4ad6ce",
+      "bytes": 600304,
+      "takes": []
+    },
+    {
+      "key": "SpiritAlcove5",
+      "file": "中文独立模型/新时代精神专题.fbx",
+      "sha256": "e5d154b162f0f2f720109f2a983d9b39d1cd9fcde345253558b9ce9fb165c718",
+      "bytes": 592816,
+      "takes": []
+    },
+    {
+      "key": "ADV_WingGuide003",
+      "file": "中文独立模型/数字人_精神谱系讲解员.fbx",
+      "sha256": "c1f8ac0cb22315d597e3126629858e9926ba19112d2713b47265182e46a38c37",
+      "bytes": 690768,
+      "takes": [
+        "wing_003_guide_idle",
+        "wing_003_guide_welcome",
+        "wing_003_guide_point",
+        "wing_003_guide_nod",
+        "wing_003_guide_speak",
+        "wing_003_guide_finish"
+      ]
+    }
+  ],
+  "guide": {
+    "file": "model-source/SE-SCENE-003-Guide.ma",
+    "sha256": "634ab558d92275472701e2bd1c03c2e86dbb9115b9f78df50e7a8244669628a1",
+    "bytes": 453640
+  },
+  "footprint": {
+    "base_m2": 840,
+    "annex_m2": 840,
+    "total_m2": 1680
+  }
+}

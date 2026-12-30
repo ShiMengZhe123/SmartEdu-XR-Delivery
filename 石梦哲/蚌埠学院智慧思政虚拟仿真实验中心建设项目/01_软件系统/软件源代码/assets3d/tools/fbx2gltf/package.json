@@ -1,0 +1,10 @@
+{
+  "name": "smartedu-xr-fbx2gltf-tool",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Project-local FBX to glTF converter for SmartEdu XR assets",
+  "license": "BSD-3-Clause",
+  "dependencies": {
+    "fbx2gltf": "0.9.7-p1"
+  }
+}

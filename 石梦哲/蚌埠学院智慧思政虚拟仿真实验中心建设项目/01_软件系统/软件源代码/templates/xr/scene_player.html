@@ -1,0 +1,292 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ scene.title }} | 虚拟仿真实训{% endblock %}
+
+{% block header_nav %}
+  <nav class="primary-nav xr-editor-topnav" aria-label="场景学习导航">
+    {% if offline_scene %}<span class="xr-topnav-status">离线场馆</span>{% else %}
+    {% if request.user.role == "student" %}
+      <a href="{% url 'xr:student_scene_list' %}">返回实训中心</a>
+    {% else %}
+      <a href="{% url 'xr:scene_library' %}">返回场景列表</a>
+    {% endif %}
+    {% if request.user.role == "student" %}
+      <span class="xr-topnav-status" data-learning-time>本次有效学习 0 分钟</span>
+    {% endif %}
+    <a href="{% url 'accounts:workspace' %}">
+      {% if request.user.role == "student" %}返回学习中心{% else %}返回工作台{% endif %}
+    </a>
+    {% endif %}
+  </nav>
+{% endblock %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{% static 'css/party-history.css' %}?v=4">
+  {% if party_history %}<link rel="stylesheet" href="{% static 'css/party-history-space.css' %}?v=2">{% endif %}
+  <link rel="stylesheet" href="{% static 'css/xr.css' %}?v=20261209-study">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "{% static 'vendor/three/build/three.module.js' %}",
+        "three/addons/": "{% static 'vendor/three/examples/jsm/' %}"
+      }
+    }
+  </script>
+{% endblock %}
+
+{% block content %}
+  <div class="xr-player"
+       data-scene-player
+       data-learning-profile="{{ request.user.pk }}"
+       data-heartbeat-url="{% url 'xr:scene_heartbeat' scene.slug %}"
+       data-create-room-url="{% url 'xr:room_create' scene.slug %}"
+       data-room-root="/xr/rooms/"
+       data-room-ws-root="/ws/xr/rooms/"
+       data-digital-human-url="{% url 'ai_workspace:digital_human_runtime' %}"
+       data-can-create-room="{{ can_create_room|yesno:'1,0' }}"
+       data-display-name="{{ request.user.display_name|default:request.user.username }}"
+       data-offline-scene="{{ offline_scene|yesno:'1,0' }}"
+       {% if offline_scene %}data-offline-expires="{{ offline_expires }}"{% endif %}
+       data-track-learning="{% if request.user.role == 'student' and not offline_scene %}1{% else %}0{% endif %}">
+    {% if not offline_scene %}<form hidden data-csrf-form>{% csrf_token %}</form>{% endif %}
+    <header class="xr-player-heading">
+      <div>
+        <p>虚拟仿真实训 / {{ scene.owner.display_name|default:scene.owner.username }}</p>
+        <h1>{{ scene.title }}</h1>
+      </div>
+      <p>{{ scene.description|default:"使用鼠标拖动观察空间，单击热点查看教学内容。" }}</p>
+    </header>
+    <section class="xr-player-stage" data-ai-scene="{{ scene.slug }}">
+      <div class="xr-canvas-wrap">
+        <canvas data-scene-canvas aria-label="{{ scene.title }}三维学习场景"></canvas>
+        {% if party_history %}
+          {% include "xr/party_history_controls.html" %}
+        {% endif %}
+        <div class="xr-roam-controls" data-roam-controls hidden>
+          <div class="xr-roam-status">
+            <strong data-roam-status>第一人称漫游</strong>
+            <span data-roam-position>位置同步中</span>
+          </div>
+          <div class="xr-touch-pad" aria-label="触屏移动控制">
+            <button type="button" data-move="forward" aria-label="向前移动">前</button>
+            <button type="button" data-move="left" aria-label="向左移动">左</button>
+            <button type="button" data-move="backward" aria-label="向后移动">后</button>
+            <button type="button" data-move="right" aria-label="向右移动">右</button>
+          </div>
+          {% if not offline_scene %}
+            <div data-room-joystick hidden aria-label="触屏虚拟摇杆" role="group">
+              <button type="button" class="button button-secondary" data-joystick-pad
+                      style="pointer-events:auto;touch-action:none;min-height:3.5rem">按住拖动摇杆</button>
+            </div>
+          {% endif %}
+        </div>
+        <div class="xr-loading" data-loading role="status" aria-live="polite">
+          <span class="xr-loading-ring" aria-hidden="true"></span>
+          <strong data-loading-title>正在进入三维学习场景</strong>
+          <small data-loading-detail>加载已授权的场景与教学资源</small>
+          <button type="button" class="button button-secondary" data-loading-retry hidden>重新加载</button>
+        </div>
+      </div>
+      <aside class="xr-player-guide">
+      {% if not offline_scene %}<a class="button button-secondary xr-ai-entry" data-scene-ai-open href="{% url 'ai_workspace:home' %}?scene={{ scene.slug|urlencode }}">向教学助手提问</a>{% endif %}
+        <button type="button" class="button button-secondary xr-roam-toggle" data-roam-toggle>
+          进入第一人称漫游
+        </button>
+        {% if not offline_scene and scene_definition.guide_route %}
+          <details class="xr-room-panel" data-guide-route data-guide-voice="{% url 'ai_workspace:scene_voice' scene.slug %}">
+            <summary>数字人自动讲解路线</summary>
+            <p data-guide-status role="status">按已配置的讲解点顺序播放。</p>
+            <p data-guide-text></p>
+            {% if scene_definition.guide_leader %}
+              <button class="button button-secondary" type="button" data-guide-entry>到导览起点</button>
+            {% endif %}
+            <button class="button button-secondary" type="button" data-guide-play>开始讲解</button>
+            <button class="button button-secondary" type="button" data-guide-skip disabled>跳过点位</button>
+            <button class="button button-secondary" type="button" data-guide-stop disabled>停止讲解</button>
+          </details>
+        {% endif %}
+        {% if is_classroom and not offline_scene %}
+          <button type="button" class="button button-secondary" data-third-person hidden aria-pressed="false">第三人称视角</button>
+          <nav class="xr-room-panel" aria-label="思政课堂教学入口" data-classroom-study>
+            {% if classroom_course %}
+              <a class="button button-secondary" href="{% url 'courses:course_detail' classroom_course %}">打开关联课程</a>
+            {% endif %}
+            <a class="button button-secondary" href="{% url 'ai_workspace:home' %}?scene={{ scene.slug|urlencode }}">课程智能体</a>
+            <a class="button button-secondary" href="{% url 'ai_workspace:digital_human' %}">数字人讲解预览</a>
+          </nav>
+          {% if classroom_missions %}
+          <details class="xr-room-panel" data-classroom-missions open>
+            <summary>跨场馆实践入口</summary>
+            <ul>
+              {% for destination in classroom_missions %}
+                <li><a href="{{ destination.url }}?from_classroom=1">{{ destination.title }}</a></li>
+              {% endfor %}
+            </ul>
+          </details>
+          {% endif %}
+        {% endif %}
+        {% if classroom_return %}
+          <a class="button button-secondary" href="{{ classroom_return }}">返回沉浸式思政课堂</a>
+        {% endif %}
+        <section class="xr-room-panel"{% if offline_scene %} hidden{% endif %}>
+          <div class="xr-room-heading">
+            <h2>多人教学空间</h2>
+            <span class="xr-room-state" data-room-state>未加入房间</span>
+          </div>
+          {% if can_create_room %}
+            <button type="button" class="button button-secondary" data-create-room>创建教学房间</button>
+          {% endif %}
+          <form class="xr-room-join" data-room-join>
+            <label>
+              <span>输入房间编号</span>
+              <input type="text" maxlength="12" pattern="[A-Fa-f0-9]{6}" placeholder="例如 A1B2C3" autocomplete="off">
+            </label>
+            <button type="submit" class="button button-secondary">加入</button>
+          </form>
+          <p class="xr-room-code" data-room-code></p>
+          <ul class="xr-room-members" data-room-members></ul>
+          <div data-room-actions hidden>
+            <button type="button" class="button button-secondary" data-room-action="run" aria-pressed="false">跑步</button>
+            <button type="button" class="button button-secondary" data-room-action="jump">跳跃</button>
+            <button type="button" class="button button-secondary" data-room-action="wave">招手</button>
+            <button type="button" class="button button-secondary" data-room-action="like">点赞</button>
+            <button type="button" class="button button-secondary" data-room-action="dance">舞蹈</button>
+          </div>
+          <details data-room-voice>
+            <summary>实时语音</summary>
+            <p data-voice-state role="status">加入课堂房间后可使用语音。</p>
+            <label>麦克风 <select data-voice-device><option value="">系统默认麦克风</option></select></label>
+            <button class="button button-secondary" type="button" data-voice-join disabled>加入语音</button>
+            <button class="button button-secondary" type="button" data-voice-mute disabled>静音</button>
+            {% if is_classroom %}
+              <button class="button button-secondary" type="button" data-voice-request hidden>申请发言</button>
+              <button class="button button-secondary" type="button" data-voice-mute-class hidden>全体学生静音</button>
+              <p data-voice-speaker aria-live="off"></p>
+              <ul data-voice-floor></ul>
+            {% endif %}
+            <ul data-voice-members></ul>
+            {% if not offline_scene %}{% include "xr/room_discussion.html" %}{% endif %}
+          </details>
+          {% if is_classroom or is_court %}<button type="button" class="button button-secondary" data-classroom-leave hidden>{% if is_court %}退出庭审房间{% else %}退出课堂房间{% endif %}</button>{% endif %}
+          <div class="xr-room-chat">
+            <div class="xr-room-chat-log" data-room-chat-log aria-live="polite"></div>
+            <form class="xr-room-chat-form" data-room-chat-form>
+              <label>
+                <input type="text" aria-label="发送课堂消息" maxlength="500" placeholder="发送课堂消息" autocomplete="off">
+              </label>
+              <button type="submit" class="button button-secondary">发送</button>
+            </form>
+          </div>
+        </section>
+        {% if party_history.seats and classroom_lessons %}
+          <section class="xr-room-panel" data-classroom-live>
+            <h2>{% if is_court %}民事教学模拟庭审{% else %}主课堂{% endif %}</h2>
+            <p data-classroom-lesson aria-live="polite">等待主持教师开始</p>
+            <p data-classroom-copy></p>
+            <label>{% if is_court %}教学席位{% else %}学生座位{% endif %} <select data-classroom-seat></select></label>
+            <button type="button" class="button button-secondary" data-classroom-preview>查看座位视角</button>
+            {% if request.user.role == "student" %}
+              <button type="button" class="button button-secondary" data-classroom-sit>入座</button>
+              <button type="button" class="button button-secondary" data-classroom-stand>起立</button>
+            {% endif %}
+            {% if can_create_room %}
+              <div class="xr-motion-buttons" data-classroom-host hidden>
+                <button type="button" class="button button-secondary" data-action="start">{% if is_court %}开始模拟庭审{% else %}开始课堂{% endif %}</button>
+                {% for lesson in classroom_lessons %}
+                  <button type="button" class="button button-secondary" data-action="page" data-page="{{ forloop.counter0 }}" disabled>{{ lesson.title }}</button>
+                {% endfor %}
+                <button type="button" class="button button-secondary" data-action="finish">{% if is_court %}结束模拟庭审{% else %}结束课堂{% endif %}</button>
+              </div>
+            {% endif %}
+            <p data-classroom-status role="status"></p>
+            <details data-classroom-board>
+              <summary>协作电子白板</summary>
+              <canvas width="660" height="370" aria-label="课堂协作白板"></canvas>
+              <label>书写工具
+                <select aria-label="书写工具" disabled>
+                  <option value="#18344e">深蓝笔</option><option value="#ab3430">红笔</option>
+                  <option value="#26755f">绿笔</option><option value="erase">橡皮擦</option>
+                </select>
+              </label>
+              <button type="button" class="button button-secondary" data-board-undo disabled>撤销我的笔迹</button>
+              <button type="button" class="button button-secondary" data-board-clear disabled>清空白板</button>
+              <p role="status"></p>
+            </details>
+          </section>
+        {% endif %}
+        <section class="xr-room-panel xr-motion" data-motion-panel hidden>
+          <h2>动态教学演示</h2>
+          <label>展品部件 <select data-motion-part></select></label>
+          <label>动画片段 <select data-motion-clip></select></label>
+          <p data-motion-description></p>
+          <ol data-motion-steps></ol>
+          <div class="xr-motion-buttons">
+            <button type="button" class="button button-secondary" data-motion-play>播放</button>
+            <button type="button" class="button button-secondary" data-motion-stop>停止并复原</button>
+            <button type="button" class="button button-secondary" data-motion-focus>定位展品</button>
+          </div>
+          <label>时间轴 <input data-motion-time type="range" min="0" max="1" step="0.01" value="0"></label>
+          <output aria-live="off" data-motion-time-label>0.0 秒</output>
+          <div class="xr-motion-buttons">
+            <label>速度
+              <select data-motion-speed>
+                <option value="0.5">0.5 倍</option>
+                <option value="1" selected>原速</option>
+                <option value="1.5">1.5 倍</option>
+                <option value="2">2 倍</option>
+              </select>
+            </label>
+            <label><input data-motion-loop type="checkbox"> 循环</label>
+          </div>
+          {% if can_create_room %}
+            <label data-motion-sync-label hidden><input data-motion-sync type="checkbox"> 同步到当前房间</label>
+          {% endif %}
+          <p data-motion-status role="status" aria-live="polite"></p>
+        </section>
+        {% if browser_offline_scope %}
+          <section class="xr-room-panel" data-browser-offline data-scope="{{ browser_offline_scope }}"
+                   data-worker="{% url 'xr:browser_offline_worker' %}"
+                   data-sync="{% url 'xr:practice_sync_json' %}"
+                   data-manifest="{% url 'xr:browser_offline_manifest' scene.slug %}">
+            <button class="button button-secondary" type="button" disabled>保存到浏览器离线学习</button>
+            <a class="button button-secondary" hidden>打开浏览器离线场馆</a>
+            <p role="status"></p>
+          </section>
+        {% endif %}
+        {% if offline_practices.items %}
+          <section class="xr-room-panel" data-offline-practice>
+            <h2>离线实训</h2>
+            <label>本馆练习<select data-offline-task></select></label>
+            <div data-offline-steps></div>
+            <p role="status" data-offline-feedback></p>
+          </section>
+          {{ offline_practices|json_script:"xr-offline-practice" }}
+        {% endif %}
+        {% if media_payload %}<section class="xr-room-panel" data-teaching-media
+          data-completion-url="{{ media_completion_url }}" hidden aria-live="polite"></section>{% endif %}
+        <h2>场景导览</h2>
+        <ul data-player-hotspots></ul>
+        <div class="xr-player-help">
+          <strong>操作提示</strong>
+          <p>鼠标拖动旋转视角，滚轮缩放。选择导览热点可查看对应学习内容。</p>
+        </div>
+      </aside>
+    </section>
+    <div class="xr-toast" data-toast role="status" aria-live="polite"></div>
+    {% if not offline_scene %}{% include "ai_workspace/scene_dialog.html" %}{% endif %}
+    {{ scene_definition|json_script:"xr-scene-definition" }}
+    {{ practice_clip|json_script:"xr-practice-clip" }}
+    {% if practice_task %}{{ practice_task|json_script:"xr-practice-task" }}{% endif %}
+    {{ media_payload|json_script:"xr-scene-media" }}
+    {{ assets_payload|json_script:"xr-assets-data" }}
+    {% if classroom_lessons %}{{ classroom_lessons|json_script:"xr-classroom-lessons" }}{% endif %}
+    {% if party_history %}{{ party_history|json_script:"xr-party-history" }}{% endif %}
+  </div>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/xr-player.js' %}?v=20261209-rooms-doors" type="module"></script>
+  {% if not offline_scene %}<script src="{% static 'js/scene-study.js' %}?v=2" type="module"></script>{% endif %}
+  {% if browser_offline_scope %}<script src="{% static 'js/xr-offline-prepare.js' %}" type="module"></script>{% endif %}
+{% endblock %}

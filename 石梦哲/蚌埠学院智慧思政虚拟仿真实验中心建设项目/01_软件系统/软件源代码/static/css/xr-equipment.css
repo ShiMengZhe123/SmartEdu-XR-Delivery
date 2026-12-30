@@ -1,0 +1,143 @@
+.equipment-nav,
+.equipment-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3, .75rem);
+}
+
+.equipment-nav {
+  margin-bottom: 1.25rem;
+}
+
+.equipment-nav a {
+  padding: .5rem;
+}
+
+.equipment-panel {
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--border, #c7d4e0);
+  border-radius: .75rem;
+  background: var(--surface, #fff);
+}
+
+.equipment-stage {
+  height: clamp(18rem, 52vw, 35rem);
+  overflow: hidden;
+  background: #162738;
+  border-radius: .5rem;
+}
+
+.equipment-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.equipment-panel label {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.equipment-panel progress {
+  width: 100%;
+  margin: 1rem 0;
+}
+
+.equipment-station {
+  padding: 1rem;
+  margin-block: 1rem;
+  border-inline-start: .2rem solid #31568b;
+  background: var(--surface-subtle, #eef4fa);
+}
+
+.equipment-station h2 {
+  margin-block: 0 .65rem;
+}
+
+.equipment-answer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .75rem;
+}
+
+.equipment-camera {
+  position: relative;
+  width: min(100%, 26rem);
+  overflow: hidden;
+  background: #172537;
+  border-radius: .5rem;
+}
+
+[data-camera-preview] {
+  display: block;
+  width: 100%;
+  transform: scaleX(-1);
+}
+
+[data-camera-overlay],
+.equipment-camera-zones {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.equipment-camera-zones {
+  display: flex;
+}
+
+.equipment-camera-zones span {
+  flex: 1;
+  padding: .3rem .6rem;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 1px 3px #000;
+}
+
+.equipment-camera-zones span.is-active {
+  box-shadow: inset 0 0 0 2px #59f2d8;
+  background: rgb(23 194 168 / 14%);
+}
+
+.equipment-camera-zones [data-camera-zone="next"] {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: .35rem;
+  background: rgb(22 39 56 / 75%);
+}
+
+.equipment-slide:fullscreen {
+  padding: clamp(1rem, 4vw, 4rem);
+  overflow: auto;
+}
+
+.equipment-year {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.equipment-timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .5rem;
+  padding-left: 0;
+  list-style: none;
+}
+
+.equipment-timeline button {
+  width: 100%;
+  text-align: left;
+}
+
+.equipment-timeline button[aria-pressed="true"] {
+  border-color: #274a80;
+  color: #fff;
+  background: #274a80;
+}

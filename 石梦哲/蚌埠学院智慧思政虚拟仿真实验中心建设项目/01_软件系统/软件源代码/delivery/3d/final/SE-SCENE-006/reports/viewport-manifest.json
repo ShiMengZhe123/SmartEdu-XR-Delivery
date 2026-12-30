@@ -1,0 +1,132 @@
+{
+  "maya": "2025",
+  "renderer": "Viewport 2.0",
+  "textures": 49,
+  "previews": [
+    {
+      "camera": "CAM_Entrance",
+      "label": "入口序厅",
+      "path": "viewport-previews/01_入口效果图.png",
+      "bytes": 273884,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "label": "陶瓷文化区",
+      "path": "viewport-previews/03_重点展区效果图.png",
+      "bytes": 124407,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_painting",
+      "label": "中国绘画区",
+      "path": "viewport-previews/中国绘画区.png",
+      "bytes": 76013,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_FeatureExhibit",
+      "label": "印刷及造纸区",
+      "path": "viewport-previews/04_特色展品效果图.png",
+      "bytes": 89638,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_furniture",
+      "label": "传统家具区",
+      "path": "viewport-previews/传统家具区.png",
+      "bytes": 98894,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_weaving",
+      "label": "传统织造区",
+      "path": "viewport-previews/传统织造区.png",
+      "bytes": 143335,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_liuchixiang",
+      "label": "家风廉政专题区",
+      "path": "viewport-previews/家风廉政专题区.png",
+      "bytes": 100440,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_folklore",
+      "label": "非遗民俗区",
+      "path": "viewport-previews/非遗民俗区.png",
+      "bytes": 189781,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Digital",
+      "label": "综合文化实践区",
+      "path": "viewport-previews/05_数字互动区效果图.png",
+      "bytes": 87032,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "label": "中式庭院",
+      "path": "viewport-previews/02_室内广角效果图.png",
+      "bytes": 931075,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_joinery",
+      "label": "榫卯工艺区",
+      "path": "viewport-previews/榫卯工艺区.png",
+      "bytes": 1177530,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_bronze",
+      "label": "青铜文化区",
+      "path": "viewport-previews/青铜文化区.png",
+      "bytes": 807848,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_calligraphy",
+      "label": "书法文化区",
+      "path": "viewport-previews/书法文化区.png",
+      "bytes": 984135,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_architecture",
+      "label": "传统建筑区",
+      "path": "viewport-previews/传统建筑区.png",
+      "bytes": 858790,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "label": "原馆及北翼俯视",
+      "path": "viewport-previews/06_整体建筑俯视图.png",
+      "bytes": 137246,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_Detail",
+      "label": "传统织造区特写",
+      "path": "viewport-previews/07_精细展品特写.png",
+      "bytes": 756285,
+      "frame": 1,
+      "review_view": "Maya 2025 Viewport 2.0 · 本轮展品特写"
+    },
+    {
+      "camera": "CAM_Wing_Guide",
+      "label": "文化讲解员",
+      "path": "viewport-previews/文化讲解员.png",
+      "bytes": 763264,
+      "frame": 1
+    }
+  ],
+  "current_refinement_preview": {
+    "file": "viewport-previews/07_精细展品特写.png",
+    "sha256": "83f665833f6e2afdefeb38e920fae0f134c4434bcb5fb64ed1c94bfdf58be3b2",
+    "bytes": 756285
+  }
+}

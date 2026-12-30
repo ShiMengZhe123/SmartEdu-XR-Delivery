@@ -1,0 +1,132 @@
+{
+  "maya": "2025",
+  "renderer": "Viewport 2.0",
+  "textures": 49,
+  "previews": [
+    {
+      "camera": "CAM_Entrance",
+      "label": "入口序厅",
+      "path": "viewport-previews/01_入口效果图.png",
+      "bytes": 283609,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "label": "小岗村专题区",
+      "path": "viewport-previews/03_重点展区效果图.png",
+      "bytes": 83219,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_market",
+      "label": "年代商业街区",
+      "path": "viewport-previews/年代商业街区.png",
+      "bytes": 123959,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_FeatureExhibit",
+      "label": "交通发展展区",
+      "path": "viewport-previews/04_特色展品效果图.png",
+      "bytes": 95243,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_farming",
+      "label": "农业现代化展区",
+      "path": "viewport-previews/农业现代化展区.png",
+      "bytes": 85009,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_bridge",
+      "label": "基础设施建设区",
+      "path": "viewport-previews/基础设施建设区.png",
+      "bytes": 81293,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_trade",
+      "label": "对外开放及贸易区",
+      "path": "viewport-previews/对外开放及贸易区.png",
+      "bytes": 120621,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_digital",
+      "label": "科技及数字经济区",
+      "path": "viewport-previews/科技及数字经济区.png",
+      "bytes": 92235,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Digital",
+      "label": "综合发展实践区",
+      "path": "viewport-previews/05_数字互动区效果图.png",
+      "bytes": 79493,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "label": "年代家庭生活区",
+      "path": "viewport-previews/02_室内广角效果图.png",
+      "bytes": 680215,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_industry",
+      "label": "工业发展展区",
+      "path": "viewport-previews/工业发展展区.png",
+      "bytes": 446934,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_city",
+      "label": "城市发展展区",
+      "path": "viewport-previews/城市发展展区.png",
+      "bytes": 502809,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_livelihood",
+      "label": "人民生活成就区",
+      "path": "viewport-previews/人民生活成就区.png",
+      "bytes": 873612,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_history",
+      "label": "改革开放历史长廊",
+      "path": "viewport-previews/改革开放历史长廊.png",
+      "bytes": 347273,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "label": "原馆及北翼俯视",
+      "path": "viewport-previews/06_整体建筑俯视图.png",
+      "bytes": 132705,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_Detail",
+      "label": "对外开放及贸易区特写",
+      "path": "viewport-previews/07_精细展品特写.png",
+      "bytes": 902056,
+      "frame": 1,
+      "review_view": "Maya 2025 Viewport 2.0 · 本轮展品特写"
+    },
+    {
+      "camera": "CAM_Wing_Guide",
+      "label": "成就馆讲解员",
+      "path": "viewport-previews/成就馆讲解员.png",
+      "bytes": 702063,
+      "frame": 1
+    }
+  ],
+  "current_refinement_preview": {
+    "file": "viewport-previews/07_精细展品特写.png",
+    "sha256": "cb901b7fbb35aeb233c3bc04e3cb0796fed55478d9fe244ba39b75429f834943",
+    "bytes": 902056
+  }
+}

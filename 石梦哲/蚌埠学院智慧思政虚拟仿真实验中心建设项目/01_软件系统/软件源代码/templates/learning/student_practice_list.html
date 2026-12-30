@@ -1,0 +1,23 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}我的实践任务 | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/learning.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading learning-page-heading"><p class="section-index">学生学习中心</p><h1>实践任务</h1><p>查看已授权课程的实践任务、提交状态和教师发布后的实践成绩。</p></header>
+  {% if rows %}
+    <div class="practice-grid">
+      {% for row in rows %}
+        <article class="practice-card">
+          <div class="practice-card-meta"><span class="practice-status status-{{ row.task.status }}">{{ row.task.get_status_display }}</span><span>{{ row.task.course.title }}</span></div>
+          <h2><a href="{% url 'learning:student_practice_detail' row.task.pk %}">{{ row.task.title }}</a></h2>
+          <p>{{ row.task.description|truncatechars:100 }}</p>
+          <dl><div><dt>截止</dt><dd>{{ row.task.due_at|date:"n月j日 H:i" }}</dd></div><div><dt>满分</dt><dd>{{ row.task.max_score }}</dd></div><div><dt>状态</dt><dd>{% if row.submission %}{{ row.submission.get_status_display }}{% else %}未提交{% endif %}</dd></div></dl>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="learning-empty"><h2>暂无实践任务</h2><p>教师发布并授权后，实践任务会显示在这里。</p></section>
+  {% endif %}
+{% endblock %}

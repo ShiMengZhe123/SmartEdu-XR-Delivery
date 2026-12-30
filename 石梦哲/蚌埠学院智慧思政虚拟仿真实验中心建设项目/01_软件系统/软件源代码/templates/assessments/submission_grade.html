@@ -1,0 +1,72 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}批阅作答 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/assessments.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="record-heading assessment-record-heading">
+    <div>
+      <p class="section-index">{{ submission.owner.title }}</p>
+      <h1>批阅 {{ submission.student.display_name|default:submission.student.username }}</h1>
+      <p>第 {{ submission.attempt_number }} 次提交{% if submission.auto_submitted %} · 系统记录为超时提交{% endif %}。客观题已自动评分，问答题需人工评阅后发布成绩。</p>
+      <div class="record-meta">
+        <span class="assessment-status status-{{ submission.status }}">{{ submission.get_status_display }}</span>
+        <span>客观题 {{ submission.objective_score }} 分</span>
+        <span>主观题 {{ submission.subjective_score }} 分</span>
+        <span>总分 {{ submission.total_score }} / {{ submission.owner.total_score }}</span>
+      </div>
+    </div>
+    <div class="record-actions">
+      {% if submission.status == "graded" %}
+        <form method="post" action="{% url 'assessments:submission_publish_grade' submission.pk %}" data-confirm="确认发布该成绩吗？发布后学生可以查询，题库答案也会对学生可见。">{% csrf_token %}<button class="button button-primary" type="submit">确认并发布成绩</button></form>
+      {% elif submission.status == "published" %}
+        <span class="assessment-status status-published">成绩已发布</span>
+      {% endif %}
+    </div>
+  </header>
+
+  <form method="post" class="submission-grade-form">
+    {% csrf_token %}
+    {% if form.non_field_errors %}<div class="form-alert" role="alert">{% for error in form.non_field_errors %}<p>{{ error }}</p>{% endfor %}</div>{% endif %}
+    <div class="grading-list">
+      {% for row in rows %}
+        {% with answer=row.answer item=row.answer.item %}
+          <article class="grading-card">
+            <div class="assessment-item-head">
+              <span class="question-order">{{ forloop.counter|stringformat:"02d" }}</span>
+              <div><span class="assessment-badge">{{ item.get_question_type_display }}</span>{% if item.title|striptags != item.stem|striptags %}<h3>{{ item.title }}</h3>{% endif %}</div>
+              <strong>{{ item.score }} 分</strong>
+            </div>
+            <div class="assessment-stem">{{ item.stem|linebreaks }}</div>
+            <div class="answer-comparison">
+              <div><span>学生答案</span><p>{{ answer.answer_display|linebreaksbr }}</p></div>
+              <div><span>标准答案</span><p>{{ item.correct_answer_display|linebreaksbr }}</p></div>
+            </div>
+            <div class="auto-grade-line">
+              {% if item.question_type == "short_answer" %}
+                <strong>待人工评分</strong>
+              {% elif answer.is_correct %}
+                <strong class="grade-correct">自动评分：正确，{{ answer.auto_score }} 分</strong>
+              {% else %}
+                <strong class="grade-wrong">自动评分：错误，{{ answer.auto_score }} 分</strong>
+              {% endif %}
+            </div>
+            <div class="grading-fields">
+              {% if row.score_field %}<div><label>{{ row.score_field.label }}</label>{{ row.score_field }}{% for error in row.score_field.errors %}<p class="field-error">{{ error }}</p>{% endfor %}</div>{% endif %}
+              <div><label>{{ row.comment_field.label }}</label>{{ row.comment_field }}</div>
+            </div>
+          </article>
+        {% endwith %}
+      {% endfor %}
+    </div>
+    <section class="content-block grading-summary">
+      <div class="block-heading"><div><p class="section-index">总评</p><h2>教师总评与评分确认</h2></div></div>
+      <div class="form-row"><label for="{{ form.feedback.id_for_label }}">{{ form.feedback.label }}</label>{{ form.feedback }}</div>
+      <div class="form-actions"><button class="button button-primary" type="submit">保存评分</button><a class="text-button" href="{{ submission.owner.get_absolute_url }}">返回详情</a></div>
+    </section>
+  </form>
+{% endblock %}

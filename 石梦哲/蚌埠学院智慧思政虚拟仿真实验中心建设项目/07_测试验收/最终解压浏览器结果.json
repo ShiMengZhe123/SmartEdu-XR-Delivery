@@ -1,0 +1,42 @@
+{
+  "roles": 3,
+  "halls": [
+    "demo-party-history-hall",
+    "demo-se-scene-002",
+    "demo-se-scene-003",
+    "demo-se-scene-004",
+    "demo-se-scene-005",
+    "demo-se-scene-006",
+    "demo-se-scene-007",
+    "demo-se-scene-008",
+    "demo-se-scene-009",
+    "demo-se-scene-010"
+  ],
+  "topics": [
+    "/learning/xr/anhui/technology/",
+    "/learning/xr/anhui/xiaogang/",
+    "/learning/xr/anhui/dabie/",
+    "/learning/xr/anhui/rural/",
+    "/learning/xr/anhui/liuchixiang/",
+    "/learning/xr/anhui/jianghuai/"
+  ],
+  "models": [
+    "/learning/xr/resources/archive-preservation/",
+    "/learning/xr/resources/press-transmission/",
+    "/learning/xr/resources/long-march-route/",
+    "/learning/xr/resources/spirit-evidence/",
+    "/learning/xr/resources/industry-reform/",
+    "/learning/xr/resources/rail-modernization/",
+    "/learning/xr/resources/national-rejuvenation/",
+    "/learning/xr/resources/automation/",
+    "/learning/xr/resources/timber-craft/",
+    "/learning/xr/resources/textile-craft/",
+    "/learning/xr/resources/court-evidence/",
+    "/learning/xr/resources/guardian-rules/",
+    "/learning/xr/resources/rural-water/",
+    "/learning/xr/resources/greenhouse/",
+    "/learning/xr/resources/huai-river-culture/"
+  ],
+  "practices": 200,
+  "manualAndTender": true
+}

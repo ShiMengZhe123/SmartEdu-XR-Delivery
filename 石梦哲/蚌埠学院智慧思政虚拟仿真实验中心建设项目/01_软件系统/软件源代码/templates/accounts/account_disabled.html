@@ -1,0 +1,22 @@
+{% extends "accounts/base_auth.html" %}
+
+{% block title %}账号已停用 | SmartEdu{% endblock %}
+
+{% block auth_content %}
+  <section class="state-panel" aria-labelledby="inactive-title">
+    <p class="state-code">账号状态</p>
+    <h1 id="inactive-title">该账号当前不可登录。</h1>
+    <p>
+      {% if target_username %}
+        账号“{{ target_username }}”已被停用。
+      {% else %}
+        当前账号已被停用，受保护页面不可继续访问。
+      {% endif %}
+      如需恢复，请联系业务管理员。
+    </p>
+    <div class="state-actions">
+      <a class="button button-primary" href="{% url 'accounts:login' %}">返回登录</a>
+      <a class="text-button" href="{% url 'portal:home' %}">返回学院门户</a>
+    </div>
+  </section>
+{% endblock %}

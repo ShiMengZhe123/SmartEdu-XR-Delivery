@@ -1,0 +1,4 @@
+*.task -text
+*.wasm -text
+vision_bundle.js -text
+vision_wasm_*.js -text

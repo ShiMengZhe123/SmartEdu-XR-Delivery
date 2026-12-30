@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}SmartEdu XR 阶段成果检查{% endblock %}
+{% block content %}
+<main class="container">
+  <h1>SmartEdu XR 阶段成果检查</h1>
+  <p>研发基线 {{ revision }}。此处使用独立的演示课程、班级和学习记录。</p>
+  <section aria-labelledby="review-software">
+    <h2 id="review-software">在线体验</h2>
+    <ul>
+      <li><a href="/">融媒体门户</a> · <a href="/accounts/workspace/">当前角色工作台</a></li>
+      {% if request.user.role == 'teacher' %}
+      <li><a href="/teaching/">教师教学中心</a> · <a href="/teaching/classes/">班级管理</a> · <a href="/teaching/courses/">课程、课件与资源管理</a></li>
+      <li><a href="/courses/demo-ethics-practice/ai-lesson/edit/">课件上传、数字人课件及知识库</a></li>
+      <li><a href="/teaching/xr/">零代码场馆创作与多人课堂管理</a></li>
+      {% elif request.user.role == 'admin' %}
+      <li><a href="/manage/">管理员工作台与内容管理</a></li>
+      {% else %}
+      <li><a href="/learning/">学生学习中心、作业考试与学习记录</a> · <a href="/learning/courses/">课程</a></li>
+      <li><a href="/courses/demo-ethics-practice/ai-lesson/">数字人交互课件</a></li>
+      {% endif %}
+      <li><a href="/learning/xr/">十套虚拟场馆与多人课堂</a></li>
+      <li><a href="/learning/xr/anhui/">安徽六大专题场馆与教学任务</a></li>
+      <li><a href="/learning/xr/practice/">200 项内部实训</a></li>
+      <li><a href="/learning/xr/resources/">15 项独立 3D 思政资源与模型预览</a> · <a href="/learning/xr/panorama/">全景视频与全景互动</a></li>
+      <li><a href="/ai/">AI 智能教学</a> · <a href="/ai/digital-human/">数字人形象及讲解</a></li>
+      <li><a href="/learning/xr/equipment/">骑行、AR 课件、沙盘和滑轨屏</a>（软件演示，专用设备待联调）</li>
+    </ul>
+  </section>
+  <section aria-labelledby="review-models">
+    <h2 id="review-models">三维模型成果</h2>
+    <p>含 {{ independent_fbx }} 个中文命名独立 FBX 部件。进入场馆或 3D 资源库可操作运行模型。原件仅供查阅清单。</p>
+    {% for name, files in groups.items %}
+    <details>
+      <summary>{{ name }}（{{ files|length }}）</summary>
+      <ul>{% for file in files %}<li>{{ file }}</li>{% endfor %}</ul>
+    </details>
+    {% endfor %}
+  </section>
+  <section aria-labelledby="review-materials">
+    <h2 id="review-materials">文档与客户端成果</h2>
+    <ul>
+      <li><a href="{% url 'online_review_material' 'manual' %}">完整项目用户手册</a> · <a href="{% url 'online_review_material' 'tender' %}">原始招标文件</a></li>
+      <li><a href="{% url 'online_review_material' 'screenshot' %}">教师工作台截图</a> · <a href="{% url 'online_review_material' 'anhui' %}">安徽科技专题截图</a> · <a href="{% url 'online_review_material' 'guide' %}">数字人带路截图</a></li>
+      <li><a href="{% url 'online_review_material' 'walkthrough' %}">002 全景漫游</a> · <a href="{% url 'online_review_material' 'courtroom' %}">007 法庭连续漫游</a> · <a href="{% url 'online_review_material' 'verification' %}">测试及阶段成果核验记录</a></li>
+      {% for platform, client in clients.items %}<li>{{ platform }} 客户端 {{ client.version }}（已归档，安装包随授权交付）</li>{% endfor %}
+    </ul>
+    <p>真人克隆、AI 媒体生成与独立 OpenXR 客户端尚未交付。具体阶段成果和验收边界见用户手册。</p>
+  </section>
+  <form action="/accounts/logout/" method="post">{% csrf_token %}<button type="submit">退出并切换体验角色</button></form>
+</main>
+{% endblock %}

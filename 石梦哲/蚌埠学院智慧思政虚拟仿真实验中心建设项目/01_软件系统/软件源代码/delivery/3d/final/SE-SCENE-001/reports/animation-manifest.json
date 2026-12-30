@@ -1,0 +1,1973 @@
+{
+  "scene_id": "SE-SCENE-001",
+  "title": "党史教育展馆",
+  "version": "Final-review",
+  "frame_rate": 24,
+  "unit": "m",
+  "model": {
+    "file": "model-source/SE-SCENE-001-Final.ma",
+    "sha256": "2f57ddd2af937a7782bfff9195850ebbb97dcd71200cb245a5caf5ae915ae076",
+    "bytes": 13443149
+  },
+  "full_fbx": "fbx/SE-SCENE-001-Final-Full.fbx",
+  "runtime_glb": "glb/SE-SCENE-001-Final-Full.glb",
+  "runtime_sha256": "4a17c9841f47bdd1c5b8ea3b171fdb0c21a52298c3aa1a7ce0bbd7e4a2ec5d3d",
+  "static_split_source": "delivery/3d/SE-SCENE-001-V3-candidate-05",
+  "clips": [
+    {
+      "id": "book_page_turn",
+      "title": "书页翻阅",
+      "asset_id": "open-book",
+      "type": "object",
+      "start_frame": 1,
+      "end_frame": 97,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "foyer-intro",
+      "teaching": "观察页片绕书脊转动，比较翻动前后的阅读顺序。",
+      "focus": {
+        "position": [
+          -3.5,
+          1.6,
+          15.5
+        ],
+        "target": [
+          -5.35,
+          0.71,
+          13.5
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "层叠书页装置"
+    },
+    {
+      "id": "history_timeline",
+      "title": "历史时间轴",
+      "asset_id": "zone-history",
+      "type": "object",
+      "start_frame": 106,
+      "end_frame": 202,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "history-overview",
+      "teaching": "按展板顺序对照历史阶段与证据出处。",
+      "focus": {
+        "target": [
+          -6.777,
+          0.772,
+          2.62
+        ],
+        "position": [
+          -4.192,
+          2.324,
+          11.868
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "历史发展展区"
+    },
+    {
+      "id": "document_cabinet_open",
+      "title": "文献展柜开启",
+      "asset_id": "V3_BookCase",
+      "type": "object",
+      "start_frame": 211,
+      "end_frame": 307,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "exhibit-documents",
+      "teaching": "打开防护盖后，区分资料封面、卷册和陈列顺序。",
+      "focus": {
+        "target": [
+          -6.0,
+          0.856,
+          -15.2
+        ],
+        "position": [
+          -5.486,
+          1.356,
+          -12.722
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "线装书展柜"
+    },
+    {
+      "id": "document_open",
+      "title": "历史文献展开",
+      "asset_id": "V3_ScrollCase",
+      "type": "object",
+      "start_frame": 316,
+      "end_frame": 412,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "history-document",
+      "teaching": "观察卷轴展开时的幅面变化，讨论翻阅与保存方式。",
+      "focus": {
+        "target": [
+          6.0,
+          0.856,
+          -15.2
+        ],
+        "position": [
+          6.514,
+          1.356,
+          -12.722
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "文献卷轴展柜"
+    },
+    {
+      "id": "history_screen",
+      "title": "历史教学屏",
+      "asset_id": "digital-console",
+      "type": "object",
+      "start_frame": 421,
+      "end_frame": 517,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "digital-task",
+      "teaching": "浏览屏幕的三个学习提示，再选择一个待查问题。",
+      "focus": {
+        "target": [
+          5.5,
+          1.829,
+          -16.31
+        ],
+        "position": [
+          6.91,
+          2.675,
+          -10.904
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "数字触控台"
+    },
+    {
+      "id": "guided_gallery",
+      "title": "主题导览",
+      "asset_id": "zone-history",
+      "type": "object",
+      "start_frame": 526,
+      "end_frame": 622,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "history-overview",
+      "teaching": "跟随导览灯线，依次找到人物、事件与资料展项。",
+      "focus": {
+        "target": [
+          -6.777,
+          0.772,
+          2.62
+        ],
+        "position": [
+          -4.192,
+          2.324,
+          11.868
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "历史发展展区"
+    },
+    {
+      "id": "entrance_glass_door",
+      "title": "自动玻璃门",
+      "asset_id": "entrance-glass-door",
+      "asset_title": "入口自动玻璃门",
+      "hotspot_id": "ph-entry",
+      "start_frame": 631,
+      "end_frame": 727,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [
+        "PH_DoorLeft",
+        "PH_DoorRight"
+      ],
+      "teaching": "观察双扇门在导轨中的滑动和开启位置。",
+      "steps": [
+        "靠近入口触发门扇演示",
+        "在动画面板查看导轨和门扇"
+      ],
+      "focus": {
+        "position": [
+          0,
+          1.68,
+          21.5
+        ],
+        "target": [
+          0,
+          1.6,
+          17.98
+        ]
+      }
+    },
+    {
+      "id": "guide_idle",
+      "title": "待机",
+      "asset_id": "party-history-guide",
+      "asset_title": "本地技术讲解员",
+      "hotspot_id": "ph-guide",
+      "start_frame": 736,
+      "end_frame": 784,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          1.43,
+          1.51,
+          16.9
+        ],
+        "target": [
+          3.43,
+          1.29,
+          16.2
+        ]
+      }
+    },
+    {
+      "id": "guide_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "party-history-guide",
+      "asset_title": "本地技术讲解员",
+      "hotspot_id": "ph-guide",
+      "start_frame": 793,
+      "end_frame": 865,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          1.43,
+          1.51,
+          16.9
+        ],
+        "target": [
+          3.43,
+          1.29,
+          16.2
+        ]
+      }
+    },
+    {
+      "id": "guide_point",
+      "title": "指引展区",
+      "asset_id": "party-history-guide",
+      "asset_title": "本地技术讲解员",
+      "hotspot_id": "ph-guide",
+      "start_frame": 874,
+      "end_frame": 934,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          1.43,
+          1.51,
+          16.9
+        ],
+        "target": [
+          3.43,
+          1.29,
+          16.2
+        ]
+      }
+    },
+    {
+      "id": "guide_nod",
+      "title": "点头",
+      "asset_id": "party-history-guide",
+      "asset_title": "本地技术讲解员",
+      "hotspot_id": "ph-guide",
+      "start_frame": 943,
+      "end_frame": 983,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          1.43,
+          1.51,
+          16.9
+        ],
+        "target": [
+          3.43,
+          1.29,
+          16.2
+        ]
+      }
+    },
+    {
+      "id": "guide_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "party-history-guide",
+      "asset_title": "本地技术讲解员",
+      "hotspot_id": "ph-guide",
+      "start_frame": 992,
+      "end_frame": 1064,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          1.43,
+          1.51,
+          16.9
+        ],
+        "target": [
+          3.43,
+          1.29,
+          16.2
+        ]
+      }
+    },
+    {
+      "id": "guide_finish",
+      "title": "结束讲解",
+      "asset_id": "party-history-guide",
+      "asset_title": "本地技术讲解员",
+      "hotspot_id": "ph-guide",
+      "start_frame": 1073,
+      "end_frame": 1121,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          1.43,
+          1.51,
+          16.9
+        ],
+        "target": [
+          3.43,
+          1.29,
+          16.2
+        ]
+      }
+    }
+  ],
+  "split_fbx": [
+    {
+      "file": "fbx/SE-SCENE-001-Final-Full.fbx",
+      "key": "Full",
+      "takes": [
+        "book_page_turn",
+        "history_timeline",
+        "document_cabinet_open",
+        "document_open",
+        "history_screen",
+        "guided_gallery",
+        "entrance_glass_door",
+        "guide_idle",
+        "guide_welcome",
+        "guide_point",
+        "guide_nod",
+        "guide_speak",
+        "guide_finish"
+      ],
+      "sha256": "9e9a5b79b4cd12735f293d2e85fa92dcee3f2fc499941a445b7c7949f817f269",
+      "bytes": 19437088
+    },
+    {
+      "file": "fbx/SE-SCENE-001-Architecture.fbx",
+      "key": "Architecture",
+      "takes": [],
+      "sha256": "55e25f83b59c51477ffff8f135aa458603ed11f0993204b70099ab51ec2a8e64",
+      "bytes": 4073088
+    },
+    {
+      "file": "fbx/SE-SCENE-001-Exhibition.fbx",
+      "key": "Exhibition",
+      "takes": [],
+      "sha256": "e5be4e90411b9e6cac961f2d5b5d04f0930c002e023d31a1c4fd618f61a888b7",
+      "bytes": 14615312
+    },
+    {
+      "file": "fbx/SE-SCENE-001-ASSET_OPEN_BOOK.fbx",
+      "key": "open-book",
+      "takes": [
+        "book_page_turn"
+      ],
+      "sha256": "57d065ceb71a16f3b973a494518c216d5cec8c066c248b49ab33051a6d102390",
+      "bytes": 750768
+    },
+    {
+      "file": "fbx/SE-SCENE-001-GRP_ZONE_HISTORY.fbx",
+      "key": "zone-history",
+      "takes": [
+        "history_timeline",
+        "guided_gallery"
+      ],
+      "sha256": "98d0864f0cb553e1d1d961db507b248a566da99d73e32c3e148217bf3c77b88e",
+      "bytes": 1633248
+    },
+    {
+      "file": "fbx/SE-SCENE-001-ASSET_V3_BOOKCASE.fbx",
+      "key": "V3_BookCase",
+      "takes": [
+        "document_cabinet_open"
+      ],
+      "sha256": "6bb6ab89ced887192044133a4030d3a302f716ca17004ddc387175cf449037f6",
+      "bytes": 761888
+    },
+    {
+      "file": "fbx/SE-SCENE-001-ASSET_V3_SCROLLCASE.fbx",
+      "key": "V3_ScrollCase",
+      "takes": [
+        "document_open"
+      ],
+      "sha256": "71deca03fc6c960871766028106e6d2d8173dcec76b9c8b813557c144ede8f8f",
+      "bytes": 609200
+    },
+    {
+      "file": "fbx/SE-SCENE-001-ASSET_DIGITAL_CONSOLE.fbx",
+      "key": "digital-console",
+      "takes": [
+        "history_screen"
+      ],
+      "sha256": "74c962a9106441cce31f02385b3788fd3a940def4f771923c605aed44ed8a4c9",
+      "bytes": 539008
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_PH_entry",
+      "title": "入口序厅",
+      "position": [
+        0,
+        2.4,
+        24.2
+      ],
+      "target": [
+        0,
+        3.1,
+        17.9
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_PH_theme",
+      "title": "中央主题展厅",
+      "position": [
+        2.8,
+        2.5,
+        -19.8
+      ],
+      "target": [
+        0,
+        1.5,
+        -25.9
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_PH_founding",
+      "title": "建党历史展厅",
+      "position": [
+        5.15,
+        2.3,
+        9.15
+      ],
+      "target": [
+        9.0,
+        1.4,
+        4.6
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_PH_revolution",
+      "title": "革命历程展厅",
+      "position": [
+        -5.15,
+        2.2,
+        9.15
+      ],
+      "target": [
+        -9.0,
+        1.4,
+        4.6
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_PH_construction",
+      "title": "建设历程展厅",
+      "position": [
+        -5.1,
+        2.35,
+        -6.8
+      ],
+      "target": [
+        -7.8,
+        1.35,
+        -13.4
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_PH_new_era",
+      "title": "新时代成就展厅",
+      "position": [
+        4.0,
+        2.25,
+        -20.4
+      ],
+      "target": [
+        10.2,
+        1.5,
+        -27.0
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_PH_theatre",
+      "title": "沉浸式教学厅",
+      "position": [
+        4.9,
+        2.3,
+        -29.7
+      ],
+      "target": [
+        6.7,
+        2.5,
+        -40.0
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_PH_study",
+      "title": "专题学习区",
+      "position": [
+        -3.2,
+        2.3,
+        -31.3
+      ],
+      "target": [
+        -7.3,
+        1.45,
+        -37.2
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_PH_interactive",
+      "title": "互动体验区",
+      "position": [
+        6.7,
+        2.3,
+        -10.5
+      ],
+      "target": [
+        6.7,
+        1.52,
+        -16.6
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_Entrance",
+      "title": "主入口",
+      "position": [
+        0,
+        2.5,
+        24.8
+      ],
+      "target": [
+        0,
+        3.35,
+        18.1
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "title": "入口序厅",
+      "position": [
+        1.15,
+        2.05,
+        16.82
+      ],
+      "target": [
+        -2.0,
+        1.63,
+        12.98
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "title": "历史展区",
+      "position": [
+        -6.1,
+        1.95,
+        7.8
+      ],
+      "target": [
+        -9.8,
+        1.36,
+        5.5
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "title": "中央主题书卷",
+      "position": [
+        2.7,
+        2.4,
+        -21.95
+      ],
+      "target": [
+        0,
+        1.36,
+        -25.45
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_Digital",
+      "title": "互动体验区",
+      "position": [
+        6.9,
+        1.96,
+        -11.85
+      ],
+      "target": [
+        5.5,
+        1.5,
+        -16.0
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_TopStructure",
+      "title": "整体场馆俯视",
+      "position": [
+        42,
+        53,
+        40
+      ],
+      "target": [
+        0,
+        0,
+        -12
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_PH_firstperson",
+      "title": "第一人称主通道",
+      "position": [
+        0,
+        1.66,
+        10.1
+      ],
+      "target": [
+        0,
+        1.56,
+        -17.5
+      ],
+      "focal_length": 23
+    },
+    {
+      "name": "CAM_PH_detail",
+      "title": "电报码发报器特写",
+      "position": [
+        -8.96,
+        1.55,
+        6.02
+      ],
+      "target": [
+        -9.97,
+        1.16,
+        5.4
+      ],
+      "focal_length": 41
+    },
+    {
+      "name": "CAM_PH_avatar",
+      "title": "讲解员近景",
+      "position": [
+        1.43,
+        1.51,
+        16.9
+      ],
+      "target": [
+        3.43,
+        1.29,
+        16.2
+      ],
+      "focal_length": 32
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_West",
+      "size": [
+        0.25,
+        5.4,
+        36
+      ],
+      "position": [
+        -11.875,
+        2.7,
+        0
+      ]
+    },
+    {
+      "name": "COL_East",
+      "size": [
+        0.25,
+        5.4,
+        36
+      ],
+      "position": [
+        11.875,
+        2.7,
+        0
+      ]
+    },
+    {
+      "name": "COL_North",
+      "size": [
+        24,
+        5.4,
+        0.25
+      ],
+      "position": [
+        0,
+        2.7,
+        -17.875
+      ]
+    },
+    {
+      "name": "COL_SouthL",
+      "size": [
+        10,
+        5.4,
+        0.25
+      ],
+      "position": [
+        -7,
+        2.7,
+        17.875
+      ]
+    },
+    {
+      "name": "COL_SouthR",
+      "size": [
+        10,
+        5.4,
+        0.25
+      ],
+      "position": [
+        7,
+        2.7,
+        17.875
+      ]
+    },
+    {
+      "name": "COL_SpineW0",
+      "size": [
+        0.22,
+        5.4,
+        4
+      ],
+      "position": [
+        -2,
+        2.7,
+        -16.0
+      ]
+    },
+    {
+      "name": "COL_SpineW1",
+      "size": [
+        0.22,
+        5.4,
+        4
+      ],
+      "position": [
+        -2,
+        2.7,
+        -9.0
+      ]
+    },
+    {
+      "name": "COL_SpineW2",
+      "size": [
+        0.22,
+        5.4,
+        5
+      ],
+      "position": [
+        -2,
+        2.7,
+        -0.5
+      ]
+    },
+    {
+      "name": "COL_SpineW3",
+      "size": [
+        0.22,
+        5.4,
+        5
+      ],
+      "position": [
+        -2,
+        2.7,
+        7.5
+      ]
+    },
+    {
+      "name": "COL_SpineE0",
+      "size": [
+        0.22,
+        5.4,
+        4
+      ],
+      "position": [
+        2,
+        2.7,
+        -16.0
+      ]
+    },
+    {
+      "name": "COL_SpineE1",
+      "size": [
+        0.22,
+        5.4,
+        4
+      ],
+      "position": [
+        2,
+        2.7,
+        -9.0
+      ]
+    },
+    {
+      "name": "COL_SpineE2",
+      "size": [
+        0.22,
+        5.4,
+        5
+      ],
+      "position": [
+        2,
+        2.7,
+        -0.5
+      ]
+    },
+    {
+      "name": "COL_SpineE3",
+      "size": [
+        0.22,
+        5.4,
+        5
+      ],
+      "position": [
+        2,
+        2.7,
+        7.5
+      ]
+    },
+    {
+      "name": "COL_GalleryW",
+      "size": [
+        9.75,
+        5.4,
+        0.22
+      ],
+      "position": [
+        -7,
+        2.7,
+        -4
+      ]
+    },
+    {
+      "name": "COL_GalleryE",
+      "size": [
+        9.75,
+        5.4,
+        0.22
+      ],
+      "position": [
+        7,
+        2.7,
+        -4
+      ]
+    },
+    {
+      "name": "COL_FoyerFeature",
+      "size": [
+        4.35,
+        4.7,
+        0.28
+      ],
+      "position": [
+        0,
+        2.35,
+        11.8
+      ]
+    },
+    {
+      "name": "COL_OpenBook",
+      "size": [
+        3.4,
+        1.15,
+        1.55
+      ],
+      "position": [
+        0,
+        0.575,
+        13.5
+      ]
+    },
+    {
+      "name": "COL_history-cabinet-1",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        0.0
+      ]
+    },
+    {
+      "name": "COL_history-cabinet-2",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        3
+      ]
+    },
+    {
+      "name": "COL_history-cabinet-3",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        6.0
+      ]
+    },
+    {
+      "name": "COL_history-bench",
+      "size": [
+        1.85,
+        0.55,
+        0.58
+      ],
+      "position": [
+        -5.3,
+        0.275,
+        -1.4000000000000004
+      ]
+    },
+    {
+      "name": "COL_achievement-cabinet-1",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        -14.0
+      ]
+    },
+    {
+      "name": "COL_achievement-cabinet-2",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        -11
+      ]
+    },
+    {
+      "name": "COL_achievement-cabinet-3",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        -8.0
+      ]
+    },
+    {
+      "name": "COL_achievement-bench",
+      "size": [
+        1.85,
+        0.55,
+        0.58
+      ],
+      "position": [
+        -5.3,
+        0.275,
+        -15.4
+      ]
+    },
+    {
+      "name": "COL_special-cabinet-1",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        0.0
+      ]
+    },
+    {
+      "name": "COL_special-cabinet-2",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        3
+      ]
+    },
+    {
+      "name": "COL_special-cabinet-3",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        6.0
+      ]
+    },
+    {
+      "name": "COL_special-bench",
+      "size": [
+        1.85,
+        0.55,
+        0.58
+      ],
+      "position": [
+        5.3,
+        0.275,
+        -1.4000000000000004
+      ]
+    },
+    {
+      "name": "COL_digital-cabinet-1",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        -14.0
+      ]
+    },
+    {
+      "name": "COL_digital-cabinet-2",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        -11
+      ]
+    },
+    {
+      "name": "COL_digital-cabinet-3",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        -8.0
+      ]
+    },
+    {
+      "name": "COL_digital-bench",
+      "size": [
+        1.85,
+        0.55,
+        0.58
+      ],
+      "position": [
+        5.3,
+        0.275,
+        -15.4
+      ]
+    },
+    {
+      "name": "COL_DigitalConsole",
+      "size": [
+        2.2,
+        1.12,
+        0.98
+      ],
+      "position": [
+        5.5,
+        0.56,
+        -15.5
+      ]
+    },
+    {
+      "name": "COL_V3_BookCase",
+      "size": [
+        1.55,
+        1.72,
+        0.72
+      ],
+      "position": [
+        -6.0,
+        0.86,
+        -15.2
+      ]
+    },
+    {
+      "name": "COL_V3_ScrollCase",
+      "size": [
+        1.55,
+        1.72,
+        0.72
+      ],
+      "position": [
+        6.0,
+        0.86,
+        -15.2
+      ]
+    },
+    {
+      "name": "COL_V3_ModelCase",
+      "size": [
+        1.55,
+        1.72,
+        0.72
+      ],
+      "position": [
+        -6.0,
+        0.86,
+        10.4
+      ]
+    },
+    {
+      "name": "COL_V3_PotteryCase",
+      "size": [
+        1.55,
+        1.72,
+        0.72
+      ],
+      "position": [
+        6.0,
+        0.86,
+        10.4
+      ]
+    }
+  ],
+  "fbx_reimport": {
+    "takes": [
+      "Take 001",
+      "book_page_turn",
+      "history_timeline",
+      "document_cabinet_open",
+      "document_open",
+      "history_screen",
+      "guided_gallery",
+      "entrance_glass_door",
+      "guide_idle",
+      "guide_welcome",
+      "guide_point",
+      "guide_nod",
+      "guide_speak",
+      "guide_finish"
+    ],
+    "mesh_count": 2154,
+    "uv_count": 2154,
+    "curve_count": 2,
+    "bounds_m": [
+      -12.0335,
+      -0.1925,
+      -42.0,
+      12.0335,
+      5.58,
+      22.655
+    ]
+  },
+  "glb_validation": {
+    "animations": {
+      "book_page_turn": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "history_timeline": {
+        "channels": 10,
+        "duration_seconds": 4.0
+      },
+      "document_cabinet_open": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "document_open": {
+        "channels": 5,
+        "duration_seconds": 4.0
+      },
+      "history_screen": {
+        "channels": 6,
+        "duration_seconds": 4.0
+      },
+      "guided_gallery": {
+        "channels": 18,
+        "duration_seconds": 4.0
+      },
+      "entrance_glass_door": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "guide_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "guide_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "guide_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "guide_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "guide_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "guide_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      }
+    },
+    "nodes": 2304,
+    "meshes": 2153,
+    "materials": 70,
+    "images": 32,
+    "pbr_materials": 70,
+    "bytes": 15096692
+  },
+  "motion_validation": {
+    "book_page_turn": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "history_timeline": {
+      "channels": 10,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "document_cabinet_open": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "document_open": {
+      "channels": 5,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "history_screen": {
+      "channels": 6,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "guided_gallery": {
+      "channels": 18,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "entrance_glass_door": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "guide_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "guide_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "guide_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "guide_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "guide_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "guide_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    }
+  },
+  "mobile": {
+    "bytes": 12987132,
+    "textures_reduced": 27,
+    "desktop_texture_pixels": 55458880,
+    "mobile_texture_pixels": 15227904,
+    "geometry_profile": "same_meshes",
+    "max_texture_edge": 1024,
+    "file": "glb/SE-SCENE-001-Final-Mobile.glb",
+    "sha256": "6b921b74ca525dd6acb7426b7d57e9aa6aa2cd6d7f9db9d88b5d4f6ef8cf6066"
+  },
+  "final_art": {
+    "featured_object": "PH_CentralBook",
+    "feature_bounds": {
+      "center": [
+        0,
+        1.19,
+        -25.4
+      ],
+      "extent": [
+        3.76,
+        1.5,
+        1.85
+      ]
+    }
+  },
+  "independent_fbx": [
+    {
+      "file": "中文独立模型/入口系统_党史教育展馆立体门头.fbx",
+      "key": "PH_EntranceSign",
+      "label": "入口系统_党史教育展馆立体门头",
+      "takes": [],
+      "sha256": "0471466be8ffd70c9b633c968a09b9ecd5daab24f1e0b132a5f93ab4a60db565",
+      "bytes": 112720
+    },
+    {
+      "file": "中文独立模型/入口系统_自动玻璃门.fbx",
+      "key": "PH_EntranceDoors",
+      "label": "入口系统_自动玻璃门",
+      "takes": [
+        "entrance_glass_door"
+      ],
+      "sha256": "cc90a897ab71f67fb05472bcc4d55935f1e81c1cadbc7df75f32c19d7d7bfa73",
+      "bytes": 89552
+    },
+    {
+      "file": "中文独立模型/序厅系统_接待服务台.fbx",
+      "key": "PH_Reception",
+      "label": "序厅系统_接待服务台",
+      "takes": [],
+      "sha256": "358a0f9b486876e1e7a36c9d97c7d16c6d94d679828b946c20573ed036f54896",
+      "bytes": 58624
+    },
+    {
+      "file": "中文独立模型/中央展厅_主题书卷雕塑.fbx",
+      "key": "PH_CentralBook",
+      "label": "中央展厅_主题书卷雕塑",
+      "takes": [],
+      "sha256": "bf472e80ab022e2480bde1870993f2784d49883bcd1db16cdb7eee3715f74189",
+      "bytes": 187952
+    },
+    {
+      "file": "中文独立模型/中央展厅_主题发展浮雕.fbx",
+      "key": "PH_Relief",
+      "label": "中央展厅_主题发展浮雕",
+      "takes": [],
+      "sha256": "233bcd9e456c592811a89d03141f17dbc0a152166e9a1373fac8c01334f06e13",
+      "bytes": 182288
+    },
+    {
+      "file": "中文独立模型/沉浸式教学厅_环幕和讲台.fbx",
+      "key": "PH_Theatre",
+      "label": "沉浸式教学厅_环幕和讲台",
+      "takes": [],
+      "sha256": "b2d9898f1275a8c20fb99393cee836068328ca2ed9634b8a8515b186f1d53cd1",
+      "bytes": 424192
+    },
+    {
+      "file": "中文独立模型/专题学习区_阅览桌椅.fbx",
+      "key": "PH_ReadingFurniture",
+      "label": "专题学习区_阅览桌椅",
+      "takes": [],
+      "sha256": "7d23c4a6a1846c7ec347f5135e5e8c42404c7193a15333378ca8d14e770eaeac",
+      "bytes": 118848
+    },
+    {
+      "file": "中文独立模型/展陈系统_低位文献展柜.fbx",
+      "key": "PH_CabinetFounding",
+      "label": "展陈系统_低位文献展柜",
+      "takes": [],
+      "sha256": "afb4f0daee5d17e8bfb0aec2219529a42cbdc74951bcc8e69fa7c7c4f6cce050",
+      "bytes": 106624
+    },
+    {
+      "file": "中文独立模型/展陈系统_玻璃器物展柜.fbx",
+      "key": "PH_CabinetRevolution",
+      "label": "展陈系统_玻璃器物展柜",
+      "takes": [],
+      "sha256": "c69538180c670f00471c1d5b9a50f81bc7aad9798fbbe7c1af990755233b7bb3",
+      "bytes": 106720
+    },
+    {
+      "file": "中文独立模型/展陈系统_设备观察展台.fbx",
+      "key": "PH_CabinetConstruction",
+      "label": "展陈系统_设备观察展台",
+      "takes": [],
+      "sha256": "3a81d1f707b2314946ddf1cbaed89ed1ed07efa3cdc90a4a2cc8751a6ada60f7",
+      "bytes": 79984
+    },
+    {
+      "file": "中文独立模型/展陈系统_建设模型展台.fbx",
+      "key": "PH_CabinetNewEra",
+      "label": "展陈系统_建设模型展台",
+      "takes": [],
+      "sha256": "c39601d05a88a6655d92ae5281bf8d833b78bb095a120bdb52425b6bf4a230d7",
+      "bytes": 73792
+    },
+    {
+      "file": "中文独立模型/展陈系统_专题学习陈列柜.fbx",
+      "key": "PH_CabinetStudy",
+      "label": "展陈系统_专题学习陈列柜",
+      "takes": [],
+      "sha256": "fab95c75677e4b2c59bd475753f3cb5d8c6d69786b677969c90ab3fb03571291",
+      "bytes": 97120
+    },
+    {
+      "file": "中文独立模型/展陈系统_互动设备观察台.fbx",
+      "key": "PH_CabinetInteractive",
+      "label": "展陈系统_互动设备观察台",
+      "takes": [],
+      "sha256": "c44b6a574581c11430941fcbb59d663600e0d70afd894e1278b33ae278d43604",
+      "bytes": 78480
+    },
+    {
+      "file": "中文独立模型/展陈系统_基础设施模型展台.fbx",
+      "key": "PH_CabinetInfrastructure",
+      "label": "展陈系统_基础设施模型展台",
+      "takes": [],
+      "sha256": "4ba3c88d1abb229f3ef42e8b024c0792c0dfd3c81920a9904c31d73a7a1fb2bb",
+      "bytes": 84768
+    },
+    {
+      "file": "中文独立模型/教学展品_线装书装帧.fbx",
+      "key": "PH_Exhibit_thread_book",
+      "label": "教学展品_线装书装帧",
+      "takes": [],
+      "sha256": "cf9a2674965cad3e1956c0dcfc06518889a5ffdcd42a7d8785e9195178d12ed0",
+      "bytes": 86368
+    },
+    {
+      "file": "中文独立模型/教学展品_砚台与墨条.fbx",
+      "key": "PH_Exhibit_inkstone",
+      "label": "教学展品_砚台与墨条",
+      "takes": [],
+      "sha256": "7de0f5205b7507eab59d3e6fba5451290ff5c82a522528eae0618e2e54d8a46c",
+      "bytes": 49328
+    },
+    {
+      "file": "中文独立模型/教学展品_棉绳档案袋.fbx",
+      "key": "PH_Exhibit_file_envelope",
+      "label": "教学展品_棉绳档案袋",
+      "takes": [],
+      "sha256": "c070a700c557b7eb287edd7da99ae1b241dc66ea7308319b8f5a544d17d3b07a",
+      "bytes": 58832
+    },
+    {
+      "file": "中文独立模型/教学展品_折叠书信.fbx",
+      "key": "PH_Exhibit_folded_letter",
+      "label": "教学展品_折叠书信",
+      "takes": [],
+      "sha256": "f9f3676480c03b4840a937c76074fc69ef16adf4485e1b6c91b22ba66bece227",
+      "bytes": 80912
+    },
+    {
+      "file": "中文独立模型/教学展品_铅印版式报张.fbx",
+      "key": "PH_Exhibit_typeset_sheet",
+      "label": "教学展品_铅印版式报张",
+      "takes": [],
+      "sha256": "29b8f5880c2cea1c02ec5941964894a1adda459d6d6e12f33ad42838d79958d2",
+      "bytes": 133024
+    },
+    {
+      "file": "中文独立模型/教学展品_印章与印盒.fbx",
+      "key": "PH_Exhibit_seal",
+      "label": "教学展品_印章与印盒",
+      "takes": [],
+      "sha256": "a010e13b12153e51a092f5022e969de0a912908cff68561d51487bd8f71ca6aa",
+      "bytes": 63248
+    },
+    {
+      "file": "中文独立模型/教学展品_罩式煤油灯.fbx",
+      "key": "PH_Exhibit_lantern",
+      "label": "教学展品_罩式煤油灯",
+      "takes": [],
+      "sha256": "f1dc2e3e78934a3625e0d335483bd460ad4641403ca7a0dbde7e7e23b714bb6d",
+      "bytes": 72896
+    },
+    {
+      "file": "中文独立模型/教学展品_有线通信话机.fbx",
+      "key": "PH_Exhibit_field_phone",
+      "label": "教学展品_有线通信话机",
+      "takes": [],
+      "sha256": "5571f7a022659eae7cf898f8aa6ddc7c564da770d7bae6638e8b7a09d180c3bc",
+      "bytes": 75920
+    },
+    {
+      "file": "中文独立模型/教学展品_电报码发报器.fbx",
+      "key": "PH_Exhibit_telegraph",
+      "label": "教学展品_电报码发报器",
+      "takes": [],
+      "sha256": "f4ad02eb87b9d412b7e40af579bd47439532beff2dce8a0d855f08b4ed267fb4",
+      "bytes": 59232
+    },
+    {
+      "file": "中文独立模型/教学展品_便携资料箱.fbx",
+      "key": "PH_Exhibit_field_case",
+      "label": "教学展品_便携资料箱",
+      "takes": [],
+      "sha256": "b8063fd3da2a14bade83c16751dbe76e3b93e39a71bf04009a642ad50f3c0d84",
+      "bytes": 63376
+    },
+    {
+      "file": "中文独立模型/教学展品_圆盘指北针.fbx",
+      "key": "PH_Exhibit_compass",
+      "label": "教学展品_圆盘指北针",
+      "takes": [],
+      "sha256": "4dbb13bcf01df074b66871d099b1879a62f41564881981b3aadb5d1a8626de37",
+      "bytes": 137904
+    },
+    {
+      "file": "中文独立模型/教学展品_手摇滚筒印刷机.fbx",
+      "key": "PH_Exhibit_roller_press",
+      "label": "教学展品_手摇滚筒印刷机",
+      "takes": [],
+      "sha256": "24b3f846ada49c9c2c504b416b56269279454ab64771b51ed41f5657c8364494",
+      "bytes": 78400
+    },
+    {
+      "file": "中文独立模型/教学展品_木工刨.fbx",
+      "key": "PH_Exhibit_wood_plane",
+      "label": "教学展品_木工刨",
+      "takes": [],
+      "sha256": "d4fcf0db30fb94b26ff7a117c3a139248b001cf2063ee6dc3dd902873563f52b",
+      "bytes": 49552
+    },
+    {
+      "file": "中文独立模型/教学展品_织布梭与线轴.fbx",
+      "key": "PH_Exhibit_cloth_shuttle",
+      "label": "教学展品_织布梭与线轴",
+      "takes": [],
+      "sha256": "ead51c15718bb781e6fcf677fb7ef09e6efbbe411cb8f679e7f04c2485c73390",
+      "bytes": 59616
+    },
+    {
+      "file": "中文独立模型/教学展品_手动提水泵.fbx",
+      "key": "PH_Exhibit_irrigation",
+      "label": "教学展品_手动提水泵",
+      "takes": [],
+      "sha256": "d98bb7c2e9398d599cbf690e4a25386144d66069019bf6404cf2f62e70d67f63",
+      "bytes": 56928
+    },
+    {
+      "file": "中文独立模型/教学展品_轨道货运车辆.fbx",
+      "key": "PH_Exhibit_railcar",
+      "label": "教学展品_轨道货运车辆",
+      "takes": [],
+      "sha256": "3f8e158bf916ef3ea696f320b7323e048c67ff9f383ce2c0bd50380787438ea3",
+      "bytes": 91136
+    },
+    {
+      "file": "中文独立模型/教学展品_门式起重机.fbx",
+      "key": "PH_Exhibit_gantry",
+      "label": "教学展品_门式起重机",
+      "takes": [],
+      "sha256": "4a5da34e557a4a77206a072225296e366541a2ecb460063dcda46660cc45865c",
+      "bytes": 104496
+    },
+    {
+      "file": "中文独立模型/教学展品_田垄与渠系.fbx",
+      "key": "PH_Exhibit_farm_ridge",
+      "label": "教学展品_田垄与渠系",
+      "takes": [],
+      "sha256": "4cd60c36d2c4fdbac58726ce437d59d8bdf7a1166ca15df190c14151a9edd057",
+      "bytes": 78752
+    },
+    {
+      "file": "中文独立模型/教学展品_桥梁结构模型.fbx",
+      "key": "PH_Exhibit_bridge",
+      "label": "教学展品_桥梁结构模型",
+      "takes": [],
+      "sha256": "a025b51c648af88aa22ccce739e22bad93e5069ea1ef8c87c36abda1a3271d56",
+      "bytes": 123168
+    },
+    {
+      "file": "中文独立模型/教学展品_公共交通街区.fbx",
+      "key": "PH_Exhibit_urban_block",
+      "label": "教学展品_公共交通街区",
+      "takes": [],
+      "sha256": "7fd620052354126e89bcb1a7ccbeee6b83a36c05e3d0cbe9735aa4d6d71e10dd",
+      "bytes": 136688
+    },
+    {
+      "file": "中文独立模型/教学展品_风力发电机组.fbx",
+      "key": "PH_Exhibit_wind_power",
+      "label": "教学展品_风力发电机组",
+      "takes": [],
+      "sha256": "33b727a4232acc8ea2c8f1406267d7180133785eb95622352cc940bd5f4857ea",
+      "bytes": 69488
+    },
+    {
+      "file": "中文独立模型/教学展品_光伏支架.fbx",
+      "key": "PH_Exhibit_solar_array",
+      "label": "教学展品_光伏支架",
+      "takes": [],
+      "sha256": "49f75193781256b6aac8e6bbd0cdef609b383f635d120467acb2ec17abbf8001",
+      "bytes": 69008
+    },
+    {
+      "file": "中文独立模型/教学展品_水位观测尺.fbx",
+      "key": "PH_Exhibit_water_gauge",
+      "label": "教学展品_水位观测尺",
+      "takes": [],
+      "sha256": "46a74417e35eb0054ceeb0cefc349365efc187bec76fbf1310b46559cdbdd18e",
+      "bytes": 82912
+    },
+    {
+      "file": "中文独立模型/教学展品_会议空间缩比示意.fbx",
+      "key": "PH_Exhibit_meeting_room",
+      "label": "教学展品_会议空间缩比示意",
+      "takes": [],
+      "sha256": "f05c5f209e2a8c90c99aace29daa0bbac5403f8c434ac5623f529ff46494d4c5",
+      "bytes": 118432
+    },
+    {
+      "file": "中文独立模型/教学展品_砖木建筑开间.fbx",
+      "key": "PH_Exhibit_timber_hall",
+      "label": "教学展品_砖木建筑开间",
+      "takes": [],
+      "sha256": "4b4b2f143980312d936e7acb1e99d403f6fb0694dbb7335779ed35308fa79b29",
+      "bytes": 86624
+    },
+    {
+      "file": "中文独立模型/教学展品_街区剖面模型.fbx",
+      "key": "PH_Exhibit_city_section",
+      "label": "教学展品_街区剖面模型",
+      "takes": [],
+      "sha256": "9f156c5e1ba8c87628c22566da1eaad50e32c1006f2a94f03bed2cd5e2d14c15",
+      "bytes": 97616
+    },
+    {
+      "file": "中文独立模型/教学展品_河谷分层沙盘.fbx",
+      "key": "PH_Exhibit_map",
+      "label": "教学展品_河谷分层沙盘",
+      "takes": [],
+      "sha256": "5025e070dbac3f7983bdb4a5e2a6117f675bac124c090eeca60ff20e5d35fb12",
+      "bytes": 82640
+    },
+    {
+      "file": "中文独立模型/教学展品_手提收音机.fbx",
+      "key": "PH_Exhibit_hand_radio",
+      "label": "教学展品_手提收音机",
+      "takes": [],
+      "sha256": "4fdbcb39bbe8136cc61c7233921ee842ce75fdc860274f91f7efa988a39cd733",
+      "bytes": 96272
+    },
+    {
+      "file": "中文独立模型/教学展品_活字排版盘.fbx",
+      "key": "PH_Exhibit_type_tray",
+      "label": "教学展品_活字排版盘",
+      "takes": [],
+      "sha256": "aa94a827818219e6ba965ba888e0d13f9cc9788955ab10695ffdef8a7a5f1495",
+      "bytes": 169792
+    },
+    {
+      "file": "中文独立模型/教学展品_胶片放映机.fbx",
+      "key": "PH_Exhibit_projector",
+      "label": "教学展品_胶片放映机",
+      "takes": [],
+      "sha256": "7a5a304de791bbb9bd6dd7580b977cdb15f6ff1a37c66642ca79c05dc871cf86",
+      "bytes": 85056
+    },
+    {
+      "file": "中文独立模型/教学展品_机械计秒仪.fbx",
+      "key": "PH_Exhibit_stopwatch",
+      "label": "教学展品_机械计秒仪",
+      "takes": [],
+      "sha256": "186b871ea62e32404590d6d973483726ea7ad62033845899cc9617b0ad2c3bf6",
+      "bytes": 126448
+    },
+    {
+      "file": "中文独立模型/教学展品_百叶观测箱.fbx",
+      "key": "PH_Exhibit_weather_box",
+      "label": "教学展品_百叶观测箱",
+      "takes": [],
+      "sha256": "c0342e28c807f8bd1ac2580c508f4fbd0c891b6fbbb813438f7b61acdeca9061",
+      "bytes": 90064
+    },
+    {
+      "file": "中文独立模型/教学展品_投票箱结构.fbx",
+      "key": "PH_Exhibit_ballot_box",
+      "label": "教学展品_投票箱结构",
+      "takes": [],
+      "sha256": "33b6cc5701f3f11a43edc8702479fbae17ca6484b36aeb3dd5bc12ebf294932d",
+      "bytes": 65664
+    },
+    {
+      "file": "中文独立模型/教学展品_地球仪支架.fbx",
+      "key": "PH_Exhibit_globe",
+      "label": "教学展品_地球仪支架",
+      "takes": [],
+      "sha256": "c41115cdc69a038da53ba98cdf9a20f13f881f70a68482dbb9623b58f1e6d354",
+      "bytes": 76528
+    },
+    {
+      "file": "中文独立模型/教学展品_平板闸门模型.fbx",
+      "key": "PH_Exhibit_sluice",
+      "label": "教学展品_平板闸门模型",
+      "takes": [],
+      "sha256": "ae1ee548d7aaa19453ad3299b925d7b93db7042712634425a4df924e03e2fc61",
+      "bytes": 69616
+    },
+    {
+      "file": "中文独立模型/教学展品_拱形隧道断面.fbx",
+      "key": "PH_Exhibit_tunnel",
+      "label": "教学展品_拱形隧道断面",
+      "takes": [],
+      "sha256": "d65d26c458e9822c07fe4cbc238e7f818cb671927aae3d55092c58051a4a4bb4",
+      "bytes": 104976
+    },
+    {
+      "file": "中文独立模型/教学展品_铁路信号立柱.fbx",
+      "key": "PH_Exhibit_ladder_signal",
+      "label": "教学展品_铁路信号立柱",
+      "takes": [],
+      "sha256": "fed1e84e442d454a2da8ce6db7a12d88fe37896cb81b928c713f1d6dcca2ad87",
+      "bytes": 100576
+    },
+    {
+      "file": "中文独立模型/教学展品_杆秤与砝码.fbx",
+      "key": "PH_Exhibit_weighing_scale",
+      "label": "教学展品_杆秤与砝码",
+      "takes": [],
+      "sha256": "b5761875498b6c393e6b80a72d7e1ae2d1cf50bd85abde83108bd723320e94d4",
+      "bytes": 70224
+    },
+    {
+      "file": "中文独立模型/教学展品_公共场所壁钟.fbx",
+      "key": "PH_Exhibit_street_clock",
+      "label": "教学展品_公共场所壁钟",
+      "takes": [],
+      "sha256": "5fbd65e819fd511bc35e2dfdf7a163a4116428847cf19aa62fe5779435fbbbe1",
+      "bytes": 124736
+    },
+    {
+      "file": "中文独立模型/教学展品_可掀式课桌.fbx",
+      "key": "PH_Exhibit_school_desk",
+      "label": "教学展品_可掀式课桌",
+      "takes": [],
+      "sha256": "ba8006d7eaa009fcf6be77af0d1a9ba8e9c19ab883d8a76688ed02386c0d60b9",
+      "bytes": 58704
+    },
+    {
+      "file": "中文独立模型/数字人_本地技术讲解员.fbx",
+      "key": "ADV_PHGuide",
+      "label": "数字人_本地技术讲解员",
+      "takes": [
+        "guide_idle",
+        "guide_welcome",
+        "guide_point",
+        "guide_nod",
+        "guide_speak",
+        "guide_finish"
+      ],
+      "sha256": "d63e06e48b944b014b1818f913ad047e57c69afb2d6c7b324f96c4e0f52b7ad7",
+      "bytes": 690368
+    }
+  ],
+  "guide": {
+    "maya": "model-source/SE-SCENE-001-Guide.ma",
+    "maya_sha256": "701a09ab985387de306de54b05d7783553d995f60b0d5dbfab2d8b46fda2d380",
+    "glb": "glb/SE-SCENE-001-Guide.glb",
+    "glb_sha256": "51c9849c5a82eb0a935f87695d65035e35b65352d967e2056760419a3f7bd256",
+    "clips": [
+      "guide_idle",
+      "guide_welcome",
+      "guide_point",
+      "guide_nod",
+      "guide_speak",
+      "guide_finish"
+    ],
+    "quality": "本地技术讲解员"
+  },
+  "footprint": {
+    "previous_m2": 864,
+    "annex_m2": 576,
+    "gross_m2": 1440,
+    "width_m": 24,
+    "depth_m": 60
+  },
+  "teaching_exhibits": 40,
+  "relocated_legacy_boards": [
+    "ASSET_BOARD_01",
+    "ASSET_BOARD_12",
+    "ASSET_BOARD_13",
+    "ASSET_BOARD_24"
+  ]
+}

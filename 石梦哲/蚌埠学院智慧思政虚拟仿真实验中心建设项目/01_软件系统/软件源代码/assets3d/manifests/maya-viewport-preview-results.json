@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-01T09:44:27.818172+00:00",
+  "renderer": "Viewport 2.0 / playblast",
+  "results": [
+    {
+      "camera": "CAM_VisitorEye",
+      "path": "assets3d/maya/renders/hall_visitor_eye.png",
+      "success": true,
+      "bytes": 92424,
+      "sha256": "e2c708ffed32d8be11b72458efbcdfec0435f3ada1191e3dfadfeb59647e3d43"
+    },
+    {
+      "camera": "CAM_GalleryWide",
+      "path": "assets3d/maya/renders/hall_gallery_wide.png",
+      "success": true,
+      "bytes": 103089,
+      "sha256": "50bcb79047ff9ccb83a5e176711fa1e520b67dc88d843c2b064dfd0ed4220693"
+    }
+  ]
+}

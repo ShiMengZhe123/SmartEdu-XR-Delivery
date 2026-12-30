@@ -1,0 +1,79 @@
+{% extends "accounts/base_auth.html" %}
+{% load static %}
+
+{% block title %}登录 | SmartEdu{% endblock %}
+
+{% block auth_content %}
+  <div class="auth-layout">
+    <section class="auth-intro" aria-labelledby="login-title">
+      <p class="auth-index">统一身份认证</p>
+      <h1 id="login-title">欢迎使用<br>SmartEdu。</h1>
+      <p>
+        教师、学生、内容编辑和平台管理员通过同一入口登录。
+        系统会自动识别账号角色，并进入对应工作空间。
+      </p>
+      <div class="auth-rule" aria-hidden="true"></div>
+      <dl class="auth-facts">
+        <div>
+          <dt>账号安全</dt>
+          <dd>身份校验</dd>
+        </div>
+        <div>
+          <dt>登录体验</dt>
+          <dd>自动进入</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="auth-panel" aria-label="账号登录">
+      <p class="section-index">账号登录</p>
+      <h2>欢迎回来</h2>
+      <p class="auth-note">
+        {% if request.GET.reason == "expired" %}
+          登录状态已失效，请重新登录。
+        {% else %}
+          请输入管理员分配的账号和密码。本系统不提供公开注册。
+        {% endif %}
+      </p>
+      {% if review_accounts %}
+        <section class="auth-demo" aria-labelledby="review-accounts-title">
+          <h3 id="review-accounts-title">本机体验账号</h3>
+          <p>选择一个角色直接登录。</p>
+          <ul>
+            {% for username, label in review_accounts.items %}
+              <li><button type="submit" form="login-form" name="review_account" value="{{ username }}">{{ label }}</button></li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endif %}
+      {% if demo_accounts %}
+        <section class="auth-demo" data-demo-accounts aria-labelledby="demo-title">
+          <h3 id="demo-title">本机演示账号</h3>
+          <p>统一密码 <code data-demo-password>{{ demo_password }}</code></p>
+          <ul>
+            {% for username, role, label, display_name in demo_accounts %}
+              <li>
+                <button type="button" data-demo-account="{{ username }}">
+                  <span>{{ label }}</span><strong>{{ username }}</strong>
+                </button>
+              </li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endif %}
+      <form method="post" id="login-form" class="account-form" novalidate>
+        {% csrf_token %}
+        {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+        {% include "accounts/_form_fields.html" %}
+        <button class="button button-primary" type="submit">登录 SmartEdu</button>
+      </form>
+        <p class="auth-help">忘记密码请联系平台管理员。系统不提供公开注册。</p>
+    </section>
+  </div>
+{% endblock %}
+
+{% block extra_scripts %}
+  {% if demo_accounts %}
+    <script defer src="{% static 'js/demo-login.js' %}"></script>
+  {% endif %}
+{% endblock %}

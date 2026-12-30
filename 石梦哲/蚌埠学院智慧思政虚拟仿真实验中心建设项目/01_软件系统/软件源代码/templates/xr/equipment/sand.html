@@ -1,0 +1,31 @@
+{% extends "xr/equipment/base.html" %}
+{% load static %}
+{% block title %}乡村治理与农业沙盘 | SmartEdu{% endblock %}
+{% block equipment_head %}{% include "xr/equipment/scene_imports.html" %}{% endblock %}
+{% block equipment_content %}
+  <header class="xr-page-heading"><div>
+    <h1>乡村治理与农业沙盘</h1><p>走访田块、温室、公共设施和河道，观察它们在村庄中的位置关系。</p>
+  </div></header>
+  <section class="equipment-panel" data-sand>
+    {% if points %}
+      <div class="equipment-stage"><canvas data-equipment-scene aria-label="三维乡村教学沙盘"></canvas></div>
+      <p data-load-state role="status">正在加载三维沙盘。</p>
+      <div class="equipment-controls" aria-label="沙盘直接触控">
+        {% for point in points %}<button class="button button-secondary" type="button" data-point="{{ point.code }}">{{ point.title }}</button>{% endfor %}
+      </div>
+      <form data-marker-form class="equipment-controls">
+        <label>模拟令牌编号 <input class="form-input" maxlength="24" data-marker autocomplete="off"></label>
+        <button class="button button-secondary">模拟扫描令牌</button>
+      </form>
+      <p>模拟编号 {% for point in points %}<code>{{ point.code }}</code>{% if not forloop.last %}、{% endif %}{% endfor %}</p>
+      <div class="equipment-station" data-sand-station hidden>
+        <h2 data-point-title></h2><p data-point-instruction></p>
+        <a class="button button-primary" data-point-practice>打开对应实训</a>
+      </div>
+    {% else %}
+      <p>当前没有可展示的沙盘点位。</p>
+    {% endif %}
+  </section>
+  {{ points|json_script:"equipment-sand-config" }}
+  <script src="{% static 'js/xr-equipment-sand.js' %}" type="module"></script>
+{% endblock %}

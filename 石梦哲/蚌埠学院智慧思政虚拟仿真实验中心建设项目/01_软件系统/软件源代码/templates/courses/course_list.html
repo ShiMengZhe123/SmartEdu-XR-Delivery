@@ -1,0 +1,75 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}课程与教学资源 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/courses.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading heading-with-action teaching-page-heading">
+    <div>
+      <p class="section-index">课程建设</p>
+      <h1>课程与教学资源</h1>
+      <p>建设课程章节、上传受保护的教学课件，并在内容完成后提交管理员审核发布。</p>
+    </div>
+    <a class="button button-primary" href="{% url 'courses:course_create' %}">新建课程</a>
+  </header>
+
+  <form method="get" class="filter-bar course-filter" role="search">
+    <div>
+      <label for="course-query">搜索课程</label>
+      <input class="form-input" id="course-query" type="search" name="q" value="{{ query }}" placeholder="课程名称、标识或简介">
+    </div>
+    <div>
+      <label for="course-status">发布状态</label>
+      <select class="form-input" id="course-status" name="status">
+        <option value="">全部状态</option>
+        {% for value, label in status_choices %}
+          <option value="{{ value }}" {% if status_filter == value %}selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter-actions">
+      <button class="button button-primary" type="submit">筛选</button>
+      <a class="text-button" href="{% url 'courses:course_list' %}">重置</a>
+    </div>
+  </form>
+
+  {% if courses %}
+    <div class="course-card-grid">
+      {% for course in courses %}
+        <article class="course-card">
+          <a class="course-cover" href="{{ course.get_absolute_url }}">
+            {% if course.cover %}
+              <img src="{% url 'courses:course_cover' course.pk %}" alt="">
+            {% else %}
+              <span class="course-cover-placeholder">
+                <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-book"></use></svg>
+                {{ course.title|slice:":1" }}
+              </span>
+            {% endif %}
+            <span class="course-status course-status-{{ course.status }}">{{ course.get_status_display }}</span>
+          </a>
+          <div class="course-card-body">
+            <p class="course-kicker">{{ course.chapters.count }} 个章节 · {{ course.resources.count }} 个资源</p>
+            <h2><a href="{{ course.get_absolute_url }}">{{ course.title }}</a></h2>
+            <p>{{ course.description|default:"该课程尚未填写简介。"|truncatechars:86 }}</p>
+            <div class="course-card-meta">
+              <span>更新于 {{ course.updated_at|date:"n月j日 H:i" }}</span>
+              {% if course.status == "rejected" %}<strong>请查看审核意见后修改</strong>{% endif %}
+            </div>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="course-empty-state">
+      <svg class="empty-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-book"></use></svg>
+      <h2>{% if query or status_filter %}没有符合条件的课程{% else %}还没有建设课程{% endif %}</h2>
+      <p>{% if query or status_filter %}调整搜索词或状态筛选后再试。{% else %}创建课程后，可继续添加章节、上传课件并提交审核。{% endif %}</p>
+      {% if not query and not status_filter %}<a class="button button-primary" href="{% url 'courses:course_create' %}">创建第一门课程</a>{% endif %}
+    </section>
+  {% endif %}
+{% endblock %}

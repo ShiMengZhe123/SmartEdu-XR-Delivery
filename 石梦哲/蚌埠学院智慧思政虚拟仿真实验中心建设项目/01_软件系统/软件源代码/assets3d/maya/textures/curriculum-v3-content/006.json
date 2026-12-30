@@ -1,0 +1,105 @@
+{
+  "scene_id": "SE-SCENE-006",
+  "title": "中华文化传承馆",
+  "subtitle": "典籍 · 器物 · 礼乐 · 匠心",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创教学示意排版；正式史料、图片与文物资料须审核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-006-B01",
+      "title": "序厅与文化脉络",
+      "subtitle": "中华文化传承馆 · 文化导览",
+      "body": "中华文化传承馆从典籍、器物、建筑、礼乐、工艺与当代生活六个维度组织学习。",
+      "topic": "文化导览",
+      "hotspot_id": "se-scene-006-topic-01"
+    },
+    {
+      "id": "SE-SCENE-006-B02",
+      "title": "典籍与文字",
+      "subtitle": "中华文化传承馆 · 典籍文字",
+      "body": "典籍展区关注文本结构、版本流传和阅读方法。展陈文字为原创教学示意，正式古籍图片待授权。",
+      "topic": "典籍文字",
+      "hotspot_id": "se-scene-006-topic-02"
+    },
+    {
+      "id": "SE-SCENE-006-B03",
+      "title": "书画观赏",
+      "subtitle": "中华文化传承馆 · 书画",
+      "body": "观察书画时需关注材质、笔法、章法、题跋与保存状态，不以复制品替代真伪鉴定。",
+      "topic": "书画",
+      "hotspot_id": "se-scene-006-topic-03"
+    },
+    {
+      "id": "SE-SCENE-006-B04",
+      "title": "青铜器",
+      "subtitle": "中华文化传承馆 · 青铜器",
+      "body": "青铜器展区通过器形、纹饰、铸造和礼制功能建立观察框架，不臆造具体出土信息。",
+      "topic": "青铜器",
+      "hotspot_id": "se-scene-006-topic-04"
+    },
+    {
+      "id": "SE-SCENE-006-B05",
+      "title": "瓷器",
+      "subtitle": "中华文化传承馆 · 瓷器",
+      "body": "瓷器学习可从胎、釉、造型、纹饰与烧制工艺切入。展品为原创曲面模型，不作真实文物认定。",
+      "topic": "瓷器",
+      "hotspot_id": "se-scene-006-topic-05"
+    },
+    {
+      "id": "SE-SCENE-006-B06",
+      "title": "榫卯结构",
+      "subtitle": "中华文化传承馆 · 榫卯",
+      "body": "榫卯通过构件咬合传递受力，展区设置分解结构、节点大样与装配顺序。",
+      "topic": "榫卯",
+      "hotspot_id": "se-scene-006-topic-06"
+    },
+    {
+      "id": "SE-SCENE-006-B07",
+      "title": "传统建筑",
+      "subtitle": "中华文化传承馆 · 传统建筑",
+      "body": "传统建筑展区关注屋顶、梁架、台基、院落和材料体系，并通过剖面模型解释空间组织。",
+      "topic": "传统建筑",
+      "hotspot_id": "se-scene-006-topic-07"
+    },
+    {
+      "id": "SE-SCENE-006-B08",
+      "title": "礼乐文化",
+      "subtitle": "中华文化传承馆 · 礼乐",
+      "body": "礼乐展区以仪式空间、乐器和秩序观念为线索，避免脱离历史语境的单一解释。",
+      "topic": "礼乐",
+      "hotspot_id": "se-scene-006-topic-08"
+    },
+    {
+      "id": "SE-SCENE-006-B09",
+      "title": "非遗工艺",
+      "subtitle": "中华文化传承馆 · 非遗工艺",
+      "body": "工艺学习关注材料、工具、步骤、质量标准与传承方式，并尊重代表性传承人的权利。",
+      "topic": "非遗工艺",
+      "hotspot_id": "se-scene-006-topic-09"
+    },
+    {
+      "id": "SE-SCENE-006-B10",
+      "title": "文物保护",
+      "subtitle": "中华文化传承馆 · 文物保护",
+      "body": "文物保护需要温湿度、光照、材质和操作规范协同。展柜照明应避免直接损伤敏感材料。",
+      "topic": "文物保护",
+      "hotspot_id": "se-scene-006-topic-10"
+    },
+    {
+      "id": "SE-SCENE-006-B11",
+      "title": "当代转化",
+      "subtitle": "中华文化传承馆 · 当代表达",
+      "body": "传统文化可通过公共教育、设计创新和生活实践实现当代转化，但需避免符号化消费。",
+      "topic": "当代表达",
+      "hotspot_id": "se-scene-006-topic-11"
+    },
+    {
+      "id": "SE-SCENE-006-B12",
+      "title": "学习总结",
+      "subtitle": "中华文化传承馆 · 学习总结",
+      "body": "选择一个器物或建筑构件，完成造型观察、工艺分析和当代应用设想。",
+      "topic": "学习总结",
+      "hotspot_id": "se-scene-006-topic-12"
+    }
+  ]
+}

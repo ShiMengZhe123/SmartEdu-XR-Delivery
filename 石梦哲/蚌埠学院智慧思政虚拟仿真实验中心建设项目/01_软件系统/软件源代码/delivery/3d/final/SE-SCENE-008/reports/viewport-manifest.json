@@ -1,0 +1,91 @@
+{
+  "maya": "2025",
+  "renderer": "Viewport 2.0",
+  "textures": 34,
+  "seats": 40,
+  "previews": [
+    {
+      "camera": "CAM_Entrance",
+      "label": "入口序厅",
+      "path": "viewport-previews/01_入口效果图.png",
+      "bytes": 188917,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "label": "主智慧课堂",
+      "path": "viewport-previews/02_室内广角效果图.png",
+      "bytes": 448152,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Digital",
+      "label": "AI数字人教学区",
+      "path": "viewport-previews/05_数字互动区效果图.png",
+      "bytes": 629477,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "label": "沉浸式环幕教学厅",
+      "path": "viewport-previews/03_重点展区效果图.png",
+      "bytes": 53486,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_FeatureExhibit",
+      "label": "小组研讨区",
+      "path": "viewport-previews/04_特色展品效果图.png",
+      "bytes": 539543,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Classroom_practice",
+      "label": "虚拟实践教学区",
+      "path": "viewport-previews/07_精细展品特写.png",
+      "bytes": 48254,
+      "frame": 1,
+      "review_view": "Maya 2025 Viewport 2.0 · 本轮展品特写"
+    },
+    {
+      "camera": "CAM_Classroom_study",
+      "label": "AI自主学习区",
+      "path": "viewport-previews/AI自主学习区.png",
+      "bytes": 375562,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Classroom_resources",
+      "label": "数字教学资源区",
+      "path": "viewport-previews/数字教学资源区.png",
+      "bytes": 242160,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Classroom_control",
+      "label": "教师智能控制中心",
+      "path": "viewport-previews/教师智能控制中心.png",
+      "bytes": 43291,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Classroom_results",
+      "label": "教学成果展示区",
+      "path": "viewport-previews/教学成果展示区.png",
+      "bytes": 94726,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "label": "课堂与北侧教学空间总览",
+      "path": "viewport-previews/06_整体建筑俯视图.png",
+      "bytes": 263240,
+      "frame": 1
+    }
+  ],
+  "current_refinement_preview": {
+    "file": "viewport-previews/07_精细展品特写.png",
+    "sha256": "17898d8e5cac8c98a77aeb342bf5879306d839de05b39d5f912288e33af441c4",
+    "bytes": 48254
+  }
+}

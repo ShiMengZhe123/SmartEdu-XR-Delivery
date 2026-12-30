@@ -1,0 +1,2143 @@
+{
+  "scene_id": "SE-SCENE-005",
+  "title": "科技创新实践馆",
+  "version": "Final-review",
+  "frame_rate": 24,
+  "unit": "m",
+  "model": {
+    "file": "model-source/SE-SCENE-005-Final.ma",
+    "sha256": "e472ce862dfdf46beab0fd1518e1ad511bb00cf318d6dfbdb75342318317251e",
+    "bytes": 8536553
+  },
+  "full_fbx": "fbx/SE-SCENE-005-Final-Full.fbx",
+  "runtime_glb": "glb/SE-SCENE-005-Final-Full.glb",
+  "runtime_sha256": "13d6d96ca55aa78f371305e16311e23a8bb1888b1052911111b3915e69a37914",
+  "static_split_source": "delivery/3d/SE-SCENE-005-V3-candidate",
+  "clips": [
+    {
+      "id": "satellite_deploy",
+      "title": "卫星帆板展开",
+      "asset_id": "OrbitalStation",
+      "type": "object",
+      "start_frame": 1,
+      "end_frame": 97,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "005-orbitalstation",
+      "teaching": "观察帆板绕两侧铰轴打开，辨认收拢状态与工作状态。",
+      "focus": {
+        "target": [
+          -5.2,
+          1.245,
+          3.388
+        ],
+        "position": [
+          -3.655,
+          2.172,
+          9.235
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "空间站舱段与卫星太阳翼"
+    },
+    {
+      "id": "satellite_disassembly",
+      "title": "航天器拆解与复原",
+      "asset_id": "OrbitalStation",
+      "type": "object",
+      "start_frame": 106,
+      "end_frame": 202,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "005-orbitalstation",
+      "teaching": "分离舱段、对接环和天线进行观察，停止即可回到装配状态。",
+      "focus": {
+        "target": [
+          -5.2,
+          1.692,
+          3.388
+        ],
+        "position": [
+          -3.805,
+          2.529,
+          8.745
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "空间站舱段与卫星太阳翼"
+    },
+    {
+      "id": "satellite_antenna",
+      "title": "航天器天线转向",
+      "asset_id": "OrbitalStation",
+      "type": "object",
+      "start_frame": 211,
+      "end_frame": 307,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "005-orbitalstation",
+      "teaching": "观察转向角和工作覆盖方向的关系。",
+      "focus": {
+        "target": [
+          -5.2,
+          1.692,
+          3.388
+        ],
+        "position": [
+          -3.805,
+          2.529,
+          8.745
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "空间站舱段与卫星太阳翼"
+    },
+    {
+      "id": "rocket_stages",
+      "title": "火箭分段结构",
+      "asset_id": "Spacecraft",
+      "type": "object",
+      "start_frame": 316,
+      "end_frame": 412,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "005-spacecraft",
+      "teaching": "区分头部整流罩、级间标记和发动机喷口。模型为结构示意。",
+      "focus": {
+        "target": [
+          -6.7,
+          2.135,
+          -4.1
+        ],
+        "position": [
+          -5.419,
+          2.904,
+          0.885
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "多级火箭结构"
+    },
+    {
+      "id": "rail_motion",
+      "title": "高铁结构行驶",
+      "asset_id": "RailVehicle",
+      "type": "object",
+      "start_frame": 421,
+      "end_frame": 517,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "005-railvehicle",
+      "teaching": "观察转向架与轮轴沿轨道的运动。",
+      "focus": {
+        "target": [
+          2.45,
+          0.8,
+          5.8
+        ],
+        "position": [
+          4.85,
+          2.24,
+          14.44
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "高铁车头和车厢",
+      "collision_nodes": [
+        "ADV_RailCars"
+      ]
+    },
+    {
+      "id": "robot_pick_place",
+      "title": "机械臂抓取演示",
+      "asset_id": "RobotCell",
+      "type": "object",
+      "start_frame": 526,
+      "end_frame": 622,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "005-robotcell",
+      "teaching": "观察底座、肩肘和夹爪联动，依次比较接近、夹合和回撤。",
+      "focus": {
+        "target": [
+          11.1,
+          1.253,
+          -6.744
+        ],
+        "position": [
+          12.201,
+          1.914,
+          -2.347
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "机械臂与输送线"
+    },
+    {
+      "id": "conveyor_motion",
+      "title": "输送辊道与工件",
+      "asset_id": "RobotCell",
+      "type": "object",
+      "start_frame": 631,
+      "end_frame": 703,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "005-robotcell",
+      "teaching": "观察辊轮转动及工件位移，辨认传感区域。",
+      "focus": {
+        "target": [
+          11.1,
+          1.253,
+          -6.744
+        ],
+        "position": [
+          12.201,
+          1.914,
+          -2.347
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "机械臂与输送线"
+    },
+    {
+      "id": "wind_turbine",
+      "title": "风机转子运动",
+      "asset_id": "RenewableEnergy",
+      "type": "object",
+      "start_frame": 712,
+      "end_frame": 784,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "005-renewableenergy",
+      "teaching": "观察叶片绕转轴旋转，区分转子和固定塔架。",
+      "focus": {
+        "target": [
+          8.327,
+          2.03,
+          1.26
+        ],
+        "position": [
+          9.545,
+          2.761,
+          6.039
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "风电和光伏场站"
+    },
+    {
+      "id": "solar_tracker",
+      "title": "光伏组件角度调整",
+      "asset_id": "RenewableEnergy",
+      "type": "object",
+      "start_frame": 793,
+      "end_frame": 889,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "005-renewableenergy",
+      "teaching": "观察光伏组件的倾角变化，核对支架与转轴关系。",
+      "focus": {
+        "target": [
+          8.327,
+          2.03,
+          1.26
+        ],
+        "position": [
+          9.545,
+          2.761,
+          6.039
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "风电和光伏场站"
+    },
+    {
+      "id": "research_explode",
+      "title": "实验器材拆解",
+      "asset_id": "ResearchBench",
+      "type": "object",
+      "start_frame": 898,
+      "end_frame": 994,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "005-researchbench",
+      "teaching": "比较工作台上器皿、键盘及显示器组件的连接关系。",
+      "focus": {
+        "target": [
+          -1.7,
+          0.674,
+          -8.1
+        ],
+        "position": [
+          -0.74,
+          1.25,
+          -4.164
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "科研工作台"
+    },
+    {
+      "id": "wing_005_door",
+      "title": "玻璃门开合",
+      "asset_id": "wg-doors",
+      "asset_title": "入口玻璃滑门",
+      "hotspot_id": "wg-doors",
+      "start_frame": 1014,
+      "end_frame": 1110,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [
+        "LH_005_door_west",
+        "LH_005_door_east"
+      ],
+      "focus": {
+        "position": [
+          0,
+          1.78,
+          17.65
+        ],
+        "target": [
+          0,
+          2.2,
+          14.19
+        ]
+      },
+      "teaching": "观察两扇玻璃门沿导轨分开并复位。",
+      "steps": [
+        "播放滑门",
+        "观察两侧导轨",
+        "复原门扇"
+      ]
+    },
+    {
+      "id": "wing_005_timeline",
+      "title": "科技发展长廊结构演示",
+      "asset_id": "wg-timeline",
+      "asset_title": "科技发展长廊",
+      "hotspot_id": "wg-timeline",
+      "start_frame": 1122,
+      "end_frame": 1218,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.750000000000002,
+          1.79,
+          -18.340000000000003
+        ],
+        "target": [
+          -8.750000000000002,
+          1.52,
+          -21.040000000000003
+        ]
+      },
+      "teaching": "移动索引指针，按顺序观察五个节点的相对位置。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_005_precision",
+      "title": "精密机械实验区结构演示",
+      "asset_id": "wg-precision",
+      "asset_title": "精密机械实验区",
+      "hotspot_id": "wg-precision",
+      "start_frame": 1230,
+      "end_frame": 1326,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.750000000000002,
+          1.79,
+          -18.340000000000003
+        ],
+        "target": [
+          8.750000000000002,
+          1.52,
+          -21.040000000000003
+        ]
+      },
+      "teaching": "比较同模数 18 齿主动轮与 30 齿从动轮。反向旋转，演示角速度比为 5 比 3。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_005_vehicle",
+      "title": "新能源汽车区结构演示",
+      "asset_id": "wg-vehicle",
+      "asset_title": "新能源汽车区",
+      "hotspot_id": "wg-vehicle",
+      "start_frame": 1338,
+      "end_frame": 1434,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.750000000000002,
+          1.79,
+          -32.34
+        ],
+        "target": [
+          -8.750000000000002,
+          1.52,
+          -35.04
+        ]
+      },
+      "teaching": "观察空间构件及陈设，可在导览面板打开教学活动。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_005_manufacturing",
+      "title": "智能制造区结构演示",
+      "asset_id": "wg-manufacturing",
+      "asset_title": "智能制造区",
+      "hotspot_id": "wg-manufacturing",
+      "start_frame": 1446,
+      "end_frame": 1542,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.750000000000002,
+          1.79,
+          -32.34
+        ],
+        "target": [
+          8.750000000000002,
+          1.52,
+          -35.04
+        ]
+      },
+      "teaching": "跟随工件经过检测门、分流拨板和接料道。运动路径为教学模型预设。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_005_city",
+      "title": "智慧城市展区结构演示",
+      "asset_id": "wg-city",
+      "asset_title": "智慧城市展区",
+      "hotspot_id": "wg-city",
+      "start_frame": 1554,
+      "end_frame": 1650,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.750000000000002,
+          1.79,
+          -46.34
+        ],
+        "target": [
+          -8.750000000000002,
+          1.52,
+          -49.04
+        ]
+      },
+      "teaching": "观察空间构件及陈设，可在导览面板打开教学活动。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_005_communication",
+      "title": "现代通信展区结构演示",
+      "asset_id": "wg-communication",
+      "asset_title": "现代通信展区",
+      "hotspot_id": "wg-communication",
+      "start_frame": 1662,
+      "end_frame": 1758,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.750000000000002,
+          1.79,
+          -46.34
+        ],
+        "target": [
+          8.750000000000002,
+          1.52,
+          -49.04
+        ]
+      },
+      "teaching": "观察空间构件及陈设，可在导览面板打开教学活动。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_005_guide_idle",
+      "title": "待机",
+      "asset_id": "wg-guide",
+      "asset_title": "科技讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1782,
+      "end_frame": 1830,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "在精密机械实验区观察主动轮和从动轮，比较齿数、方向和角速度。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          13.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          10.72
+        ]
+      }
+    },
+    {
+      "id": "wing_005_guide_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "wg-guide",
+      "asset_title": "科技讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1839,
+      "end_frame": 1911,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "在精密机械实验区观察主动轮和从动轮，比较齿数、方向和角速度。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          13.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          10.72
+        ]
+      }
+    },
+    {
+      "id": "wing_005_guide_point",
+      "title": "指引展区",
+      "asset_id": "wg-guide",
+      "asset_title": "科技讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1920,
+      "end_frame": 1980,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "在精密机械实验区观察主动轮和从动轮，比较齿数、方向和角速度。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          13.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          10.72
+        ]
+      }
+    },
+    {
+      "id": "wing_005_guide_nod",
+      "title": "点头",
+      "asset_id": "wg-guide",
+      "asset_title": "科技讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1989,
+      "end_frame": 2029,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "在精密机械实验区观察主动轮和从动轮，比较齿数、方向和角速度。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          13.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          10.72
+        ]
+      }
+    },
+    {
+      "id": "wing_005_guide_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "wg-guide",
+      "asset_title": "科技讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 2038,
+      "end_frame": 2110,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "在精密机械实验区观察主动轮和从动轮，比较齿数、方向和角速度。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          13.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          10.72
+        ]
+      }
+    },
+    {
+      "id": "wing_005_guide_finish",
+      "title": "结束讲解",
+      "asset_id": "wg-guide",
+      "asset_title": "科技讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 2119,
+      "end_frame": 2167,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "在精密机械实验区观察主动轮和从动轮，比较齿数、方向和角速度。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          13.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          10.72
+        ]
+      }
+    }
+  ],
+  "split_fbx": [
+    {
+      "file": "fbx/SE-SCENE-005-Final-Full.fbx",
+      "key": "Full",
+      "takes": [
+        "satellite_deploy",
+        "satellite_disassembly",
+        "satellite_antenna",
+        "rocket_stages",
+        "rail_motion",
+        "robot_pick_place",
+        "conveyor_motion",
+        "wind_turbine",
+        "solar_tracker",
+        "research_explode",
+        "wing_005_door",
+        "wing_005_timeline",
+        "wing_005_precision",
+        "wing_005_vehicle",
+        "wing_005_manufacturing",
+        "wing_005_city",
+        "wing_005_communication",
+        "wing_005_guide_idle",
+        "wing_005_guide_welcome",
+        "wing_005_guide_point",
+        "wing_005_guide_nod",
+        "wing_005_guide_speak",
+        "wing_005_guide_finish"
+      ],
+      "sha256": "a8defeea0bc82775c64ea6f29f1c05962ce0aece97c44df0a73e8ab2c0800692",
+      "bytes": 15072544
+    },
+    {
+      "file": "fbx/SE-SCENE-005-Architecture.fbx",
+      "key": "Architecture",
+      "takes": [],
+      "sha256": "f023aad986171076406d76402bf2d57616f014297b201e04fda4518b6b406800",
+      "bytes": 3153728
+    },
+    {
+      "file": "fbx/SE-SCENE-005-Exhibition.fbx",
+      "key": "Exhibition",
+      "takes": [],
+      "sha256": "522a17a82067d868de73bfbf78ccf6fd218959fee2cdce59b321b2a74f72d267",
+      "bytes": 8200032
+    },
+    {
+      "file": "fbx/SE-SCENE-005-OrbitalStation.fbx",
+      "key": "OrbitalStation",
+      "takes": [
+        "satellite_deploy",
+        "satellite_disassembly",
+        "satellite_antenna"
+      ],
+      "sha256": "f46c5d120a8ac5beeaa64166a38ddfbdeda3926d54ca87c323018010f5ccad25",
+      "bytes": 635248
+    },
+    {
+      "file": "fbx/SE-SCENE-005-Spacecraft.fbx",
+      "key": "Spacecraft",
+      "takes": [
+        "rocket_stages"
+      ],
+      "sha256": "8e0cecd5916d85fee1879ea5f259d33175a4ebcf16f19ab189cdc28e7f4a9bfb",
+      "bytes": 197360
+    },
+    {
+      "file": "fbx/SE-SCENE-005-RailVehicle.fbx",
+      "key": "RailVehicle",
+      "takes": [
+        "rail_motion"
+      ],
+      "sha256": "88e5e626af8fa395cc2568ddca61acc236238a1cb3f77741a26aa6b170e0f291",
+      "bytes": 570256
+    },
+    {
+      "file": "fbx/SE-SCENE-005-RobotCell.fbx",
+      "key": "RobotCell",
+      "takes": [
+        "robot_pick_place",
+        "conveyor_motion"
+      ],
+      "sha256": "09a38ec7712d09bd155ef3c654151a97d792b93addd18cacdd924c9b5a246df8",
+      "bytes": 639872
+    },
+    {
+      "file": "fbx/SE-SCENE-005-RenewableEnergy.fbx",
+      "key": "RenewableEnergy",
+      "takes": [
+        "wind_turbine",
+        "solar_tracker"
+      ],
+      "sha256": "4b7bde43f2dfc9ed8d244a94c7c5a818225127c886427a8475a1880caa33480d",
+      "bytes": 285280
+    },
+    {
+      "file": "fbx/SE-SCENE-005-ResearchBench.fbx",
+      "key": "ResearchBench",
+      "takes": [
+        "research_explode"
+      ],
+      "sha256": "8dc4ee9f11b348fdca0d6c68047b5425e29f36cf228fbe95974ac1b087d5d6f9",
+      "bytes": 402928
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "title": "入口序厅",
+      "position": [
+        0,
+        2.05,
+        20.35
+      ],
+      "target": [
+        0,
+        3.61,
+        14.51
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "title": "科技发展长廊",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -18.340000000000003
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -21.42
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_precision",
+      "title": "精密机械实验区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -18.340000000000003
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -21.42
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "title": "新能源汽车区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -32.34
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -35.42
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_manufacturing",
+      "title": "智能制造区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -32.34
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -35.42
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_city",
+      "title": "智慧城市展区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -46.34
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -49.42
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_communication",
+      "title": "现代通信展区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -46.34
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -49.42
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Digital",
+      "title": "综合仿真实训区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -60.34
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -63.42
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "title": "航天科技大厅",
+      "position": [
+        -9.699999771118165,
+        1.85,
+        -1.3700003051757803
+      ],
+      "target": [
+        -6.699999771118165,
+        2.1349999952316288,
+        -4.0999997711181635
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_orbital",
+      "title": "空间站体验区",
+      "position": [
+        -3.8025,
+        1.85,
+        9.0100000125885
+      ],
+      "target": [
+        -6.8025,
+        2.383000014305115,
+        4.80500000629425
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_robot",
+      "title": "工业机器人区",
+      "position": [
+        8.100000000000001,
+        1.85,
+        -3.9929999995231626
+      ],
+      "target": [
+        11.100000000000001,
+        1.2534999608993531,
+        -6.743999999761582
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_rail",
+      "title": "轨道交通展区",
+      "position": [
+        -0.5499999999999998,
+        1.85,
+        8.343499999523162
+      ],
+      "target": [
+        2.45,
+        0.7999999999999999,
+        5.799999999999999
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_energy",
+      "title": "智慧能源区",
+      "position": [
+        5.327035522460939,
+        1.85,
+        3.52
+      ],
+      "target": [
+        8.327035522460939,
+        2.0300000000000002,
+        1.2600000144958496
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_research",
+      "title": "科研创新实验室",
+      "position": [
+        1.2999999999999998,
+        1.85,
+        -6.049999999999999
+      ],
+      "target": [
+        -1.7000000000000002,
+        0.6742500019073486,
+        -8.1
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_ai",
+      "title": "人工智能展区",
+      "position": [
+        -13.3,
+        1.85,
+        11.320000000000002
+      ],
+      "target": [
+        -10.3,
+        1.35,
+        9.260000000000002
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "title": "原馆及北翼俯视",
+      "position": [
+        54,
+        83,
+        80
+      ],
+      "target": [
+        0,
+        0,
+        -28.0
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Wing_Detail",
+      "title": "精密机械实验区特写",
+      "position": [
+        9.600000000000001,
+        2.14,
+        -17.650000000000002
+      ],
+      "target": [
+        8.750000000000002,
+        1.52,
+        -21.040000000000003
+      ],
+      "focal_length": 31
+    },
+    {
+      "name": "CAM_Wing_Guide",
+      "title": "科技讲解员",
+      "position": [
+        4.71,
+        1.6,
+        13.370000000000001
+      ],
+      "target": [
+        3.86,
+        1.25,
+        10.72
+      ],
+      "focal_length": 40
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        5.4,
+        28
+      ],
+      "position": [
+        -15.0,
+        2.7,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        5.4,
+        28
+      ],
+      "position": [
+        15.0,
+        2.7,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        12.75,
+        5.4,
+        0.38
+      ],
+      "position": [
+        -8.625,
+        2.7,
+        14.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        12.75,
+        5.4,
+        0.38
+      ],
+      "position": [
+        8.625,
+        2.7,
+        14.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Spacecraft_005",
+      "size": [
+        4.5,
+        4.55,
+        3.5
+      ],
+      "position": [
+        -6.7,
+        2.275,
+        -4.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_OrbitalStation_006",
+      "size": [
+        6.0,
+        2.5,
+        3.7
+      ],
+      "position": [
+        -5.2,
+        1.25,
+        3.3
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_RobotCell_007",
+      "size": [
+        4.4,
+        2.8,
+        3.9
+      ],
+      "position": [
+        11.1,
+        1.4,
+        -7.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_RailVehicle_008",
+      "size": [
+        8.7,
+        1.9,
+        2.65
+      ],
+      "position": [
+        2.75,
+        0.95,
+        5.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_RenewableEnergy_009",
+      "size": [
+        4.2,
+        3.8,
+        2.9
+      ],
+      "position": [
+        8.1,
+        1.9,
+        1.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ResearchBench_010",
+      "size": [
+        3.35,
+        1.45,
+        1.3
+      ],
+      "position": [
+        -1.7,
+        0.725,
+        -8.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_011",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -10.3,
+        1.35,
+        8.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_012",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -10.3,
+        0.54,
+        9.610000000000001
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_LH_WingOuterSide-15.0",
+      "position": [
+        -15.0,
+        2.4,
+        -42.0
+      ],
+      "size": [
+        0.32,
+        4.8,
+        56
+      ]
+    },
+    {
+      "name": "COL_LH_WingOuterSide15.0",
+      "position": [
+        15.0,
+        2.4,
+        -42.0
+      ],
+      "size": [
+        0.32,
+        4.8,
+        56
+      ]
+    },
+    {
+      "name": "COL_LH_WingNorth",
+      "position": [
+        0,
+        2.4,
+        -70.0
+      ],
+      "size": [
+        30,
+        4.8,
+        0.31
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier0",
+      "position": [
+        0,
+        2.55,
+        -14.0
+      ],
+      "size": [
+        9.15,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier-14.05",
+      "position": [
+        -14.05,
+        2.55,
+        -14.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier14.05",
+      "position": [
+        14.05,
+        2.55,
+        -14.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_LH_005_timeline",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -21.42
+      ],
+      "size": [
+        4.2,
+        0.96,
+        1.15
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition0",
+      "position": [
+        -8.775,
+        1.65,
+        -28.0
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_005_precision",
+      "position": [
+        8.750000000000002,
+        0.45,
+        -21.42
+      ],
+      "size": [
+        4.9,
+        0.96,
+        1.82
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition1",
+      "position": [
+        8.775,
+        1.65,
+        -28.0
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_005_vehicle",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -35.42
+      ],
+      "size": [
+        5.35,
+        0.96,
+        1.92
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition2",
+      "position": [
+        -8.775,
+        1.65,
+        -42.0
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_005_manufacturing",
+      "position": [
+        8.750000000000002,
+        0.45,
+        -35.42
+      ],
+      "size": [
+        5.1,
+        0.96,
+        1.48
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition3",
+      "position": [
+        8.775,
+        1.65,
+        -42.0
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_005_city",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -49.42
+      ],
+      "size": [
+        4.7,
+        0.96,
+        1.68
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition4",
+      "position": [
+        -8.775,
+        1.65,
+        -56.0
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_005_communication",
+      "position": [
+        8.750000000000002,
+        0.45,
+        -49.42
+      ],
+      "size": [
+        4.6,
+        0.96,
+        1.15
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition5",
+      "position": [
+        8.775,
+        1.65,
+        -56.0
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_005_practice",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -63.42
+      ],
+      "size": [
+        4,
+        0.96,
+        1.15
+      ]
+    }
+  ],
+  "fbx_reimport": {
+    "takes": [
+      "Take 001",
+      "satellite_deploy",
+      "satellite_disassembly",
+      "satellite_antenna",
+      "rocket_stages",
+      "rail_motion",
+      "robot_pick_place",
+      "conveyor_motion",
+      "wind_turbine",
+      "solar_tracker",
+      "research_explode",
+      "wing_005_door",
+      "wing_005_timeline",
+      "wing_005_precision",
+      "wing_005_vehicle",
+      "wing_005_manufacturing",
+      "wing_005_city",
+      "wing_005_communication",
+      "wing_005_guide_idle",
+      "wing_005_guide_welcome",
+      "wing_005_guide_point",
+      "wing_005_guide_nod",
+      "wing_005_guide_speak",
+      "wing_005_guide_finish"
+    ],
+    "mesh_count": 1153,
+    "uv_count": 1153,
+    "curve_count": 2,
+    "bounds_m": [
+      -15.3,
+      -0.2889999866485596,
+      -70.155,
+      15.3,
+      5.5,
+      20.875
+    ]
+  },
+  "glb_validation": {
+    "animations": {
+      "satellite_deploy": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "satellite_disassembly": {
+        "channels": 8,
+        "duration_seconds": 4.0
+      },
+      "satellite_antenna": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rocket_stages": {
+        "channels": 4,
+        "duration_seconds": 4.0
+      },
+      "rail_motion": {
+        "channels": 9,
+        "duration_seconds": 4.0
+      },
+      "robot_pick_place": {
+        "channels": 7,
+        "duration_seconds": 4.0
+      },
+      "conveyor_motion": {
+        "channels": 20,
+        "duration_seconds": 3.0
+      },
+      "wind_turbine": {
+        "channels": 1,
+        "duration_seconds": 3.0
+      },
+      "solar_tracker": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "research_explode": {
+        "channels": 7,
+        "duration_seconds": 4.0
+      },
+      "wing_005_door": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_005_timeline": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_005_precision": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_005_vehicle": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_005_manufacturing": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_005_city": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_005_communication": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_005_guide_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "wing_005_guide_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_005_guide_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "wing_005_guide_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "wing_005_guide_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_005_guide_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      }
+    },
+    "nodes": 1273,
+    "meshes": 1152,
+    "materials": 78,
+    "images": 37,
+    "pbr_materials": 78,
+    "bytes": 9391776
+  },
+  "motion_validation": {
+    "satellite_deploy": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "satellite_disassembly": {
+      "channels": 8,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "satellite_antenna": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rocket_stages": {
+      "channels": 4,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rail_motion": {
+      "channels": 9,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "robot_pick_place": {
+      "channels": 7,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "conveyor_motion": {
+      "channels": 20,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wind_turbine": {
+      "channels": 1,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "solar_tracker": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "research_explode": {
+      "channels": 7,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_005_door": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_005_timeline": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_005_precision": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_005_vehicle": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_005_manufacturing": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_005_city": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_005_communication": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_005_guide_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "wing_005_guide_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_005_guide_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "wing_005_guide_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "wing_005_guide_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_005_guide_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    }
+  },
+  "mobile": {
+    "bytes": 7999676,
+    "textures_reduced": 34,
+    "desktop_texture_pixels": 58077184,
+    "mobile_texture_pixels": 15818752,
+    "geometry_profile": "same_meshes",
+    "max_texture_edge": 1024,
+    "file": "glb/SE-SCENE-005-Final-Mobile.glb",
+    "sha256": "39504f965cb4b973ea3bfe0daf0c8734bb2b9d14f5f01cbcf81aba19c9649663"
+  },
+  "final_art": {
+    "shaders": [
+      "ADV_M_Black",
+      "ADV_M_Brass",
+      "ADV_M_CeilingBaffle",
+      "ADV_M_CeilingWarm",
+      "ADV_M_Ivory",
+      "ADV_M_PorcelainBlue",
+      "MAT_black_005",
+      "MAT_blue_005",
+      "MAT_board_01_005",
+      "MAT_board_02_005",
+      "MAT_board_03_005",
+      "MAT_board_04_005",
+      "MAT_board_05_005",
+      "MAT_board_06_005",
+      "MAT_board_07_005",
+      "MAT_board_08_005",
+      "MAT_board_09_005",
+      "MAT_board_10_005",
+      "MAT_board_11_005",
+      "MAT_board_12_005",
+      "MAT_board_13_005",
+      "MAT_board_14_005",
+      "MAT_board_15_005",
+      "MAT_board_16_005",
+      "MAT_board_17_005",
+      "MAT_board_18_005",
+      "MAT_board_19_005",
+      "MAT_board_20_005",
+      "MAT_board_21_005",
+      "MAT_board_22_005",
+      "MAT_board_23_005",
+      "MAT_board_24_005",
+      "MAT_brass_005",
+      "MAT_bronze_005",
+      "MAT_ceiling_005",
+      "MAT_clay_005",
+      "MAT_floor_005",
+      "MAT_green_005",
+      "MAT_hero_005",
+      "MAT_ink_005",
+      "MAT_light_005",
+      "MAT_orange_005",
+      "MAT_paper_005",
+      "MAT_porcelain_005",
+      "MAT_red_005",
+      "MAT_steel_005",
+      "MAT_stone_005",
+      "MAT_tile_005",
+      "MAT_timeline_005",
+      "MAT_wall_005",
+      "MAT_white_005",
+      "MAT_wood_005"
+    ],
+    "board_faces": [
+      "Board_01Face_0422",
+      "Board_02Face_0429",
+      "Board_03Face_0436",
+      "Board_04Face_0443",
+      "Board_05Face_0450",
+      "Board_06Face_0457",
+      "Board_07Face_0464",
+      "Board_08Face_0471",
+      "Board_09Face_0478",
+      "Board_10Face_0485",
+      "Board_11Face_0492",
+      "Board_12Face_0499",
+      "Board_13Face_0506",
+      "Board_14Face_0513",
+      "Board_15Face_0520",
+      "Board_16Face_0527",
+      "Board_17Face_0534",
+      "Board_18Face_0541",
+      "Board_19Face_0548",
+      "Board_20Face_0555",
+      "Board_21Face_0562",
+      "Board_22Face_0569",
+      "Board_23Face_0576",
+      "Board_24Face_0583"
+    ],
+    "featured_object": "RobotCell",
+    "feature_bounds": {
+      "center": [
+        11.100000000000001,
+        1.2534999608993531,
+        -6.743999999761582
+      ],
+      "extent": [
+        3.67,
+        2.5069999217987062,
+        2.702000000476838
+      ]
+    },
+    "motion_changes": {
+      "grasp": {
+        "acquire_frame": 565,
+        "release_frame": 593,
+        "max_tracking_error_m": 1.9860273225978185e-15,
+        "pickup_m": [
+          11.995596502589105,
+          1.1437392937907793,
+          -7.797223443514541
+        ],
+        "release_m": [
+          11.970440526678088,
+          1.3717314163461787,
+          -7.554937562334558
+        ]
+      }
+    }
+  },
+  "independent_fbx": [
+    {
+      "key": "LH_005_portal",
+      "file": "中文独立模型/入口系统_科技创新实践馆立体门头.fbx",
+      "sha256": "79e27ce25f77ef293fb6b82d89f216d7dd588253d3d32d367cb26407c36ef900",
+      "bytes": 98784,
+      "takes": []
+    },
+    {
+      "key": "LH_005_doors",
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "sha256": "0f8ca86413b48f65fb92435a727578562945e400c2a6a8d9a12463f36e332086",
+      "bytes": 91152,
+      "takes": [
+        "wing_005_door"
+      ]
+    },
+    {
+      "key": "LH_005_timeline",
+      "file": "中文独立模型/科技发展长廊.fbx",
+      "sha256": "433c607c83f5fceb88d507e00e9c53a0935bcf6fe08e06465070a68eb0b96e45",
+      "bytes": 199280,
+      "takes": [
+        "wing_005_timeline"
+      ]
+    },
+    {
+      "key": "LH_005_precision",
+      "file": "中文独立模型/精密机械实验区.fbx",
+      "sha256": "59550a217dd344c34e86b1221c70f48820d7b510792e34939a507ce6211f227e",
+      "bytes": 193936,
+      "takes": [
+        "wing_005_precision"
+      ]
+    },
+    {
+      "key": "LH_005_vehicle",
+      "file": "中文独立模型/新能源汽车区.fbx",
+      "sha256": "339f40a5b3d7b1d72b4cbd87ec906c8bda00220ddb44a500a785988aa745207e",
+      "bytes": 269040,
+      "takes": [
+        "wing_005_vehicle"
+      ]
+    },
+    {
+      "key": "LH_005_manufacturing",
+      "file": "中文独立模型/智能制造区.fbx",
+      "sha256": "f23d96daf5b8232095ddbc4f1f43641efbab97d017cdee93e61b3d1e72986c97",
+      "bytes": 342000,
+      "takes": [
+        "wing_005_manufacturing"
+      ]
+    },
+    {
+      "key": "LH_005_city",
+      "file": "中文独立模型/智慧城市展区.fbx",
+      "sha256": "aea608e6fed1c2b42fe1ca3ed1c1cbe16d8f5c5e7544d02060d83632e651fbd8",
+      "bytes": 315568,
+      "takes": [
+        "wing_005_city"
+      ]
+    },
+    {
+      "key": "LH_005_communication",
+      "file": "中文独立模型/现代通信展区.fbx",
+      "sha256": "3839b4e27c5920a5ebf77dfd86d69c3270656ac8e585d1b07ef46ffd5195e318",
+      "bytes": 222448,
+      "takes": [
+        "wing_005_communication"
+      ]
+    },
+    {
+      "key": "LH_005_practice",
+      "file": "中文独立模型/综合仿真实训区.fbx",
+      "sha256": "ea2657e9d8d5b23b6e0592c14538f304655ab8283b7f9cb2176373db25e0f101",
+      "bytes": 117072,
+      "takes": []
+    },
+    {
+      "key": "Spacecraft",
+      "file": "中文独立模型/航天科技大厅.fbx",
+      "sha256": "f90cbc86baf4781f7b560565052a608b6af5511bb4c8076f08715ca6b798c48e",
+      "bytes": 197328,
+      "takes": [
+        "rocket_stages"
+      ]
+    },
+    {
+      "key": "OrbitalStation",
+      "file": "中文独立模型/空间站体验区.fbx",
+      "sha256": "07b9557e6109345bc6faed675f6ce25fbf4f42dbb6d62e05a55649a1ff69f6a2",
+      "bytes": 635184,
+      "takes": [
+        "satellite_deploy",
+        "satellite_disassembly",
+        "satellite_antenna"
+      ]
+    },
+    {
+      "key": "RobotCell",
+      "file": "中文独立模型/工业机器人区.fbx",
+      "sha256": "8a4cc08e2dd97a47efd936671cec04aa45c50d0a4ed75b26694e13e45a952eb9",
+      "bytes": 639824,
+      "takes": [
+        "robot_pick_place",
+        "conveyor_motion"
+      ]
+    },
+    {
+      "key": "RailVehicle",
+      "file": "中文独立模型/轨道交通展区.fbx",
+      "sha256": "a5be8995a817a529c3ceef7e4522e2a3cf6c82f8f2186186c0a33485aa5658a2",
+      "bytes": 570208,
+      "takes": [
+        "rail_motion"
+      ]
+    },
+    {
+      "key": "RenewableEnergy",
+      "file": "中文独立模型/智慧能源区.fbx",
+      "sha256": "71f983bcfbcaca378dc14fc2395e2ee05203f0083201aefe0d984f69ec9235a2",
+      "bytes": 285232,
+      "takes": [
+        "wind_turbine",
+        "solar_tracker"
+      ]
+    },
+    {
+      "key": "ResearchBench",
+      "file": "中文独立模型/科研创新实验室.fbx",
+      "sha256": "fd66ead68294edb6b69078746b15449246c3c41445f3ef2b1e6aeffa5c76bcc4",
+      "bytes": 402928,
+      "takes": [
+        "research_explode"
+      ]
+    },
+    {
+      "key": "DigitalStation",
+      "file": "中文独立模型/人工智能展区.fbx",
+      "sha256": "21275722a52773cab256d0c870d7039f9fba861ff18acd1744b6f19afee7c807",
+      "bytes": 498544,
+      "takes": []
+    },
+    {
+      "key": "ADV_WingGuide005",
+      "file": "中文独立模型/数字人_科技讲解员.fbx",
+      "sha256": "626de6e33d2263f9b14b02a96f02c86282d0abca351c154fb11f2eb4020da7f1",
+      "bytes": 690784,
+      "takes": [
+        "wing_005_guide_idle",
+        "wing_005_guide_welcome",
+        "wing_005_guide_point",
+        "wing_005_guide_nod",
+        "wing_005_guide_speak",
+        "wing_005_guide_finish"
+      ]
+    }
+  ],
+  "guide": {
+    "file": "model-source/SE-SCENE-005-Guide.ma",
+    "sha256": "e3ba2904af8db5c0ec5e7efe3a22124fa1f19b6496cebbb16c5a81017642957a",
+    "bytes": 453647
+  },
+  "footprint": {
+    "base_m2": 840,
+    "annex_m2": 1680,
+    "total_m2": 2520
+  }
+}

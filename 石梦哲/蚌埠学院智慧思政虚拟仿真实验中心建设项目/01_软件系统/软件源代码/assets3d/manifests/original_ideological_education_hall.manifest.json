@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "assetId": "smartedu-xr-ideological-hall-prototype",
+  "title": "原创思政教育虚拟展厅技术原型",
+  "status": "prototype",
+  "formalScenarioCount": 0,
+  "productionTool": {
+    "name": "Autodesk Maya",
+    "version": "2025",
+    "mayaPython": "3.11.4"
+  },
+  "renderer": "Viewport 2.0; Arnold plugin available",
+  "units": "meters",
+  "upAxis": "Y",
+  "objectCount": 152,
+  "meshCount": 114,
+  "uvMeshCount": 114,
+  "cameraCount": 2,
+  "sourceScene": {
+    "path": "assets3d/maya/scenes/original_ideological_education_hall.ma",
+    "sha256": "d41d6126fe4318eed169131fc5dbe247062f3ab356cd8ad20d3aa89773afa38e"
+  },
+  "fbx": {
+    "path": "assets3d/exports/fbx/original_ideological_education_hall.fbx",
+    "exported": true,
+    "sha256": "a5fdb5bdab0d767d2ad0379220ebc0fb3d750108da29ffcc2d7d530ba0f0de20",
+    "error": ""
+  },
+  "gltfPlugin": {
+    "available": false,
+    "detail": "RuntimeError: 在 MAYA_PLUG_IN_PATH 上找不到插件“gltfsceneexport”。\n"
+  },
+  "arnold": {
+    "pluginAvailable": true,
+    "batchRenderUsedForAcceptance": false,
+    "note": "Arnold 7.3 loaded, but batch authorization produced a watermarked render; viewport previews are used as acceptance evidence."
+  },
+  "renders": [
+    {
+      "camera": "CAM_VisitorEye",
+      "path": "assets3d/maya/renders/hall_visitor_eye.png",
+      "success": true,
+      "bytes": 92424,
+      "sha256": "e2c708ffed32d8be11b72458efbcdfec0435f3ada1191e3dfadfeb59647e3d43"
+    },
+    {
+      "camera": "CAM_GalleryWide",
+      "path": "assets3d/maya/renders/hall_gallery_wide.png",
+      "success": true,
+      "bytes": 103089,
+      "sha256": "50bcb79047ff9ccb83a5e176711fa1e520b67dc88d843c2b064dfd0ed4220693"
+    }
+  ],
+  "interactionHotspots": [
+    "PANEL_01",
+    "PANEL_02",
+    "PANEL_03",
+    "PANEL_04",
+    "PANEL_05",
+    "PANEL_06",
+    "CAB_01",
+    "CAB_02",
+    "CAB_03",
+    "CAB_04"
+  ],
+  "licenses": {
+    "geometry": "Original SmartEdu XR prototype",
+    "textures": "No external texture assets",
+    "FBX plugin": "Installed with Autodesk Maya 2025"
+  },
+  "generatedAt": "2026-12-01T09:44:14.781557+00:00",
+  "renderedAt": "2026-12-01T09:44:27.819164+00:00",
+  "glb": {
+    "path": "assets3d/exports/glb/original_ideological_education_hall.glb",
+    "bytes": 1256872,
+    "sha256": "7a90c484fd636c3c39f676831183d034d73a0de9d19fba291592f5a02a33d58e",
+    "nodes": 149,
+    "meshes": 114,
+    "materials": 17,
+    "hotspots": [
+      "HOTSPOT_01",
+      "HOTSPOT_02",
+      "HOTSPOT_03",
+      "HOTSPOT_04",
+      "HOTSPOT_05",
+      "HOTSPOT_06",
+      "HOTSPOT_CAB_01",
+      "HOTSPOT_CAB_02",
+      "HOTSPOT_CAB_03",
+      "HOTSPOT_CAB_04"
+    ],
+    "convertedWith": "FBX2glTF 0.9.7-p1 (BSD-3-Clause)",
+    "conversionWarnings": [
+      "Maya area-light objects are not represented by FBX2glTF; the runtime viewer supplies its own lighting."
+    ],
+    "threeJsValidation": {
+      "version": "0.187.0",
+      "status": "loaded",
+      "renderer": "WebGL",
+      "objectSelection": "passed",
+      "desktopViewport": "1440x900",
+      "mobileViewport": "390x844"
+    }
+  },
+  "verification": {
+    "status": "passed",
+    "report": "assets3d/manifests/asset-bundle-verification.json",
+    "checkedAt": "2026-12-01T10:16:22.145805+00:00"
+  }
+}

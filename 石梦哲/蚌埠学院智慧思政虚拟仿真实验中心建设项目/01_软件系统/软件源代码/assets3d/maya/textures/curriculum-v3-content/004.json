@@ -1,0 +1,105 @@
+{
+  "scene_id": "SE-SCENE-004",
+  "title": "改革开放成就馆",
+  "subtitle": "解放思想 · 开拓创新 · 共享发展",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创教学示意排版；正式史料、图片与文物资料须审核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-004-B01",
+      "title": "序厅与时代坐标",
+      "subtitle": "改革开放成就馆 · 序厅",
+      "body": "改革开放成就馆以生活变迁、产业升级、基础设施、科技发展和公共服务为学习线索。",
+      "topic": "序厅",
+      "hotspot_id": "se-scene-004-topic-01"
+    },
+    {
+      "id": "SE-SCENE-004-B02",
+      "title": "改革开放历史背景",
+      "subtitle": "改革开放成就馆 · 时代背景",
+      "body": "学习改革开放需结合当时的经济社会条件、人民期待和发展任务，理解制度探索与实践创新的关系。",
+      "topic": "时代背景",
+      "hotspot_id": "se-scene-004-topic-02"
+    },
+    {
+      "id": "SE-SCENE-004-B03",
+      "title": "家庭生活变迁",
+      "subtitle": "改革开放成就馆 · 生活变迁",
+      "body": "家庭生活展区以老式家具和日常生活器物为教学示意，不把复制品表述为真实历史原件。",
+      "topic": "生活变迁",
+      "hotspot_id": "se-scene-004-topic-03"
+    },
+    {
+      "id": "SE-SCENE-004-B04",
+      "title": "乡镇工业与产业升级",
+      "subtitle": "改革开放成就馆 · 产业发展",
+      "body": "展区通过生产工具、产品样品和产业链图示，呈现产业组织和技术能力的变化。",
+      "topic": "产业发展",
+      "hotspot_id": "se-scene-004-topic-04"
+    },
+    {
+      "id": "SE-SCENE-004-B05",
+      "title": "交通基础设施",
+      "subtitle": "改革开放成就馆 · 交通建设",
+      "body": "公路、铁路、港口和城市交通改变空间联系。模型用于解释网络结构与通行效率。",
+      "topic": "交通建设",
+      "hotspot_id": "se-scene-004-topic-05"
+    },
+    {
+      "id": "SE-SCENE-004-B06",
+      "title": "城市更新",
+      "subtitle": "改革开放成就馆 · 城市发展",
+      "body": "城市更新涉及居住、公共服务、生态和历史文化保护。展区以规划模型和讨论任务组织学习。",
+      "topic": "城市发展",
+      "hotspot_id": "se-scene-004-topic-06"
+    },
+    {
+      "id": "SE-SCENE-004-B07",
+      "title": "科技创新",
+      "subtitle": "改革开放成就馆 · 科技创新",
+      "body": "科技创新展区聚焦研发流程、试验验证、成果转化和协同合作，不虚构产品参数。",
+      "topic": "科技创新",
+      "hotspot_id": "se-scene-004-topic-07"
+    },
+    {
+      "id": "SE-SCENE-004-B08",
+      "title": "对外开放",
+      "subtitle": "改革开放成就馆 · 开放合作",
+      "body": "对外开放展区从贸易往来、产业协作、人才交流和规则学习理解开放发展的多重影响。",
+      "topic": "开放合作",
+      "hotspot_id": "se-scene-004-topic-08"
+    },
+    {
+      "id": "SE-SCENE-004-B09",
+      "title": "生态与民生",
+      "subtitle": "改革开放成就馆 · 生态民生",
+      "body": "生态治理和公共服务共同影响生活质量。展陈使用系统图而非无来源统计数字。",
+      "topic": "生态民生",
+      "hotspot_id": "se-scene-004-topic-09"
+    },
+    {
+      "id": "SE-SCENE-004-B10",
+      "title": "区域协调发展",
+      "subtitle": "改革开放成就馆 · 区域发展",
+      "body": "通过交通网络、产业链和公共服务布局，观察区域之间如何形成协作关系。",
+      "topic": "区域发展",
+      "hotspot_id": "se-scene-004-topic-10"
+    },
+    {
+      "id": "SE-SCENE-004-B11",
+      "title": "数据阅读方法",
+      "subtitle": "改革开放成就馆 · 数据素养",
+      "body": "阅读经济社会发展数据时需确认指标定义、时间范围、统计口径和来源，避免断章取义。",
+      "topic": "数据素养",
+      "hotspot_id": "se-scene-004-topic-11"
+    },
+    {
+      "id": "SE-SCENE-004-B12",
+      "title": "未来展望",
+      "subtitle": "改革开放成就馆 · 未来任务",
+      "body": "结合课程主题提出面向未来的学习计划、技术方案或公共服务改进建议。",
+      "topic": "未来任务",
+      "hotspot_id": "se-scene-004-topic-12"
+    }
+  ]
+}

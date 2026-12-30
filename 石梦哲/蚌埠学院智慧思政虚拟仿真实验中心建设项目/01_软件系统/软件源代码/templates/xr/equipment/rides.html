@@ -1,0 +1,18 @@
+{% extends "xr/equipment/base.html" %}
+{% block title %}骑行导览 | SmartEdu{% endblock %}
+{% block equipment_content %}
+  <header class="xr-page-heading"><div>
+    <h1>骑行导览</h1><p>浏览器模拟输入。可见路线随已授权的场馆和练习变化。</p>
+  </div></header>
+  <section class="xr-student-grid">
+    {% for activity, scene, completed in rides %}
+      <article class="xr-student-card"><div>
+        <span>{{ scene.title }}{% if completed %} · 实训已通过{% endif %}</span>
+        <h2>{{ activity.title }}</h2><p>{{ activity.goal }}</p>
+        <a class="button button-primary" href="{% url 'xr:equipment_ride' activity.id %}">进入骑行</a>
+      </div></article>
+    {% empty %}
+      <p>当前账号暂无授权骑行课件。</p>
+    {% endfor %}
+  </section>
+{% endblock %}

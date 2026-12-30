@@ -1,0 +1,27 @@
+{% extends "xr/equipment/base.html" %}
+{% load static %}
+{% block title %}党的代表大会与中央全会时间轴 | SmartEdu{% endblock %}
+{% block equipment_content %}
+  <header class="xr-page-heading"><div>
+    <h1>党的代表大会与中央全会时间轴</h1><p>可触控选点，也可使用位置输入模拟滑轨。</p>
+  </div></header>
+  <section class="equipment-panel equipment-slide" data-slide>
+    <div class="equipment-controls">
+      <button class="button button-secondary" type="button" data-fullscreen>全屏</button>
+      <label>模拟位置 <input data-slide-position type="range" min="0" max="1000" value="0"></label>
+      <output data-slide-percent>0%</output>
+    </div>
+    <article class="equipment-station" data-slide-station aria-live="polite">
+      <p class="equipment-year" data-slide-year>{{ stops.0.year }} 年</p>
+      <h2 data-slide-title>{{ stops.0.title }}</h2>
+      <p data-slide-task>{{ stops.0.task }}</p>
+      <p>核对会议资料时，可查阅<a href="https://cpc.people.com.cn/GB/64162/64168/" target="_blank" rel="noopener noreferrer">党史资料专题</a>和<a href="https://www.12371.cn/" target="_blank" rel="noopener noreferrer">共产党员网</a>原文。</p>
+    </article>
+    <ol class="equipment-timeline">
+      {% for stop in stops %}<li><button class="button button-secondary" type="button" data-slide-node="{{ forloop.counter0 }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ stop.year }}年　{{ stop.title }}</button></li>{% endfor %}
+    </ol>
+    <p data-slide-state role="status"></p>
+  </section>
+  {{ stops|json_script:"equipment-slide-config" }}
+  <script src="{% static 'js/xr-equipment-slide.js' %}" type="module"></script>
+{% endblock %}

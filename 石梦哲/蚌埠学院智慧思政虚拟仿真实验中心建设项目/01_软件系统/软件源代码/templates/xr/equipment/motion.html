@@ -1,0 +1,44 @@
+{% extends "xr/equipment/base.html" %}
+{% load static %}
+{% block title %}体感课件 | SmartEdu{% endblock %}
+{% block equipment_content %}
+  <header class="xr-page-heading"><div>
+    <h1>体感课件</h1><p>可用触控、方向键或摄像头作答。摄像头画面和识别过程都留在当前设备。</p>
+  </div></header>
+  <section class="equipment-panel" data-motion-workspace>
+    <div class="equipment-controls">
+      <label>选择课件 <select class="form-input" data-motion-lesson>
+        {% for lesson in lessons %}<option value="{{ forloop.counter0 }}">{{ lesson.title }}</option>{% endfor %}
+      </select></label>
+      <label>摄像头交互方式 <select class="form-input" data-camera-mode>
+        <option value="hand">手势指向与停留</option>
+        <option value="pose">身体姿态与停留</option>
+        <option value="motion">左右区域运动</option>
+      </select></label>
+      <button class="button button-secondary" type="button" data-camera>开启普通摄像头</button>
+    </div>
+    <p data-camera-state role="status">当前使用触控或键盘。摄像头需要浏览器许可。</p>
+    <div class="equipment-camera" data-camera-stage-view hidden>
+      <video data-camera-preview autoplay muted playsinline aria-label="本机摄像头预览"></video>
+      <canvas data-camera-overlay aria-hidden="true"></canvas>
+      <div class="equipment-camera-zones" data-camera-zones aria-hidden="true">
+        <span data-camera-zone="left">左侧</span>
+        <span data-camera-zone="next" hidden>下一题</span>
+        <span data-camera-zone="right">右侧</span>
+      </div>
+    </div>
+    <h2 data-motion-title></h2><p data-motion-purpose></p>
+    <p data-motion-question></p>
+    <div class="equipment-answer-grid">
+      <button class="button button-primary" type="button" data-answer="left"></button>
+      <button class="button button-primary" type="button" data-answer="right"></button>
+    </div>
+    <p data-motion-result role="status"></p>
+    <div class="equipment-controls">
+      <button class="button button-secondary" type="button" data-motion-next>下一个课件</button>
+      <a class="button button-secondary" data-motion-practice hidden>打开相关三维实训</a>
+    </div>
+  </section>
+  {{ lessons|json_script:"equipment-motion-config" }}
+  <script src="{% static 'js/xr-equipment-motion.js' %}?v=body-landmarks" type="module"></script>
+{% endblock %}

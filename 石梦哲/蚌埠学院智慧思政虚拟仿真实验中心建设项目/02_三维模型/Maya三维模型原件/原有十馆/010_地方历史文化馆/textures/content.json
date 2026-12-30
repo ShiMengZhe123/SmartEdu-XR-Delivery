@@ -1,0 +1,206 @@
+{
+  "scene_id": "SE-SCENE-010",
+  "title": "地方历史文化馆",
+  "subtitle": "淮河记忆 · 地方营造 · 非遗生活",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创图形与教学示意。引述的法律和地方史条目附资料来源，正式课程出版前由负责人复核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-010-B01",
+      "title": "序厅与地方记忆",
+      "subtitle": "地方历史文化馆 · 地方导览",
+      "body": "地方历史文化馆以淮河文化、聚落营造、考古方法、地方文献与城市发展为主线。",
+      "topic": "地方导览",
+      "hotspot_id": "se-scene-010-topic-01"
+    },
+    {
+      "id": "SE-SCENE-010-B02",
+      "title": "淮河与蚌埠",
+      "subtitle": "地方历史文化馆 · 淮河文化",
+      "body": "在蚌埠地域示意图上辨认淮河、城市道路和聚落的位置，讨论跨河交通与公共服务布局。馆内路线与比例为教学示意。",
+      "topic": "流域地图",
+      "hotspot_id": "se-scene-010-topic-02",
+      "source": {
+        "title": "蚌埠市人民政府·走进蚌埠 · 流域地图",
+        "url": "https://www.bengbu.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-010-B03",
+      "title": "双墩遗址",
+      "subtitle": "地方历史文化馆 · 聚落",
+      "body": "双墩遗址位于蚌埠，是观察淮河中游新石器时代文化的考古材料。将展柜中的教学示意器物和博物馆公布资料对照，辨别器形观察与历史解释。",
+      "topic": "考古观察",
+      "hotspot_id": "se-scene-010-topic-03",
+      "source": {
+        "title": "蚌埠市人民政府·走进蚌埠 · 考古观察",
+        "url": "https://www.bengbu.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-010-B04",
+      "title": "考古方法",
+      "subtitle": "地方历史文化馆 · 考古",
+      "body": "考古学习关注地层、遗迹、遗物、记录与实验室分析，不虚构出土遗址和文物信息。",
+      "topic": "考古",
+      "hotspot_id": "se-scene-010-topic-04"
+    },
+    {
+      "id": "SE-SCENE-010-B05",
+      "title": "地方建筑",
+      "subtitle": "地方历史文化馆 · 地方建筑",
+      "body": "地方建筑展区关注院落、屋顶、墙体、门窗和地方材料，保留可编辑建筑分块。",
+      "topic": "地方建筑",
+      "hotspot_id": "se-scene-010-topic-05"
+    },
+    {
+      "id": "SE-SCENE-010-B06",
+      "title": "传统生活",
+      "subtitle": "地方历史文化馆 · 传统生活",
+      "body": "生活场景通过家具、器物、生产工具和日常空间呈现，复制品不得标注为真实原件。",
+      "topic": "传统生活",
+      "hotspot_id": "se-scene-010-topic-06"
+    },
+    {
+      "id": "SE-SCENE-010-B07",
+      "title": "水利与交通",
+      "subtitle": "地方历史文化馆 · 水利交通",
+      "body": "水利和交通影响生产、交流与城镇发展。展区以系统图和交通模型组织学习。",
+      "topic": "水利交通",
+      "hotspot_id": "se-scene-010-topic-07"
+    },
+    {
+      "id": "SE-SCENE-010-B08",
+      "title": "商贸与街巷",
+      "subtitle": "地方历史文化馆 · 商贸街巷",
+      "body": "地方商贸与街巷空间相互塑造。学习时需核对历史时期、行业和资料来源。",
+      "topic": "商贸街巷",
+      "hotspot_id": "se-scene-010-topic-08"
+    },
+    {
+      "id": "SE-SCENE-010-B09",
+      "title": "非物质文化遗产",
+      "subtitle": "地方历史文化馆 · 非遗",
+      "body": "非遗展区关注技艺流程、传承关系、社区实践和知识产权，不使用未经授权的形象。",
+      "topic": "非遗",
+      "hotspot_id": "se-scene-010-topic-09"
+    },
+    {
+      "id": "SE-SCENE-010-B10",
+      "title": "城市发展",
+      "subtitle": "地方历史文化馆 · 城市发展",
+      "body": "城市发展沙盘展示历史片区、公共服务、道路网络与生态空间的关系。",
+      "topic": "城市发展",
+      "hotspot_id": "se-scene-010-topic-10"
+    },
+    {
+      "id": "SE-SCENE-010-B11",
+      "title": "地方文献",
+      "subtitle": "地方历史文化馆 · 地方文献",
+      "body": "地方文献需记录题名、责任者、版本、收藏机构和授权状态，正式发布前完成审核。",
+      "topic": "地方文献",
+      "hotspot_id": "se-scene-010-topic-11"
+    },
+    {
+      "id": "SE-SCENE-010-B12",
+      "title": "记忆与未来",
+      "subtitle": "地方历史文化馆 · 实践任务",
+      "body": "结合地方文化资源提出一项公共教育、社区记忆或文化空间更新方案。",
+      "topic": "实践任务",
+      "hotspot_id": "se-scene-010-topic-12"
+    },
+    {
+      "id": "SE-SCENE-010-B13",
+      "title": "淮河文化序厅",
+      "body": "从淮河、水陆交通和城市公共生活进入学习。地域图使用概括的展陈符号，位置和距离请对照公开地图。",
+      "topic": "淮河文化序厅",
+      "hotspot_id": "se-scene-010-topic-13"
+    },
+    {
+      "id": "SE-SCENE-010-B14",
+      "title": "流域地图符号",
+      "body": "识别河道、桥、道路与聚落标记。比较流域范围、行政区划与历史时期描述的不同用法。",
+      "topic": "流域地图符号",
+      "hotspot_id": "se-scene-010-topic-14"
+    },
+    {
+      "id": "SE-SCENE-010-B15",
+      "title": "本地历史时间轴",
+      "body": "按考古、近现代交通和城市建设整理资料。把可明确核对的事实与尚待补证的线索分别登记。",
+      "topic": "本地历史时间轴",
+      "hotspot_id": "se-scene-010-topic-15",
+      "source": {
+        "title": "蚌埠市人民政府·走进蚌埠",
+        "url": "https://www.bengbu.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-010-B16",
+      "title": "考古记录",
+      "body": "练习填记录表，写出层位、编号、材质、表面状态和记录来源。展件未模拟具体出土编号。",
+      "topic": "考古记录",
+      "hotspot_id": "se-scene-010-topic-16"
+    },
+    {
+      "id": "SE-SCENE-010-B17",
+      "title": "陶器形制",
+      "body": "依次观察口沿、肩、腹和底部，记录是否存在刻画或纹饰。几何造型为教学示意。",
+      "topic": "陶器形制",
+      "hotspot_id": "se-scene-010-topic-17"
+    },
+    {
+      "id": "SE-SCENE-010-B18",
+      "title": "石器观察",
+      "body": "辨别刃缘、打制痕迹和磨平区域，根据形态提出用途假设，再查博物馆资料进行验证。",
+      "topic": "石器观察",
+      "hotspot_id": "se-scene-010-topic-18"
+    },
+    {
+      "id": "SE-SCENE-010-B19",
+      "title": "骨器教学示意",
+      "body": "根据形态观察尖端、截面和表面处理痕迹；从出土记录和研磨痕迹讨论用途推断的条件。",
+      "topic": "骨器教学示意",
+      "hotspot_id": "se-scene-010-topic-19"
+    },
+    {
+      "id": "SE-SCENE-010-B20",
+      "title": "传统木构民居",
+      "body": "辨认屋面、木梁、门窗和院墙，说明气候、日常劳动与建筑布置之间的联系。",
+      "topic": "传统木构民居",
+      "hotspot_id": "se-scene-010-topic-20"
+    },
+    {
+      "id": "SE-SCENE-010-B21",
+      "title": "家具与农耕用具",
+      "body": "比较桌案、木凳、犁具和农用手工具，记录材料、支撑结构及使用方式。",
+      "topic": "家具与农耕用具",
+      "hotspot_id": "se-scene-010-topic-21"
+    },
+    {
+      "id": "SE-SCENE-010-B22",
+      "title": "舟船与桥梁",
+      "body": "观察舟船横剖面、船舷和桥面支撑，用简图比较顺水通行与跨河通行对聚落的影响。",
+      "topic": "舟船与桥梁",
+      "hotspot_id": "se-scene-010-topic-22"
+    },
+    {
+      "id": "SE-SCENE-010-B23",
+      "title": "地方交通和城市",
+      "body": "使用当地政府与博物馆发布的资料，梳理铁路、水运与道路对蚌埠城市空间的影响。",
+      "topic": "地方交通和城市",
+      "hotspot_id": "se-scene-010-topic-23",
+      "source": {
+        "title": "蚌埠市人民政府·走进蚌埠",
+        "url": "https://www.bengbu.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-010-B24",
+      "title": "地方文化研习",
+      "body": "选一个可查证的地方文化问题，提交公开资料出处、展项观察和自己的解释，并标记未确定的部分。",
+      "topic": "地方文化研习",
+      "hotspot_id": "se-scene-010-topic-24"
+    }
+  ],
+  "licensing": "项目原创纹样和示意图。中文字体来自本机 Microsoft YaHei，未随资产分发字体文件。"
+}

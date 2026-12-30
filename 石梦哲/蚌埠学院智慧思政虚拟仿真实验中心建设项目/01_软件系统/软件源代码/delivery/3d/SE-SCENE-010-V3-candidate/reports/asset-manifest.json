@@ -1,0 +1,762 @@
+{
+  "scene_id": "SE-SCENE-010",
+  "title": "地方历史文化馆",
+  "version": "V3",
+  "room_size_m": [
+    30,
+    5.0,
+    30
+  ],
+  "status": "production-candidate-unreviewed",
+  "shape": "street",
+  "units": "m",
+  "up_axis": "Y",
+  "source": "model-source\\SE-SCENE-010.ma",
+  "source_sha256": "77027ad7538b05997cebec2f6b6b60ce67547425da875125d01616b51b17fc97",
+  "exports": [
+    {
+      "key": "Full",
+      "fbx": "fbx\\SE-SCENE-010-Full.fbx",
+      "bytes": 9237680,
+      "sha256": "4e042752308114bd7c6e4e897b625318b57fff66b6e9bde06ade5dfd2fab9b09",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-010-Full.glb",
+      "glb_sha256": "dede17872c71c75e8e8fbedfece71a8671aeb6abc610587b7732942fe162a103",
+      "glb_bytes": 7896316
+    },
+    {
+      "key": "Architecture",
+      "fbx": "fbx\\SE-SCENE-010-Architecture.fbx",
+      "bytes": 2692624,
+      "sha256": "cabf534c4211104758288220fc56f66893016b1ff6c53b3c4decaca437a373ad",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-010-Architecture.glb",
+      "glb_sha256": "fb23d4e86c52d49bd7990cb6de860bf7776fabc262c4b862a0ec90b3938b5d8a",
+      "glb_bytes": 2020956
+    },
+    {
+      "key": "Exhibition",
+      "fbx": "fbx\\SE-SCENE-010-Exhibition.fbx",
+      "bytes": 7027904,
+      "sha256": "f1ed2636a4fedaa8a365819aaa200e3aa12e64e16d0fbae23055f4b4ecb7eb2f",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-010-Exhibition.glb",
+      "glb_sha256": "fb8cb0a551d54c3422c7667e57dba36615a222b4aaa25995eaf11365d2a60794",
+      "glb_bytes": 6322444
+    },
+    {
+      "key": "Central",
+      "fbx": "fbx\\SE-SCENE-010-Central.fbx",
+      "bytes": 3227664,
+      "sha256": "0d9f528a5f9eb7f99f54d75f272038ea7a6cf75bd488c2841c7c3f2032a8c94f",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-010-Central.glb",
+      "glb_sha256": "9ab3938d25ea47036c674242cc84aaea9257e88f98c826cd190d0500e8e231f2",
+      "glb_bytes": 2626636
+    },
+    {
+      "key": "TeachingBoards",
+      "fbx": "fbx\\SE-SCENE-010-TeachingBoards.fbx",
+      "bytes": 4029696,
+      "sha256": "39bfce66f39b80d8ec73f36c1f351a534f95471399e1b363ec78b01665e0ffc5",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-010-TeachingBoards.glb",
+      "glb_sha256": "5c4047f21205ea9e20b65ee11635dba9b88e97ba9ec6060d9edfd0748d27f24a",
+      "glb_bytes": 3899224
+    },
+    {
+      "key": "Archaeology",
+      "fbx": "fbx\\SE-SCENE-010-Archaeology.fbx",
+      "bytes": 625104,
+      "sha256": "f66127206b9a7e3f4f908987ec82bd846dfec0011d04ae0561b670f6917a6030",
+      "origin": [
+        11.1,
+        0,
+        -7.5
+      ],
+      "glb": "glb\\SE-SCENE-010-Archaeology.glb",
+      "glb_sha256": "31fe02905a9e9f794720d60b0e28c15dca5e1cbbe2c1c284535056e82a6458a6",
+      "glb_bytes": 524232
+    },
+    {
+      "key": "HuaiHistoryWall",
+      "fbx": "fbx\\SE-SCENE-010-HuaiHistoryWall.fbx",
+      "bytes": 541264,
+      "sha256": "cc8288f9ff04aef65a8b79345ae6b83b99ffc81ea73f8ef9a9ec0cf97b431266",
+      "origin": [
+        -7.5,
+        0,
+        -8.0
+      ],
+      "glb": "glb\\SE-SCENE-010-HuaiHistoryWall.glb",
+      "glb_sha256": "86ea72b58f5085d361a08c718006e9188cb3e9e48f919f4ea3fd420c037d3d79",
+      "glb_bytes": 506624
+    },
+    {
+      "key": "HuaiTimberHouse",
+      "fbx": "fbx\\SE-SCENE-010-HuaiTimberHouse.fbx",
+      "bytes": 1243984,
+      "sha256": "4745ac332e29a47a32bb12c15ca6343b5bf77ecded9e38e7ce790594378bb164",
+      "origin": [
+        -8.5,
+        0,
+        1.1
+      ],
+      "glb": "glb\\SE-SCENE-010-HuaiTimberHouse.glb",
+      "glb_sha256": "d27be2be3722b35e753aef6e0b1444233f09f58d115aa60d12eedcf12e7b1fd9",
+      "glb_bytes": 1056200
+    },
+    {
+      "key": "HuaiNavigation",
+      "fbx": "fbx\\SE-SCENE-010-HuaiNavigation.fbx",
+      "bytes": 905776,
+      "sha256": "c8c041510c2323245e4980d785a44088737651cdbad702157294c3e7a579b72c",
+      "origin": [
+        0,
+        0,
+        3.22
+      ],
+      "glb": "glb\\SE-SCENE-010-HuaiNavigation.glb",
+      "glb_sha256": "87623f64733859dab40d5efe006aa206ab33d53b9ca6f3967bc4bac9834d9b95",
+      "glb_bytes": 817068
+    },
+    {
+      "key": "BengbuTransport",
+      "fbx": "fbx\\SE-SCENE-010-BengbuTransport.fbx",
+      "bytes": 1218608,
+      "sha256": "67c5d437bc6c416e2d98be3957fc4f289f50f3917291f4a2fbb79ef383543859",
+      "origin": [
+        8.0,
+        0,
+        4.6
+      ],
+      "glb": "glb\\SE-SCENE-010-BengbuTransport.glb",
+      "glb_sha256": "ed2369319b24e49444b6617bb57d94c1809ca151755b0c5bf1a881a9c7b1229d",
+      "glb_bytes": 909196
+    },
+    {
+      "key": "DigitalStation",
+      "fbx": "fbx\\SE-SCENE-010-DigitalStation.fbx",
+      "bytes": 495152,
+      "sha256": "0f6ef7bb364c699669e9fbeacf4c35c15df9c528ba3867943ce9b185afeea13b",
+      "origin": [
+        -10.3,
+        0,
+        9.8
+      ],
+      "glb": "glb\\SE-SCENE-010-DigitalStation.glb",
+      "glb_sha256": "46edb5509be22b66d6c70c1ae93bfade0254302c663d97e345ed4484ee068b00",
+      "glb_bytes": 462008
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "se-scene-010-topic-01",
+      "label": "序厅与地方记忆",
+      "position": [
+        -14.06,
+        1.65,
+        -13.4
+      ],
+      "content": "地方历史文化馆以淮河文化、聚落营造、考古方法、地方文献与城市发展为主线。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-02",
+      "label": "淮河与蚌埠",
+      "position": [
+        -14.06,
+        1.65,
+        -10.963636363636365
+      ],
+      "content": "在蚌埠地域示意图上辨认淮河、城市道路和聚落的位置，讨论跨河交通与公共服务布局。馆内路线与比例为教学示意。 资料来源：蚌埠市人民政府·走进蚌埠 · 流域地图",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-03",
+      "label": "双墩遗址",
+      "position": [
+        -14.06,
+        1.65,
+        -8.527272727272727
+      ],
+      "content": "双墩遗址位于蚌埠，是观察淮河中游新石器时代文化的考古材料。将展柜中的教学示意器物和博物馆公布资料对照，辨别器形观察与历史解释。 资料来源：蚌埠市人民政府·走进蚌埠 · 考古观察",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-04",
+      "label": "考古方法",
+      "position": [
+        -14.06,
+        1.65,
+        -6.090909090909091
+      ],
+      "content": "考古学习关注地层、遗迹、遗物、记录与实验室分析，不虚构出土遗址和文物信息。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-05",
+      "label": "地方建筑",
+      "position": [
+        -14.06,
+        1.65,
+        -3.6545454545454543
+      ],
+      "content": "地方建筑展区关注院落、屋顶、墙体、门窗和地方材料，保留可编辑建筑分块。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-06",
+      "label": "传统生活",
+      "position": [
+        -14.06,
+        1.65,
+        -1.2181818181818187
+      ],
+      "content": "生活场景通过家具、器物、生产工具和日常空间呈现，复制品不得标注为真实原件。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-07",
+      "label": "水利与交通",
+      "position": [
+        -14.06,
+        1.65,
+        1.2181818181818187
+      ],
+      "content": "水利和交通影响生产、交流与城镇发展。展区以系统图和交通模型组织学习。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-08",
+      "label": "商贸与街巷",
+      "position": [
+        -14.06,
+        1.65,
+        3.6545454545454543
+      ],
+      "content": "地方商贸与街巷空间相互塑造。学习时需核对历史时期、行业和资料来源。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-09",
+      "label": "非物质文化遗产",
+      "position": [
+        -14.06,
+        1.65,
+        6.090909090909092
+      ],
+      "content": "非遗展区关注技艺流程、传承关系、社区实践和知识产权，不使用未经授权的形象。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-10",
+      "label": "城市发展",
+      "position": [
+        -14.06,
+        1.65,
+        8.52727272727273
+      ],
+      "content": "城市发展沙盘展示历史片区、公共服务、道路网络与生态空间的关系。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-11",
+      "label": "地方文献",
+      "position": [
+        -14.06,
+        1.65,
+        10.963636363636363
+      ],
+      "content": "地方文献需记录题名、责任者、版本、收藏机构和授权状态，正式发布前完成审核。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-12",
+      "label": "记忆与未来",
+      "position": [
+        -14.06,
+        1.65,
+        13.4
+      ],
+      "content": "结合地方文化资源提出一项公共教育、社区记忆或文化空间更新方案。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-13",
+      "label": "淮河文化序厅",
+      "position": [
+        14.06,
+        1.65,
+        -13.4
+      ],
+      "content": "从淮河、水陆交通和城市公共生活进入学习。地域图使用概括的展陈符号，位置和距离请对照公开地图。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-14",
+      "label": "流域地图符号",
+      "position": [
+        14.06,
+        1.65,
+        -10.963636363636365
+      ],
+      "content": "识别河道、桥、道路与聚落标记。比较流域范围、行政区划与历史时期描述的不同用法。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-15",
+      "label": "本地历史时间轴",
+      "position": [
+        14.06,
+        1.65,
+        -8.527272727272727
+      ],
+      "content": "按考古、近现代交通和城市建设整理资料。把可明确核对的事实与尚待补证的线索分别登记。 资料来源：蚌埠市人民政府·走进蚌埠",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-16",
+      "label": "考古记录",
+      "position": [
+        14.06,
+        1.65,
+        -6.090909090909091
+      ],
+      "content": "练习填记录表，写出层位、编号、材质、表面状态和记录来源。展件未模拟具体出土编号。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-17",
+      "label": "陶器形制",
+      "position": [
+        14.06,
+        1.65,
+        -3.6545454545454543
+      ],
+      "content": "依次观察口沿、肩、腹和底部，记录是否存在刻画或纹饰。几何造型为教学示意。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-18",
+      "label": "石器观察",
+      "position": [
+        14.06,
+        1.65,
+        -1.2181818181818187
+      ],
+      "content": "辨别刃缘、打制痕迹和磨平区域，根据形态提出用途假设，再查博物馆资料进行验证。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-19",
+      "label": "骨器教学示意",
+      "position": [
+        14.06,
+        1.65,
+        1.2181818181818187
+      ],
+      "content": "根据形态观察尖端、截面和表面处理痕迹；从出土记录和研磨痕迹讨论用途推断的条件。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-20",
+      "label": "传统木构民居",
+      "position": [
+        14.06,
+        1.65,
+        3.6545454545454543
+      ],
+      "content": "辨认屋面、木梁、门窗和院墙，说明气候、日常劳动与建筑布置之间的联系。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-21",
+      "label": "家具与农耕用具",
+      "position": [
+        14.06,
+        1.65,
+        6.090909090909092
+      ],
+      "content": "比较桌案、木凳、犁具和农用手工具，记录材料、支撑结构及使用方式。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-22",
+      "label": "舟船与桥梁",
+      "position": [
+        14.06,
+        1.65,
+        8.52727272727273
+      ],
+      "content": "观察舟船横剖面、船舷和桥面支撑，用简图比较顺水通行与跨河通行对聚落的影响。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-23",
+      "label": "地方交通和城市",
+      "position": [
+        14.06,
+        1.65,
+        10.963636363636363
+      ],
+      "content": "使用当地政府与博物馆发布的资料，梳理铁路、水运与道路对蚌埠城市空间的影响。 资料来源：蚌埠市人民政府·走进蚌埠",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-010-topic-24",
+      "label": "地方文化研习",
+      "position": [
+        14.06,
+        1.65,
+        13.4
+      ],
+      "content": "选一个可查证的地方文化问题，提交公开资料出处、展项观察和自己的解释，并标记未确定的部分。",
+      "target_url": ""
+    },
+    {
+      "id": "010-Archaeology",
+      "label": "淮河流域考古教学示意",
+      "position": [
+        11.1,
+        1.4,
+        -6.65
+      ],
+      "content": "陶器、石器和骨器均为原创教学示意。结合馆藏公布资料观察器形。",
+      "target_url": ""
+    },
+    {
+      "id": "010-HuaiHistoryWall",
+      "label": "淮河地域与历史时间轴",
+      "position": [
+        -7.5,
+        1.62,
+        -7.39
+      ],
+      "content": "按考古、近现代交通与城市建设梳理公开材料。地图采用概括的教学示意符号。",
+      "target_url": ""
+    },
+    {
+      "id": "010-HuaiTimberHouse",
+      "label": "传统建筑、家具及农耕工具",
+      "position": [
+        -8.5,
+        1.37,
+        3.35
+      ],
+      "content": "教学示意。沿屋檐到梁柱观察木构，查看犁具、长凳、木桌与传统运输工具。",
+      "target_url": ""
+    },
+    {
+      "id": "010-HuaiNavigation",
+      "label": "淮河舟船与过河桥梁",
+      "position": [
+        0,
+        1.16,
+        5.345000000000001
+      ],
+      "content": "比较船舷、横肋、桨与桥面支撑。舟船和桥梁未复刻特定文物或桥址。",
+      "target_url": ""
+    },
+    {
+      "id": "010-BengbuTransport",
+      "label": "地方交通及城市发展沙盘",
+      "position": [
+        8.0,
+        1.34,
+        7.06
+      ],
+      "content": "沿淮河与城市交通网络比较道路、铁路和公共设施的位置关系，比例和路线为示意。",
+      "target_url": ""
+    },
+    {
+      "id": "010-DigitalStation",
+      "label": "数字互动区",
+      "position": [
+        -10.3,
+        1.5,
+        10.620000000000001
+      ],
+      "content": "阅读主题展板并在课程中记录问题。",
+      "target_url": ""
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "position": [
+        -2.1,
+        1.78,
+        13.8
+      ],
+      "target": [
+        0,
+        1.7,
+        -3
+      ],
+      "focal_length": 22
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "position": [
+        9.3,
+        2.75,
+        9.9
+      ],
+      "target": [
+        0,
+        1.6,
+        -2
+      ],
+      "focal_length": 21
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "position": [
+        8.0,
+        2.08,
+        -3.5
+      ],
+      "target": [
+        11.1,
+        1.45,
+        -7.5
+      ],
+      "focal_length": 27
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "position": [
+        3.2,
+        1.97,
+        8.5
+      ],
+      "target": [
+        0,
+        1.27,
+        3.4
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Digital",
+      "position": [
+        -7.6000000000000005,
+        2.05,
+        13.600000000000001
+      ],
+      "target": [
+        -10.3,
+        1.5,
+        9.8
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "position": [
+        37.5,
+        37,
+        41.4
+      ],
+      "target": [
+        0,
+        -0.1,
+        0
+      ],
+      "focal_length": 34
+    }
+  ],
+  "collision_proxies": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        5.0,
+        30
+      ],
+      "position": [
+        -15.0,
+        2.5,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        5.0,
+        30
+      ],
+      "position": [
+        15.0,
+        2.5,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_NorthWall_002",
+      "size": [
+        30,
+        5.0,
+        0.32
+      ],
+      "position": [
+        0,
+        2.5,
+        -15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        12.75,
+        5.0,
+        0.38
+      ],
+      "position": [
+        -8.625,
+        2.5,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        12.75,
+        5.0,
+        0.38
+      ],
+      "position": [
+        8.625,
+        2.5,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Archaeology_005",
+      "size": [
+        3.45,
+        1.68,
+        1.0
+      ],
+      "position": [
+        11.1,
+        0.84,
+        -7.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_HuaiHistoryWall_006",
+      "size": [
+        6.3,
+        2.82,
+        0.52
+      ],
+      "position": [
+        -7.5,
+        1.41,
+        -8.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_HuaiTimberHouse_007",
+      "size": [
+        5.4,
+        3.6,
+        3.8
+      ],
+      "position": [
+        -8.5,
+        1.8,
+        1.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_HuaiNavigation_008",
+      "size": [
+        7.7,
+        1.52,
+        3.55
+      ],
+      "position": [
+        0,
+        0.76,
+        3.22
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_BengbuTransport_009",
+      "size": [
+        5.65,
+        2.1,
+        4.22
+      ],
+      "position": [
+        8.0,
+        1.05,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_010",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -10.3,
+        1.35,
+        9.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_011",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -10.3,
+        0.54,
+        10.610000000000001
+      ],
+      "rotation": 0
+    }
+  ],
+  "mesh_count": 946,
+  "license_note": "Original procedural geometry and approved project-local textures; sign/font licenses require final release review."
+}

@@ -1,0 +1,17 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/xr.css' %}">
+  <link rel="stylesheet" href="{% static 'css/xr-equipment.css' %}">
+  {% block equipment_head %}{% endblock %}
+{% endblock %}
+{% block account_content %}
+  <nav class="equipment-nav" aria-label="设备教学">
+    <a href="{% url 'xr:equipment_index' %}">设备配套教学</a>
+    <a href="{% url 'xr:equipment_rides' %}">骑行导览</a>
+    <a href="{% url 'xr:equipment_motion' %}">体感课件</a>
+    <a href="{% url 'xr:equipment_sand' %}">乡村沙盘</a>
+    <a href="{% url 'xr:equipment_slide' %}">会议时间轴</a>
+  </nav>
+  {% block equipment_content %}{% endblock %}
+{% endblock %}

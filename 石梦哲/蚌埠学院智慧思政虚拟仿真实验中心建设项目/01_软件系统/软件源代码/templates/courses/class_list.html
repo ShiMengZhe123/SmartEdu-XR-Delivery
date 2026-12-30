@@ -1,0 +1,68 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}教学班级 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/courses.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading heading-with-action teaching-page-heading">
+    <div>
+      <p class="section-index">教学组织</p>
+      <h1>教学班级</h1>
+      <p>管理本人负责或参与协作的班级。进入班级后可维护学生名单并查看已授权课程。</p>
+    </div>
+    <a class="button button-primary" href="{% url 'courses:class_create' %}">新建班级</a>
+  </header>
+
+  <form method="get" class="filter-bar course-filter" role="search">
+    <div>
+      <label for="class-query">搜索班级</label>
+      <input class="form-input" id="class-query" type="search" name="q" value="{{ query }}" placeholder="班级名称、编码或说明">
+    </div>
+    <div>
+      <label for="class-status">启用状态</label>
+      <select class="form-input" id="class-status" name="status">
+        <option value="">全部状态</option>
+        <option value="active" {% if status_filter == "active" %}selected{% endif %}>已启用</option>
+        <option value="inactive" {% if status_filter == "inactive" %}selected{% endif %}>已停用</option>
+      </select>
+    </div>
+    <div class="filter-actions">
+      <button class="button button-primary" type="submit">筛选</button>
+      <a class="text-button" href="{% url 'courses:class_list' %}">重置</a>
+    </div>
+  </form>
+
+  {% if classes %}
+    <div class="class-card-grid">
+      {% for teaching_class in classes %}
+        <article class="class-card">
+          <div class="class-card-top">
+            <span class="class-code">{{ teaching_class.code }}</span>
+            <span class="state-pill {% if teaching_class.is_active %}state-active{% else %}state-inactive{% endif %}">
+              {% if teaching_class.is_active %}已启用{% else %}已停用{% endif %}
+            </span>
+          </div>
+          <h2><a href="{% url 'courses:class_detail' teaching_class.pk %}">{{ teaching_class.name }}</a></h2>
+          <p>{{ teaching_class.description|default:"该班级尚未填写说明。"|truncatechars:70 }}</p>
+          <dl>
+            <div><dt>负责人</dt><dd>{{ teaching_class.teacher.display_name|default:teaching_class.teacher.username }}</dd></div>
+            <div><dt>学生</dt><dd>{{ teaching_class.memberships.count }} 人</dd></div>
+            <div><dt>课程</dt><dd>{{ teaching_class.courses.count }} 门</dd></div>
+          </dl>
+          <a class="card-link" href="{% url 'courses:class_detail' teaching_class.pk %}">进入班级管理</a>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="course-empty-state">
+      <svg class="empty-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-users"></use></svg>
+      <h2>{% if query or status_filter %}没有符合条件的班级{% else %}还没有教学班级{% endif %}</h2>
+      <p>{% if query or status_filter %}调整搜索词或状态筛选后再试。{% else %}创建班级后即可添加学生和授权课程。{% endif %}</p>
+      {% if not query and not status_filter %}<a class="button button-primary" href="{% url 'courses:class_create' %}">新建班级</a>{% endif %}
+    </section>
+  {% endif %}
+{% endblock %}

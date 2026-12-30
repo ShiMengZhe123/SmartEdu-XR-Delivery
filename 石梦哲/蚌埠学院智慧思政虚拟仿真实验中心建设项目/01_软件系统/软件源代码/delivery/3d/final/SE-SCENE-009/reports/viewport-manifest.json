@@ -1,0 +1,140 @@
+{
+  "maya": "2025",
+  "renderer": "Viewport 2.0",
+  "textures": 53,
+  "joints": 57,
+  "previews": [
+    {
+      "camera": "CAM_Entrance",
+      "label": "入口序厅",
+      "path": "viewport-previews/01_入口效果图.png",
+      "bytes": 278079,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "label": "乡村振兴成果馆",
+      "path": "viewport-previews/02_室内广角效果图.png",
+      "bytes": 785363,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "label": "美丽乡村民居区",
+      "path": "viewport-previews/03_重点展区效果图.png",
+      "bytes": 37660,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_FeatureExhibit",
+      "label": "乡村治理及公共服务区",
+      "path": "viewport-previews/04_特色展品效果图.png",
+      "bytes": 53595,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Digital",
+      "label": "特色产业区",
+      "path": "viewport-previews/05_数字互动区效果图.png",
+      "bytes": 113207,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_RV_field",
+      "label": "农田生产实践区",
+      "path": "viewport-previews/13_农田生产实践区.png",
+      "bytes": 169057,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_RV_greenhouse",
+      "label": "智慧农业温室",
+      "path": "viewport-previews/14_智慧农业温室.png",
+      "bytes": 187571,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_RV_machines",
+      "label": "现代农业机械区",
+      "path": "viewport-previews/15_现代农业机械区.png",
+      "bytes": 123219,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_RV_orchard",
+      "label": "生态农业及果园区",
+      "path": "viewport-previews/16_生态农业及果园区.png",
+      "bytes": 195538,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_RV_energy",
+      "label": "新能源示范区",
+      "path": "viewport-previews/17_新能源示范区.png",
+      "bytes": 90887,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_RV_river",
+      "label": "河道生态治理区",
+      "path": "viewport-previews/18_河道生态治理区.png",
+      "bytes": 87820,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_RV_practice",
+      "label": "综合实践教学区",
+      "path": "viewport-previews/19_综合实践教学区.png",
+      "bytes": 61278,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "label": "室内外总览",
+      "path": "viewport-previews/06_整体建筑俯视图.png",
+      "bytes": 245448,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_RV_detail",
+      "label": "温室风机设备特写",
+      "path": "viewport-previews/07_精细展品特写.png",
+      "bytes": 510997,
+      "frame": 1,
+      "review_view": "Maya 2025 Viewport 2.0 · 本轮展品特写"
+    },
+    {
+      "camera": "CAM_RV_role1",
+      "label": "乡村讲解员",
+      "path": "viewport-previews/22_乡村讲解员.png",
+      "bytes": 731544,
+      "frame": 3229
+    },
+    {
+      "camera": "CAM_RV_role2",
+      "label": "农业技术员",
+      "path": "viewport-previews/23_农业技术员.png",
+      "bytes": 134822,
+      "frame": 3754
+    },
+    {
+      "camera": "CAM_RV_role3",
+      "label": "乡村村民",
+      "path": "viewport-previews/24_乡村村民.png",
+      "bytes": 174531,
+      "frame": 4328
+    },
+    {
+      "camera": "CAM_RV_walk",
+      "label": "室内外连接通道",
+      "path": "viewport-previews/25_室内外连接通道.png",
+      "bytes": 154043,
+      "frame": 1
+    }
+  ],
+  "current_refinement_preview": {
+    "file": "viewport-previews/07_精细展品特写.png",
+    "sha256": "d1b153c264027df1d4b08fa061d29b7b031ec83f3a11e77fa2ad6d6cf5a5a35d",
+    "bytes": 510997
+  }
+}

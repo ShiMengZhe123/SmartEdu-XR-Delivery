@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-01T10:16:22.145805+00:00",
+  "status": "passed",
+  "sourceScene": {
+    "path": "assets3d/maya/scenes/original_ideological_education_hall.ma",
+    "sha256": "22b3b47ab7d800c31720a1f416bd64fb1d05b42a57a1bf3d3901eabdbe21f529"
+  },
+  "fbx": {
+    "path": "assets3d/exports/fbx/original_ideological_education_hall.fbx",
+    "bytes": 1908032,
+    "sha256": "a5fdb5bdab0d767d2ad0379220ebc0fb3d750108da29ffcc2d7d530ba0f0de20"
+  },
+  "glb": {
+    "path": "assets3d/exports/glb/original_ideological_education_hall.glb",
+    "bytes": 1256872,
+    "sha256": "7a90c484fd636c3c39f676831183d034d73a0de9d19fba291592f5a02a33d58e",
+    "nodes": 149,
+    "meshes": 114,
+    "materials": 17,
+    "hotspots": [
+      "HOTSPOT_01",
+      "HOTSPOT_02",
+      "HOTSPOT_03",
+      "HOTSPOT_04",
+      "HOTSPOT_05",
+      "HOTSPOT_06",
+      "HOTSPOT_CAB_01",
+      "HOTSPOT_CAB_02",
+      "HOTSPOT_CAB_03",
+      "HOTSPOT_CAB_04"
+    ]
+  },
+  "previews": [
+    {
+      "path": "assets3d/maya/renders/hall_visitor_eye.png",
+      "bytes": 92424,
+      "sha256": "e2c708ffed32d8be11b72458efbcdfec0435f3ada1191e3dfadfeb59647e3d43"
+    },
+    {
+      "path": "assets3d/maya/renders/hall_gallery_wide.png",
+      "bytes": 103089,
+      "sha256": "50bcb79047ff9ccb83a5e176711fa1e520b67dc88d843c2b064dfd0ed4220693"
+    }
+  ]
+}

@@ -1,0 +1,1210 @@
+{
+  "schema": 1,
+  "asset_key": "Full",
+  "transform": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  "hotspots": [
+    {
+      "id": "se-scene-008-topic-01",
+      "label": "课程目标",
+      "position": [
+        -13.07,
+        1.65,
+        -4.5
+      ],
+      "content": "本课堂用于主题讲授、小组研讨、数字人互动与成果展示。所有学习数据来自真实课堂行为。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-008-topic-02",
+      "label": "沉浸课堂导览",
+      "position": [
+        -13.07,
+        1.65,
+        0.0
+      ],
+      "content": "课堂采用教师主控、小组协作和多屏展示布局，支持投屏、问答与成果保存。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-008-topic-03",
+      "label": "主题讲授区",
+      "position": [
+        -13.07,
+        1.65,
+        4.5
+      ],
+      "content": "讲授区配置主讲台、大屏、摄像与音频设备，教师可切换课件、板书和场景资源。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-008-topic-04",
+      "label": "小组研讨",
+      "position": [
+        -13.07,
+        1.65,
+        9.0
+      ],
+      "content": "分组桌均配置共享屏和记录工具，用于任务分工、证据交流与结论复盘。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-008-topic-05",
+      "label": "数字人互动",
+      "position": [
+        13.07,
+        1.65,
+        -4.5
+      ],
+      "content": "数字人用于课程导览和知识提示。未配置真实语音服务时，仅显示明确的离线状态。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-008-topic-06",
+      "label": "学习成果展示",
+      "position": [
+        13.07,
+        1.65,
+        0.0
+      ],
+      "content": "学生可将小组讨论、调查报告和实践成果投屏展示，并接受同伴反馈。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-008-topic-07",
+      "label": "AI使用规范",
+      "position": [
+        13.07,
+        1.65,
+        4.5
+      ],
+      "content": "AI生成内容必须标注来源与审核状态，不得代替学生作答、教师评分或正式史料核验。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-008-topic-08",
+      "label": "课堂总结",
+      "position": [
+        13.07,
+        1.65,
+        9.0
+      ],
+      "content": "课堂结束后自动汇总当前课程的真实学习记录，并由教师完成教学复盘。",
+      "target_url": ""
+    },
+    {
+      "id": "008-TeachingPodium",
+      "label": "教师讲台、教学大屏与白板",
+      "position": [
+        0,
+        1.6,
+        -6.050000000000001
+      ],
+      "content": "教师可在课程入口组织主题讲授，在多人空间创建研讨房间。",
+      "target_url": ""
+    },
+    {
+      "id": "008-DiscussionHub",
+      "label": "多人小组研讨区",
+      "position": [
+        9.75,
+        1.24,
+        6.17
+      ],
+      "content": "在场景下方选择创建或加入多人房间，分组讨论并整理课堂记录。",
+      "target_url": ""
+    },
+    {
+      "id": "008-DigitalStation",
+      "label": "数字人讲解区",
+      "position": [
+        -9.3,
+        1.5,
+        7.62
+      ],
+      "content": "在学习入口打开课程智能体、数字人预览或多人教学房间。",
+      "target_url": ""
+    }
+  ],
+  "environment": {
+    "camera": {
+      "position": [
+        -2.1,
+        1.78,
+        10.8
+      ],
+      "target": [
+        0,
+        1.7,
+        -3
+      ]
+    },
+    "collision_proxies": [
+      {
+        "name": "COL_WestWall_000",
+        "size": [
+          0.32,
+          5.0,
+          24
+        ],
+        "position": [
+          -14.0,
+          2.5,
+          0
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_EastWall_001",
+        "size": [
+          0.32,
+          5.0,
+          24
+        ],
+        "position": [
+          14.0,
+          2.5,
+          0
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_NorthWall_002",
+        "size": [
+          28,
+          5.0,
+          0.32
+        ],
+        "position": [
+          0,
+          2.5,
+          -12.0
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_SouthWing_003",
+        "size": [
+          11.75,
+          5.0,
+          0.38
+        ],
+        "position": [
+          -8.125,
+          2.5,
+          12.0
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_SouthWing_004",
+        "size": [
+          11.75,
+          5.0,
+          0.38
+        ],
+        "position": [
+          8.125,
+          2.5,
+          12.0
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_TeacherStorage_005",
+        "size": [
+          0.75,
+          0.96,
+          0.54
+        ],
+        "position": [
+          -6.9,
+          0.48,
+          -8.74
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_TeacherStorage_006",
+        "size": [
+          0.75,
+          0.96,
+          0.54
+        ],
+        "position": [
+          6.9,
+          0.48,
+          -8.74
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_TeacherLectern_007",
+        "size": [
+          1.75,
+          1.4,
+          0.78
+        ],
+        "position": [
+          -3.62,
+          0.7,
+          -7.4
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_008",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -6.4,
+          0.39,
+          -4.38
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_009",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -6.4,
+          0.43,
+          -3.73
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_010",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -4.9,
+          0.39,
+          -4.38
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_011",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -4.9,
+          0.43,
+          -3.73
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_012",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -3.4,
+          0.39,
+          -4.38
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_013",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -3.4,
+          0.43,
+          -3.73
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_014",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -1.9,
+          0.39,
+          -4.38
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_015",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -1.9,
+          0.43,
+          -3.73
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_016",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          1.9,
+          0.39,
+          -4.38
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_017",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          1.9,
+          0.43,
+          -3.73
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_018",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          3.4,
+          0.39,
+          -4.38
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_019",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          3.4,
+          0.43,
+          -3.73
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_020",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          4.9,
+          0.39,
+          -4.38
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_021",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          4.9,
+          0.43,
+          -3.73
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_022",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          6.4,
+          0.39,
+          -4.38
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_023",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          6.4,
+          0.43,
+          -3.73
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_024",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -6.4,
+          0.39,
+          -2.11
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_025",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -6.4,
+          0.43,
+          -1.46
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_026",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -4.9,
+          0.39,
+          -2.11
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_027",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -4.9,
+          0.43,
+          -1.46
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_028",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -3.4,
+          0.39,
+          -2.11
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_029",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -3.4,
+          0.43,
+          -1.46
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_030",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -1.9,
+          0.39,
+          -2.11
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_031",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -1.9,
+          0.43,
+          -1.46
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_032",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          1.9,
+          0.39,
+          -2.11
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_033",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          1.9,
+          0.43,
+          -1.46
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_034",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          3.4,
+          0.39,
+          -2.11
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_035",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          3.4,
+          0.43,
+          -1.46
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_036",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          4.9,
+          0.39,
+          -2.11
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_037",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          4.9,
+          0.43,
+          -1.46
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_038",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          6.4,
+          0.39,
+          -2.11
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_039",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          6.4,
+          0.43,
+          -1.46
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_040",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -6.4,
+          0.39,
+          0.16000000000000014
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_041",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -6.4,
+          0.43,
+          0.8100000000000002
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_042",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -4.9,
+          0.39,
+          0.16000000000000014
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_043",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -4.9,
+          0.43,
+          0.8100000000000002
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_044",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -3.4,
+          0.39,
+          0.16000000000000014
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_045",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -3.4,
+          0.43,
+          0.8100000000000002
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_046",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -1.9,
+          0.39,
+          0.16000000000000014
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_047",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -1.9,
+          0.43,
+          0.8100000000000002
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_048",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          1.9,
+          0.39,
+          0.16000000000000014
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_049",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          1.9,
+          0.43,
+          0.8100000000000002
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_050",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          3.4,
+          0.39,
+          0.16000000000000014
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_051",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          3.4,
+          0.43,
+          0.8100000000000002
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_052",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          4.9,
+          0.39,
+          0.16000000000000014
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_053",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          4.9,
+          0.43,
+          0.8100000000000002
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_054",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          6.4,
+          0.39,
+          0.16000000000000014
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_055",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          6.4,
+          0.43,
+          0.8100000000000002
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_056",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -6.4,
+          0.39,
+          2.4300000000000006
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_057",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -6.4,
+          0.43,
+          3.0800000000000005
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_058",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -4.9,
+          0.39,
+          2.4300000000000006
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_059",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -4.9,
+          0.43,
+          3.0800000000000005
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_060",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -3.4,
+          0.39,
+          2.4300000000000006
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_061",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -3.4,
+          0.43,
+          3.0800000000000005
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_062",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          -1.9,
+          0.39,
+          2.4300000000000006
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_063",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          -1.9,
+          0.43,
+          3.0800000000000005
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_064",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          1.9,
+          0.39,
+          2.4300000000000006
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_065",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          1.9,
+          0.43,
+          3.0800000000000005
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_066",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          3.4,
+          0.39,
+          2.4300000000000006
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_067",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          3.4,
+          0.43,
+          3.0800000000000005
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_068",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          4.9,
+          0.39,
+          2.4300000000000006
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_069",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          4.9,
+          0.43,
+          3.0800000000000005
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentDesk_070",
+        "size": [
+          1.16,
+          0.78,
+          0.66
+        ],
+        "position": [
+          6.4,
+          0.39,
+          2.4300000000000006
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_StudentSeat_071",
+        "size": [
+          0.53,
+          0.86,
+          0.54
+        ],
+        "position": [
+          6.4,
+          0.43,
+          3.0800000000000005
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_DiscussionHub_072",
+        "size": [
+          3.05,
+          1.53,
+          3.2
+        ],
+        "position": [
+          9.75,
+          0.765,
+          4.22
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_DigitalStation_073",
+        "size": [
+          3.2,
+          2.7,
+          0.94
+        ],
+        "position": [
+          -9.3,
+          1.35,
+          6.8
+        ],
+        "rotation": 0
+      },
+      {
+        "name": "COL_DigitalConsole_074",
+        "size": [
+          1.32,
+          1.08,
+          0.62
+        ],
+        "position": [
+          -9.3,
+          0.54,
+          7.609999999999999
+        ],
+        "rotation": 0
+      }
+    ]
+  }
+}

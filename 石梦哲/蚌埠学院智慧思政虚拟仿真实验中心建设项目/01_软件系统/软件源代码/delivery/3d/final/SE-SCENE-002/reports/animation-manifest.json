@@ -1,0 +1,1746 @@
+{
+  "scene_id": "SE-SCENE-002",
+  "title": "革命历史纪念馆",
+  "version": "Final-review",
+  "frame_rate": 24,
+  "unit": "m",
+  "model": {
+    "file": "model-source/SE-SCENE-002-Final.ma",
+    "sha256": "7dc3b8786b03a3e36b9d3ee6d02f9427f70e0133ad99fd3d1d8df9a995b92b00",
+    "bytes": 12695494
+  },
+  "full_fbx": "fbx/SE-SCENE-002-Final-Full.fbx",
+  "runtime_glb": "glb/SE-SCENE-002-Final-Full.glb",
+  "runtime_sha256": "37cabad484f2ab783b141b17024e04177dd51ac99aff0ec02418d61a5de012af",
+  "static_split_source": "delivery/3d/SE-SCENE-002-V3-candidate",
+  "clips": [
+    {
+      "id": "timber_door",
+      "title": "砖木建筑门扇开合",
+      "asset_id": "BrickLane",
+      "type": "object",
+      "start_frame": 1,
+      "end_frame": 97,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "002-bricklane",
+      "teaching": "观察门轴、门框与净通行宽度的关系。",
+      "focus": {
+        "target": [
+          -5.053,
+          1.748,
+          -5.896
+        ],
+        "position": [
+          -2.75,
+          3.13,
+          2.425
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "青砖历史街巷"
+    },
+    {
+      "id": "oil_lamp",
+      "title": "油灯光效",
+      "asset_id": "CommunicationAndLight",
+      "type": "object",
+      "start_frame": 106,
+      "end_frame": 178,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "002-communicationandlight",
+      "teaching": "比较油灯点亮和熄灭时灯芯的位置与亮度变化。",
+      "focus": {
+        "target": [
+          9.1,
+          0.827,
+          -8.5
+        ],
+        "position": [
+          10.045,
+          1.394,
+          -4.613
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "油灯电台与印刷设备展柜"
+    },
+    {
+      "id": "printing_press",
+      "title": "印刷设备压印",
+      "asset_id": "CommunicationAndLight",
+      "type": "object",
+      "start_frame": 187,
+      "end_frame": 283,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "002-communicationandlight",
+      "teaching": "观察手柄、压板和底台的机械运动顺序。",
+      "focus": {
+        "target": [
+          9.1,
+          0.827,
+          -8.5
+        ],
+        "position": [
+          10.045,
+          1.394,
+          -4.613
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "油灯电台与印刷设备展柜"
+    },
+    {
+      "id": "historic_map_route",
+      "title": "历史地图路线",
+      "asset_id": "MeetingRoom",
+      "type": "object",
+      "start_frame": 292,
+      "end_frame": 388,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "002-meetingroom",
+      "teaching": "路线属于教学示意。先看图例，再记录各节点的方向关系。",
+      "focus": {
+        "target": [
+          4.9,
+          1.753,
+          -4.12
+        ],
+        "position": [
+          6.385,
+          2.644,
+          1.531
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "历史会议室"
+    },
+    {
+      "id": "archive_open",
+      "title": "档案展开",
+      "asset_id": "Documents",
+      "type": "object",
+      "start_frame": 397,
+      "end_frame": 493,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "002-documents",
+      "teaching": "翻开卷册后，辨认封面、页片和文献记录位置。",
+      "focus": {
+        "target": [
+          8.1,
+          0.827,
+          5.1
+        ],
+        "position": [
+          8.865,
+          1.327,
+          8.399
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "档案文献展柜"
+    },
+    {
+      "id": "memorial_guide",
+      "title": "纪念馆场景导览",
+      "asset_id": "MemorialRelief",
+      "type": "object",
+      "start_frame": 502,
+      "end_frame": 598,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "002-memorialrelief",
+      "teaching": "按地面导览灯次序观察纪念展区与会议空间。",
+      "focus": {
+        "target": [
+          0.0,
+          1.725,
+          6.7
+        ],
+        "position": [
+          1.44,
+          2.589,
+          12.204
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "纪念浮雕"
+    },
+    {
+      "id": "wing_002_door",
+      "title": "玻璃门开合",
+      "asset_id": "wg-doors",
+      "asset_title": "入口玻璃滑门",
+      "hotspot_id": "wg-doors",
+      "start_frame": 618,
+      "end_frame": 714,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [
+        "LH_002_door_west",
+        "LH_002_door_east"
+      ],
+      "focus": {
+        "position": [
+          0,
+          1.78,
+          20.65
+        ],
+        "target": [
+          0,
+          2.2,
+          17.19
+        ]
+      },
+      "teaching": "观察两扇玻璃门沿导轨分开并复位。",
+      "steps": [
+        "播放滑门",
+        "观察两侧导轨",
+        "复原门扇"
+      ]
+    },
+    {
+      "id": "wing_002_chronicle",
+      "title": "革命历史长廊结构演示",
+      "asset_id": "wg-chronicle",
+      "asset_title": "革命历史长廊",
+      "hotspot_id": "wg-chronicle",
+      "start_frame": 726,
+      "end_frame": 822,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -7.670000000000001,
+          1.79,
+          -20.28
+        ],
+        "target": [
+          -7.670000000000001,
+          1.52,
+          -22.98
+        ]
+      },
+      "teaching": "移动索引指针，按顺序观察五个节点的相对位置。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_002_base",
+      "title": "红色根据地专题结构演示",
+      "asset_id": "wg-base",
+      "asset_title": "红色根据地专题",
+      "hotspot_id": "wg-base",
+      "start_frame": 834,
+      "end_frame": 930,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          7.670000000000001,
+          1.79,
+          -20.28
+        ],
+        "target": [
+          7.670000000000001,
+          1.52,
+          -22.98
+        ]
+      },
+      "teaching": "分开等高层查看地形。建筑位置和比例为原创教学示意。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_002_dabie",
+      "title": "大别山精神专题区结构演示",
+      "asset_id": "wg-dabie",
+      "asset_title": "大别山精神专题区",
+      "hotspot_id": "wg-dabie",
+      "start_frame": 942,
+      "end_frame": 1038,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -7.670000000000001,
+          1.79,
+          -32.28
+        ],
+        "target": [
+          -7.670000000000001,
+          1.52,
+          -34.98
+        ]
+      },
+      "teaching": "分开等高层查看地形。建筑位置和比例为原创教学示意。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_002_signals",
+      "title": "历史通信展区结构演示",
+      "asset_id": "wg-signals",
+      "asset_title": "历史通信展区",
+      "hotspot_id": "wg-signals",
+      "start_frame": 1050,
+      "end_frame": 1146,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -7.670000000000001,
+          1.79,
+          -44.28
+        ],
+        "target": [
+          -7.670000000000001,
+          1.52,
+          -46.98
+        ]
+      },
+      "teaching": "观察按键、支点、线圈及触点，了解开关电路。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_002_guide_idle",
+      "title": "待机",
+      "asset_id": "wg-guide",
+      "asset_title": "纪念馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1170,
+      "end_frame": 1218,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先观察档案的出处和形成时间，再到通信展项看电报键的工作顺序。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.75,
+          1.6,
+          16.32
+        ],
+        "target": [
+          3.9,
+          1.25,
+          13.67
+        ]
+      }
+    },
+    {
+      "id": "wing_002_guide_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "wg-guide",
+      "asset_title": "纪念馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1227,
+      "end_frame": 1299,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先观察档案的出处和形成时间，再到通信展项看电报键的工作顺序。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.75,
+          1.6,
+          16.32
+        ],
+        "target": [
+          3.9,
+          1.25,
+          13.67
+        ]
+      }
+    },
+    {
+      "id": "wing_002_guide_point",
+      "title": "指引展区",
+      "asset_id": "wg-guide",
+      "asset_title": "纪念馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1308,
+      "end_frame": 1368,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先观察档案的出处和形成时间，再到通信展项看电报键的工作顺序。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.75,
+          1.6,
+          16.32
+        ],
+        "target": [
+          3.9,
+          1.25,
+          13.67
+        ]
+      }
+    },
+    {
+      "id": "wing_002_guide_nod",
+      "title": "点头",
+      "asset_id": "wg-guide",
+      "asset_title": "纪念馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1377,
+      "end_frame": 1417,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先观察档案的出处和形成时间，再到通信展项看电报键的工作顺序。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.75,
+          1.6,
+          16.32
+        ],
+        "target": [
+          3.9,
+          1.25,
+          13.67
+        ]
+      }
+    },
+    {
+      "id": "wing_002_guide_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "wg-guide",
+      "asset_title": "纪念馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1426,
+      "end_frame": 1498,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先观察档案的出处和形成时间，再到通信展项看电报键的工作顺序。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.75,
+          1.6,
+          16.32
+        ],
+        "target": [
+          3.9,
+          1.25,
+          13.67
+        ]
+      }
+    },
+    {
+      "id": "wing_002_guide_finish",
+      "title": "结束讲解",
+      "asset_id": "wg-guide",
+      "asset_title": "纪念馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1507,
+      "end_frame": 1555,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先观察档案的出处和形成时间，再到通信展项看电报键的工作顺序。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.75,
+          1.6,
+          16.32
+        ],
+        "target": [
+          3.9,
+          1.25,
+          13.67
+        ]
+      }
+    }
+  ],
+  "split_fbx": [
+    {
+      "file": "fbx/SE-SCENE-002-Final-Full.fbx",
+      "key": "Full",
+      "takes": [
+        "timber_door",
+        "oil_lamp",
+        "printing_press",
+        "historic_map_route",
+        "archive_open",
+        "memorial_guide",
+        "wing_002_door",
+        "wing_002_chronicle",
+        "wing_002_base",
+        "wing_002_dabie",
+        "wing_002_signals",
+        "wing_002_guide_idle",
+        "wing_002_guide_welcome",
+        "wing_002_guide_point",
+        "wing_002_guide_nod",
+        "wing_002_guide_speak",
+        "wing_002_guide_finish"
+      ],
+      "sha256": "ba02dbf3b41d6ec504e885cebfc3b6b7f0896f5e79a642ae27f5b8bf7dec19ef",
+      "bytes": 15214416
+    },
+    {
+      "file": "fbx/SE-SCENE-002-Architecture.fbx",
+      "key": "Architecture",
+      "takes": [],
+      "sha256": "9b16a0befdb7f963a1687791ef94b5b66e741cf741dcb9ae607bd7f58b73f3f1",
+      "bytes": 3359664
+    },
+    {
+      "file": "fbx/SE-SCENE-002-Exhibition.fbx",
+      "key": "Exhibition",
+      "takes": [],
+      "sha256": "46c1907437e67060ec0212e654e8cb569159891a344c876ad00ec3723c26224b",
+      "bytes": 10560608
+    },
+    {
+      "file": "fbx/SE-SCENE-002-BrickLane.fbx",
+      "key": "BrickLane",
+      "takes": [
+        "timber_door"
+      ],
+      "sha256": "c1d1bdc2714d273d20f6119d9c52bc8af8e905c491a302d74ae125ebcb25814f",
+      "bytes": 1390992
+    },
+    {
+      "file": "fbx/SE-SCENE-002-CommunicationAndLight.fbx",
+      "key": "CommunicationAndLight",
+      "takes": [
+        "oil_lamp",
+        "printing_press"
+      ],
+      "sha256": "203a000fdc1809014cf04f6f71509ed5ae73b5d5ce8e7863e31208050f3dcd68",
+      "bytes": 677600
+    },
+    {
+      "file": "fbx/SE-SCENE-002-MeetingRoom.fbx",
+      "key": "MeetingRoom",
+      "takes": [
+        "historic_map_route"
+      ],
+      "sha256": "4aa0fbacade22ab2a2ecf3934af469f302604d4ffcfc994cf459a94336c1c7ae",
+      "bytes": 1845616
+    },
+    {
+      "file": "fbx/SE-SCENE-002-Documents.fbx",
+      "key": "Documents",
+      "takes": [
+        "archive_open"
+      ],
+      "sha256": "c8d8f2edd50aac87b2a441d9fd4d9b61113c7cf71f076c7b30195c4191fe66fe",
+      "bytes": 1037888
+    },
+    {
+      "file": "fbx/SE-SCENE-002-MemorialRelief.fbx",
+      "key": "MemorialRelief",
+      "takes": [
+        "memorial_guide"
+      ],
+      "sha256": "e6c03c3255865263a42284744e3d601973d731b5ffdd5ae43bd150144274cbc9",
+      "bytes": 474848
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "title": "入口序厅",
+      "position": [
+        0,
+        2.05,
+        23.35
+      ],
+      "target": [
+        0,
+        3.61,
+        17.51
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "title": "革命历史长廊",
+      "position": [
+        -7.670000000000001,
+        1.79,
+        -20.28
+      ],
+      "target": [
+        -7.670000000000001,
+        1.44,
+        -23.36
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_base",
+      "title": "红色根据地专题",
+      "position": [
+        7.670000000000001,
+        1.79,
+        -20.28
+      ],
+      "target": [
+        7.670000000000001,
+        1.44,
+        -23.36
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "title": "大别山精神专题区",
+      "position": [
+        -7.670000000000001,
+        1.79,
+        -32.28
+      ],
+      "target": [
+        -7.670000000000001,
+        1.44,
+        -35.36
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_life",
+      "title": "历史生活复原区",
+      "position": [
+        7.670000000000001,
+        1.79,
+        -32.28
+      ],
+      "target": [
+        7.670000000000001,
+        1.44,
+        -35.36
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_signals",
+      "title": "历史通信展区",
+      "position": [
+        -7.670000000000001,
+        1.79,
+        -44.28
+      ],
+      "target": [
+        -7.670000000000001,
+        1.44,
+        -47.36
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Digital",
+      "title": "沉浸式实践教学区",
+      "position": [
+        7.670000000000001,
+        1.79,
+        -44.28
+      ],
+      "target": [
+        7.670000000000001,
+        1.44,
+        -47.36
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "title": "历史会议室",
+      "position": [
+        1.9000000000000004,
+        1.85,
+        -0.8240000000000003
+      ],
+      "target": [
+        4.9,
+        1.7530000007152557,
+        -4.1195
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_lane",
+      "title": "历史街巷",
+      "position": [
+        -8.05250030517578,
+        1.85,
+        -2.845000000000001
+      ],
+      "target": [
+        -5.052500305175781,
+        1.7484999895095825,
+        -5.896085247704556
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_archive",
+      "title": "历史文献档案区",
+      "position": [
+        5.1,
+        1.85,
+        6.91
+      ],
+      "target": [
+        8.1,
+        0.8267500001192093,
+        5.1
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_printing",
+      "title": "革命文化传播区",
+      "position": [
+        6.100000000000001,
+        1.85,
+        -6.639999999999999
+      ],
+      "target": [
+        9.100000000000001,
+        0.8267500001192093,
+        -8.5
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_memorial",
+      "title": "英模事迹纪念区",
+      "position": [
+        -3.0,
+        1.85,
+        9.35087208091245
+      ],
+      "target": [
+        0.0,
+        1.725,
+        4.00403103976958
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "title": "原馆及北翼俯视",
+      "position": [
+        54,
+        83,
+        80
+      ],
+      "target": [
+        0,
+        0,
+        -18.0
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Wing_Detail",
+      "title": "历史通信展区特写",
+      "position": [
+        -6.820000000000001,
+        2.14,
+        -43.589999999999996
+      ],
+      "target": [
+        -7.670000000000001,
+        1.52,
+        -46.98
+      ],
+      "focal_length": 31
+    },
+    {
+      "name": "CAM_Wing_Guide",
+      "title": "纪念馆讲解员",
+      "position": [
+        4.75,
+        1.6,
+        16.32
+      ],
+      "target": [
+        3.9,
+        1.25,
+        13.67
+      ],
+      "focal_length": 40
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        5.8,
+        34
+      ],
+      "position": [
+        -13.0,
+        2.9,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        5.8,
+        34
+      ],
+      "position": [
+        13.0,
+        2.9,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        10.75,
+        5.8,
+        0.38
+      ],
+      "position": [
+        -7.625,
+        2.9,
+        17.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        10.75,
+        5.8,
+        0.38
+      ],
+      "position": [
+        7.625,
+        2.9,
+        17.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_MeetingRoom_005",
+      "size": [
+        5.2,
+        1.05,
+        3.6
+      ],
+      "position": [
+        4.9,
+        0.525,
+        -3.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_BrickLane_006",
+      "size": [
+        6.8,
+        2.9,
+        2.5
+      ],
+      "position": [
+        -5.0,
+        1.45,
+        -6.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Documents_007",
+      "size": [
+        2.55,
+        1.68,
+        0.82
+      ],
+      "position": [
+        8.1,
+        0.84,
+        5.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_CommunicationAndLight_008",
+      "size": [
+        3.15,
+        1.68,
+        0.92
+      ],
+      "position": [
+        9.1,
+        0.84,
+        -8.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_MemorialRelief_009",
+      "size": [
+        4.8,
+        3.38,
+        0.7
+      ],
+      "position": [
+        0,
+        1.69,
+        5.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_010",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -8.3,
+        1.35,
+        11.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_011",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -8.3,
+        0.54,
+        12.610000000000001
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_LH_WingOuterSide-13.0",
+      "position": [
+        -13.0,
+        2.4,
+        -35.0
+      ],
+      "size": [
+        0.32,
+        4.8,
+        36
+      ]
+    },
+    {
+      "name": "COL_LH_WingOuterSide13.0",
+      "position": [
+        13.0,
+        2.4,
+        -35.0
+      ],
+      "size": [
+        0.32,
+        4.8,
+        36
+      ]
+    },
+    {
+      "name": "COL_LH_WingNorth",
+      "position": [
+        0,
+        2.4,
+        -53.0
+      ],
+      "size": [
+        26,
+        4.8,
+        0.31
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier0",
+      "position": [
+        0,
+        2.55,
+        -17.0
+      ],
+      "size": [
+        9.15,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier-12.05",
+      "position": [
+        -12.05,
+        2.55,
+        -17.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier12.05",
+      "position": [
+        12.05,
+        2.55,
+        -17.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_LH_002_chronicle",
+      "position": [
+        -7.670000000000001,
+        0.45,
+        -23.36
+      ],
+      "size": [
+        4.2,
+        0.96,
+        1.15
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition0",
+      "position": [
+        -7.775,
+        1.65,
+        -29.0
+      ],
+      "size": [
+        10.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_002_base",
+      "position": [
+        7.670000000000001,
+        0.45,
+        -23.36
+      ],
+      "size": [
+        4.9,
+        0.96,
+        2.25
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition1",
+      "position": [
+        7.775,
+        1.65,
+        -29.0
+      ],
+      "size": [
+        10.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_002_dabie",
+      "position": [
+        -7.670000000000001,
+        0.45,
+        -35.36
+      ],
+      "size": [
+        4.9,
+        0.96,
+        2.25
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition2",
+      "position": [
+        -7.775,
+        1.65,
+        -41.0
+      ],
+      "size": [
+        10.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_liferear",
+      "position": [
+        7.670000000000001,
+        1.22,
+        -36.839999999999996
+      ],
+      "size": [
+        3.4,
+        2.5,
+        0.27
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition3",
+      "position": [
+        7.775,
+        1.65,
+        -41.0
+      ],
+      "size": [
+        10.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_002_signals",
+      "position": [
+        -7.670000000000001,
+        0.45,
+        -47.36
+      ],
+      "size": [
+        3.5,
+        0.96,
+        1.15
+      ]
+    },
+    {
+      "name": "COL_LH_LH_002_practice",
+      "position": [
+        7.670000000000001,
+        0.45,
+        -47.36
+      ],
+      "size": [
+        4,
+        0.96,
+        1.15
+      ]
+    },
+    {
+      "name": "COL_REFINE_002_ArchiveCabinet",
+      "position": [
+        12.43,
+        0.594,
+        7.25
+      ],
+      "size": [
+        0.67,
+        1.188,
+        1.78
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_REFINE_002_ReadingDesk",
+      "position": [
+        10.87,
+        0.6,
+        7.4
+      ],
+      "size": [
+        0.73,
+        1.2,
+        1.57
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_REFINE_002_ReadingStool",
+      "position": [
+        10.05,
+        0.442,
+        7.31
+      ],
+      "size": [
+        0.41,
+        0.884,
+        0.44
+      ],
+      "rotation": 0
+    }
+  ],
+  "fbx_reimport": {
+    "takes": [
+      "Take 001",
+      "timber_door",
+      "oil_lamp",
+      "printing_press",
+      "historic_map_route",
+      "archive_open",
+      "memorial_guide",
+      "wing_002_door",
+      "wing_002_chronicle",
+      "wing_002_base",
+      "wing_002_dabie",
+      "wing_002_signals",
+      "wing_002_guide_idle",
+      "wing_002_guide_welcome",
+      "wing_002_guide_point",
+      "wing_002_guide_nod",
+      "wing_002_guide_speak",
+      "wing_002_guide_finish"
+    ],
+    "mesh_count": 1357,
+    "uv_count": 1357,
+    "curve_count": 2,
+    "bounds_m": [
+      -13.3,
+      -0.2889999866485596,
+      -53.155,
+      13.3,
+      5.9,
+      23.875
+    ]
+  },
+  "glb_validation": {
+    "animations": {
+      "timber_door": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "oil_lamp": {
+        "channels": 4,
+        "duration_seconds": 3.0
+      },
+      "printing_press": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "historic_map_route": {
+        "channels": 8,
+        "duration_seconds": 4.0
+      },
+      "archive_open": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "memorial_guide": {
+        "channels": 18,
+        "duration_seconds": 4.0
+      },
+      "wing_002_door": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_002_chronicle": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_002_base": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_002_dabie": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_002_signals": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_002_guide_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "wing_002_guide_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_002_guide_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "wing_002_guide_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "wing_002_guide_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_002_guide_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      }
+    },
+    "nodes": 1529,
+    "meshes": 1356,
+    "materials": 179,
+    "images": 40,
+    "pbr_materials": 179,
+    "bytes": 13065080
+  },
+  "motion_validation": {
+    "timber_door": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "oil_lamp": {
+      "channels": 4,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "printing_press": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "historic_map_route": {
+      "channels": 8,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "archive_open": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "memorial_guide": {
+      "channels": 18,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_002_door": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_002_chronicle": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_002_base": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_002_dabie": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_002_signals": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_002_guide_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "wing_002_guide_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_002_guide_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "wing_002_guide_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "wing_002_guide_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_002_guide_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    }
+  },
+  "mobile": {
+    "bytes": 11541628,
+    "textures_reduced": 34,
+    "desktop_texture_pixels": 60877312,
+    "mobile_texture_pixels": 17216512,
+    "geometry_profile": "same_meshes",
+    "max_texture_edge": 1024,
+    "file": "glb/SE-SCENE-002-Final-Mobile.glb",
+    "sha256": "f1120a9f8f96a61e7e40b06fd2671f2f2419d565e2a6a42ef5ebe74a9f3761c0"
+  },
+  "final_art": {
+    "shaders": [
+      "ADV_M_Black",
+      "ADV_M_Brass",
+      "ADV_M_CeilingWarm",
+      "ADV_M_Ivory",
+      "ADV_M_Oak",
+      "ADV_M_Stone",
+      "MAT_black_002",
+      "MAT_blue_002",
+      "MAT_board_01_002",
+      "MAT_board_02_002",
+      "MAT_board_03_002",
+      "MAT_board_04_002",
+      "MAT_board_05_002",
+      "MAT_board_06_002",
+      "MAT_board_07_002",
+      "MAT_board_08_002",
+      "MAT_board_09_002",
+      "MAT_board_10_002",
+      "MAT_board_11_002",
+      "MAT_board_12_002",
+      "MAT_board_13_002",
+      "MAT_board_14_002",
+      "MAT_board_15_002",
+      "MAT_board_16_002",
+      "MAT_board_17_002",
+      "MAT_board_18_002",
+      "MAT_board_19_002",
+      "MAT_board_20_002",
+      "MAT_board_21_002",
+      "MAT_board_22_002",
+      "MAT_board_23_002",
+      "MAT_board_24_002",
+      "MAT_brass_002",
+      "MAT_bronze_002",
+      "MAT_ceiling_002",
+      "MAT_clay_002",
+      "MAT_floor_002",
+      "MAT_green_002",
+      "MAT_hero_002",
+      "MAT_ink_002",
+      "MAT_light_002",
+      "MAT_orange_002",
+      "MAT_paper_002",
+      "MAT_porcelain_002",
+      "MAT_red_002",
+      "MAT_steel_002",
+      "MAT_stone_002",
+      "MAT_tile_002",
+      "MAT_timeline_002",
+      "MAT_wall_002",
+      "MAT_white_002",
+      "MAT_wood_002"
+    ],
+    "board_faces": [
+      "Board_01Face_0433",
+      "Board_02Face_0440",
+      "Board_03Face_0447",
+      "Board_04Face_0454",
+      "Board_05Face_0461",
+      "Board_06Face_0468",
+      "Board_07Face_0475",
+      "Board_08Face_0482",
+      "Board_09Face_0489",
+      "Board_10Face_0496",
+      "Board_11Face_0503",
+      "Board_12Face_0510",
+      "Board_13Face_0517",
+      "Board_14Face_0524",
+      "Board_15Face_0531",
+      "Board_16Face_0538",
+      "Board_17Face_0545",
+      "Board_18Face_0552",
+      "Board_19Face_0559",
+      "Board_20Face_0566",
+      "Board_21Face_0573",
+      "Board_22Face_0580",
+      "Board_23Face_0587",
+      "Board_24Face_0594"
+    ],
+    "featured_object": "MemorialRelief",
+    "feature_bounds": {
+      "center": [
+        0.0,
+        1.725,
+        4.00403103976958
+      ],
+      "extent": [
+        4.800000305175781,
+        3.45,
+        7.893682082285743
+      ]
+    },
+    "motion_changes": {}
+  },
+  "independent_fbx": [
+    {
+      "key": "LH_002_portal",
+      "file": "中文独立模型/入口系统_革命历史纪念馆立体门头.fbx",
+      "sha256": "2b04c0ed70d3519fae2a7c3a015f5356e335536ab0f93a36a02eaba195e4abff",
+      "bytes": 162048,
+      "takes": []
+    },
+    {
+      "key": "LH_002_doors",
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "sha256": "cc9c31b1be47a9f8a35d3ca56199da055d1298008c6c0e510b94cdeb27eb991d",
+      "bytes": 91136,
+      "takes": [
+        "wing_002_door"
+      ]
+    },
+    {
+      "key": "LH_002_chronicle",
+      "file": "中文独立模型/革命历史长廊.fbx",
+      "sha256": "3380b1d4337081deee355c67596b04c8c99c4f0c20a4cc1fc0ca6039f76c62be",
+      "bytes": 307040,
+      "takes": [
+        "wing_002_chronicle"
+      ]
+    },
+    {
+      "key": "LH_002_base",
+      "file": "中文独立模型/红色根据地专题.fbx",
+      "sha256": "83842835eab0aef2aa67f1497f0eeae6a19856990cfdd69c02189796e6d9912b",
+      "bytes": 328704,
+      "takes": [
+        "wing_002_base"
+      ]
+    },
+    {
+      "key": "LH_002_dabie",
+      "file": "中文独立模型/大别山精神专题区.fbx",
+      "sha256": "b2879013613b70a7349c63796942ca04831ab5fe8f1aabc5a7211d4f958709ac",
+      "bytes": 371040,
+      "takes": [
+        "wing_002_dabie"
+      ]
+    },
+    {
+      "key": "LH_002_life",
+      "file": "中文独立模型/历史生活复原区.fbx",
+      "sha256": "ed4ba429322cb5a2f9b35526da7b782b7f111e2c2eb6c05959b02f9c77c99104",
+      "bytes": 283104,
+      "takes": []
+    },
+    {
+      "key": "LH_002_signals",
+      "file": "中文独立模型/历史通信展区.fbx",
+      "sha256": "f1fe6b2fa51a61cb11533f7b26c455cd24a5b329aa5e347a2387ea81a8b7d3cc",
+      "bytes": 342016,
+      "takes": [
+        "wing_002_signals"
+      ]
+    },
+    {
+      "key": "LH_002_practice",
+      "file": "中文独立模型/沉浸式实践教学区.fbx",
+      "sha256": "5761ed6ab17f55be72d4782b80d0ef221757911029df6e1f6507e1a90e09c4ef",
+      "bytes": 202080,
+      "takes": []
+    },
+    {
+      "key": "MeetingRoom",
+      "file": "中文独立模型/历史会议室.fbx",
+      "sha256": "4c40e5b8d27c57dbdfb2cd55ad9be78cf99db860c7b74d9129ee6e337563ff22",
+      "bytes": 1845616,
+      "takes": [
+        "historic_map_route"
+      ]
+    },
+    {
+      "key": "BrickLane",
+      "file": "中文独立模型/历史街巷.fbx",
+      "sha256": "5bc70d726da45e8696460ee512fa05fe11a57d09db7ce3747ea0ec8a9b445069",
+      "bytes": 1390992,
+      "takes": [
+        "timber_door"
+      ]
+    },
+    {
+      "key": "Documents",
+      "file": "中文独立模型/历史文献档案区.fbx",
+      "sha256": "2738f5a179526e3dae4e0d8e58faa89e9775a94fb49d99b5a2e9e10c6285728c",
+      "bytes": 1037888,
+      "takes": [
+        "archive_open"
+      ]
+    },
+    {
+      "key": "CommunicationAndLight",
+      "file": "中文独立模型/革命文化传播区.fbx",
+      "sha256": "93d47a325fbbc26ed947853b92086d6777cfa41bd385335a91db1dddfc6bb976",
+      "bytes": 677600,
+      "takes": [
+        "oil_lamp",
+        "printing_press"
+      ]
+    },
+    {
+      "key": "MemorialRelief",
+      "file": "中文独立模型/英模事迹纪念区.fbx",
+      "sha256": "b973e87196771e76ed261e5678d9f85c78f0640e3dd18dcfeba172b89f49b26b",
+      "bytes": 474848,
+      "takes": [
+        "memorial_guide"
+      ]
+    },
+    {
+      "key": "ADV_WingGuide002",
+      "file": "中文独立模型/数字人_纪念馆讲解员.fbx",
+      "sha256": "12d1b925143d5644b516db956b72b0c4a99c89d850b506764e3e1e58c218d1ff",
+      "bytes": 690768,
+      "takes": [
+        "wing_002_guide_idle",
+        "wing_002_guide_welcome",
+        "wing_002_guide_point",
+        "wing_002_guide_nod",
+        "wing_002_guide_speak",
+        "wing_002_guide_finish"
+      ]
+    }
+  ],
+  "guide": {
+    "file": "model-source/SE-SCENE-002-Guide.ma",
+    "sha256": "2dd625a3630f52b8cbfadd2e25b7acafb72c5c3e5b4577e2c46d0562ad8e2ffb",
+    "bytes": 453636
+  },
+  "footprint": {
+    "base_m2": 884,
+    "annex_m2": 936,
+    "total_m2": 1820
+  }
+}

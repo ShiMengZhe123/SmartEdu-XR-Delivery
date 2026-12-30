@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="学生在线学习空间插画">
+  <defs>
+    <linearGradient id="study-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0e6d1"/>
+      <stop offset="1" stop-color="#dbe5e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="4" fill="url(#study-bg)"/>
+  <circle cx="574" cy="106" r="110" fill="#f7f2e6" fill-opacity=".54"/>
+  <path d="M0 330h720" stroke="#7c9a9f" stroke-opacity=".38"/>
+  <path d="M50 50h190M50 73h118" stroke="#b39a64" stroke-opacity=".55"/>
+  <g transform="translate(386 160)">
+    <rect x="0" y="0" width="252" height="155" rx="7" fill="#0a2848"/>
+    <rect x="14" y="14" width="224" height="112" fill="#ecf1f1"/>
+    <path d="M29 34h138M29 54h190M29 74h154M29 94h178" stroke="#89a4ad" stroke-width="3"/>
+    <path d="M81 155h90l32 38H48l33-38Z" fill="#123b63"/>
+  </g>
+  <g transform="translate(126 220)">
+    <path d="M0 95c102-16 185 7 260 69 75-62 158-85 260-69v43c-96 7-183 34-260 83-77-49-164-76-260-83V95Z" fill="#0a2848"/>
+    <path d="M0 95c102-16 185 7 260 69 75-62 158-85 260-69" fill="none" stroke="#b39a64" stroke-width="3"/>
+    <path d="M14 111c88 9 164 34 246 78M506 111c-88 9-164 34-246 78" fill="none" stroke="#d8c28f" stroke-opacity=".6"/>
+  </g>
+  <g transform="translate(76 172)">
+    <rect width="102" height="67" fill="#f7f2e6" stroke="#b39a64" stroke-width="2"/>
+    <path d="M18 21h66M18 35h48M18 49h58" stroke="#647f89" stroke-width="3"/>
+  </g>
+  <g transform="translate(646 230)">
+    <path d="M0 76V37" stroke="#7f8f78" stroke-width="6"/>
+    <path d="M0 50C-25 41-39 17-28-4c22-3 38 17 28 54ZM3 61c23-11 34-31 24-50-21 1-31 19-24 50Z" fill="#7f9a82"/>
+    <path d="M-16 76H19" stroke="#0a2848" stroke-width="7"/>
+  </g>
+  <g fill="#b39a64">
+    <circle cx="358" cy="88" r="5"/>
+    <circle cx="304" cy="126" r="3"/>
+    <circle cx="654" cy="326" r="4"/>
+  </g>
+</svg>

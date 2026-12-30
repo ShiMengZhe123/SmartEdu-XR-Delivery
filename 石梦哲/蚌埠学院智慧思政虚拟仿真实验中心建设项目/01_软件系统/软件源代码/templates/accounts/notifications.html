@@ -1,0 +1,54 @@
+{% extends "accounts/base_accounts.html" %}
+
+{% block title %}消息通知 | SmartEdu{% endblock %}
+{% block account_extra_head %}{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading heading-with-action">
+    <div>
+      <p class="section-index">学习与教学提醒</p>
+      <h1>消息通知</h1>
+      <p>课程、测评、实践、答疑和三维教学空间的状态变化会汇总到这里。</p>
+    </div>
+    {% if unread_count %}
+      <form method="post" action="{% url 'accounts:notification_mark_all_read' %}">
+        {% csrf_token %}
+        <button class="button button-secondary" type="submit">全部标记已读</button>
+      </form>
+    {% endif %}
+  </header>
+
+  {% if notifications %}
+    <div class="content-block">
+      <div class="compact-list">
+        {% for notification in notifications %}
+          <article class="compact-list-item{% if not notification.is_read %} is-unread{% endif %}">
+            <div>
+              <p class="section-index">{{ notification.get_kind_display }} · {{ notification.created_at|date:"Y年n月j日 H:i" }}</p>
+              <h2>{{ notification.title }}</h2>
+              {% if notification.body %}<p>{{ notification.body|linebreaksbr }}</p>{% endif %}
+            </div>
+            <div class="task-card-actions">
+              {% if notification.action_url %}
+                <a class="button button-secondary button-small" href="{{ notification.action_url }}">查看相关内容</a>
+              {% endif %}
+              {% if not notification.is_read %}
+                <form method="post" action="{% url 'accounts:notification_mark_read' notification.pk %}">
+                  {% csrf_token %}
+                  <button class="text-button" type="submit">标记已读</button>
+                </form>
+              {% else %}
+                <span class="channel-status">已读</span>
+              {% endif %}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+  {% else %}
+    <section class="learning-empty">
+      <h2>暂无消息</h2>
+      <p>课程发布、作业考试、实践成绩或教师答疑产生后会显示在这里。</p>
+    </section>
+  {% endif %}
+{% endblock %}

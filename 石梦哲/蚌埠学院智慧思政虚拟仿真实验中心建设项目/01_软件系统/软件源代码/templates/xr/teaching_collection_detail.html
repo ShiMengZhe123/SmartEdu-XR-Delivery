@@ -1,0 +1,64 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+{% block title %}{{ row.title }} | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/xr.css' %}">{% endblock %}
+{% block account_content %}
+<header class="xr-page-heading">
+  <div><h1>{{ row.title }}</h1><p>课程参考　{{ course }}</p></div>
+  <a class="button button-secondary" href="{% url index_url %}">返回资源目录</a>
+</header>
+<section class="xr-library-grid">
+  <div class="xr-project-list">
+    <article class="xr-project-card">
+      {% if scene.base_asset.preview_image %}
+      <div class="xr-project-cover">
+        <img src="{% url 'xr:asset_preview' scene.base_asset.pk %}" alt="{{ scene.title }}">
+      </div>
+      {% endif %}
+      <div class="xr-project-body">
+        <h2>学习目标</h2><p>{{ objective }}</p>
+        <h2>展项观察</h2><p>{{ lesson }}</p>
+        {% if row.gallery_point %}<p>馆内位置　{{ row.gallery_point }}</p>{% endif %}
+        {% if space_url %}<p><a class="button button-primary" href="{{ space_url }}">进入{{ space_title }}</a></p>{% endif %}
+        {% if models %}
+        <h2>独立三维展项</h2>
+        <ul>
+          {% for model in models %}
+          <li><a href="{{ model.url }}">{{ model.title }}</a></li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+        {% if video %}
+        <h2>展项讲解</h2>
+        <video controls preload="metadata" playsinline width="480" style="max-width:100%" src="{{ video.url }}" aria-label="{{ row.title }}讲解视频">
+          <track src="{{ video.subtitles_url }}" kind="captions" srclang="zh" label="简体中文">
+        </video>
+        <p>{{ video.narration }}</p>
+        {% endif %}
+        {% if sources %}
+        <h2>地方资料与课堂对读</h2>
+        {% for label, address, evidence, compare in sources %}
+        <article>
+          <h3>{{ label }}</h3>
+          <p>{{ evidence }}</p>
+          <p>{{ compare }}</p>
+          <p><a href="{{ address }}" target="_blank" rel="noopener noreferrer">查看原始资料<span class="visually-hidden">（在新窗口打开）</span></a></p>
+        </article>
+        {% endfor %}
+        {% endif %}
+        <h2>课堂产出</h2><p>{{ artifact }}</p>
+        {% if row.source %}<p>{{ row.source }}</p>{% endif %}
+        <a class="button button-secondary" href="{% url 'xr:scene_player' scene.slug %}">预览三维场馆</a>
+      </div>
+    </article>
+  </div>
+  <aside class="xr-create-panel">
+    <h2>关联实训</h2>
+    {% for activity, exercise_scene in exercises %}
+    <p><strong>{{ activity.title }}</strong></p>
+    <p>{{ activity.observe }}</p>
+    <p><a class="button button-primary" href="{% url 'xr:practice_detail' activity.id %}">打开{{ activity.title }}</a></p>
+    {% endfor %}
+  </aside>
+</section>
+{% endblock %}

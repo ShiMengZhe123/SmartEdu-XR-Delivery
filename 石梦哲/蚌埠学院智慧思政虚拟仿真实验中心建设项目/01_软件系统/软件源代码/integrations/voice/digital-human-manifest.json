@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "SE-DH-001",
+  "name": "思政课堂数字人样板",
+  "modelPath": "delivery/3d/SE-DIGITAL-HUMAN-001/glb/SE-DIGITAL-HUMAN-001-Full.glb",
+  "skeletonPath": "delivery/3d/SE-DIGITAL-HUMAN-001/model-source/SE-DIGITAL-HUMAN-001.ma",
+  "animations": ["idle", "walk", "talk", "lip_flap"],
+  "voices": [],
+  "license": "项目原创程序化技术角色；商用前需完成美术、肖像与声音授权复核。",
+  "consentStatus": "pending",
+  "playbackVerified": true,
+  "axes": {
+    "up": "Y",
+    "forward": "-Z",
+    "units": "meters"
+  }
+}

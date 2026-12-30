@@ -1,0 +1,89 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}课程审核 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/courses.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading teaching-page-heading">
+    <p class="section-index">平台管理中心</p>
+    <h1>课程审核</h1>
+    <p>审核教师提交的课程内容。只有审核发布的课程才会向已授权班级的学生开放。</p>
+  </header>
+
+  <form method="get" class="filter-bar course-filter" role="search">
+    <div>
+      <label for="review-query">搜索课程</label>
+      <input class="form-input" id="review-query" type="search" name="q" value="{{ query }}" placeholder="课程名称、标识或教师账号">
+    </div>
+    <div>
+      <label for="review-status">审核状态</label>
+      <select class="form-input" id="review-status" name="status">
+        <option value="">全部状态</option>
+        {% for value, label in status_choices %}
+          <option value="{{ value }}" {% if status_filter == value %}selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter-actions">
+      <button class="button button-primary" type="submit">筛选</button>
+      <a class="text-button" href="{% url 'courses:admin_course_review' %}">重置</a>
+    </div>
+  </form>
+
+  {% if courses %}
+    <div class="review-list">
+      {% for course in courses %}
+        <article class="review-card">
+          <div class="review-main">
+            <div class="review-title-row">
+              <span class="course-status course-status-{{ course.status }}">{{ course.get_status_display }}</span>
+              <span class="review-time">更新于 {{ course.updated_at|date:"Y年n月j日 H:i" }}</span>
+            </div>
+            <h2><a href="{{ course.get_absolute_url }}">{{ course.title }}</a></h2>
+            <p>{{ course.description|default:"该课程尚未填写简介。"|truncatechars:110 }}</p>
+            <dl>
+              <div><dt>负责教师</dt><dd>{{ course.teacher.display_name|default:course.teacher.username }}</dd></div>
+              <div><dt>章节 / 资源</dt><dd>{{ course.chapters.count }} / {{ course.resources.count }}</dd></div>
+              <div><dt>授权班级</dt><dd>{{ course.classes.count }} 个</dd></div>
+              {% if course.reviewed_by %}<div><dt>上次审核</dt><dd>{{ course.reviewed_by.display_name|default:course.reviewed_by.username }}</dd></div>{% endif %}
+            </dl>
+            {% if course.review_note %}<p class="review-note">审核意见：{{ course.review_note }}</p>{% endif %}
+          </div>
+          <div class="review-actions">
+            <a class="button button-secondary button-small" href="{{ course.get_absolute_url }}">预览内容</a>
+            {% if course.status == "pending" %}
+              <form method="post" action="{% url 'courses:admin_course_action' course.pk %}">
+                {% csrf_token %}<input type="hidden" name="action" value="approve">
+                <button class="button button-primary button-small" type="submit">审核发布</button>
+              </form>
+              <form method="post" action="{% url 'courses:admin_course_action' course.pk %}" class="reject-form">
+                {% csrf_token %}<input type="hidden" name="action" value="reject">
+                <label for="note-{{ course.pk }}">退回意见</label>
+                <input class="form-input" id="note-{{ course.pk }}" name="note" type="text" required maxlength="300" placeholder="说明需要修改的内容">
+                <button class="button danger-button button-small" type="submit">退回修改</button>
+              </form>
+            {% elif course.status == "published" %}
+              <form method="post" action="{% url 'courses:admin_course_action' course.pk %}" data-confirm="确认下架该课程吗？下架后学生将立即无法访问。">
+                {% csrf_token %}<input type="hidden" name="action" value="withdraw">
+                <button class="button danger-button button-small" type="submit">下架课程</button>
+              </form>
+            {% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="course-empty-state">
+      <h2>{% if query or status_filter %}没有符合条件的课程{% else %}暂无待审核课程{% endif %}</h2>
+      <p>教师提交课程后，会进入对应状态的审核列表。</p>
+    </section>
+  {% endif %}
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/courses.js' %}" defer></script>
+{% endblock %}

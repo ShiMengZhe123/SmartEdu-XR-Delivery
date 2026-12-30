@@ -1,0 +1,190 @@
+{
+  "scene_id": "SE-SCENE-006",
+  "title": "中华文化传承馆",
+  "subtitle": "典籍 · 器物 · 礼乐 · 匠心",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创图形与教学示意。引述的法律和地方史条目附资料来源，正式课程出版前由负责人复核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-006-B01",
+      "title": "序厅与文化脉络",
+      "subtitle": "中华文化传承馆 · 文化导览",
+      "body": "中华文化传承馆从典籍、器物、建筑、礼乐、工艺与当代生活六个维度组织学习。",
+      "topic": "文化导览",
+      "hotspot_id": "se-scene-006-topic-01"
+    },
+    {
+      "id": "SE-SCENE-006-B02",
+      "title": "典籍与文字",
+      "subtitle": "中华文化传承馆 · 典籍文字",
+      "body": "典籍展区关注文本结构、版本流传和阅读方法。展陈文字为原创教学示意，正式古籍图片待授权。",
+      "topic": "典籍文字",
+      "hotspot_id": "se-scene-006-topic-02"
+    },
+    {
+      "id": "SE-SCENE-006-B03",
+      "title": "书画观赏",
+      "subtitle": "中华文化传承馆 · 书画",
+      "body": "观察书画时需关注材质、笔法、章法、题跋与保存状态，不以复制品替代真伪鉴定。",
+      "topic": "书画",
+      "hotspot_id": "se-scene-006-topic-03"
+    },
+    {
+      "id": "SE-SCENE-006-B04",
+      "title": "青铜器",
+      "subtitle": "中华文化传承馆 · 青铜器",
+      "body": "青铜器展区通过器形、纹饰、铸造和礼制功能建立观察框架，不臆造具体出土信息。",
+      "topic": "青铜器",
+      "hotspot_id": "se-scene-006-topic-04"
+    },
+    {
+      "id": "SE-SCENE-006-B05",
+      "title": "瓷器",
+      "subtitle": "中华文化传承馆 · 瓷器",
+      "body": "瓷器学习可从胎、釉、造型、纹饰与烧制工艺切入。展品为原创曲面模型，不作真实文物认定。",
+      "topic": "瓷器",
+      "hotspot_id": "se-scene-006-topic-05"
+    },
+    {
+      "id": "SE-SCENE-006-B06",
+      "title": "榫卯结构",
+      "subtitle": "中华文化传承馆 · 榫卯",
+      "body": "榫卯通过构件咬合传递受力，展区设置分解结构、节点大样与装配顺序。",
+      "topic": "榫卯",
+      "hotspot_id": "se-scene-006-topic-06"
+    },
+    {
+      "id": "SE-SCENE-006-B07",
+      "title": "传统建筑",
+      "subtitle": "中华文化传承馆 · 传统建筑",
+      "body": "传统建筑展区关注屋顶、梁架、台基、院落和材料体系，并通过剖面模型解释空间组织。",
+      "topic": "传统建筑",
+      "hotspot_id": "se-scene-006-topic-07"
+    },
+    {
+      "id": "SE-SCENE-006-B08",
+      "title": "礼乐文化",
+      "subtitle": "中华文化传承馆 · 礼乐",
+      "body": "礼乐展区以仪式空间、乐器和秩序观念为线索，避免脱离历史语境的单一解释。",
+      "topic": "礼乐",
+      "hotspot_id": "se-scene-006-topic-08"
+    },
+    {
+      "id": "SE-SCENE-006-B09",
+      "title": "非遗工艺",
+      "subtitle": "中华文化传承馆 · 非遗工艺",
+      "body": "工艺学习关注材料、工具、步骤、质量标准与传承方式，并尊重代表性传承人的权利。",
+      "topic": "非遗工艺",
+      "hotspot_id": "se-scene-006-topic-09"
+    },
+    {
+      "id": "SE-SCENE-006-B10",
+      "title": "文物保护",
+      "subtitle": "中华文化传承馆 · 文物保护",
+      "body": "文物保护需要温湿度、光照、材质和操作规范协同。展柜照明应避免直接损伤敏感材料。",
+      "topic": "文物保护",
+      "hotspot_id": "se-scene-006-topic-10"
+    },
+    {
+      "id": "SE-SCENE-006-B11",
+      "title": "当代转化",
+      "subtitle": "中华文化传承馆 · 当代表达",
+      "body": "传统文化可通过公共教育、设计创新和生活实践实现当代转化，但需避免符号化消费。",
+      "topic": "当代表达",
+      "hotspot_id": "se-scene-006-topic-11"
+    },
+    {
+      "id": "SE-SCENE-006-B12",
+      "title": "学习总结",
+      "subtitle": "中华文化传承馆 · 学习总结",
+      "body": "选择一个器物或建筑构件，完成造型观察、工艺分析和当代应用设想。",
+      "topic": "学习总结",
+      "hotspot_id": "se-scene-006-topic-12"
+    },
+    {
+      "id": "SE-SCENE-006-B13",
+      "title": "门楼与庭院",
+      "body": "观察台基、柱列、屋面与门扇连接的次序，比较入口过渡和沿廊流线服务的活动。",
+      "topic": "门楼与庭院",
+      "hotspot_id": "se-scene-006-topic-13"
+    },
+    {
+      "id": "SE-SCENE-006-B14",
+      "title": "木格栅与窗棂",
+      "body": "窗棂和格栅组织采光和围护。选择一种格样记录其重复方式、材料走向与连接位置。",
+      "topic": "木格栅与窗棂",
+      "hotspot_id": "se-scene-006-topic-14"
+    },
+    {
+      "id": "SE-SCENE-006-B15",
+      "title": "回廊构件",
+      "body": "观察檐口、梁、柱和地面之间的标高关系，讨论回廊如何提供遮阳和雨天连续通行。",
+      "topic": "回廊构件",
+      "hotspot_id": "se-scene-006-topic-15"
+    },
+    {
+      "id": "SE-SCENE-006-B16",
+      "title": "家具连接观察",
+      "body": "对照几案和椅具，描述腿足、牙板、横撑和坐面形成稳定结构的方式。",
+      "topic": "家具连接观察",
+      "hotspot_id": "se-scene-006-topic-16"
+    },
+    {
+      "id": "SE-SCENE-006-B17",
+      "title": "青花瓷形制",
+      "body": "按口、颈、肩、腹、圈足观察器形，再找出纹饰在不同曲率区域的连续方式。器物为原创教学示意。",
+      "topic": "青花瓷形制",
+      "hotspot_id": "se-scene-006-topic-17"
+    },
+    {
+      "id": "SE-SCENE-006-B18",
+      "title": "陶瓷装饰",
+      "body": "比较线描、色带和重复纹样的位置，讨论器形、釉色与纹饰在视觉上的相互关系。",
+      "topic": "陶瓷装饰",
+      "hotspot_id": "se-scene-006-topic-18"
+    },
+    {
+      "id": "SE-SCENE-006-B19",
+      "title": "青铜礼器形制",
+      "body": "区分口沿、器腹、足和耳，观察纹饰分区与结构部件；模型不对应特定馆藏器物。",
+      "topic": "青铜礼器形制",
+      "hotspot_id": "se-scene-006-topic-19"
+    },
+    {
+      "id": "SE-SCENE-006-B20",
+      "title": "竹简编连",
+      "body": "辨认简片、编绳与书写方向，讨论编连顺序与保管条件对阅读和传承的作用。",
+      "topic": "竹简编连",
+      "hotspot_id": "se-scene-006-topic-20"
+    },
+    {
+      "id": "SE-SCENE-006-B21",
+      "title": "线装书与手卷",
+      "body": "观察书口、封面、线孔和卷轴，比较册页与手卷在阅读顺序和保存形式上的差异。",
+      "topic": "线装书与手卷",
+      "hotspot_id": "se-scene-006-topic-21"
+    },
+    {
+      "id": "SE-SCENE-006-B22",
+      "title": "文房用具",
+      "body": "观察毛笔、砚台和笔架的功能差异，说明工具形制如何服务取墨、书写和收存。",
+      "topic": "文房用具",
+      "hotspot_id": "se-scene-006-topic-22"
+    },
+    {
+      "id": "SE-SCENE-006-B23",
+      "title": "斗拱与榫卯",
+      "body": "在拆解构件中标记承托面、咬合面和受力方向，按从下到上的顺序重排组件。",
+      "topic": "斗拱与榫卯",
+      "hotspot_id": "se-scene-006-topic-23"
+    },
+    {
+      "id": "SE-SCENE-006-B24",
+      "title": "传统工艺课堂",
+      "body": "从材料选择到成形和装饰拆分一个工艺流程，说明哪些环节适合展示以及如何标明来源。",
+      "topic": "传统工艺课堂",
+      "hotspot_id": "se-scene-006-topic-24"
+    }
+  ],
+  "licensing": "项目原创纹样和示意图。中文字体来自本机 Microsoft YaHei，未随资产分发字体文件。"
+}

@@ -1,0 +1,20 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ task.title }} | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/learning.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="record-heading learning-record-heading">
+    <div><p class="section-index">实践任务 · {{ task.course.title }}</p><h1>{{ task.title }}</h1><p>{{ task.description|linebreaksbr }}</p><div class="record-meta"><span class="practice-status status-{{ task.status }}">{{ task.get_status_display }}</span><span>满分 {{ task.max_score }}</span><span>截止 {{ task.due_at|date:"Y年n月j日 H:i" }}</span><span>{{ submissions|length }} 份提交</span></div></div>
+    <div class="record-actions">
+      {% if task.status == "draft" %}<a class="button button-secondary" href="{% url 'learning:practice_edit' task.pk %}">编辑草稿</a><form method="post" action="{% url 'learning:practice_publish' task.pk %}" data-confirm="确认发布实践任务吗？">{% csrf_token %}<button class="button button-primary" type="submit">发布任务</button></form>{% elif task.status == "published" %}<form method="post" action="{% url 'learning:practice_close' task.pk %}" data-confirm="确认关闭实践任务吗？">{% csrf_token %}<button class="button danger-button" type="submit">关闭任务</button></form>{% endif %}
+    </div>
+  </header>
+  <section class="content-block">
+    <div class="block-heading"><div><p class="section-index">学生提交</p><h2>实践批阅队列</h2></div></div>
+    {% if submissions %}
+      <div class="table-wrap"><table class="account-table"><thead><tr><th>学生</th><th>状态</th><th>提交时间</th><th>附件</th><th>成绩</th><th>操作</th></tr></thead><tbody>{% for submission in submissions %}<tr><td><strong>{{ submission.student.display_name|default:submission.student.username }}</strong><span>{{ submission.student.username }}</span></td><td><span class="practice-status status-{{ submission.status }}">{{ submission.get_status_display }}</span></td><td>{{ submission.submitted_at|date:"Y年n月j日 H:i"|default:"-" }}</td><td>{% if submission.attachment %}<a class="text-link" href="{% url 'learning:practice_attachment' submission.pk %}">下载附件</a>{% else %}无{% endif %}</td><td>{{ submission.score|default:"-" }}</td><td><a class="text-link" href="{% url 'learning:practice_grade' submission.pk %}">查看批阅</a></td></tr>{% endfor %}</tbody></table></div>
+    {% else %}<div class="mini-empty-state"><strong>暂无学生提交</strong><span>任务发布后，提交记录会出现在这里。</span></div>{% endif %}
+  </section>
+{% endblock %}

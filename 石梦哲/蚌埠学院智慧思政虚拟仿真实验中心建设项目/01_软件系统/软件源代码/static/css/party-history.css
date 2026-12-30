@@ -1,0 +1,30 @@
+.party-history { position: absolute; inset: 0; pointer-events: none; color: #faf6eb; z-index: 2; }
+.party-history [hidden], .party-history[hidden] { display: none; }
+.party-history-bar, .party-history-panel { position: absolute; pointer-events: auto; }
+.party-history-bar { top: .9rem; left: .9rem; right: .9rem; display: flex; gap: .4rem; flex-wrap: wrap; align-items: center; }
+.party-history-bar > span { background: #241c1de8; padding: .4rem .7rem; border-radius: .4rem; }
+.party-history button, .party-history select { background: #302729; color: inherit; border: 1px solid #ad946ca8; border-radius: .35rem; padding: .36rem .62rem; font: inherit; }
+.party-history button:hover, .party-history button[aria-pressed="true"] { background: #663641; }
+.party-history button:focus-visible, .party-history select:focus-visible { outline: 2px solid #f4d58c; outline-offset: 2px; }
+.party-history-panel { top: 4.15rem; right: .9rem; width: min(24rem, calc(100% - 1.8rem)); max-height: calc(100% - 9rem); overflow-y: auto; background: #241c1df5; border: 1px solid #ad946ca8; border-radius: .6rem; padding: .9rem; }
+.party-history-panel-heading { display: flex; align-items: center; justify-content: space-between; gap: .7rem; }
+.party-history-panel h2, .party-history-panel h3 { margin: 0 0 .4rem; color: inherit; font-size: 1rem; }
+.party-history-panel ul, .party-history-panel ol { margin: .5rem 0; padding-left: 1.6rem; }
+.party-history-panel li, .party-history-panel fieldset, .party-history-panel p { margin-bottom: .5rem; }
+.party-history-panel fieldset { border: 1px solid #ad946c80; min-width: 0; }
+.party-history-panel fieldset button { margin: .2rem; }
+.party-history-map { display: grid; grid-template-areas: "study . theatre" ". . new-era" "theme theme theme" "construction . interactive" "revolution . founding" "entry entry entry"; grid-template-columns: 1fr .28fr 1fr; gap: .28rem; margin-top: .8rem; }
+.party-history-map button[aria-current] { background: #663641; }
+.local-history .party-history-map { grid-template-areas:none; grid-template-columns:1fr 1fr; }
+.local-history .party-history-panel button { margin:2px; }
+.lh-shards { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin:.5rem 0; }
+.lh-shards button:nth-child(odd)::before { content:""; display:inline-block; margin-right:5px; width:.65rem; height:.65rem; background:#cf8960; border-radius:5px 2px 4px 0; transform:rotate(var(--shard-angle,0deg)); }
+.local-history input[type="number"] { width:5rem; min-width:0; font:inherit; margin:.2rem; }
+.local-history [data-ph-body] label { display:inline-block; margin:.15rem .25rem; }
+.rv-plan-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:3px; margin:.65rem 0; }
+.rv-plan-grid button { min-height:2.25rem; }
+.party-history-preview > canvas { display: block; width: 100%; aspect-ratio: 3/2; border-radius: .35rem; margin: .55rem 0; }
+.party-history-quality { display: inline-flex; align-items: center; gap: .3rem; padding-left: .3rem; background: #241c1de8; border-radius: .35rem; }
+.party-history-announcement { position: absolute; bottom: 1rem; left: 50%; transform: translateX(-50%); max-width: 85%; margin: 0; border-radius: .4rem; background: #241c1df5; text-align: center; }
+.party-history-announcement:not(:empty) { padding: .4rem .7rem; }
+@media (max-width: 590px) { .party-history-bar { font-size: .78rem; } .party-history-panel { top: 5.1rem; } }

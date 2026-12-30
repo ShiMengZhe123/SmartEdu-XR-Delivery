@@ -1,0 +1,61 @@
+{
+  "license_status": "项目内部教学样例，正式音色分发权益、校方审校及采购验收待确认",
+  "model_render": "Microsoft Edge WebGL 使用原馆位姿和实际 GLB 动画片段生成 72 张教学观察帧",
+  "speech_engine": "Microsoft Huihui Desktop",
+  "topics": {
+    "technology": {
+      "file": "technology.mp4",
+      "subtitle": "technology.vtt",
+      "source_glb_sha256": "13d6d96ca55aa78f371305e16311e23a8bb1888b1052911111b3915e69a37914",
+      "gallery_zone": "工业机器人区",
+      "bytes": 1058851,
+      "sha256": "cf45b350e78cf0c147e421db72e892723846f6a80c79305e188859e91b3a80c8",
+      "narration": "观察机械臂的取件、转运和放件。说一说哪些结论可以从模型得到，哪些还需要性能测试。"
+    },
+    "xiaogang": {
+      "file": "xiaogang.mp4",
+      "subtitle": "xiaogang.vtt",
+      "source_glb_sha256": "e53fec7c15976f93cc0e4af5e768de4fa3233a33c7b81167c06c3cbbed7b0f27",
+      "gallery_zone": "小岗村专题区",
+      "bytes": 386918,
+      "sha256": "081638c4ea14bd0b71d23d23b1d3dc56228714694f6d5e47c34f1aa78636b5a9",
+      "narration": "观察小岗村专题沙盘的聚落与田块。请区分模型中的空间线索与需要查证的改革史料。"
+    },
+    "dabie": {
+      "file": "dabie.mp4",
+      "subtitle": "dabie.vtt",
+      "source_glb_sha256": "37cabad484f2ab783b141b17024e04177dd51ac99aff0ec02418d61a5de012af",
+      "gallery_zone": "大别山精神专题区",
+      "bytes": 431605,
+      "sha256": "eea3f8dd723894b5d433bfc538d9a3e0f585119608b9c04e9263630e5f3c7fbc",
+      "narration": "观察专题沙盘的地形层次，再用历史文献区的档案研习提出一个可核验问题。"
+    },
+    "rural": {
+      "file": "rural.mp4",
+      "subtitle": "rural.vtt",
+      "source_glb_sha256": "0fb534fb75585b13254842d5aedd232da0da84915c9ba23b1753b85b4d045f6c",
+      "gallery_zone": "智慧农业温室",
+      "bytes": 855559,
+      "sha256": "e733a915492d5cdf947789620479c7b20a0b32ab61632fdfafaa0579ebd29388",
+      "narration": "从田间供水到设施农业，观察自然条件与设施之间的关系。提出一项可现场测量的指标。"
+    },
+    "liuchixiang": {
+      "file": "liuchixiang.mp4",
+      "subtitle": "liuchixiang.vtt",
+      "source_glb_sha256": "822ebdc562a23e39fb245c5d4ce15aba6119664895d25f8fd71dc7253d5f4def",
+      "gallery_zone": "家风廉政专题区",
+      "bytes": 1015231,
+      "sha256": "1348894dfab49805c113f48f01b5eb963e03fea0f8b15c9d7af9dc527dbd165e",
+      "narration": "观察相邻院墙和公共通行空间。请从居民和沟通协调者的立场提出有证据的处理办法。"
+    },
+    "jianghuai": {
+      "file": "jianghuai.mp4",
+      "subtitle": "jianghuai.vtt",
+      "source_glb_sha256": "c6b38ec7b7876fdd90effdf03eaef230a8201b7df354c08b7ca3b783f073283e",
+      "gallery_zone": "双墩考古文化展区",
+      "bytes": 665092,
+      "sha256": "b8b6c1cd2c9218db9ee22f7d4e91781117bbc53b65888ac6db551d891bf6f60a",
+      "narration": "沿淮河舟船或器物展项开展观察。讨论如何把可核实的地方文化材料转化为公共展示。"
+    }
+  }
+}

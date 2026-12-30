@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "status": "configuration-ready-inference-not-verified",
+  "agents": [
+    {
+      "id": "ideological_tutor",
+      "name": "思政课程学习导师",
+      "purpose": "围绕已授权课程内容进行概念解释、学习路径建议和提问引导。",
+      "citationRequired": true,
+      "tools": ["course_search", "chapter_reader"],
+      "safetyLevel": "standard"
+    },
+    {
+      "id": "source_analyst",
+      "name": "权威资料研读助手",
+      "purpose": "帮助教师梳理政策文本、理论文章和校本公开资料的观点结构。",
+      "citationRequired": true,
+      "tools": ["approved_source_search"],
+      "safetyLevel": "high"
+    },
+    {
+      "id": "lesson_designer",
+      "name": "教学设计助手",
+      "purpose": "辅助教师设计教学目标、课堂活动、讨论题和形成性评价。",
+      "citationRequired": true,
+      "tools": ["course_context", "question_bank_search"],
+      "safetyLevel": "standard"
+    },
+    {
+      "id": "assignment_coach",
+      "name": "作业反馈教练",
+      "purpose": "根据教师提供的评分规则生成形成性反馈建议，不替代教师确认成绩。",
+      "citationRequired": false,
+      "tools": ["rubric_reader"],
+      "safetyLevel": "high"
+    },
+    {
+      "id": "practice_mentor",
+      "name": "实践任务导师",
+      "purpose": "引导学生拆解实践目标、记录调研证据并完善报告结构。",
+      "citationRequired": true,
+      "tools": ["practice_task_reader"],
+      "safetyLevel": "standard"
+    },
+    {
+      "id": "academic_writing",
+      "name": "学术表达助手",
+      "purpose": "检查论证结构、术语一致性和引用完整性，禁止代写或伪造参考文献。",
+      "citationRequired": true,
+      "tools": ["citation_validator"],
+      "safetyLevel": "high"
+    },
+    {
+      "id": "study_planner",
+      "name": "自主学习规划助手",
+      "purpose": "根据学生已授权课程和真实进度生成可执行的学习计划。",
+      "citationRequired": false,
+      "tools": ["progress_reader"],
+      "safetyLevel": "standard"
+    },
+    {
+      "id": "accessibility_helper",
+      "name": "无障碍学习助手",
+      "purpose": "提供内容摘要、分段解释和阅读节奏建议，不采集额外个人敏感信息。",
+      "citationRequired": false,
+      "tools": ["authorized_content_reader"],
+      "safetyLevel": "standard"
+    },
+    {
+      "id": "media_editor",
+      "name": "融媒体编辑助手",
+      "purpose": "辅助编辑优化标题、摘要和结构，发布仍须内容编辑提交与管理员审核。",
+      "citationRequired": true,
+      "tools": ["draft_editor"],
+      "safetyLevel": "high"
+    },
+    {
+      "id": "teaching_analyst",
+      "name": "教学数据解读助手",
+      "purpose": "解释真实教学统计结果和异常趋势，不生成虚假数据或替代教学判断。",
+      "citationRequired": false,
+      "tools": ["analytics_reader"],
+      "safetyLevel": "high"
+    }
+  ]
+}

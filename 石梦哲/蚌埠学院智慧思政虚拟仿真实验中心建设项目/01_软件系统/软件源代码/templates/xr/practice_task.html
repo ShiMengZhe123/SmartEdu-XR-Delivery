@@ -1,0 +1,52 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+{% block title %}{{ activity.title }} | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/xr.css' %}?v=practice-tasks">{% endblock %}
+{% block account_content %}
+<header class="xr-page-heading"><div>
+  <p><a href="{% url 'xr:practice_index' %}">返回实训资源</a></p>
+  <h1>{{ activity.title }}</h1><p>{{ scene.title }} · {{ activity.category }}</p>
+</div></header>
+<section class="content-block">
+  <h2>教学目标</h2><p>{{ activity.goal }}</p>
+  <p>目标展项 · {{ clip.asset_title|default:clip.title }} / {{ clip.title }}</p>
+  <p>{{ clip.teaching }}</p>
+</section>
+<section class="content-block" data-practice-task>
+  <h2>实训进度</h2>
+  <ol>
+    {% for code, instruction in activity.steps %}
+    <li{% if code == step %} aria-current="step"{% endif %}>{{ instruction }}{% if forloop.counter <= position %} · 已完成{% endif %}</li>
+    {% endfor %}
+  </ol>
+  {% if attempt.passed_at %}<p>已通过 · {{ attempt.passed_at|date:"Y年n月j日 H:i" }}</p>{% endif %}
+  {% if feedback %}<p role="status">{{ feedback }}</p>{% endif %}
+  {% if request.user.role == "student" %}
+    {% if step %}
+    <form method="post" class="compact-form" data-practice-step="{{ step }}">{% csrf_token %}
+      <input type="hidden" name="step" value="{{ step }}">
+      <input type="hidden" name="revision" value="{{ revision }}">
+      {% if step == "identify" %}
+      <fieldset><legend>{{ activity.question }}</legend>
+        {% for key, text in choices %}<p><label><input type="radio" name="answer" value="{{ key }}" required> {{ text }}</label></p>{% endfor %}
+      </fieldset>
+      <button class="button button-primary">提交判断</button>
+      {% else %}
+      {% for field in playback_fields %}<input type="hidden" name="{{ field }}" data-snapshot-field>{% endfor %}
+      <button class="button button-primary" data-check-operation disabled>核对操作</button>
+      <p role="status" data-practice-status>正在等待三维播放器。</p>
+      {% endif %}
+    </form>
+    {% endif %}
+    {% if position or revision %}
+    <form method="post" class="compact-form">{% csrf_token %}
+      <input type="hidden" name="step" value="reset">
+      <input type="hidden" name="revision" value="{{ revision }}">
+      <button class="button button-secondary">重置本次进度</button>
+    </form>
+    {% endif %}
+  {% else %}<p>此页面为教学预览。学生可提交操作并保存学习记录。</p>{% endif %}
+  <iframe class="xr-practice-frame" data-practice-frame title="{{ scene.title }}三维操作" src="{{ scene_url }}" allow="fullscreen"></iframe>
+</section>
+<script src="{% static 'js/xr-practice.js' %}?v=objective"></script>
+{% endblock %}

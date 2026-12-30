@@ -1,0 +1,199 @@
+{
+  "source": {
+    "file": "model-source/SE-SCENE-004-Final.ma",
+    "sha256": "c220ad9d946c4277b8ab0be6f2c036e2d639159b1f4b3ce4301d9d880f15b43d",
+    "bytes": 8490245
+  },
+  "exports": [
+    {
+      "key": "Architecture",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-004-Final-Architecture.fbx",
+      "glb": "components/SE-SCENE-004-Final-Architecture.glb",
+      "sha256": "b7d3b59de51dd5f96628fc95cc2fa0affa1c79aa03237cab18041bfff07b8237",
+      "bytes": 2834784,
+      "glb_sha256": "b31dfce1df07f9b9039b010b0de8d434863513825543f156485b0168ea27732b",
+      "glb_bytes": 2100956,
+      "reimport_meshes": 419,
+      "reimport_uv_meshes": 419,
+      "glb_meshes": 419,
+      "material_corrections": 10,
+      "historical_fbx": "delivery/3d/SE-SCENE-004-V3-candidate/fbx/SE-SCENE-004-Architecture.fbx"
+    },
+    {
+      "key": "Exhibition",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-004-Final-Exhibition.fbx",
+      "glb": "components/SE-SCENE-004-Final-Exhibition.glb",
+      "sha256": "c1e0dc1a62b7033b7641eab6ccc7608b7a5f19db3a4699a7e3129eebf2f4a78d",
+      "bytes": 8807472,
+      "glb_sha256": "29c2e4c4fb47991c8b30cb2ff440079f4155cae4e1f982d3bb76951366e14e83",
+      "glb_bytes": 5960824,
+      "reimport_meshes": 814,
+      "reimport_uv_meshes": 814,
+      "glb_meshes": 538,
+      "material_corrections": 41,
+      "historical_fbx": "delivery/3d/SE-SCENE-004-V3-candidate/fbx/SE-SCENE-004-Exhibition.fbx"
+    },
+    {
+      "key": "Central",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-004-Final-Central.fbx",
+      "glb": "components/SE-SCENE-004-Final-Central.glb",
+      "sha256": "f012783a0eba989ae72d0270963694e7479e1ffafd953676f54beddfcced0306",
+      "bytes": 2911504,
+      "glb_sha256": "f37153db524c3fcd0bb8da36f00532d84ae883d5c006f506c3cc0b61a8c07d28",
+      "glb_bytes": 2241196,
+      "reimport_meshes": 363,
+      "reimport_uv_meshes": 363,
+      "glb_meshes": 363,
+      "material_corrections": 16,
+      "historical_fbx": "delivery/3d/SE-SCENE-004-V3-candidate/fbx/SE-SCENE-004-Central.fbx"
+    },
+    {
+      "key": "TeachingBoards",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-004-Final-TeachingBoards.fbx",
+      "glb": "components/SE-SCENE-004-Final-TeachingBoards.glb",
+      "sha256": "57d02bee17f1181d87c0bec2192a6b7fcc921383a6616fdf2caa6e87d1a9f7ce",
+      "bytes": 4086944,
+      "glb_sha256": "dd5801c6ef3c3fc4cebbdfe7e7f5b7c06849fc63c67269ec2dfd786ba853a55b",
+      "glb_bytes": 3922128,
+      "reimport_meshes": 168,
+      "reimport_uv_meshes": 168,
+      "glb_meshes": 168,
+      "material_corrections": 27,
+      "historical_fbx": "delivery/3d/SE-SCENE-004-V3-candidate/fbx/SE-SCENE-004-TeachingBoards.fbx"
+    },
+    {
+      "key": "PeriodHome",
+      "origin": [
+        -6.2,
+        0,
+        -4.8
+      ],
+      "fbx": "components/SE-SCENE-004-Final-PeriodHome.fbx",
+      "glb": "components/SE-SCENE-004-Final-PeriodHome.glb",
+      "sha256": "acedc108a5c3ca20d7549863579d9c38a7137034fb143847b12d995298b36077",
+      "bytes": 1068144,
+      "glb_sha256": "d5806459961b9e01a9581b9803c85ccad9697c27e61e617d4a95b1de54200eae",
+      "glb_bytes": 937196,
+      "reimport_meshes": 82,
+      "reimport_uv_meshes": 82,
+      "glb_meshes": 82,
+      "material_corrections": 7,
+      "historical_fbx": "delivery/3d/SE-SCENE-004-V3-candidate/fbx/SE-SCENE-004-PeriodHome.fbx"
+    },
+    {
+      "key": "TreadleSewing",
+      "origin": [
+        -6.0,
+        0,
+        1.5
+      ],
+      "fbx": "components/SE-SCENE-004-Final-TreadleSewing.fbx",
+      "glb": "components/SE-SCENE-004-Final-TreadleSewing.glb",
+      "sha256": "319571da7f3befc2833cac213bca64db5446ce49ac006dd947aa9d8e0963bc32",
+      "bytes": 337248,
+      "glb_sha256": "4d3345a5b42e3ea4bb154c6d10efc9b2cbe1458a70e7105963139acb8f60d170",
+      "glb_bytes": 304516,
+      "reimport_meshes": 22,
+      "reimport_uv_meshes": 22,
+      "glb_meshes": 22,
+      "material_corrections": 3,
+      "historical_fbx": "delivery/3d/SE-SCENE-004-V3-candidate/fbx/SE-SCENE-004-TreadleSewing.fbx"
+    },
+    {
+      "key": "Bicycle",
+      "origin": [
+        0,
+        0,
+        2.9
+      ],
+      "fbx": "components/SE-SCENE-004-Final-Bicycle.fbx",
+      "glb": "components/SE-SCENE-004-Final-Bicycle.glb",
+      "sha256": "ebec9190c0a1a5a6d46c6a3581d2b7f2cbb8ba74001eeb7ff7a7c8f64b42d1ac",
+      "bytes": 272512,
+      "glb_sha256": "744a618e8a4a69d8ab2da4f06219ef7e82396c9d7e80b1e39d8b4d36846bd7a3",
+      "glb_bytes": 196820,
+      "reimport_meshes": 36,
+      "reimport_uv_meshes": 36,
+      "glb_meshes": 36,
+      "material_corrections": 3,
+      "historical_fbx": "delivery/3d/SE-SCENE-004-V3-candidate/fbx/SE-SCENE-004-Bicycle.fbx"
+    },
+    {
+      "key": "IndustrialWorkcell",
+      "origin": [
+        11.1,
+        0,
+        -7.5
+      ],
+      "fbx": "components/SE-SCENE-004-Final-IndustrialWorkcell.fbx",
+      "glb": "components/SE-SCENE-004-Final-IndustrialWorkcell.glb",
+      "sha256": "22f7eb50e8194c70100146a525ff1ccdb5554354904e866f21598744af50f449",
+      "bytes": 200864,
+      "glb_sha256": "43d684388d1414ef9980c073eab66f42d64a48f9fd282b8c14604376dddc3292",
+      "glb_bytes": 172284,
+      "reimport_meshes": 16,
+      "reimport_uv_meshes": 16,
+      "glb_meshes": 16,
+      "material_corrections": 3,
+      "historical_fbx": "delivery/3d/SE-SCENE-004-V3-candidate/fbx/SE-SCENE-004-IndustrialWorkcell.fbx"
+    },
+    {
+      "key": "FutureCity",
+      "origin": [
+        6.8,
+        0,
+        5.4
+      ],
+      "fbx": "components/SE-SCENE-004-Final-FutureCity.fbx",
+      "glb": "components/SE-SCENE-004-Final-FutureCity.glb",
+      "sha256": "2a2c97979f1a351f9c2428778c7816575daba5401b39ae204d1e84fdf885d123",
+      "bytes": 1335616,
+      "glb_sha256": "aa1a6403acfeaf9d4078544319fb0c8e14712cd95ded5737aa9629b917285dd6",
+      "glb_bytes": 840168,
+      "reimport_meshes": 192,
+      "reimport_uv_meshes": 192,
+      "glb_meshes": 192,
+      "material_corrections": 12,
+      "historical_fbx": "delivery/3d/SE-SCENE-004-V3-candidate/fbx/SE-SCENE-004-FutureCity.fbx"
+    },
+    {
+      "key": "DigitalStation",
+      "origin": [
+        -10.3,
+        0,
+        9.8
+      ],
+      "fbx": "components/SE-SCENE-004-Final-DigitalStation.fbx",
+      "glb": "components/SE-SCENE-004-Final-DigitalStation.glb",
+      "sha256": "3ede7a595ff36ff74049ad5f07e7e5fd27342e65246507158f84500ffc24089f",
+      "bytes": 494720,
+      "glb_sha256": "46e6220dee6ee85c8ebef641c929433e9c76f2af76b6cf9a96ed0b34c3c0901a",
+      "glb_bytes": 460092,
+      "reimport_meshes": 15,
+      "reimport_uv_meshes": 15,
+      "glb_meshes": 15,
+      "material_corrections": 4,
+      "historical_fbx": "delivery/3d/SE-SCENE-004-V3-candidate/fbx/SE-SCENE-004-DigitalStation.fbx"
+    }
+  ]
+}

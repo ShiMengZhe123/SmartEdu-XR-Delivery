@@ -1,0 +1,16 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ assessment.title }} | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/assessments.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  {% include "assessments/partials/assessment_detail_content.html" %}
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/assessments.js' %}" defer></script>
+{% endblock %}

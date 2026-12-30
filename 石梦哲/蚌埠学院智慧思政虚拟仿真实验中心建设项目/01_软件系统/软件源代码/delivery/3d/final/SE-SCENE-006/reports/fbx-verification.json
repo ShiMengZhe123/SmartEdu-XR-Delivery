@@ -1,0 +1,442 @@
+{
+  "passed": 24,
+  "results": [
+    {
+      "file": "fbx/SE-SCENE-006-Final-Full.fbx",
+      "takes": [
+        "Take 001",
+        "porcelain_rotate",
+        "mortise_tenon_explode",
+        "mortise_tenon_assembly",
+        "dougong_layers",
+        "scroll_unroll",
+        "timber_window",
+        "pottery_process",
+        "wing_006_door",
+        "wing_006_ceramics",
+        "wing_006_painting",
+        "wing_006_paper",
+        "wing_006_furniture",
+        "wing_006_weaving",
+        "wing_006_guide_idle",
+        "wing_006_guide_welcome",
+        "wing_006_guide_point",
+        "wing_006_guide_nod",
+        "wing_006_guide_speak",
+        "wing_006_guide_finish"
+      ],
+      "mesh_count": 1387,
+      "uv_count": 1387,
+      "curve_count": 2,
+      "bounds_m": [
+        -15.3,
+        -0.2889999866485596,
+        -53.155,
+        15.3,
+        5.3,
+        21.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-006-Architecture.fbx",
+      "takes": [],
+      "mesh_count": 468,
+      "uv_count": 468,
+      "curve_count": 0,
+      "bounds_m": [
+        -15.3,
+        -0.28899999618530275,
+        -53.155,
+        15.3,
+        5.3,
+        21.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-006-Exhibition.fbx",
+      "takes": [],
+      "mesh_count": 919,
+      "uv_count": 919,
+      "curve_count": 0,
+      "bounds_m": [
+        -14.805,
+        -0.0004999999999999983,
+        -50.67,
+        14.805,
+        4.811000001430512,
+        15.030000000000001
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-006-PorcelainVessels.fbx",
+      "takes": [
+        "Take 001",
+        "porcelain_rotate",
+        "pottery_process"
+      ],
+      "mesh_count": 24,
+      "uv_count": 24,
+      "curve_count": 4,
+      "bounds_m": [
+        9.46,
+        8.881784197001253e-18,
+        -7.955,
+        12.74,
+        1.6535000002384186,
+        -7.045
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-006-JoineryWorkshop.fbx",
+      "takes": [
+        "Take 001",
+        "mortise_tenon_explode",
+        "mortise_tenon_assembly",
+        "dougong_layers"
+      ],
+      "mesh_count": 34,
+      "uv_count": 34,
+      "curve_count": 20,
+      "bounds_m": [
+        -8.975,
+        0.0,
+        0.8250000000000001,
+        -5.425,
+        1.8539999389648438,
+        2.375
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-006-LiteratiStudio.fbx",
+      "takes": [
+        "Take 001",
+        "scroll_unroll"
+      ],
+      "mesh_count": 55,
+      "uv_count": 55,
+      "curve_count": 5,
+      "bounds_m": [
+        5.8,
+        0.0,
+        2.685,
+        9.1,
+        1.004,
+        4.536
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-006-TimberGateway.fbx",
+      "takes": [
+        "Take 001",
+        "timber_window"
+      ],
+      "mesh_count": 255,
+      "uv_count": 255,
+      "curve_count": 1,
+      "bounds_m": [
+        -3.1399999618530274,
+        0.0,
+        -4.2364780128948825,
+        3.1399999618530274,
+        3.7819999790191656,
+        4.536478009196805
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_中华文化传承馆立体门头.fbx",
+      "takes": [],
+      "mesh_count": 7,
+      "uv_count": 7,
+      "curve_count": 0,
+      "bounds_m": [
+        -3.5,
+        -0.153,
+        14.924999999999997,
+        3.5,
+        5.035,
+        21.875
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "takes": [
+        "Take 001",
+        "wing_006_door"
+      ],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 2,
+      "bounds_m": [
+        -2.021999969482422,
+        0.06,
+        14.97,
+        2.021999969482422,
+        2.9779999999999998,
+        15.030000000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/陶瓷文化区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_006_ceramics"
+      ],
+      "mesh_count": 15,
+      "uv_count": 15,
+      "curve_count": 1,
+      "bounds_m": [
+        -10.975000000000003,
+        0.0,
+        -22.17,
+        -6.525000000000002,
+        3.04,
+        -19.26
+      ]
+    },
+    {
+      "file": "中文独立模型/中国绘画区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_006_painting"
+      ],
+      "mesh_count": 31,
+      "uv_count": 31,
+      "curve_count": 1,
+      "bounds_m": [
+        6.650000000000002,
+        0.0,
+        -22.17,
+        10.850000000000003,
+        3.04,
+        -19.46
+      ]
+    },
+    {
+      "file": "中文独立模型/印刷及造纸区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_006_paper"
+      ],
+      "mesh_count": 42,
+      "uv_count": 42,
+      "curve_count": 1,
+      "bounds_m": [
+        -11.050000000000002,
+        0.0,
+        -31.67,
+        -6.450000000000003,
+        3.04,
+        -28.685000000000002
+      ]
+    },
+    {
+      "file": "中文独立模型/传统家具区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_006_furniture"
+      ],
+      "mesh_count": 41,
+      "uv_count": 41,
+      "curve_count": 2,
+      "bounds_m": [
+        7.000000000000003,
+        0.0,
+        -31.67,
+        10.500000000000002,
+        3.04,
+        -29.470999999046327
+      ]
+    },
+    {
+      "file": "中文独立模型/传统织造区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_006_weaving"
+      ],
+      "mesh_count": 58,
+      "uv_count": 58,
+      "curve_count": 3,
+      "bounds_m": [
+        -10.500000000000002,
+        0.0,
+        -41.17,
+        -7.000000000000003,
+        3.04,
+        -38.255
+      ]
+    },
+    {
+      "file": "中文独立模型/家风廉政专题区.fbx",
+      "takes": [],
+      "mesh_count": 86,
+      "uv_count": 86,
+      "curve_count": 0,
+      "bounds_m": [
+        6.945000000000001,
+        -0.0004999999999999983,
+        -41.17,
+        10.555000000000003,
+        3.04,
+        -36.90500000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/非遗民俗区.fbx",
+      "takes": [],
+      "mesh_count": 22,
+      "uv_count": 22,
+      "curve_count": 0,
+      "bounds_m": [
+        -11.050000000000002,
+        0.0,
+        -50.67,
+        -6.450000000000003,
+        3.04,
+        -47.735
+      ]
+    },
+    {
+      "file": "中文独立模型/综合文化实践区.fbx",
+      "takes": [],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 0,
+      "bounds_m": [
+        6.750000000000003,
+        0.0,
+        -50.67,
+        10.750000000000002,
+        3.04,
+        -47.96
+      ]
+    },
+    {
+      "file": "中文独立模型/中式庭院.fbx",
+      "takes": [
+        "Take 001",
+        "timber_window"
+      ],
+      "mesh_count": 255,
+      "uv_count": 255,
+      "curve_count": 1,
+      "bounds_m": [
+        -3.1399999618530274,
+        0.0,
+        -4.2364780128948825,
+        3.1399999618530274,
+        3.7819999790191656,
+        4.536478009196805
+      ]
+    },
+    {
+      "file": "中文独立模型/榫卯工艺区.fbx",
+      "takes": [
+        "Take 001",
+        "mortise_tenon_explode",
+        "mortise_tenon_assembly",
+        "dougong_layers"
+      ],
+      "mesh_count": 34,
+      "uv_count": 34,
+      "curve_count": 20,
+      "bounds_m": [
+        -8.975,
+        0.0,
+        0.8250000000000001,
+        -5.425,
+        1.8539999389648438,
+        2.375
+      ]
+    },
+    {
+      "file": "中文独立模型/青花瓷教学陈列.fbx",
+      "takes": [
+        "Take 001",
+        "porcelain_rotate",
+        "pottery_process"
+      ],
+      "mesh_count": 24,
+      "uv_count": 24,
+      "curve_count": 4,
+      "bounds_m": [
+        9.46,
+        8.881784197001253e-18,
+        -7.955,
+        12.74,
+        1.6535000002384186,
+        -7.045
+      ]
+    },
+    {
+      "file": "中文独立模型/青铜文化区.fbx",
+      "takes": [],
+      "mesh_count": 26,
+      "uv_count": 26,
+      "curve_count": 0,
+      "bounds_m": [
+        -8.675,
+        8.881784197001253e-18,
+        -6.265000000000001,
+        -5.925,
+        1.6535000002384186,
+        -5.335
+      ]
+    },
+    {
+      "file": "中文独立模型/书法文化区.fbx",
+      "takes": [
+        "Take 001",
+        "scroll_unroll"
+      ],
+      "mesh_count": 55,
+      "uv_count": 55,
+      "curve_count": 5,
+      "bounds_m": [
+        5.8,
+        0.0,
+        2.685,
+        9.1,
+        1.004,
+        4.536
+      ]
+    },
+    {
+      "file": "中文独立模型/传统建筑区.fbx",
+      "takes": [],
+      "mesh_count": 15,
+      "uv_count": 15,
+      "curve_count": 0,
+      "bounds_m": [
+        -11.845000000000002,
+        0.0,
+        9.600000000000001,
+        -8.755,
+        2.7,
+        10.920000000000002
+      ]
+    },
+    {
+      "file": "中文独立模型/数字人_文化讲解员.fbx",
+      "takes": [
+        "Take 001",
+        "wing_006_guide_idle",
+        "wing_006_guide_welcome",
+        "wing_006_guide_point",
+        "wing_006_guide_nod",
+        "wing_006_guide_speak",
+        "wing_006_guide_finish"
+      ],
+      "mesh_count": 20,
+      "uv_count": 20,
+      "curve_count": 2,
+      "bounds_m": [
+        3.127776594773362,
+        0.005,
+        11.510258921360744,
+        4.592220922089679,
+        1.8266005912780763,
+        11.970933864600045
+      ]
+    }
+  ]
+}

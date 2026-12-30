@@ -1,0 +1,1756 @@
+{
+  "scene_id": "SE-SCENE-001",
+  "version": "V3",
+  "status": "art-production-candidate",
+  "units": "m",
+  "up_axis": "Y",
+  "source": "model-source\\SE-SCENE-001-V3.ma",
+  "source_sha256": "a15f352ce822567b5e7afa17f01b15429748a6f0f6862bd3bc78823c2b05536d",
+  "exports": [
+    {
+      "key": "Full",
+      "fbx": "fbx\\SE-SCENE-001-V3-Full.fbx",
+      "bytes": 13175184,
+      "sha256": "25e5d09cb9cef9a3bed1c625b82ded6f6222b23826cd33986d1cfaa32b0a553a",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-Full.glb",
+      "glb_sha256": "2af7f44e17693208161ab7cdc4d46da9753ff16101c4802fc67abda09db47663"
+    },
+    {
+      "key": "Architecture",
+      "fbx": "fbx\\SE-SCENE-001-V3-Architecture.fbx",
+      "bytes": 3576784,
+      "sha256": "962e0b41b88d5a0b20590786d0df0d0e819689c2a91eebc118989398c85914a3",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-Architecture.glb",
+      "glb_sha256": "48befcca9868d1401aa6613f483365f8ef31700c51bfe8d33feb903262604284"
+    },
+    {
+      "key": "Exhibition",
+      "fbx": "fbx\\SE-SCENE-001-V3-Exhibition.fbx",
+      "bytes": 10245312,
+      "sha256": "f8989e12b95189eeebf7412f2e9b765436eab41282adc07d3d11357b9076cb41",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-Exhibition.glb",
+      "glb_sha256": "33a13fb50ec57f3af35a7285ece8774cedb9908a120031f871da74975306a1eb"
+    },
+    {
+      "key": "floor",
+      "fbx": "fbx\\SE-SCENE-001-V3-floor.fbx",
+      "bytes": 1203936,
+      "sha256": "9cd1095f1cd4fe4b39efb9fa7ed5bcd8b7f346a5c6aae261f8ef16088e55d5dd",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-floor.glb",
+      "glb_sha256": "87e0d473456e928406da353004f353eec8f84fc1d3e1f8d16539e3194116d264"
+    },
+    {
+      "key": "walls",
+      "fbx": "fbx\\SE-SCENE-001-V3-walls.fbx",
+      "bytes": 634704,
+      "sha256": "09a894444d93b05e47a4c2d20a23587350cb488a4fa85b05fece716c3d030c6c",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-walls.glb",
+      "glb_sha256": "3b4445d9528678d459b398fa8b79035c464296e7f50548e024c080de92ff82b7"
+    },
+    {
+      "key": "ceiling",
+      "fbx": "fbx\\SE-SCENE-001-V3-ceiling.fbx",
+      "bytes": 1076304,
+      "sha256": "759e779d0b31d45737aeea6488a29e9faedf9d817481afb3944b251e0eed9125",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-ceiling.glb",
+      "glb_sha256": "6c16f300ca11a4e4ef2568b7fe50faa23ce71868c33f89e65daa67ec3632d90b"
+    },
+    {
+      "key": "foyer-feature",
+      "fbx": "fbx\\SE-SCENE-001-V3-foyer-feature.fbx",
+      "bytes": 1061328,
+      "sha256": "57297636fa26bd050cd5b7ea84a88cd4c2f8fe3d66cbdf14aef1648df77f1d1e",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-foyer-feature.glb",
+      "glb_sha256": "e1e0f3286beb7a775512b1f830632498ebc702969ea64a539bf1710366c284e7"
+    },
+    {
+      "key": "open-book",
+      "fbx": "fbx\\SE-SCENE-001-V3-open-book.fbx",
+      "bytes": 710432,
+      "sha256": "54fc28baf53d2dd82e8404f09fd5931b8652ced1d0b9697adb624c0e9c663033",
+      "origin": [
+        0,
+        0,
+        13.5
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-open-book.glb",
+      "glb_sha256": "8e8f49e86a071c748eeac6c6adcfbe53c4fc31411388b816c5ecd8eb3b69de93"
+    },
+    {
+      "key": "history-cabinet-1",
+      "fbx": "fbx\\SE-SCENE-001-V3-history-cabinet-1.fbx",
+      "bytes": 768848,
+      "sha256": "8bbea229e7fa7806c6340d77df684255b5344cc78769339137c9003932b50ec0",
+      "origin": [
+        -8.75,
+        0,
+        0.0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-history-cabinet-1.glb",
+      "glb_sha256": "5af3633669550c9ae5e8fc50c4535e2091fa59a92cb7fb3928951266777726d5"
+    },
+    {
+      "key": "history-cabinet-2",
+      "fbx": "fbx\\SE-SCENE-001-V3-history-cabinet-2.fbx",
+      "bytes": 920992,
+      "sha256": "34d60a4fa6807e5f42959918f079df896f20ff507b9fec1178a88d869dd086e8",
+      "origin": [
+        -8.75,
+        0,
+        3
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-history-cabinet-2.glb",
+      "glb_sha256": "1d595dd40d2342d941bfcce75067a7f4bbf2013caa021cf441f888f0891d4e27"
+    },
+    {
+      "key": "history-cabinet-3",
+      "fbx": "fbx\\SE-SCENE-001-V3-history-cabinet-3.fbx",
+      "bytes": 774752,
+      "sha256": "1f79c2463f2ff94657ce58855f845dbc9b486ef8c5dd4345de4f78f0dbfebadf",
+      "origin": [
+        -8.75,
+        0,
+        6.0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-history-cabinet-3.glb",
+      "glb_sha256": "628b908801114a48398776a20f691f280ee477042ddf1f1d63b37e1a3ff1b5f7"
+    },
+    {
+      "key": "history-bench",
+      "fbx": "fbx\\SE-SCENE-001-V3-history-bench.fbx",
+      "bytes": 368096,
+      "sha256": "ba6956561fab513a222caaebe0c42c9f0b35b3b4287cb3c56bc70c845865ec31",
+      "origin": [
+        -5.3,
+        0,
+        -1.4000000000000004
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-history-bench.glb",
+      "glb_sha256": "e7244027f8a41a0845f13479313c3c49c0a5c61328de9335ef779cc00944acdf"
+    },
+    {
+      "key": "zone-history",
+      "fbx": "fbx\\SE-SCENE-001-V3-zone-history.fbx",
+      "bytes": 1500128,
+      "sha256": "9a9593e3b0a3c684437001256588894e109f19ae1e0c5ba198859e6de19dabce",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-zone-history.glb",
+      "glb_sha256": "18b42e84386d994cc024549d62ba640c8810569be9612c1fd65296b7ec638d89"
+    },
+    {
+      "key": "achievement-cabinet-1",
+      "fbx": "fbx\\SE-SCENE-001-V3-achievement-cabinet-1.fbx",
+      "bytes": 769056,
+      "sha256": "a2c127513e30ae4bda0750c1554c23a107072b5cf2fcda4ba746e2807ee46b56",
+      "origin": [
+        -8.75,
+        0,
+        -14.0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-achievement-cabinet-1.glb",
+      "glb_sha256": "eb801828dfc808a0c1cf756ec5781864ed892dea39fd1557033cf5fb983ead54"
+    },
+    {
+      "key": "achievement-cabinet-2",
+      "fbx": "fbx\\SE-SCENE-001-V3-achievement-cabinet-2.fbx",
+      "bytes": 921200,
+      "sha256": "ee9fb3dac2524768fae9e92b64d8cdda8a162b58fc7184169e3822cad56c1a5b",
+      "origin": [
+        -8.75,
+        0,
+        -11
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-achievement-cabinet-2.glb",
+      "glb_sha256": "76037f36b2e808d1be29dbfe4bc9944d125b2487dc03b309226b94741bda8b79"
+    },
+    {
+      "key": "achievement-cabinet-3",
+      "fbx": "fbx\\SE-SCENE-001-V3-achievement-cabinet-3.fbx",
+      "bytes": 774976,
+      "sha256": "31daf46af34ab79c6f2839cd6184bbbe922c3c68516c53e1c45822d3b5f78f84",
+      "origin": [
+        -8.75,
+        0,
+        -8.0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-achievement-cabinet-3.glb",
+      "glb_sha256": "4676172a416a964c238c1a8ce03e2af6aaccf2a76cb89c17e727922e886fc441"
+    },
+    {
+      "key": "achievement-bench",
+      "fbx": "fbx\\SE-SCENE-001-V3-achievement-bench.fbx",
+      "bytes": 368128,
+      "sha256": "df1370a8d35f03610e1941e6342640134c45ec7e279d880a1c4700b0791dad0f",
+      "origin": [
+        -5.3,
+        0,
+        -15.4
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-achievement-bench.glb",
+      "glb_sha256": "217b1e42910ee429aa6ab86096ed9ad10b5acf75cad11ad0eda1a5f7ebe348b5"
+    },
+    {
+      "key": "zone-achievement",
+      "fbx": "fbx\\SE-SCENE-001-V3-zone-achievement.fbx",
+      "bytes": 1500768,
+      "sha256": "329164acd0a291d08e1196f8b619bc1a012eb4c55c7ef821ee0c39ddfb6bf75e",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-zone-achievement.glb",
+      "glb_sha256": "a7f02d272fd01f066fa29817f74ad01118603e700526d56212d2b4af6543ab32"
+    },
+    {
+      "key": "special-cabinet-1",
+      "fbx": "fbx\\SE-SCENE-001-V3-special-cabinet-1.fbx",
+      "bytes": 774752,
+      "sha256": "562f1d26939dfbb7f9d76414926e323428836938919f6db7a5062cc450aeb38f",
+      "origin": [
+        8.75,
+        0,
+        0.0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-special-cabinet-1.glb",
+      "glb_sha256": "bbe1f45af22db5a7b7213c150438749137ed23d3c753cbb1b337dd2cefb53ca6"
+    },
+    {
+      "key": "special-cabinet-2",
+      "fbx": "fbx\\SE-SCENE-001-V3-special-cabinet-2.fbx",
+      "bytes": 768848,
+      "sha256": "0adb8058d008cabc11da05f0d910470d516b7dbcc3f5e28f27ffe97a85d84508",
+      "origin": [
+        8.75,
+        0,
+        3
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-special-cabinet-2.glb",
+      "glb_sha256": "dee2103d40dabd7b1c7f54f819c25d05f0e87a54cad85004d96bcd02896531f1"
+    },
+    {
+      "key": "special-cabinet-3",
+      "fbx": "fbx\\SE-SCENE-001-V3-special-cabinet-3.fbx",
+      "bytes": 920992,
+      "sha256": "8c5c0554dbf272a0d7ede3a43bee1c64a7aa62e5beada0a2eac0a7a19fe255b9",
+      "origin": [
+        8.75,
+        0,
+        6.0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-special-cabinet-3.glb",
+      "glb_sha256": "0b37949a127b32ae68662cae39017983828e88008973747fcd716610ea52aa35"
+    },
+    {
+      "key": "special-bench",
+      "fbx": "fbx\\SE-SCENE-001-V3-special-bench.fbx",
+      "bytes": 368096,
+      "sha256": "85ac02b9550a608df90f64b81d57c98bc143136bae133b38cf972ebd462b1d7f",
+      "origin": [
+        5.3,
+        0,
+        -1.4000000000000004
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-special-bench.glb",
+      "glb_sha256": "e2dc41e64f62a5620cdfb5e9b8ec2c0d9117f83dfd3a354a260c062c6c787026"
+    },
+    {
+      "key": "zone-special",
+      "fbx": "fbx\\SE-SCENE-001-V3-zone-special.fbx",
+      "bytes": 1500128,
+      "sha256": "e5d2fe8b3a633bcf8eca085d6b54a336f861f669820c137a961da70c132aa00a",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-zone-special.glb",
+      "glb_sha256": "8fae8c9078835d7eef24c035df427d26622ee46e7b3dcb5d74fe5904e16ff760"
+    },
+    {
+      "key": "digital-cabinet-1",
+      "fbx": "fbx\\SE-SCENE-001-V3-digital-cabinet-1.fbx",
+      "bytes": 774752,
+      "sha256": "256a1846cf0298205aa8809e1ae44e9921c1270395fd5e60de6600c32139cce4",
+      "origin": [
+        8.75,
+        0,
+        -14.0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-digital-cabinet-1.glb",
+      "glb_sha256": "868029c84d4cc5a6b0ed70a1706a753eaa9d2d913985f61351f71834917781f4"
+    },
+    {
+      "key": "digital-cabinet-2",
+      "fbx": "fbx\\SE-SCENE-001-V3-digital-cabinet-2.fbx",
+      "bytes": 768848,
+      "sha256": "3c068390af63d9f8ded170a30c6da7ddd5828d1d4b5657308ce36200d876ac3c",
+      "origin": [
+        8.75,
+        0,
+        -11
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-digital-cabinet-2.glb",
+      "glb_sha256": "a6477df490779b7f5c8b8df2e176106bb9f952ac7a8c1a06410a04c168402a0a"
+    },
+    {
+      "key": "digital-cabinet-3",
+      "fbx": "fbx\\SE-SCENE-001-V3-digital-cabinet-3.fbx",
+      "bytes": 920992,
+      "sha256": "1c056ebab91a1d17d1efe111f518e12a028cda48b4bf93b7102a6a33baeab595",
+      "origin": [
+        8.75,
+        0,
+        -8.0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-digital-cabinet-3.glb",
+      "glb_sha256": "abe9563d5816a90956054fc416828049e6fa031b132c17537f7b79504d04e0aa"
+    },
+    {
+      "key": "digital-bench",
+      "fbx": "fbx\\SE-SCENE-001-V3-digital-bench.fbx",
+      "bytes": 368096,
+      "sha256": "5b62e7e5e59c9ba1c6ce10e1fda7fbf84906f68a6ee53b6f4d5618a9f91ddc46",
+      "origin": [
+        5.3,
+        0,
+        -15.4
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-digital-bench.glb",
+      "glb_sha256": "bc34739f9144878144aca661121b2839a9d12201790f7054f3b347155363cace"
+    },
+    {
+      "key": "zone-digital",
+      "fbx": "fbx\\SE-SCENE-001-V3-zone-digital.fbx",
+      "bytes": 1500128,
+      "sha256": "7312ea1832676cdf360ef28886846540b38e2298578a4eb743127ac35bbbfaf5",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-zone-digital.glb",
+      "glb_sha256": "8547a09b5df471395368bb7d4efc601c52e40c65772c85b569a365300ed46fb1"
+    },
+    {
+      "key": "digital-console",
+      "fbx": "fbx\\SE-SCENE-001-V3-digital-console.fbx",
+      "bytes": 495584,
+      "sha256": "f8d606db5b0b0fe71fe9dc587c9cbfbf77ec806630a9937d705ce40be262bde7",
+      "origin": [
+        5.5,
+        0,
+        -15.5
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-digital-console.glb",
+      "glb_sha256": "1c4ad161bb9580c2d1820236d15b89c3307f6ff6a7de7c1acc0010ac246a3877"
+    },
+    {
+      "key": "board_01",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_01.fbx",
+      "bytes": 558432,
+      "sha256": "80158d7a6bb426e895ffc02cda86bfa461e18c54d0406364f45dd68f2e710ef0",
+      "origin": [
+        -11.54,
+        0,
+        -16.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_01.glb",
+      "glb_sha256": "57dda2b8f4356c1455d8ddd62035fb407ab16cfa3388d647da87128c43822c00"
+    },
+    {
+      "key": "board_02",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_02.fbx",
+      "bytes": 552528,
+      "sha256": "a4f3fd864fa0d7cf8056378bae117e5446d3a9ef840ef216d60cfb7e1b5689b0",
+      "origin": [
+        -11.54,
+        0,
+        -13.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_02.glb",
+      "glb_sha256": "fd384ac378218c8c1c439efd17c2b532f7ef807192d43013d814d10e68cfdbc6"
+    },
+    {
+      "key": "board_03",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_03.fbx",
+      "bytes": 552192,
+      "sha256": "734d4935f9644af7e97cc3df63c6f4b334301aec62e35dac22c6576ca8aa12ca",
+      "origin": [
+        -11.54,
+        0,
+        -10.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_03.glb",
+      "glb_sha256": "9abcaca4d417c8b9728772d6dad67c34894a895afb871ab19919d02273ab61d7"
+    },
+    {
+      "key": "board_04",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_04.fbx",
+      "bytes": 552976,
+      "sha256": "bd3c47bcc64c109bfdc0bae2c9f25ad931ce4bc00edcb6a4d78ba9b952546032",
+      "origin": [
+        -11.54,
+        0,
+        -7.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_04.glb",
+      "glb_sha256": "2dfb61dad2383497d7cc743f8173c81d025a0295ff8e8df0c5dfe1030fcb4d48"
+    },
+    {
+      "key": "board_05",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_05.fbx",
+      "bytes": 550672,
+      "sha256": "ec5b2d4b935b267fe910f2a51043854599e73083bc2b18ee459d8ff205e77961",
+      "origin": [
+        -11.54,
+        0,
+        -4.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_05.glb",
+      "glb_sha256": "e6ec219e29b1c836a826df1aed9f6c61e5f1b03fcca43f2e0dc09b321f3b72fc"
+    },
+    {
+      "key": "board_06",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_06.fbx",
+      "bytes": 548048,
+      "sha256": "7ac2757f4463c6ef79a6ef219cbb98faf1b3e768d5e652c4d624c446792dc207",
+      "origin": [
+        -11.54,
+        0,
+        -1.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_06.glb",
+      "glb_sha256": "42b8026a4d168e933fbfa2983e9f2a3d6d3a49f23e0f208f23d47f8a8c549ef1"
+    },
+    {
+      "key": "board_07",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_07.fbx",
+      "bytes": 536576,
+      "sha256": "25a0e4bf75f5b8e6730f297c5cbaedacea53cba0df2f520d78f35ceba3ca65bf",
+      "origin": [
+        -11.54,
+        0,
+        1.9
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_07.glb",
+      "glb_sha256": "5bf6f9d6b0d4d07bd200a963665d20ab7cb9359f5266feb7797648dd18410575"
+    },
+    {
+      "key": "board_08",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_08.fbx",
+      "bytes": 552256,
+      "sha256": "877bd0f124fa31b911515b8a3a410207c90e4691e950975f4a6d4a2adaacc508",
+      "origin": [
+        -11.54,
+        0,
+        4.9
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_08.glb",
+      "glb_sha256": "82f69730a1a8b0d6c987c85571f5c8a4bbf7696e512679a9eb6c85643cdf1b91"
+    },
+    {
+      "key": "board_09",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_09.fbx",
+      "bytes": 535584,
+      "sha256": "2f13d6110a231e74d0d9ae9bc3751c6278460c9133eedd20e78b991724df32a3",
+      "origin": [
+        -11.54,
+        0,
+        7.9
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_09.glb",
+      "glb_sha256": "819b249a316ea707b057357ffb046f6339fbdddc79c6064d62ad1b49a23ea14d"
+    },
+    {
+      "key": "board_10",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_10.fbx",
+      "bytes": 544656,
+      "sha256": "91a64c66d389282182fc4264db2cc424b09143155237772aecd8a5cf4d5349ca",
+      "origin": [
+        -11.54,
+        0,
+        10.9
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_10.glb",
+      "glb_sha256": "b62ef21a1f0958d9f04a520c8f9b0174ff6857264813d1d53783f48d15c4775e"
+    },
+    {
+      "key": "board_11",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_11.fbx",
+      "bytes": 546160,
+      "sha256": "aaba807ab5c7b64b4de3a6ada594fc0a206066ba867b3c56f82878f0ec93659f",
+      "origin": [
+        -11.54,
+        0,
+        13.9
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_11.glb",
+      "glb_sha256": "bae72040de54056fdbeb07d0a18ac16260d603f7b879af2ff1dc1e7a3ae1c931"
+    },
+    {
+      "key": "board_12",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_12.fbx",
+      "bytes": 545376,
+      "sha256": "5f329e3e2bb599e7b0a573bf66a8ae18bf3e656734519cc123c5a166aaf55883",
+      "origin": [
+        -11.54,
+        0,
+        16.4
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_12.glb",
+      "glb_sha256": "de873a0aba8d575ae4603f99e559cb8866271c260f5be254b736d27941c83092"
+    },
+    {
+      "key": "board_13",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_13.fbx",
+      "bytes": 548384,
+      "sha256": "f36b3f109fca953a19d78924c709e2c9bea213bc2c9feefa370cb4faa3c52032",
+      "origin": [
+        11.54,
+        0,
+        -16.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_13.glb",
+      "glb_sha256": "d8a8381da70cfd14da848cf523f8bf75e450d4fe479551c9e141349ec7cc20e2"
+    },
+    {
+      "key": "board_14",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_14.fbx",
+      "bytes": 543984,
+      "sha256": "d77fa162a38d26f1dd3dae258e0c04055c7b10371a88c6c6b018cb26a4fffcf3",
+      "origin": [
+        11.54,
+        0,
+        -13.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_14.glb",
+      "glb_sha256": "f5854f9652d96f829388a2c37530b69dba302d86c8057fa7e113b3831a25157c"
+    },
+    {
+      "key": "board_15",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_15.fbx",
+      "bytes": 555280,
+      "sha256": "0aaaf0c2982b1f2abfff472045b7c1d4656e49b08b1aaa9b79ccd0df423de8fd",
+      "origin": [
+        11.54,
+        0,
+        -10.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_15.glb",
+      "glb_sha256": "b6829d73037785161c0622991bf40fc693906e894b738ff0bba1eb28831fc135"
+    },
+    {
+      "key": "board_16",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_16.fbx",
+      "bytes": 539664,
+      "sha256": "9f048beefa5871255b122206e43a7f5d3a0a1890638010e61856c6bb9329d5e8",
+      "origin": [
+        11.54,
+        0,
+        -7.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_16.glb",
+      "glb_sha256": "ea12d57d4e01d8329eec06c8278607fffd0b62188c6c0d25e031b0372264e788"
+    },
+    {
+      "key": "board_17",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_17.fbx",
+      "bytes": 546064,
+      "sha256": "62d9efe0723990b0e99fb4399bb8fe521fd668c00b0d18772ec87448532949e6",
+      "origin": [
+        11.54,
+        0,
+        -4.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_17.glb",
+      "glb_sha256": "be4be30bfc43a58ac1a9334ec26e7081c8ed37722d9154fc58104a75d7c998ec"
+    },
+    {
+      "key": "board_18",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_18.fbx",
+      "bytes": 555440,
+      "sha256": "1efb2866b82e523fbe4c090773385b7457b83144acc485bdf532f499563793d8",
+      "origin": [
+        11.54,
+        0,
+        -1.1
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_18.glb",
+      "glb_sha256": "48f5f681a18556575f11aef0314466f03a7302707a807d8f312806b0f8b9170d"
+    },
+    {
+      "key": "board_19",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_19.fbx",
+      "bytes": 558384,
+      "sha256": "b66be3f56fd58f6f1e18fe01bccff7a33cf596f0719e78ff3b70ddf535a23604",
+      "origin": [
+        11.54,
+        0,
+        1.9
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_19.glb",
+      "glb_sha256": "87938535cf05a67be84a6958d49fcec5b6ae738d1f4e27c247c1582ceb672f6f"
+    },
+    {
+      "key": "board_20",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_20.fbx",
+      "bytes": 544560,
+      "sha256": "9217988c68a342c4e315c6b434ce8e9ed04a3624e1679242510515a17231a0cd",
+      "origin": [
+        11.54,
+        0,
+        4.9
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_20.glb",
+      "glb_sha256": "6ba595e430627e90157855896101a4059c79b843eba454ed0336b74477eae66e"
+    },
+    {
+      "key": "board_21",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_21.fbx",
+      "bytes": 546000,
+      "sha256": "f5fc71f645e3830b76919bc07e457dc42c3a45c9b56510333b1297b3e28df318",
+      "origin": [
+        11.54,
+        0,
+        7.9
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_21.glb",
+      "glb_sha256": "bc7a1e34c9d91ee90296bacab98462e7e9d15d01443112fd6f9f0712ff26999b"
+    },
+    {
+      "key": "board_22",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_22.fbx",
+      "bytes": 540224,
+      "sha256": "2a5317d9f3302314ede187adb5ef2d340e0bdda9017a9016f5e27b24f35f68f7",
+      "origin": [
+        11.54,
+        0,
+        10.9
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_22.glb",
+      "glb_sha256": "a40e7ac1a2342b3879943b12a8d7fb80619094024af62fb5e0c38ac5d2d04820"
+    },
+    {
+      "key": "board_23",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_23.fbx",
+      "bytes": 535136,
+      "sha256": "4b9e9db63d81d719b3550a5ac99cf29e61d9ea60e647ac2bcff4647abe677166",
+      "origin": [
+        11.54,
+        0,
+        13.9
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_23.glb",
+      "glb_sha256": "288a54a702cbfb3cf2a1b8c27cede266e47bb595d6527a39e3d2c0ea8115fb61"
+    },
+    {
+      "key": "board_24",
+      "fbx": "fbx\\SE-SCENE-001-V3-board_24.fbx",
+      "bytes": 543136,
+      "sha256": "bd1a184d818115f149ef81fdb7731fff3fa4d69262a31ba054da0ff5ad3649f3",
+      "origin": [
+        11.54,
+        0,
+        16.4
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-board_24.glb",
+      "glb_sha256": "b40c821f37304568491e71cb5839f33f1dcc27a088a5b711eb97610a2b48779e"
+    },
+    {
+      "key": "V3_BookCase",
+      "fbx": "fbx\\SE-SCENE-001-V3-V3_BookCase.fbx",
+      "bytes": 743488,
+      "sha256": "93f3f7663244c55c2097fc2d02549c77b2c4d390f331156e2b82db4c9a08c82d",
+      "origin": [
+        -6.0,
+        0,
+        -15.2
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-V3_BookCase.glb",
+      "glb_sha256": "fb34a50e8ccec8dd91c1139aa271027ae625fd9f6665f39a43c6eaf6c96ca65d"
+    },
+    {
+      "key": "V3_ScrollCase",
+      "fbx": "fbx\\SE-SCENE-001-V3-V3_ScrollCase.fbx",
+      "bytes": 582576,
+      "sha256": "fd785b537a9f3c2d063beadceacd308d31280bb21a5eacf67b021258d2841f29",
+      "origin": [
+        6.0,
+        0,
+        -15.2
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-V3_ScrollCase.glb",
+      "glb_sha256": "393055fed5a8aaf21694ec2f543d226e1a0f9ab0cb758e56765f06fec93a9544"
+    },
+    {
+      "key": "V3_ModelCase",
+      "fbx": "fbx\\SE-SCENE-001-V3-V3_ModelCase.fbx",
+      "bytes": 755552,
+      "sha256": "d9d2147755aadc4556e69f6c641f70e0b25b1f707b9a158262c0e0aa59e03182",
+      "origin": [
+        -6.0,
+        0,
+        10.4
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-V3_ModelCase.glb",
+      "glb_sha256": "db556d069f4101ccb5fb80c1ab480a88fda871e92d4bca6ea8fe0207d40c4c9d"
+    },
+    {
+      "key": "V3_PotteryCase",
+      "fbx": "fbx\\SE-SCENE-001-V3-V3_PotteryCase.fbx",
+      "bytes": 744912,
+      "sha256": "89631386b3ca6ad09f672c5b65ae0eb4c9fa78791d6d9fb9bdba79554538cffb",
+      "origin": [
+        6.0,
+        0,
+        10.4
+      ],
+      "glb": "glb\\SE-SCENE-001-V3-V3_PotteryCase.glb",
+      "glb_sha256": "3ae66f369e6ae982eef8400e7fd4ec5ed25067fdc49d1445dfc1bc68176cdb84"
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "foyer-intro",
+      "label": "序厅 · 导览",
+      "position": [
+        0,
+        1.45,
+        14.65
+      ],
+      "content": "了解展馆布局，选择历史、成就、专题或数字互动展区。",
+      "target_url": ""
+    },
+    {
+      "id": "history-overview",
+      "label": "历史发展",
+      "position": [
+        -8.75,
+        1.5,
+        3
+      ],
+      "content": "展区导览。正式史料、图片与教学题目须由教师核对后配置。",
+      "target_url": ""
+    },
+    {
+      "id": "history-document",
+      "label": "历史发展 · 文献研读",
+      "position": [
+        -7.75,
+        1.3,
+        0.2999999999999998
+      ],
+      "content": "原创示意文献模型，非真实历史文物。请关联已审核教学资源。",
+      "target_url": ""
+    },
+    {
+      "id": "achievement-overview",
+      "label": "建设成就",
+      "position": [
+        -8.75,
+        1.5,
+        -11
+      ],
+      "content": "展区导览。正式史料、图片与教学题目须由教师核对后配置。",
+      "target_url": ""
+    },
+    {
+      "id": "achievement-document",
+      "label": "建设成就 · 文献研读",
+      "position": [
+        -7.75,
+        1.3,
+        -13.7
+      ],
+      "content": "原创示意文献模型，非真实历史文物。请关联已审核教学资源。",
+      "target_url": ""
+    },
+    {
+      "id": "special-overview",
+      "label": "专题教育",
+      "position": [
+        8.75,
+        1.5,
+        3
+      ],
+      "content": "展区导览。正式史料、图片与教学题目须由教师核对后配置。",
+      "target_url": ""
+    },
+    {
+      "id": "special-document",
+      "label": "专题教育 · 文献研读",
+      "position": [
+        7.75,
+        1.3,
+        0.2999999999999998
+      ],
+      "content": "原创示意文献模型，非真实历史文物。请关联已审核教学资源。",
+      "target_url": ""
+    },
+    {
+      "id": "digital-overview",
+      "label": "数字互动",
+      "position": [
+        8.75,
+        1.5,
+        -11
+      ],
+      "content": "展区导览。正式史料、图片与教学题目须由教师核对后配置。",
+      "target_url": ""
+    },
+    {
+      "id": "digital-document",
+      "label": "数字互动 · 文献研读",
+      "position": [
+        7.75,
+        1.3,
+        -13.7
+      ],
+      "content": "原创示意文献模型，非真实历史文物。请关联已审核教学资源。",
+      "target_url": ""
+    },
+    {
+      "id": "digital-task",
+      "label": "互动任务",
+      "position": [
+        5.5,
+        1.5,
+        -14.4
+      ],
+      "content": "教学任务入口占位，须绑定真实课程任务后方可发布。",
+      "target_url": ""
+    },
+    {
+      "id": "board-01-foyer-intro",
+      "label": "展馆导言",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        -16.1
+      ],
+      "content": "本展馆以中国革命、建设、改革和新时代发展为主线，结合文献、图像示意、空间模型与数字互动，帮助学习者理解历史进程中的选择、奋斗与责任。展陈内容以教学大纲和经审核资料为准。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-02-history-background",
+      "label": "近代中国社会背景",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        -13.1
+      ],
+      "content": "近代中国面临深重社会矛盾和民族危机，不同社会力量先后探索救亡图存道路。学习时应结合时代条件分析各种主张的局限，理解先进分子寻找新思想、新道路的历史必然性。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-03-may-fourth",
+      "label": "五四运动",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        -10.1
+      ],
+      "content": "五四运动是近代中国青年和社会各界关注国家命运的重要历史事件。它推动了新思想传播和新的社会力量成长。展板以教学示意方式呈现，具体日期、人物与图片须经权威资料复核。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-04-marxism-spread",
+      "label": "马克思主义在中国的传播",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        -7.1
+      ],
+      "content": "马克思主义在中国的传播，为先进分子认识社会问题、组织社会力量提供了新的理论工具。学习这一主题要联系当时的社会环境、报刊传播和青年群体的实践活动。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-05-party-founding",
+      "label": "中国共产党成立",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        -4.1
+      ],
+      "content": "中国共产党成立是中国革命史上的重要里程碑。展陈重点呈现建党的历史条件、组织准备和初心使命，引导学习者理解为什么中国共产党能够承担起民族独立和人民解放的历史任务。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-06-first-congress",
+      "label": "中共一大历史背景",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        -1.1
+      ],
+      "content": "中共一大召开前，各地共产党早期组织开展了理论宣传、工人运动和组织建设工作。具体代表、会址和会议过程应结合权威党史资料核对，模型与图文仅作教学示意。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-07-early-practice",
+      "label": "早期革命实践",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        1.9
+      ],
+      "content": "早期革命实践把理论学习同工人、农民和青年运动结合起来，在艰难条件下探索组织群众、发动群众的方法，为后续革命实践积累了经验。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-08-bases",
+      "label": "革命根据地",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        4.9
+      ],
+      "content": "革命根据地的建立体现了从中国实际出发探索革命道路的实践。展陈以地图示意、建筑模型和文献摘录帮助学习者认识根据地建设、群众工作与革命斗争之间的关系。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-09-long-march",
+      "label": "长征历程",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        7.9
+      ],
+      "content": "长征展现了坚定理想信念、顽强意志和群众纪律。展陈用路线示意、地形模型与口述史摘要组织学习，引导学习者理解困难环境中的组织力与精神力量。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-10-zunyi",
+      "label": "遵义会议",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        10.9
+      ],
+      "content": "遵义会议在革命事业面临严峻考验时召开，是党的历史上一个具有转折意义的重要会议。具体会议内容、参与人员和历史评价应以权威党史资料为准。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-11-resistance",
+      "label": "抗日战争历史背景",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        13.9
+      ],
+      "content": "抗日战争是中国人民反抗外来侵略、争取民族独立的重要历史阶段。展陈以时间轴、地图和文献摘录组织学习，重点理解民族团结、群众动员与持久抗战。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-12-yanan",
+      "label": "延安时期",
+      "position": [
+        -10.739999999999998,
+        1.95,
+        16.4
+      ],
+      "content": "延安时期形成了丰富的理论成果、组织经验和优良作风。学习该主题应把握理论学习、群众路线、调查研究与艰苦奋斗之间的联系，避免以单一故事替代整体历史。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-13-liberation-war",
+      "label": "解放战争",
+      "position": [
+        10.739999999999998,
+        1.95,
+        -16.1
+      ],
+      "content": "解放战争的胜利是多种历史因素共同作用的结果。展陈以战役地图、群众支前和组织建设为线索，引导学习者理解人民立场、战略判断与组织动员的重要意义。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-14-new-china",
+      "label": "中华人民共和国成立",
+      "position": [
+        10.739999999999998,
+        1.95,
+        -13.1
+      ],
+      "content": "中华人民共和国成立标志着中国人民站起来了，国家进入新的历史时期。展板以国家建设、社会变革和人民生活改善为线索，呈现新的历史任务与奋斗方向。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-15-construction",
+      "label": "社会主义建设",
+      "position": [
+        10.739999999999998,
+        1.95,
+        -10.1
+      ],
+      "content": "社会主义建设是在复杂条件下展开的长期探索。展陈以制度建立、产业发展、教育文化和城乡生活为线索，引导学习者用历史眼光理解探索成就与经验教训。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-16-industrialization",
+      "label": "工业化建设",
+      "position": [
+        10.739999999999998,
+        1.95,
+        -7.1
+      ],
+      "content": "工业化建设为经济社会发展奠定了重要基础。展板用产业结构示意、工程模型和劳动者故事组织内容，强调技术、组织与人才在国家建设中的作用。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-17-reform-background",
+      "label": "改革开放历史背景",
+      "position": [
+        10.739999999999998,
+        1.95,
+        -4.1
+      ],
+      "content": "改革开放是在国家发展面临新任务、人民期待新变化的背景下展开的伟大实践。学习时应结合时代条件理解解放思想、实事求是和制度创新的意义。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-18-reform-development",
+      "label": "改革开放发展历程",
+      "position": [
+        10.739999999999998,
+        1.95,
+        -1.1
+      ],
+      "content": "改革开放推动经济、社会、科技和文化等领域发生深刻变化。展陈以时间轴、城市模型和产业案例组织学习，所有统计数据均须使用有来源的正式资料。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-19-social-development",
+      "label": "经济社会发展",
+      "position": [
+        10.739999999999998,
+        1.95,
+        1.9
+      ],
+      "content": "基础设施建设、公共服务改善和城乡联系加强，构成了经济社会发展的重要图景。展板以模型和比较图呈现变化，避免使用无来源的数字或虚构案例。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-20-innovation",
+      "label": "科技创新与发展",
+      "position": [
+        10.739999999999998,
+        1.95,
+        4.9
+      ],
+      "content": "科技创新是国家发展的重要支撑。展陈通过科研装置示意、关键部件模型和科学家故事，展示自主创新、协同攻关和成果转化的实践路径。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-21-new-era",
+      "label": "新时代历史成就",
+      "position": [
+        10.739999999999998,
+        1.95,
+        7.9
+      ],
+      "content": "新时代的发展成就是全党全国各族人民团结奋斗的结果。展板重点呈现高质量发展、脱贫攻坚、生态文明和民生改善等主题，具体事实与数据需经正式材料审核。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-22-youth",
+      "label": "教育与青年责任",
+      "position": [
+        10.739999999999998,
+        1.95,
+        10.9
+      ],
+      "content": "教育引导青年认识国家发展、社会责任和个人成长之间的关系。学习展板鼓励学生结合专业学习、社会实践和志愿服务，形成可执行的学习与行动清单。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-23-discussion",
+      "label": "学习讨论",
+      "position": [
+        10.739999999999998,
+        1.95,
+        13.9
+      ],
+      "content": "围绕展陈主题提出可讨论的问题，区分事实、解释和价值判断。建议课堂采用小组讨论、证据引用和观点复盘，训练学生形成有依据的分析。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "board-24-summary",
+      "label": "参观总结",
+      "position": [
+        10.739999999999998,
+        1.95,
+        16.4
+      ],
+      "content": "参观结束后，学生可从重要事件、人物精神、发展成就和青年责任四个角度完成学习总结，并将问题带入课程讨论。正式教学评价应结合课程目标实施。（教学示意内容，正式事实和图片来源待课程审核。）",
+      "target_url": ""
+    },
+    {
+      "id": "exhibit-documents",
+      "label": "文献档案",
+      "position": [
+        -6.0,
+        1.45,
+        -14.0
+      ],
+      "content": "观察展品结构，并结合展板内容完成学习记录。",
+      "target_url": ""
+    },
+    {
+      "id": "exhibit-scroll",
+      "label": "历史卷轴",
+      "position": [
+        6.0,
+        1.45,
+        -14.0
+      ],
+      "content": "观察展品结构，并结合展板内容完成学习记录。",
+      "target_url": ""
+    },
+    {
+      "id": "exhibit-model",
+      "label": "纪念建筑模型",
+      "position": [
+        -6.0,
+        1.45,
+        11.6
+      ],
+      "content": "观察展品结构，并结合展板内容完成学习记录。",
+      "target_url": ""
+    },
+    {
+      "id": "exhibit-pottery",
+      "label": "主题器皿",
+      "position": [
+        6.0,
+        1.45,
+        11.6
+      ],
+      "content": "观察展品结构，并结合展板内容完成学习记录。",
+      "target_url": ""
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "position": [
+        -4.8,
+        2.1,
+        16.0
+      ],
+      "target": [
+        -0.5,
+        1.72,
+        11.0
+      ],
+      "focal_length": 22
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "position": [
+        7.0,
+        2.05,
+        12.3
+      ],
+      "target": [
+        8.9,
+        1.7,
+        -1.0
+      ],
+      "focal_length": 20
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "position": [
+        -6.1,
+        1.9,
+        6.4
+      ],
+      "target": [
+        -11.35,
+        1.7,
+        1.4
+      ],
+      "focal_length": 21
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "position": [
+        6.8,
+        2.1,
+        16.5
+      ],
+      "target": [
+        0,
+        1.45,
+        13.1
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_TopStructure",
+      "position": [
+        42,
+        43,
+        48
+      ],
+      "target": [
+        0,
+        0.6,
+        0
+      ],
+      "focal_length": 40
+    },
+    {
+      "name": "CAM_Digital",
+      "position": [
+        6.9,
+        1.9,
+        -11.8
+      ],
+      "target": [
+        5.5,
+        1.7,
+        -16.5
+      ],
+      "focal_length": 24
+    }
+  ],
+  "collision_proxies": [
+    {
+      "name": "COL_West",
+      "size": [
+        0.25,
+        5.4,
+        36
+      ],
+      "position": [
+        -11.875,
+        2.7,
+        0
+      ]
+    },
+    {
+      "name": "COL_East",
+      "size": [
+        0.25,
+        5.4,
+        36
+      ],
+      "position": [
+        11.875,
+        2.7,
+        0
+      ]
+    },
+    {
+      "name": "COL_North",
+      "size": [
+        24,
+        5.4,
+        0.25
+      ],
+      "position": [
+        0,
+        2.7,
+        -17.875
+      ]
+    },
+    {
+      "name": "COL_SouthL",
+      "size": [
+        10,
+        5.4,
+        0.25
+      ],
+      "position": [
+        -7,
+        2.7,
+        17.875
+      ]
+    },
+    {
+      "name": "COL_SouthR",
+      "size": [
+        10,
+        5.4,
+        0.25
+      ],
+      "position": [
+        7,
+        2.7,
+        17.875
+      ]
+    },
+    {
+      "name": "COL_SpineW0",
+      "size": [
+        0.22,
+        5.4,
+        4
+      ],
+      "position": [
+        -2,
+        2.7,
+        -16.0
+      ]
+    },
+    {
+      "name": "COL_SpineW1",
+      "size": [
+        0.22,
+        5.4,
+        4
+      ],
+      "position": [
+        -2,
+        2.7,
+        -9.0
+      ]
+    },
+    {
+      "name": "COL_SpineW2",
+      "size": [
+        0.22,
+        5.4,
+        5
+      ],
+      "position": [
+        -2,
+        2.7,
+        -0.5
+      ]
+    },
+    {
+      "name": "COL_SpineW3",
+      "size": [
+        0.22,
+        5.4,
+        5
+      ],
+      "position": [
+        -2,
+        2.7,
+        7.5
+      ]
+    },
+    {
+      "name": "COL_SpineE0",
+      "size": [
+        0.22,
+        5.4,
+        4
+      ],
+      "position": [
+        2,
+        2.7,
+        -16.0
+      ]
+    },
+    {
+      "name": "COL_SpineE1",
+      "size": [
+        0.22,
+        5.4,
+        4
+      ],
+      "position": [
+        2,
+        2.7,
+        -9.0
+      ]
+    },
+    {
+      "name": "COL_SpineE2",
+      "size": [
+        0.22,
+        5.4,
+        5
+      ],
+      "position": [
+        2,
+        2.7,
+        -0.5
+      ]
+    },
+    {
+      "name": "COL_SpineE3",
+      "size": [
+        0.22,
+        5.4,
+        5
+      ],
+      "position": [
+        2,
+        2.7,
+        7.5
+      ]
+    },
+    {
+      "name": "COL_GalleryW",
+      "size": [
+        9.75,
+        5.4,
+        0.22
+      ],
+      "position": [
+        -7,
+        2.7,
+        -4
+      ]
+    },
+    {
+      "name": "COL_GalleryE",
+      "size": [
+        9.75,
+        5.4,
+        0.22
+      ],
+      "position": [
+        7,
+        2.7,
+        -4
+      ]
+    },
+    {
+      "name": "COL_FoyerFeature",
+      "size": [
+        4.35,
+        4.7,
+        0.28
+      ],
+      "position": [
+        0,
+        2.35,
+        11.8
+      ]
+    },
+    {
+      "name": "COL_OpenBook",
+      "size": [
+        3.4,
+        1.15,
+        1.55
+      ],
+      "position": [
+        0,
+        0.575,
+        13.5
+      ]
+    },
+    {
+      "name": "COL_history-cabinet-1",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        0.0
+      ]
+    },
+    {
+      "name": "COL_history-cabinet-2",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        3
+      ]
+    },
+    {
+      "name": "COL_history-cabinet-3",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        6.0
+      ]
+    },
+    {
+      "name": "COL_history-bench",
+      "size": [
+        1.85,
+        0.55,
+        0.58
+      ],
+      "position": [
+        -5.3,
+        0.275,
+        -1.4000000000000004
+      ]
+    },
+    {
+      "name": "COL_achievement-cabinet-1",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        -14.0
+      ]
+    },
+    {
+      "name": "COL_achievement-cabinet-2",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        -11
+      ]
+    },
+    {
+      "name": "COL_achievement-cabinet-3",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        -8.75,
+        0.74,
+        -8.0
+      ]
+    },
+    {
+      "name": "COL_achievement-bench",
+      "size": [
+        1.85,
+        0.55,
+        0.58
+      ],
+      "position": [
+        -5.3,
+        0.275,
+        -15.4
+      ]
+    },
+    {
+      "name": "COL_special-cabinet-1",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        0.0
+      ]
+    },
+    {
+      "name": "COL_special-cabinet-2",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        3
+      ]
+    },
+    {
+      "name": "COL_special-cabinet-3",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        6.0
+      ]
+    },
+    {
+      "name": "COL_special-bench",
+      "size": [
+        1.85,
+        0.55,
+        0.58
+      ],
+      "position": [
+        5.3,
+        0.275,
+        -1.4000000000000004
+      ]
+    },
+    {
+      "name": "COL_digital-cabinet-1",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        -14.0
+      ]
+    },
+    {
+      "name": "COL_digital-cabinet-2",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        -11
+      ]
+    },
+    {
+      "name": "COL_digital-cabinet-3",
+      "size": [
+        0.86,
+        1.48,
+        1.86
+      ],
+      "position": [
+        8.75,
+        0.74,
+        -8.0
+      ]
+    },
+    {
+      "name": "COL_digital-bench",
+      "size": [
+        1.85,
+        0.55,
+        0.58
+      ],
+      "position": [
+        5.3,
+        0.275,
+        -15.4
+      ]
+    },
+    {
+      "name": "COL_DigitalConsole",
+      "size": [
+        2.2,
+        1.12,
+        0.98
+      ],
+      "position": [
+        5.5,
+        0.56,
+        -15.5
+      ]
+    },
+    {
+      "name": "COL_V3_BookCase",
+      "size": [
+        1.55,
+        1.72,
+        0.72
+      ],
+      "position": [
+        -6.0,
+        0.86,
+        -15.2
+      ]
+    },
+    {
+      "name": "COL_V3_ScrollCase",
+      "size": [
+        1.55,
+        1.72,
+        0.72
+      ],
+      "position": [
+        6.0,
+        0.86,
+        -15.2
+      ]
+    },
+    {
+      "name": "COL_V3_ModelCase",
+      "size": [
+        1.55,
+        1.72,
+        0.72
+      ],
+      "position": [
+        -6.0,
+        0.86,
+        10.4
+      ]
+    },
+    {
+      "name": "COL_V3_PotteryCase",
+      "size": [
+        1.55,
+        1.72,
+        0.72
+      ],
+      "position": [
+        6.0,
+        0.86,
+        10.4
+      ]
+    }
+  ],
+  "mesh_count": 1438,
+  "license_note": "Original procedural meshes and board layouts; Chinese font rasterization and final source review required before commercial release."
+}

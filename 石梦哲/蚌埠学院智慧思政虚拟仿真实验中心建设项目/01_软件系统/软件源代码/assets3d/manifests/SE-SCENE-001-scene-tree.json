@@ -1,0 +1,2569 @@
+{
+  "sceneId": "SE-SCENE-001",
+  "upAxis": "Y",
+  "units": "meters",
+  "nodes": [
+    {
+      "name": "ARCH_LeftWallLower",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|ARCH_LeftWallLower",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "ARCH_LeftWallUpper",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|ARCH_LeftWallUpper",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "ARCH_RightWallLower",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|ARCH_RightWallLower",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "ARCH_RightWallUpper",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|ARCH_RightWallUpper",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "ARCH_BackWall",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|ARCH_BackWall",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_FrontLeftWall",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|ENTRY_FrontLeftWall",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_FrontRightWall",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|ENTRY_FrontRightWall",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_FrontLintel",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|ENTRY_FrontLintel",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_L_WallRib_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_L_WallRib_01",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_L_WallRib_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_L_WallRib_02",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_L_WallRib_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_L_WallRib_03",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_L_WallRib_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_L_WallRib_04",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_L_WallRib_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_L_WallRib_05",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_L_WallRib_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_L_WallRib_06",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_L_WallRib_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_L_WallRib_07",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_L_WallRib_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_L_WallRib_08",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_L_WallRib_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_L_WallRib_09",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_L_WallRib_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_L_WallRib_10",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_R_WallRib_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_R_WallRib_01",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_R_WallRib_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_R_WallRib_02",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_R_WallRib_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_R_WallRib_03",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_R_WallRib_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_R_WallRib_04",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_R_WallRib_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_R_WallRib_05",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_R_WallRib_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_R_WallRib_06",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_R_WallRib_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_R_WallRib_07",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_R_WallRib_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_R_WallRib_08",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_R_WallRib_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_R_WallRib_09",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "TRIM_R_WallRib_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL|TRIM_R_WallRib_10",
+      "parent": "GRP_ARCHITECTURE_SHELL",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_ARCHITECTURE_SHELL",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ARCHITECTURE_SHELL",
+      "parent": "GRP_ARCHITECTURE",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_BaseA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_BaseA",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_BaseB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_BaseB",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Shaft",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Shaft",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Flute_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Flute_01",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Flute_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Flute_02",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Flute_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Flute_03",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Flute_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Flute_04",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Flute_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Flute_05",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Flute_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Flute_06",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Flute_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Flute_07",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Flute_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Flute_08",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Flute_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Flute_09",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_Flute_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_Flute_10",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_CapitalA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_CapitalA",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01L_CapitalB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L|COL_01L_CapitalB",
+      "parent": "ASSET_COLUMN_01L",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_COLUMN_01L",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01L",
+      "parent": "GRP_COLUMNS",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_BaseA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_BaseA",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_BaseB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_BaseB",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Shaft",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Shaft",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Flute_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Flute_01",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Flute_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Flute_02",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Flute_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Flute_03",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Flute_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Flute_04",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Flute_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Flute_05",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Flute_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Flute_06",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Flute_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Flute_07",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Flute_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Flute_08",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Flute_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Flute_09",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_Flute_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_Flute_10",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_CapitalA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_CapitalA",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_01R_CapitalB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R|COL_01R_CapitalB",
+      "parent": "ASSET_COLUMN_01R",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_COLUMN_01R",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_01R",
+      "parent": "GRP_COLUMNS",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_BaseA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_BaseA",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_BaseB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_BaseB",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Shaft",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Shaft",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Flute_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Flute_01",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Flute_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Flute_02",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Flute_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Flute_03",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Flute_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Flute_04",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Flute_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Flute_05",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Flute_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Flute_06",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Flute_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Flute_07",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Flute_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Flute_08",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Flute_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Flute_09",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_Flute_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_Flute_10",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_CapitalA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_CapitalA",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02L_CapitalB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L|COL_02L_CapitalB",
+      "parent": "ASSET_COLUMN_02L",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_COLUMN_02L",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02L",
+      "parent": "GRP_COLUMNS",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_BaseA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_BaseA",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_BaseB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_BaseB",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Shaft",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Shaft",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Flute_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Flute_01",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Flute_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Flute_02",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Flute_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Flute_03",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Flute_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Flute_04",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Flute_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Flute_05",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Flute_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Flute_06",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Flute_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Flute_07",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Flute_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Flute_08",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Flute_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Flute_09",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_Flute_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_Flute_10",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_CapitalA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_CapitalA",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_02R_CapitalB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R|COL_02R_CapitalB",
+      "parent": "ASSET_COLUMN_02R",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_COLUMN_02R",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_02R",
+      "parent": "GRP_COLUMNS",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_BaseA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_BaseA",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_BaseB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_BaseB",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Shaft",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Shaft",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Flute_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Flute_01",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Flute_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Flute_02",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Flute_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Flute_03",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Flute_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Flute_04",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Flute_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Flute_05",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Flute_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Flute_06",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Flute_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Flute_07",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Flute_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Flute_08",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Flute_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Flute_09",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_Flute_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_Flute_10",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_CapitalA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_CapitalA",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03L_CapitalB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L|COL_03L_CapitalB",
+      "parent": "ASSET_COLUMN_03L",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_COLUMN_03L",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03L",
+      "parent": "GRP_COLUMNS",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_BaseA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_BaseA",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_BaseB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_BaseB",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Shaft",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Shaft",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Flute_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Flute_01",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Flute_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Flute_02",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Flute_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Flute_03",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Flute_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Flute_04",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Flute_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Flute_05",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Flute_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Flute_06",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Flute_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Flute_07",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Flute_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Flute_08",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Flute_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Flute_09",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_Flute_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_Flute_10",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_CapitalA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_CapitalA",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_03R_CapitalB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R|COL_03R_CapitalB",
+      "parent": "ASSET_COLUMN_03R",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_COLUMN_03R",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_03R",
+      "parent": "GRP_COLUMNS",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_BaseA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_BaseA",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_BaseB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_BaseB",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Shaft",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Shaft",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Flute_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Flute_01",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Flute_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Flute_02",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Flute_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Flute_03",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Flute_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Flute_04",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Flute_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Flute_05",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Flute_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Flute_06",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Flute_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Flute_07",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Flute_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Flute_08",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Flute_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Flute_09",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_Flute_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_Flute_10",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_CapitalA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_CapitalA",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04L_CapitalB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L|COL_04L_CapitalB",
+      "parent": "ASSET_COLUMN_04L",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_COLUMN_04L",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04L",
+      "parent": "GRP_COLUMNS",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_BaseA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_BaseA",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_BaseB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_BaseB",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Shaft",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Shaft",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Flute_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Flute_01",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Flute_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Flute_02",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Flute_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Flute_03",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Flute_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Flute_04",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Flute_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Flute_05",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Flute_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Flute_06",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Flute_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Flute_07",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Flute_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Flute_08",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Flute_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Flute_09",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_Flute_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_Flute_10",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_CapitalA",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_CapitalA",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "COL_04R_CapitalB",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R|COL_04R_CapitalB",
+      "parent": "ASSET_COLUMN_04R",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_COLUMN_04R",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS|ASSET_COLUMN_04R",
+      "parent": "GRP_COLUMNS",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_COLUMNS",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_COLUMNS",
+      "parent": "GRP_ARCHITECTURE",
+      "type": "transform"
+    },
+    {
+      "name": "ARCH_FloorSlab",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|ARCH_FloorSlab",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "ARCH_FloorBorderNorth",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|ARCH_FloorBorderNorth",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "ARCH_FloorBorderSouth",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|ARCH_FloorBorderSouth",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "ARCH_FloorBorderWest",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|ARCH_FloorBorderWest",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "ARCH_FloorBorderEast",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|ARCH_FloorBorderEast",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "ARCH_AxisRoute",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|ARCH_AxisRoute",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamX_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamX_01",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamX_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamX_02",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamX_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamX_03",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamX_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamX_04",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamX_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamX_05",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamX_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamX_06",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamZ_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamZ_01",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamZ_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamZ_02",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamZ_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamZ_03",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamZ_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamZ_04",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamZ_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamZ_05",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamZ_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamZ_06",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_SeamZ_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_SeamZ_07",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_MedallionRim",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_MedallionRim",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "FLOOR_MedallionInner",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR|FLOOR_MedallionInner",
+      "parent": "GRP_FLOOR",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_FLOOR",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_FLOOR",
+      "parent": "GRP_ARCHITECTURE",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_Base",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_Base",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_CentralSpine",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_CentralSpine",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_CrossBeam_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_CrossBeam_01",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_CrossBeam_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_CrossBeam_02",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_CrossBeam_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_CrossBeam_03",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_CrossBeam_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_CrossBeam_04",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_CrossBeam_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_CrossBeam_05",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_LongBeam_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_LongBeam_01",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_LongBeam_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_LongBeam_02",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_LongBeam_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_LongBeam_03",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_LongBeam_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_LongBeam_04",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_LongBeam_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_LongBeam_05",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_LongBeam_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_LongBeam_06",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "CEIL_OvalCoffer",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING|CEIL_OvalCoffer",
+      "parent": "GRP_CEILING",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_CEILING",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_CEILING",
+      "parent": "GRP_ARCHITECTURE",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_OuterLeftPier",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_OuterLeftPier",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_OuterRightPier",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_OuterRightPier",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_Header",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_Header",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_GoldLine",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_GoldLine",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_Step_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_Step_01",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_Step_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_Step_02",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_Step_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_Step_03",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_DoorLeftRedGlass",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_DoorLeftRedGlass",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_DoorRightRedGlass",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_DoorRightRedGlass",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_Mullion__2_55",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_Mullion__2_55",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_Mullion__0_72",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_Mullion__0_72",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_Mullion__0_73",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_Mullion__0_73",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "ENTRY_Mullion__2_56",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY|ENTRY_Mullion__2_56",
+      "parent": "GRP_ENTRY",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_ENTRY",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE|GRP_ENTRY",
+      "parent": "GRP_ARCHITECTURE",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_ARCHITECTURE",
+      "path": "|SE_SCENE_001_ROOT|GRP_ARCHITECTURE",
+      "parent": "SE_SCENE_001_ROOT",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_WallBackdrop",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_WallBackdrop",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_GoldFrameTop",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_GoldFrameTop",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_GoldFrameBottom",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_GoldFrameBottom",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_GoldFrameLeft",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_GoldFrameLeft",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_GoldFrameRight",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_GoldFrameRight",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_01",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_02",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_03",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_04",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_05",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_06",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_07",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_08",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_08",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_09",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_09",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_10",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_10",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_11",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_11",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_12",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_12",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_13",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_13",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_14",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_14",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_15",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_15",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_16",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_16",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_17",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_17",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_18",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_18",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_19",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_19",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_20",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_20",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_21",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_21",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_22",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_22",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_23",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_23",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_24",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_24",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_SunRay_25",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_SunRay_25",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HERO_InscriptionTexture",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HERO_InscriptionTexture",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_HERO_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|HOTSPOT_HERO_01",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_001_Frame",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_001|ASSET_DISPLAY_PANEL_001_Frame",
+      "parent": "ASSET_DISPLAY_PANEL_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_001_Screen",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_001|ASSET_DISPLAY_PANEL_001_Screen",
+      "parent": "ASSET_DISPLAY_PANEL_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_001_CaptionBar",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_001|ASSET_DISPLAY_PANEL_001_CaptionBar",
+      "parent": "ASSET_DISPLAY_PANEL_001",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_DISPLAY_PANEL_001",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_001|HOTSPOT_DISPLAY_PANEL_001",
+      "parent": "ASSET_DISPLAY_PANEL_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_001_TitleTexture",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_001|ASSET_DISPLAY_PANEL_001_TitleTexture",
+      "parent": "ASSET_DISPLAY_PANEL_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_001",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_001",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_002_Frame",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_002|ASSET_DISPLAY_PANEL_002_Frame",
+      "parent": "ASSET_DISPLAY_PANEL_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_002_Screen",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_002|ASSET_DISPLAY_PANEL_002_Screen",
+      "parent": "ASSET_DISPLAY_PANEL_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_002_CaptionBar",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_002|ASSET_DISPLAY_PANEL_002_CaptionBar",
+      "parent": "ASSET_DISPLAY_PANEL_002",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_DISPLAY_PANEL_002",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_002|HOTSPOT_DISPLAY_PANEL_002",
+      "parent": "ASSET_DISPLAY_PANEL_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_002_TitleTexture",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_002|ASSET_DISPLAY_PANEL_002_TitleTexture",
+      "parent": "ASSET_DISPLAY_PANEL_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_002",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_002",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_003_Frame",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_003|ASSET_DISPLAY_PANEL_003_Frame",
+      "parent": "ASSET_DISPLAY_PANEL_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_003_Screen",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_003|ASSET_DISPLAY_PANEL_003_Screen",
+      "parent": "ASSET_DISPLAY_PANEL_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_003_CaptionBar",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_003|ASSET_DISPLAY_PANEL_003_CaptionBar",
+      "parent": "ASSET_DISPLAY_PANEL_003",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_DISPLAY_PANEL_003",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_003|HOTSPOT_DISPLAY_PANEL_003",
+      "parent": "ASSET_DISPLAY_PANEL_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_003_TitleTexture",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_003|ASSET_DISPLAY_PANEL_003_TitleTexture",
+      "parent": "ASSET_DISPLAY_PANEL_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_003",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_003",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_004_Frame",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_004|ASSET_DISPLAY_PANEL_004_Frame",
+      "parent": "ASSET_DISPLAY_PANEL_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_004_Screen",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_004|ASSET_DISPLAY_PANEL_004_Screen",
+      "parent": "ASSET_DISPLAY_PANEL_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_004_CaptionBar",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_004|ASSET_DISPLAY_PANEL_004_CaptionBar",
+      "parent": "ASSET_DISPLAY_PANEL_004",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_DISPLAY_PANEL_004",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_004|HOTSPOT_DISPLAY_PANEL_004",
+      "parent": "ASSET_DISPLAY_PANEL_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_004_TitleTexture",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_004|ASSET_DISPLAY_PANEL_004_TitleTexture",
+      "parent": "ASSET_DISPLAY_PANEL_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_DISPLAY_PANEL_004",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS|ASSET_DISPLAY_PANEL_004",
+      "parent": "GRP_TIMELINE_EXHIBITS",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_TIMELINE_EXHIBITS",
+      "path": "|SE_SCENE_001_ROOT|GRP_TIMELINE_EXHIBITS",
+      "parent": "SE_SCENE_001_ROOT",
+      "type": "transform"
+    },
+    {
+      "name": "SCULPTURE_PedestalLower",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_SCULPTURE_001|SCULPTURE_PedestalLower",
+      "parent": "ASSET_SCULPTURE_001",
+      "type": "transform"
+    },
+    {
+      "name": "SCULPTURE_PedestalMiddle",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_SCULPTURE_001|SCULPTURE_PedestalMiddle",
+      "parent": "ASSET_SCULPTURE_001",
+      "type": "transform"
+    },
+    {
+      "name": "SCULPTURE_PedestalTop",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_SCULPTURE_001|SCULPTURE_PedestalTop",
+      "parent": "ASSET_SCULPTURE_001",
+      "type": "transform"
+    },
+    {
+      "name": "SCULPTURE_OriginLoop_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_SCULPTURE_001|SCULPTURE_OriginLoop_01",
+      "parent": "ASSET_SCULPTURE_001",
+      "type": "transform"
+    },
+    {
+      "name": "SCULPTURE_OriginLoop_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_SCULPTURE_001|SCULPTURE_OriginLoop_02",
+      "parent": "ASSET_SCULPTURE_001",
+      "type": "transform"
+    },
+    {
+      "name": "SCULPTURE_OriginLoop_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_SCULPTURE_001|SCULPTURE_OriginLoop_03",
+      "parent": "ASSET_SCULPTURE_001",
+      "type": "transform"
+    },
+    {
+      "name": "SCULPTURE_GoldOrbit",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_SCULPTURE_001|SCULPTURE_GoldOrbit",
+      "parent": "ASSET_SCULPTURE_001",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_CENTER_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_SCULPTURE_001|HOTSPOT_CENTER_01",
+      "parent": "ASSET_SCULPTURE_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_SCULPTURE_001",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_SCULPTURE_001",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_Plinth",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_Plinth",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_Body",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_Body",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_Top",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_Top",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_GlassFront",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_GlassFront",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_GlassLeft",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_GlassLeft",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_GlassRight",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_GlassRight",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_Canopy",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_Canopy",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_Mullion_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_Mullion_01",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_Mullion_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_Mullion_02",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_Mullion_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_Mullion_03",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_Mullion_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_Mullion_04",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001_Artifact",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|ASSET_CABINET_001_Artifact",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_CAB_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001|HOTSPOT_CAB_01",
+      "parent": "ASSET_CABINET_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_001",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_001",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_Plinth",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_Plinth",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_Body",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_Body",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_Top",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_Top",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_GlassFront",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_GlassFront",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_GlassLeft",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_GlassLeft",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_GlassRight",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_GlassRight",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_Canopy",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_Canopy",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_Mullion_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_Mullion_01",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_Mullion_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_Mullion_02",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_Mullion_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_Mullion_03",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_Mullion_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_Mullion_04",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002_Artifact",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|ASSET_CABINET_002_Artifact",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_CAB_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002|HOTSPOT_CAB_02",
+      "parent": "ASSET_CABINET_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_002",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_002",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_Plinth",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_Plinth",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_Body",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_Body",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_Top",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_Top",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_GlassFront",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_GlassFront",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_GlassLeft",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_GlassLeft",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_GlassRight",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_GlassRight",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_Canopy",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_Canopy",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_Mullion_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_Mullion_01",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_Mullion_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_Mullion_02",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_Mullion_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_Mullion_03",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_Mullion_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_Mullion_04",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003_Artifact",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|ASSET_CABINET_003_Artifact",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_CAB_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003|HOTSPOT_CAB_03",
+      "parent": "ASSET_CABINET_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_003",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_003",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_Plinth",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_Plinth",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_Body",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_Body",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_Top",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_Top",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_GlassFront",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_GlassFront",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_GlassLeft",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_GlassLeft",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_GlassRight",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_GlassRight",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_Canopy",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_Canopy",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_Mullion_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_Mullion_01",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_Mullion_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_Mullion_02",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_Mullion_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_Mullion_03",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_Mullion_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_Mullion_04",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004_Artifact",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|ASSET_CABINET_004_Artifact",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_CAB_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004|HOTSPOT_CAB_04",
+      "parent": "ASSET_CABINET_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_CABINET_004",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|ASSET_CABINET_004",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "PLINTH_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|PLINTH_01",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "PLINTH_01_Object",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|PLINTH_01_Object",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_PLINTH_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|HOTSPOT_PLINTH_01",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "PLINTH_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|PLINTH_02",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "PLINTH_02_Object",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|PLINTH_02_Object",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_PLINTH_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|HOTSPOT_PLINTH_02",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "PLINTH_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|PLINTH_03",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "PLINTH_03_Object",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|PLINTH_03_Object",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_PLINTH_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|HOTSPOT_PLINTH_03",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "PLINTH_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|PLINTH_04",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "PLINTH_04_Object",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|PLINTH_04_Object",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "HOTSPOT_PLINTH_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A|HOTSPOT_PLINTH_04",
+      "parent": "GRP_EXHIBITION_A",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_EXHIBITION_A",
+      "path": "|SE_SCENE_001_ROOT|GRP_EXHIBITION_A",
+      "parent": "SE_SCENE_001_ROOT",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_001_Seat",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_001|ASSET_BENCH_001_Seat",
+      "parent": "ASSET_BENCH_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_001_Frame",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_001|ASSET_BENCH_001_Frame",
+      "parent": "ASSET_BENCH_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_001_Leg_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_001|ASSET_BENCH_001_Leg_01",
+      "parent": "ASSET_BENCH_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_001_Leg_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_001|ASSET_BENCH_001_Leg_02",
+      "parent": "ASSET_BENCH_001",
+      "type": "transform"
+    },
+    {
+      "name": "COL_ASSET_BENCH_001_Collision",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_001|COL_ASSET_BENCH_001_Collision",
+      "parent": "ASSET_BENCH_001",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_001",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_001",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_002_Seat",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_002|ASSET_BENCH_002_Seat",
+      "parent": "ASSET_BENCH_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_002_Frame",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_002|ASSET_BENCH_002_Frame",
+      "parent": "ASSET_BENCH_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_002_Leg_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_002|ASSET_BENCH_002_Leg_01",
+      "parent": "ASSET_BENCH_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_002_Leg_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_002|ASSET_BENCH_002_Leg_02",
+      "parent": "ASSET_BENCH_002",
+      "type": "transform"
+    },
+    {
+      "name": "COL_ASSET_BENCH_002_Collision",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_002|COL_ASSET_BENCH_002_Collision",
+      "parent": "ASSET_BENCH_002",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_002",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_002",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_003_Seat",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_003|ASSET_BENCH_003_Seat",
+      "parent": "ASSET_BENCH_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_003_Frame",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_003|ASSET_BENCH_003_Frame",
+      "parent": "ASSET_BENCH_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_003_Leg_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_003|ASSET_BENCH_003_Leg_01",
+      "parent": "ASSET_BENCH_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_003_Leg_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_003|ASSET_BENCH_003_Leg_02",
+      "parent": "ASSET_BENCH_003",
+      "type": "transform"
+    },
+    {
+      "name": "COL_ASSET_BENCH_003_Collision",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_003|COL_ASSET_BENCH_003_Collision",
+      "parent": "ASSET_BENCH_003",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_003",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_003",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_004_Seat",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_004|ASSET_BENCH_004_Seat",
+      "parent": "ASSET_BENCH_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_004_Frame",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_004|ASSET_BENCH_004_Frame",
+      "parent": "ASSET_BENCH_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_004_Leg_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_004|ASSET_BENCH_004_Leg_01",
+      "parent": "ASSET_BENCH_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_004_Leg_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_004|ASSET_BENCH_004_Leg_02",
+      "parent": "ASSET_BENCH_004",
+      "type": "transform"
+    },
+    {
+      "name": "COL_ASSET_BENCH_004_Collision",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_004|COL_ASSET_BENCH_004_Collision",
+      "parent": "ASSET_BENCH_004",
+      "type": "transform"
+    },
+    {
+      "name": "ASSET_BENCH_004",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|ASSET_BENCH_004",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_01",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_01_Soil",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_01_Soil",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_01_Leaf_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_01_Leaf_01",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_01_Leaf_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_01_Leaf_02",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_01_Leaf_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_01_Leaf_03",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_01_Leaf_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_01_Leaf_04",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_01_Leaf_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_01_Leaf_05",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_01_Leaf_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_01_Leaf_06",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_01_Leaf_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_01_Leaf_07",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_02",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_02_Soil",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_02_Soil",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_02_Leaf_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_02_Leaf_01",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_02_Leaf_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_02_Leaf_02",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_02_Leaf_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_02_Leaf_03",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_02_Leaf_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_02_Leaf_04",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_02_Leaf_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_02_Leaf_05",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_02_Leaf_06",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_02_Leaf_06",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "PLANTER_02_Leaf_07",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE|PLANTER_02_Leaf_07",
+      "parent": "GRP_FURNITURE",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_FURNITURE",
+      "path": "|SE_SCENE_001_ROOT|GRP_FURNITURE",
+      "parent": "SE_SCENE_001_ROOT",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_01_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_01_01",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_01_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_01_02",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_01_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_01_03",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_01_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_01_04",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_01_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_01_05",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_02_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_02_01",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_02_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_02_02",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_02_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_02_03",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_02_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_02_04",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_02_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_02_05",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_03_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_03_01",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_03_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_03_02",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_03_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_03_03",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_03_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_03_04",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_03_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_03_05",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_04_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_04_01",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_04_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_04_02",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_04_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_04_03",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_04_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_04_04",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_04_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_04_05",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_05_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_05_01",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_05_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_05_02",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_05_03",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_05_03",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_05_04",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_05_04",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_Ceiling_05_05",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_Ceiling_05_05",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_SculptureSpot_01",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_SculptureSpot_01",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "LGT_SculptureSpot_02",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING|LGT_SculptureSpot_02",
+      "parent": "GRP_LIGHTING",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_LIGHTING",
+      "path": "|SE_SCENE_001_ROOT|GRP_LIGHTING",
+      "parent": "SE_SCENE_001_ROOT",
+      "type": "transform"
+    },
+    {
+      "name": "CAM_Entrance",
+      "path": "|SE_SCENE_001_ROOT|GRP_CAMERAS|CAM_Entrance",
+      "parent": "GRP_CAMERAS",
+      "type": "transform"
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "path": "|SE_SCENE_001_ROOT|GRP_CAMERAS|CAM_InteriorWide",
+      "parent": "GRP_CAMERAS",
+      "type": "transform"
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "path": "|SE_SCENE_001_ROOT|GRP_CAMERAS|CAM_KeyExhibit",
+      "parent": "GRP_CAMERAS",
+      "type": "transform"
+    },
+    {
+      "name": "CAM_TopStructure",
+      "path": "|SE_SCENE_001_ROOT|GRP_CAMERAS|CAM_TopStructure",
+      "parent": "GRP_CAMERAS",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_CAMERAS",
+      "path": "|SE_SCENE_001_ROOT|GRP_CAMERAS",
+      "parent": "SE_SCENE_001_ROOT",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_INTERACTION_METADATA",
+      "path": "|SE_SCENE_001_ROOT|GRP_INTERACTION_METADATA",
+      "parent": "SE_SCENE_001_ROOT",
+      "type": "transform"
+    },
+    {
+      "name": "COL_HallFloor",
+      "path": "|SE_SCENE_001_ROOT|GRP_COLLISION_PROXIES|COL_HallFloor",
+      "parent": "GRP_COLLISION_PROXIES",
+      "type": "transform"
+    },
+    {
+      "name": "COL_BackWall",
+      "path": "|SE_SCENE_001_ROOT|GRP_COLLISION_PROXIES|COL_BackWall",
+      "parent": "GRP_COLLISION_PROXIES",
+      "type": "transform"
+    },
+    {
+      "name": "COL_LeftWall",
+      "path": "|SE_SCENE_001_ROOT|GRP_COLLISION_PROXIES|COL_LeftWall",
+      "parent": "GRP_COLLISION_PROXIES",
+      "type": "transform"
+    },
+    {
+      "name": "COL_RightWall",
+      "path": "|SE_SCENE_001_ROOT|GRP_COLLISION_PROXIES|COL_RightWall",
+      "parent": "GRP_COLLISION_PROXIES",
+      "type": "transform"
+    },
+    {
+      "name": "GRP_COLLISION_PROXIES",
+      "path": "|SE_SCENE_001_ROOT|GRP_COLLISION_PROXIES",
+      "parent": "SE_SCENE_001_ROOT",
+      "type": "transform"
+    }
+  ]
+}

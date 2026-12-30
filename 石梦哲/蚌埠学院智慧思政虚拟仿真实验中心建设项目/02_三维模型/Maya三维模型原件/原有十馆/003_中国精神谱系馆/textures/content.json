@@ -1,0 +1,194 @@
+{
+  "scene_id": "SE-SCENE-003",
+  "title": "中国精神谱系馆",
+  "subtitle": "信念 · 奋斗 · 创造 · 奉献",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创图形与教学示意。引述的法律和地方史条目附资料来源，正式课程出版前由负责人复核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-003-B01",
+      "title": "序厅与精神坐标",
+      "subtitle": "中国精神谱系馆 · 序厅",
+      "body": "精神谱系馆以理想信念、爱国主义、奋斗奉献和改革创新为主线，帮助学习者理解精神品质与时代实践的联系。",
+      "topic": "序厅",
+      "hotspot_id": "se-scene-003-topic-01"
+    },
+    {
+      "id": "SE-SCENE-003-B02",
+      "title": "精神谱系概述",
+      "subtitle": "中国精神谱系馆 · 总体认识",
+      "body": "学习精神谱系应联系具体历史条件、人物行动和社会实践，避免只记忆口号或脱离语境的口号式表达。",
+      "topic": "总体认识",
+      "hotspot_id": "se-scene-003-topic-02"
+    },
+    {
+      "id": "SE-SCENE-003-B03",
+      "title": "理想信念",
+      "subtitle": "中国精神谱系馆 · 理想信念",
+      "body": "理想信念展区关注目标认同、价值选择与长期行动之间的关系，并设置情境讨论与自我反思任务。",
+      "topic": "理想信念",
+      "hotspot_id": "se-scene-003-topic-03"
+    },
+    {
+      "id": "SE-SCENE-003-B04",
+      "title": "爱国主义",
+      "subtitle": "中国精神谱系馆 · 爱国主义",
+      "body": "爱国主义需要与理性认识、国家发展和公共责任结合。展陈不采用未经授权的历史图片。",
+      "topic": "爱国主义",
+      "hotspot_id": "se-scene-003-topic-04"
+    },
+    {
+      "id": "SE-SCENE-003-B05",
+      "title": "改革创新",
+      "subtitle": "中国精神谱系馆 · 改革创新",
+      "body": "改革创新展区从问题发现、持续试验、协同攻关和成果转化四个环节组织学习。",
+      "topic": "改革创新",
+      "hotspot_id": "se-scene-003-topic-05"
+    },
+    {
+      "id": "SE-SCENE-003-B06",
+      "title": "奋斗奉献",
+      "subtitle": "中国精神谱系馆 · 奋斗奉献",
+      "body": "奋斗精神通过劳动实践、岗位责任和公共服务体现。学习者可记录身边的真实实践案例。",
+      "topic": "奋斗奉献",
+      "hotspot_id": "se-scene-003-topic-06"
+    },
+    {
+      "id": "SE-SCENE-003-B07",
+      "title": "科学家精神",
+      "subtitle": "中国精神谱系馆 · 科学精神",
+      "body": "科学家精神展区采用原创科研装置示意与问题链，不虚构人物事迹或不具来源的数据。",
+      "topic": "科学精神",
+      "hotspot_id": "se-scene-003-topic-07"
+    },
+    {
+      "id": "SE-SCENE-003-B08",
+      "title": "劳动精神",
+      "subtitle": "中国精神谱系馆 · 劳动实践",
+      "body": "劳动教育展区关注技能形成、团队协作、质量意识与安全生产，并配置可讨论的实践情境。",
+      "topic": "劳动实践",
+      "hotspot_id": "se-scene-003-topic-08"
+    },
+    {
+      "id": "SE-SCENE-003-B09",
+      "title": "脱贫攻坚精神",
+      "subtitle": "中国精神谱系馆 · 脱贫攻坚",
+      "body": "展区以调查研究、精准施策、群众参与和持续发展为主题，正式案例与数据待权威资料审核。",
+      "topic": "脱贫攻坚",
+      "hotspot_id": "se-scene-003-topic-09"
+    },
+    {
+      "id": "SE-SCENE-003-B10",
+      "title": "精神人物叙事",
+      "subtitle": "中国精神谱系馆 · 人物故事",
+      "body": "人物故事应说明材料来源并保护个人隐私。学习重点是行动选择、时代条件与精神品质之间的关系。",
+      "topic": "人物故事",
+      "hotspot_id": "se-scene-003-topic-10"
+    },
+    {
+      "id": "SE-SCENE-003-B11",
+      "title": "沉浸式精神环廊",
+      "subtitle": "中国精神谱系馆 · 沉浸环廊",
+      "body": "环廊通过连续图文、节点灯光与讨论问题形成学习路径，学生可选择主题进行对照阅读。",
+      "topic": "沉浸环廊",
+      "hotspot_id": "se-scene-003-topic-11"
+    },
+    {
+      "id": "SE-SCENE-003-B12",
+      "title": "当代实践",
+      "subtitle": "中国精神谱系馆 · 实践转化",
+      "body": "将精神学习转化为可执行行动：提出一个问题、查找可靠资料、完成一次服务或形成一项改进建议。",
+      "topic": "实践转化",
+      "hotspot_id": "se-scene-003-topic-12"
+    },
+    {
+      "id": "SE-SCENE-003-B13",
+      "title": "伟大建党精神",
+      "body": "联系建党历史，从理想信念、使命担当、奋斗精神和人民立场四个角度概括伟大建党精神的历史内涵。",
+      "topic": "伟大建党精神",
+      "hotspot_id": "se-scene-003-topic-13"
+    },
+    {
+      "id": "SE-SCENE-003-B14",
+      "title": "井冈山精神",
+      "body": "阅读井冈山革命根据地相关课程资料，从实际条件、道路探索和群众工作三个层面理解历史实践。",
+      "topic": "井冈山精神",
+      "hotspot_id": "se-scene-003-topic-14"
+    },
+    {
+      "id": "SE-SCENE-003-B15",
+      "title": "长征精神",
+      "body": "将学习材料放回具体时间与地理条件，理解队伍在困难环境中的信念坚持、组织协作和群众联系。",
+      "topic": "长征精神",
+      "hotspot_id": "se-scene-003-topic-15"
+    },
+    {
+      "id": "SE-SCENE-003-B16",
+      "title": "延安精神",
+      "body": "围绕实事求是、为人民服务和自力更生设置问题，寻找教学材料中与这些主题相对应的具体实践。",
+      "topic": "延安精神",
+      "hotspot_id": "se-scene-003-topic-16"
+    },
+    {
+      "id": "SE-SCENE-003-B17",
+      "title": "西柏坡精神",
+      "body": "学习西柏坡时期的工作重心和组织准备，讨论如何在形势变化中保持清醒、纪律与责任意识。",
+      "topic": "西柏坡精神",
+      "hotspot_id": "se-scene-003-topic-17"
+    },
+    {
+      "id": "SE-SCENE-003-B18",
+      "title": "雷锋精神",
+      "body": "以服务他人和岗位尽责为讨论切入点，从行动的持续性、真实效果和参与者反馈评议实践活动。",
+      "topic": "雷锋精神",
+      "hotspot_id": "se-scene-003-topic-18"
+    },
+    {
+      "id": "SE-SCENE-003-B19",
+      "title": "两弹一星精神",
+      "body": "从关键技术攻关、分工协作、试验条件和人才培养，理解科研任务为何需要跨专业长期配合。",
+      "topic": "两弹一星精神",
+      "hotspot_id": "se-scene-003-topic-19",
+      "source": {
+        "title": "中国政府网",
+        "url": "https://www.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-003-B20",
+      "title": "新时代精神主题",
+      "body": "从脱贫攻坚、载人航天等专题中选择案例，比较目标、时代条件、组织方式和公共价值。",
+      "topic": "新时代精神主题",
+      "hotspot_id": "se-scene-003-topic-20"
+    },
+    {
+      "id": "SE-SCENE-003-B21",
+      "title": "人物证据墙",
+      "body": "以一篇经过核实的人物材料为起点，分别写出时代情境、行动选择和可追溯的出处。",
+      "topic": "人物证据墙",
+      "hotspot_id": "se-scene-003-topic-21"
+    },
+    {
+      "id": "SE-SCENE-003-B22",
+      "title": "专题比较",
+      "body": "选取两个历史专题，用相同的问题比较具体任务、资源条件与协同方式，记录共同点和差异。",
+      "topic": "专题比较",
+      "hotspot_id": "se-scene-003-topic-22"
+    },
+    {
+      "id": "SE-SCENE-003-B23",
+      "title": "共同体与实践",
+      "body": "选择一项校园公共服务，确定参与者与受益人，列出可观察结果和收集反馈的方式。",
+      "topic": "共同体与实践",
+      "hotspot_id": "se-scene-003-topic-23"
+    },
+    {
+      "id": "SE-SCENE-003-B24",
+      "title": "沉浸环廊复盘",
+      "body": "从各专题选取两条展项证据，写出一段有出处的解释，并提出一个尚需核实的问题。",
+      "topic": "沉浸环廊复盘",
+      "hotspot_id": "se-scene-003-topic-24"
+    }
+  ],
+  "licensing": "项目原创纹样和示意图。中文字体来自本机 Microsoft YaHei，未随资产分发字体文件。"
+}

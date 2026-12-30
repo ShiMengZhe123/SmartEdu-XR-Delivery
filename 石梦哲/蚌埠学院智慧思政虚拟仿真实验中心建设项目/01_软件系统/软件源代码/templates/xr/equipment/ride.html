@@ -1,0 +1,33 @@
+{% extends "xr/equipment/base.html" %}
+{% load static %}
+{% block title %}{{ activity.title }} | SmartEdu{% endblock %}
+{% block equipment_head %}{% include "xr/equipment/scene_imports.html" %}{% endblock %}
+{% block equipment_content %}
+  <header class="xr-page-heading"><div>
+    <h1>{{ activity.title }}</h1><p>{{ scene.title }} · {{ activity.goal }}</p>
+  </div></header>
+  <section class="equipment-panel" data-ride>
+    <p>当前输入为浏览器模拟速度。到达教学点后可播放本机讲解。</p>
+    <div class="equipment-stage"><canvas data-equipment-scene aria-label="三维骑行场馆"></canvas></div>
+    <p data-load-state role="status">正在加载三维路线。</p>
+    <div class="equipment-controls">
+      <label>模拟速度 <input type="range" min="0" max="18" step="1" value="10" data-speed disabled></label>
+      <output data-speed-value>10 公里/小时</output>
+      <button class="button button-primary" type="button" data-start disabled>开始骑行</button>
+      <button class="button button-secondary" type="button" data-restart disabled>回到起点</button>
+    </div>
+    <progress aria-label="到站进度" data-distance max="1" value="0"></progress>
+    <div data-station class="equipment-station" hidden>
+      <h2>{{ ride_config.zone }}</h2>
+      <p>{{ activity.observe }}</p>
+      <div class="equipment-controls">
+        <button class="button button-secondary" type="button" data-narration="{% url 'xr:equipment_narration' activity.id %}">播放本机讲解</button>
+        <a class="button button-primary" href="{% url 'xr:practice_detail' activity.id %}">进入原有实训并提交</a>
+      </div>
+      <audio controls hidden data-station-audio></audio>
+      <p role="status" data-audio-state></p>
+    </div>
+  </section>
+  {{ ride_config|json_script:"equipment-ride-config" }}
+  <script src="{% static 'js/xr-equipment-ride.js' %}" type="module"></script>
+{% endblock %}

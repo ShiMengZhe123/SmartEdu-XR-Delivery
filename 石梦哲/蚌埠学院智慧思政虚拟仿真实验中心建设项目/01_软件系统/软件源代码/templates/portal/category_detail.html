@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ category.name }} | SmartEdu{% endblock %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{% static 'css/public-portal.css' %}">
+{% endblock %}
+
+{% block content %}
+<article class="category-public-page">
+  <nav class="public-breadcrumb" aria-label="栏目路径">
+    <a href="{% url 'portal:home' %}">首页</a>
+    {% for item in breadcrumbs %}
+      <span aria-hidden="true">/</span>
+      {% if forloop.last %}
+        <span aria-current="page">{{ item.name }}</span>
+      {% else %}
+        <a href="{{ item.get_absolute_url }}">{{ item.name }}</a>
+      {% endif %}
+    {% endfor %}
+  </nav>
+
+  <header class="category-public-header">
+    <p class="public-section-index">学院栏目</p>
+    <h1>{{ category.name }}</h1>
+    {% if category.description %}
+      <p>{{ category.description }}</p>
+    {% else %}
+      <p>浏览该栏目下的公开内容与相关服务。</p>
+    {% endif %}
+  </header>
+
+  {% if child_categories %}
+    <section class="child-category-grid" aria-label="下级栏目">
+      {% for child in child_categories %}
+        <a href="{{ child.get_absolute_url }}">
+          <span>下级栏目</span>
+          <strong>{{ child.name }}</strong>
+          <p>{{ child.description|default:"查看栏目内容" }}</p>
+        </a>
+      {% endfor %}
+    </section>
+  {% endif %}
+
+  {% if resource_items %}
+    <section class="category-article-list" aria-label="{{ category.name }}教学资源">
+      {% for item in resource_items %}
+        <article>
+          <div>
+            <p class="public-section-index">{{ item.resource_type }}</p>
+            <h2><a href="{{ item.url }}">{{ item.title }}</a></h2>
+            <p>{{ item.summary }}</p>
+            <a class="hero-text-link" href="{{ item.url }}">进入所属课程</a>
+          </div>
+        </article>
+      {% endfor %}
+    </section>
+  {% endif %}
+
+  {% if simulation_items %}
+    <section class="category-article-list" aria-label="{{ category.name }}虚拟实训">
+      {% for item in simulation_items %}
+        <article>
+          <div>
+            <p class="public-section-index">虚拟仿真实训</p>
+            <h2><a href="{{ item.url }}">{{ item.title }}</a></h2>
+            <p>{{ item.summary }}</p>
+            <a class="hero-text-link" href="{{ item.url }}">进入三维教学空间</a>
+          </div>
+        </article>
+      {% endfor %}
+    </section>
+  {% endif %}
+
+  {% if articles %}
+    <section class="category-article-list" aria-label="{{ category.name }}公开文章">
+      {% for article in articles %}
+        <article>
+          {% if article.cover %}<a class="category-article-cover" href="{{ article.get_absolute_url }}"><img src="{% url 'portal:article_cover' article.pk %}" alt=""></a>{% endif %}
+          <div><p class="public-section-index">{{ article.category.name }} · {{ article.published_at|date:"Y年n月j日" }}</p><h2><a href="{{ article.get_absolute_url }}">{{ article.title }}</a></h2><p>{{ article.summary }}</p><a class="hero-text-link" href="{{ article.get_absolute_url }}">阅读全文</a></div>
+        </article>
+      {% endfor %}
+    </section>
+    {% if page_obj.paginator.num_pages > 1 %}
+      <nav class="public-pagination" aria-label="文章分页">
+        {% if page_obj.has_previous %}<a href="?page={{ page_obj.previous_page_number }}">上一页</a>{% endif %}
+        <span>第 {{ page_obj.number }} / {{ page_obj.paginator.num_pages }} 页</span>
+        {% if page_obj.has_next %}<a href="?page={{ page_obj.next_page_number }}">下一页</a>{% endif %}
+      </nav>
+    {% endif %}
+  {% elif not resource_items and not simulation_items %}
+    <section class="category-content-empty">
+      {% include "portal/partials/empty_state.html" with class_name="empty-state-wide" status="内容待发布" title="该栏目暂无公开文章" description="经审核发布且栏目公开的图文内容会在这里按时间展示。" %}
+    </section>
+  {% endif %}
+</article>
+{% endblock %}

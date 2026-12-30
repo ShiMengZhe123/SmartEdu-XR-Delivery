@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartEdu XR 三维资产验证</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./style.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main class="viewer-shell">
+      <header class="viewer-header">
+        <div>
+          <p class="eyebrow">SMARTEDU XR · MAYA 资产验证</p>
+          <h1>原创思政教育虚拟展厅技术原型</h1>
+          <p>验证 Maya 2025 导出模型的比例、层级、材质、坐标和对象拾取能力。</p>
+        </div>
+        <div class="status-chip" id="load-status" role="status">正在加载三维场景</div>
+      </header>
+
+      <section class="viewer-canvas" aria-label="三维展厅预览">
+        <canvas id="scene-canvas"></canvas>
+        <div class="viewer-toolbar" aria-label="场景视图">
+          <button type="button" data-view="overview">全景视图</button>
+          <button type="button" data-view="entrance">入口视角</button>
+          <button type="button" data-view="ceiling">俯视结构</button>
+        </div>
+        <aside class="asset-panel">
+          <p class="panel-label">场景检查</p>
+          <dl>
+            <div><dt>网格</dt><dd id="mesh-count">—</dd></div>
+            <div><dt>对象节点</dt><dd id="node-count">—</dd></div>
+            <div><dt>材质</dt><dd id="material-count">—</dd></div>
+            <div><dt>场景尺寸</dt><dd id="scene-size">—</dd></div>
+          </dl>
+          <div class="selection">
+            <span>当前选中</span>
+            <strong id="selected-object">尚未选择对象</strong>
+            <p id="selected-help">单击展品、展板或建筑构件，验证对象级拾取。</p>
+          </div>
+          <p class="prototype-note">技术原型，不计入正式十套教学场景；当前不提供 VR 播放声明。</p>
+        </aside>
+      </section>
+    </main>
+    <script type="module" src="./viewer.js"></script>
+  </body>
+</html>

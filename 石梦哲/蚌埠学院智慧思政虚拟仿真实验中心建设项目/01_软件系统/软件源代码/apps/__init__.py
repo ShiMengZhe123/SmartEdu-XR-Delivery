@@ -1,0 +1,1 @@
+"""SmartEdu modular monolith applications."""

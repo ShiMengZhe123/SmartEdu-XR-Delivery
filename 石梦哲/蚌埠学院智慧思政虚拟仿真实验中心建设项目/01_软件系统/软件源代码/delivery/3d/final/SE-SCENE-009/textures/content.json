@@ -1,0 +1,190 @@
+{
+  "scene_id": "SE-SCENE-009",
+  "title": "乡村振兴实践馆",
+  "subtitle": "产业 · 人才 · 文化 · 生态 · 组织",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创图形与教学示意。引述的法律和地方史条目附资料来源，正式课程出版前由负责人复核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-009-B01",
+      "title": "序厅与实践图谱",
+      "subtitle": "乡村振兴实践馆 · 实践导览",
+      "body": "乡村振兴实践馆从产业、人才、文化、生态和组织五个维度建立学习框架。",
+      "topic": "实践导览",
+      "hotspot_id": "se-scene-009-topic-01"
+    },
+    {
+      "id": "SE-SCENE-009-B02",
+      "title": "乡村振兴总览",
+      "subtitle": "乡村振兴实践馆 · 总体认识",
+      "body": "乡村发展需要结合资源条件、人口结构、公共服务和生态环境进行系统分析。",
+      "topic": "总体认识",
+      "hotspot_id": "se-scene-009-topic-02"
+    },
+    {
+      "id": "SE-SCENE-009-B03",
+      "title": "产业振兴",
+      "subtitle": "乡村振兴实践馆 · 产业",
+      "body": "产业展区通过种植、加工、流通和服务链条，讨论产品价值、组织方式与市场风险。",
+      "topic": "产业",
+      "hotspot_id": "se-scene-009-topic-03"
+    },
+    {
+      "id": "SE-SCENE-009-B04",
+      "title": "人才振兴",
+      "subtitle": "乡村振兴实践馆 · 人才",
+      "body": "人才展区关注本地培养、返乡创业、技术服务和持续学习。",
+      "topic": "人才",
+      "hotspot_id": "se-scene-009-topic-04"
+    },
+    {
+      "id": "SE-SCENE-009-B05",
+      "title": "文化振兴",
+      "subtitle": "乡村振兴实践馆 · 文化",
+      "body": "乡村文化保护应尊重地方记忆、社区意愿和非遗权益，正式资料待审核。",
+      "topic": "文化",
+      "hotspot_id": "se-scene-009-topic-05"
+    },
+    {
+      "id": "SE-SCENE-009-B06",
+      "title": "生态振兴",
+      "subtitle": "乡村振兴实践馆 · 生态",
+      "body": "生态展区围绕水资源、土壤、废弃物和能源利用建立环境观察任务。",
+      "topic": "生态",
+      "hotspot_id": "se-scene-009-topic-06"
+    },
+    {
+      "id": "SE-SCENE-009-B07",
+      "title": "农田系统",
+      "subtitle": "乡村振兴实践馆 · 农田",
+      "body": "农田模型用于观察地块、灌排、道路、防护与作物布局之间的关系。",
+      "topic": "农田",
+      "hotspot_id": "se-scene-009-topic-07"
+    },
+    {
+      "id": "SE-SCENE-009-B08",
+      "title": "温室设施",
+      "subtitle": "乡村振兴实践馆 · 温室",
+      "body": "温室通过采光、通风、温湿度控制和灌溉支持生产，模型参数不代表实际设备性能。",
+      "topic": "温室",
+      "hotspot_id": "se-scene-009-topic-08"
+    },
+    {
+      "id": "SE-SCENE-009-B09",
+      "title": "道路与桥梁",
+      "subtitle": "乡村振兴实践馆 · 交通设施",
+      "body": "道路和桥梁改善通行与公共服务覆盖，展区以真实空间关系组织讨论。",
+      "topic": "交通设施",
+      "hotspot_id": "se-scene-009-topic-09"
+    },
+    {
+      "id": "SE-SCENE-009-B10",
+      "title": "农业设备",
+      "subtitle": "乡村振兴实践馆 · 农业设备",
+      "body": "农业设备展区展示动力、作业、运输和检测装置，并设置安全操作提示。",
+      "topic": "农业设备",
+      "hotspot_id": "se-scene-009-topic-10"
+    },
+    {
+      "id": "SE-SCENE-009-B11",
+      "title": "村庄规划",
+      "subtitle": "乡村振兴实践馆 · 村庄规划",
+      "body": "村庄规划需统筹居住、产业、公共服务、生态和防灾，并通过沙盘比较不同方案。",
+      "topic": "村庄规划",
+      "hotspot_id": "se-scene-009-topic-11"
+    },
+    {
+      "id": "SE-SCENE-009-B12",
+      "title": "实践调查",
+      "subtitle": "乡村振兴实践馆 · 调查任务",
+      "body": "学生可选择一项乡村议题完成访谈提纲、现场观察、资料核验和改进建议。",
+      "topic": "调查任务",
+      "hotspot_id": "se-scene-009-topic-12"
+    },
+    {
+      "id": "SE-SCENE-009-B13",
+      "title": "院落与民居",
+      "body": "观察屋面排水、门窗方向和院落动线，讨论住宅使用、生产储藏与公共通行之间的关系。",
+      "topic": "院落与民居",
+      "hotspot_id": "se-scene-009-topic-13"
+    },
+    {
+      "id": "SE-SCENE-009-B14",
+      "title": "瓦屋面",
+      "body": "跟踪降水沿坡面、檐口、沟槽到庭院的路径，并判断排水出口附近有哪些维护需求。",
+      "topic": "瓦屋面",
+      "hotspot_id": "se-scene-009-topic-14"
+    },
+    {
+      "id": "SE-SCENE-009-B15",
+      "title": "农田分区",
+      "body": "观察种植行、田埂、通道与进水口，说明管理分区如何影响巡检与灌溉。",
+      "topic": "农田分区",
+      "hotspot_id": "se-scene-009-topic-15"
+    },
+    {
+      "id": "SE-SCENE-009-B16",
+      "title": "温室结构",
+      "body": "辨认支架、采光围护、侧窗、通风口和栽培床，列出调节作物环境常用的观测项目。",
+      "topic": "温室结构",
+      "hotspot_id": "se-scene-009-topic-16"
+    },
+    {
+      "id": "SE-SCENE-009-B17",
+      "title": "果园管理",
+      "body": "比较株间距离与作业路径，说明树冠生长、采收和灌溉维护对果园布置的影响。",
+      "topic": "果园管理",
+      "hotspot_id": "se-scene-009-topic-17"
+    },
+    {
+      "id": "SE-SCENE-009-B18",
+      "title": "农业设备",
+      "body": "观察教学示意拖拉机的轮组、驾驶位、牵引连接与安全围护，讨论设施与道路宽度的配合。",
+      "topic": "农业设备",
+      "hotspot_id": "se-scene-009-topic-18"
+    },
+    {
+      "id": "SE-SCENE-009-B19",
+      "title": "灌溉路径",
+      "body": "由水源、泵站、主管、分支和出水点绘制水流路线，找出巡检时应记录的节点。",
+      "topic": "灌溉路径",
+      "hotspot_id": "se-scene-009-topic-19"
+    },
+    {
+      "id": "SE-SCENE-009-B20",
+      "title": "道路与桥梁",
+      "body": "比较农机、居民和服务车辆的通行需求，在沙盘中标出会车、过桥和到达公共设施的路线。",
+      "topic": "道路与桥梁",
+      "hotspot_id": "se-scene-009-topic-20"
+    },
+    {
+      "id": "SE-SCENE-009-B21",
+      "title": "村级服务设施",
+      "body": "以村级公共服务点为例，比较不同人群的到达路径、服务时段与无障碍需求。",
+      "topic": "村级服务设施",
+      "hotspot_id": "se-scene-009-topic-21"
+    },
+    {
+      "id": "SE-SCENE-009-B22",
+      "title": "农产品流通",
+      "body": "把生产、分级、包装、储藏和运输排成流程，讨论保鲜与质量追溯会在哪些节点发生。",
+      "topic": "农产品流通",
+      "hotspot_id": "se-scene-009-topic-22"
+    },
+    {
+      "id": "SE-SCENE-009-B23",
+      "title": "乡村规划沙盘",
+      "body": "结合人口、地形、水系和产业用地，提出一项公共设施布点方案，并列出需实地核对的条件。",
+      "topic": "乡村规划沙盘",
+      "hotspot_id": "se-scene-009-topic-23"
+    },
+    {
+      "id": "SE-SCENE-009-B24",
+      "title": "治理实践作业",
+      "body": "围绕水资源、公共设施或环境维护，制定一份可执行的调查提纲，安排记录与反馈分工。",
+      "topic": "治理实践作业",
+      "hotspot_id": "se-scene-009-topic-24"
+    }
+  ],
+  "licensing": "项目原创纹样和示意图。中文字体来自本机 Microsoft YaHei，未随资产分发字体文件。"
+}

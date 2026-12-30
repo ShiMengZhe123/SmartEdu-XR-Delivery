@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{% static 'css/accounts.css' %}">
+{% endblock %}
+
+{% block header_nav %}
+  <nav class="primary-nav" aria-label="辅助导航">
+    <a href="{% url 'portal:home' %}">返回学院门户</a>
+  </nav>
+{% endblock %}
+
+{% block content %}
+  <div class="auth-canvas">
+    {% block auth_content %}{% endblock %}
+  </div>
+{% endblock %}

@@ -1,0 +1,50 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ teaching_class.name }} | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/courses.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="record-heading student-record-heading">
+    <div>
+      <p class="section-index">我的班级 · {{ teaching_class.code }}</p>
+      <h1>{{ teaching_class.name }}</h1>
+      <p>{{ teaching_class.description|default:"任课教师暂未填写班级说明。" }}</p>
+      <div class="record-meta">
+        <span>任课教师：{{ teaching_class.teacher.display_name|default:teaching_class.teacher.username }}</span>
+        <span>{{ class_courses|length }} 门已发布课程</span>
+      </div>
+    </div>
+    <a class="button button-secondary" href="{% url 'courses:student_class_list' %}">返回我的班级</a>
+  </header>
+
+  {% if class_courses %}
+    <div class="course-card-grid">
+      {% for course in class_courses %}
+        <article class="course-card">
+          <a class="course-cover" href="{{ course.get_absolute_url }}">
+            {% if course.cover %}
+              <img src="{% url 'courses:course_cover' course.pk %}" alt="">
+            {% else %}
+              <span class="course-cover-placeholder">{{ course.title|slice:":1" }}</span>
+            {% endif %}
+          </a>
+          <div class="course-card-body">
+            <p class="course-kicker">{{ course.chapters.count }} 个章节 · {{ course.resources.count }} 个资源</p>
+            <h2><a href="{{ course.get_absolute_url }}">{{ course.title }}</a></h2>
+            <p>{{ course.description|default:"课程简介待补充。"|truncatechars:82 }}</p>
+            <a class="card-link" href="{{ course.get_absolute_url }}">进入课程</a>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="course-empty-state">
+      <h2>该班级暂无可学习课程</h2>
+      <p>只有已审核发布并获得班级授权的课程才会显示在这里。</p>
+    </section>
+  {% endif %}
+{% endblock %}

@@ -1,0 +1,140 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ teaching_class.name }} | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/courses.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="record-heading">
+    <div>
+      <p class="section-index">教学班级 · {{ teaching_class.code }}</p>
+      <h1>{{ teaching_class.name }}</h1>
+      <p>{{ teaching_class.description|default:"该班级尚未填写说明。" }}</p>
+      <div class="record-meta">
+        <span>负责人：{{ teaching_class.teacher.display_name|default:teaching_class.teacher.username }}</span>
+        <span>{% if teaching_class.is_active %}班级已启用{% else %}班级已停用{% endif %}</span>
+        <span>{{ memberships.count }} 名学生</span>
+      </div>
+    </div>
+    <div class="record-actions">
+      <a class="button button-primary" href="{% url 'courses:class_edit' teaching_class.pk %}">编辑班级</a>
+      <a class="button button-secondary" href="{% url 'courses:course_create' %}">新建课程</a>
+    </div>
+  </header>
+
+  <div class="class-detail-grid">
+    <section class="content-block teaching-card">
+      <div class="block-heading">
+        <div>
+          <p class="section-index">学生成员</p>
+          <h2>班级名单</h2>
+        </div>
+        <span class="record-count">{{ memberships.count }} 人</span>
+      </div>
+
+      <form method="get" class="inline-search" role="search">
+        <label class="visually-hidden" for="student-query">搜索学生</label>
+        <input class="form-input" id="student-query" type="search" name="student_q" value="{{ student_query }}" placeholder="按账号或姓名搜索学生">
+        <button class="button button-secondary button-small" type="submit">搜索</button>
+        {% if student_query %}<a class="text-button" href="{% url 'courses:class_detail' teaching_class.pk %}">清除</a>{% endif %}
+      </form>
+
+      {% if memberships %}
+        <div class="table-wrap">
+          <table class="account-table course-data-table">
+            <thead>
+              <tr><th>学生</th><th>登录账号</th><th>加入时间</th><th>操作</th></tr>
+            </thead>
+            <tbody>
+              {% for membership in memberships %}
+                <tr>
+                  <td><strong>{{ membership.student.display_name|default:membership.student.username }}</strong></td>
+                  <td>{{ membership.student.username }}</td>
+                  <td>{{ membership.joined_at|date:"Y年n月j日 H:i" }}</td>
+                  <td>
+                    <form method="post" action="{% url 'courses:class_remove_student' teaching_class.pk membership.pk %}" data-confirm="确认将该学生移出班级吗？移除后，学生将不能通过该班级查看课程。">
+                      {% csrf_token %}
+                      <button class="link-button danger-link" type="submit">移出班级</button>
+                    </form>
+                  </td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      {% else %}
+        <div class="mini-empty-state">
+          <strong>{% if student_query %}没有匹配的学生{% else %}班级中还没有学生{% endif %}</strong>
+          <span>可通过学生账号逐个添加，或上传 UTF-8 CSV 名单批量导入。</span>
+        </div>
+      {% endif %}
+
+      <div class="member-entry-grid">
+        <form method="post" action="{% url 'courses:class_add_student' teaching_class.pk %}" class="inline-entry-form">
+          {% csrf_token %}
+          <div>
+            <label for="student-username">添加学生</label>
+            <input class="form-input" id="student-username" name="username" type="text" required autocomplete="off" placeholder="输入学生登录账号">
+          </div>
+          <button class="button button-primary button-small" type="submit">添加</button>
+        </form>
+        <form method="post" action="{% url 'courses:class_import_students' teaching_class.pk %}" enctype="multipart/form-data" class="inline-entry-form">
+          {% csrf_token %}
+          <div>
+            <label for="{{ import_form.csv_file.id_for_label }}">批量导入 CSV 或 Excel</label>
+            {{ import_form.csv_file }}
+            <p class="field-help">UTF-8 编码，表头 username，单次最多 500 人。<a href="{% url 'courses:student_csv_template' teaching_class.pk %}">下载模板</a></p>
+          </div>
+          <button class="button button-secondary button-small" type="submit">导入名单</button>
+        </form>
+      </div>
+    </section>
+
+    <aside class="class-side-column">
+      <section class="content-block teaching-card">
+        <p class="section-index">关联课程</p>
+        <h2>班级课程</h2>
+        {% if class_courses %}
+          <div class="stack-list">
+            {% for course in class_courses %}
+              <a href="{{ course.get_absolute_url }}">
+                <strong>{{ course.title }}</strong>
+                <span>{{ course.get_status_display }}</span>
+              </a>
+            {% endfor %}
+          </div>
+        {% else %}
+          <div class="mini-empty-state">
+            <strong>暂无关联课程</strong>
+            <span>在课程设置中选择该班级后，课程会显示在这里。</span>
+          </div>
+        {% endif %}
+      </section>
+
+      <section class="content-block teaching-card">
+        <p class="section-index">操作记录</p>
+        <h2>最近班级操作</h2>
+        {% if class_actions %}
+          <div class="audit-timeline">
+            {% for entry in class_actions %}
+              <article>
+                <time>{{ entry.created_at|date:"Y年n月j日 H:i" }}</time>
+                <strong>{{ entry.get_action_display }}</strong>
+                <p>{{ entry.summary }}</p>
+              </article>
+            {% endfor %}
+          </div>
+        {% else %}
+          <p class="muted-copy">暂无班级操作记录。</p>
+        {% endif %}
+      </section>
+    </aside>
+  </div>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/courses.js' %}" defer></script>
+{% endblock %}

@@ -1,0 +1,105 @@
+{
+  "scene_id": "SE-SCENE-003",
+  "title": "中国精神谱系馆",
+  "subtitle": "信念 · 奋斗 · 创造 · 奉献",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创教学示意排版；正式史料、图片与文物资料须审核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-003-B01",
+      "title": "序厅与精神坐标",
+      "subtitle": "中国精神谱系馆 · 序厅",
+      "body": "精神谱系馆以理想信念、爱国主义、奋斗奉献和改革创新为主线，帮助学习者理解精神品质与时代实践的联系。",
+      "topic": "序厅",
+      "hotspot_id": "se-scene-003-topic-01"
+    },
+    {
+      "id": "SE-SCENE-003-B02",
+      "title": "精神谱系概述",
+      "subtitle": "中国精神谱系馆 · 总体认识",
+      "body": "学习精神谱系应联系具体历史条件、人物行动和社会实践，避免只记忆口号或脱离语境的口号式表达。",
+      "topic": "总体认识",
+      "hotspot_id": "se-scene-003-topic-02"
+    },
+    {
+      "id": "SE-SCENE-003-B03",
+      "title": "理想信念",
+      "subtitle": "中国精神谱系馆 · 理想信念",
+      "body": "理想信念展区关注目标认同、价值选择与长期行动之间的关系，并设置情境讨论与自我反思任务。",
+      "topic": "理想信念",
+      "hotspot_id": "se-scene-003-topic-03"
+    },
+    {
+      "id": "SE-SCENE-003-B04",
+      "title": "爱国主义",
+      "subtitle": "中国精神谱系馆 · 爱国主义",
+      "body": "爱国主义需要与理性认识、国家发展和公共责任结合。展陈不采用未经授权的历史图片。",
+      "topic": "爱国主义",
+      "hotspot_id": "se-scene-003-topic-04"
+    },
+    {
+      "id": "SE-SCENE-003-B05",
+      "title": "改革创新",
+      "subtitle": "中国精神谱系馆 · 改革创新",
+      "body": "改革创新展区从问题发现、持续试验、协同攻关和成果转化四个环节组织学习。",
+      "topic": "改革创新",
+      "hotspot_id": "se-scene-003-topic-05"
+    },
+    {
+      "id": "SE-SCENE-003-B06",
+      "title": "奋斗奉献",
+      "subtitle": "中国精神谱系馆 · 奋斗奉献",
+      "body": "奋斗精神通过劳动实践、岗位责任和公共服务体现。学习者可记录身边的真实实践案例。",
+      "topic": "奋斗奉献",
+      "hotspot_id": "se-scene-003-topic-06"
+    },
+    {
+      "id": "SE-SCENE-003-B07",
+      "title": "科学家精神",
+      "subtitle": "中国精神谱系馆 · 科学精神",
+      "body": "科学家精神展区采用原创科研装置示意与问题链，不虚构人物事迹或不具来源的数据。",
+      "topic": "科学精神",
+      "hotspot_id": "se-scene-003-topic-07"
+    },
+    {
+      "id": "SE-SCENE-003-B08",
+      "title": "劳动精神",
+      "subtitle": "中国精神谱系馆 · 劳动实践",
+      "body": "劳动教育展区关注技能形成、团队协作、质量意识与安全生产，并配置可讨论的实践情境。",
+      "topic": "劳动实践",
+      "hotspot_id": "se-scene-003-topic-08"
+    },
+    {
+      "id": "SE-SCENE-003-B09",
+      "title": "脱贫攻坚精神",
+      "subtitle": "中国精神谱系馆 · 脱贫攻坚",
+      "body": "展区以调查研究、精准施策、群众参与和持续发展为主题，正式案例与数据待权威资料审核。",
+      "topic": "脱贫攻坚",
+      "hotspot_id": "se-scene-003-topic-09"
+    },
+    {
+      "id": "SE-SCENE-003-B10",
+      "title": "精神人物叙事",
+      "subtitle": "中国精神谱系馆 · 人物故事",
+      "body": "人物故事应说明材料来源并保护个人隐私。学习重点是行动选择、时代条件与精神品质之间的关系。",
+      "topic": "人物故事",
+      "hotspot_id": "se-scene-003-topic-10"
+    },
+    {
+      "id": "SE-SCENE-003-B11",
+      "title": "沉浸式精神环廊",
+      "subtitle": "中国精神谱系馆 · 沉浸环廊",
+      "body": "环廊通过连续图文、节点灯光与讨论问题形成学习路径，学生可选择主题进行对照阅读。",
+      "topic": "沉浸环廊",
+      "hotspot_id": "se-scene-003-topic-11"
+    },
+    {
+      "id": "SE-SCENE-003-B12",
+      "title": "当代实践",
+      "subtitle": "中国精神谱系馆 · 实践转化",
+      "body": "将精神学习转化为可执行行动：提出一个问题、查找可靠资料、完成一次服务或形成一项改进建议。",
+      "topic": "实践转化",
+      "hotspot_id": "se-scene-003-topic-12"
+    }
+  ]
+}

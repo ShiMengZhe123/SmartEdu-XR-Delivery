@@ -1,0 +1,25 @@
+{% extends "xr/equipment/base.html" %}
+{% block title %}设备配套教学 | SmartEdu{% endblock %}
+{% block equipment_content %}
+  <header class="xr-page-heading">
+    <div><h1>设备配套教学</h1><p>在电脑上先体验配套课件及教学操作。</p></div>
+  </header>
+  <section class="xr-student-grid">
+    <article class="xr-student-card"><div>
+      <h2>骑行导览</h2><p>调节模拟速度，沿现有三维场馆内的路线骑行，到站阅读讲解并完成实训。</p>
+      <a class="button button-primary" href="{% url 'xr:equipment_rides' %}">选择骑行路线</a>
+    </div></article>
+    <article class="xr-student-card"><div>
+      <h2>体感课件</h2><p>使用触控或键盘回答课堂问题。普通摄像头可提供本机双区域运动输入。</p>
+      <a class="button button-primary" href="{% url 'xr:equipment_motion' %}">打开体感课件</a>
+    </div></article>
+    <article class="xr-student-card"><div>
+      <h2>乡村治理与农业沙盘</h2><p>触控切换真实三维场景的观察点，练习匹配四类教学令牌。</p>
+      <a class="button button-primary" href="{% url 'xr:equipment_sand' %}">查看教学沙盘</a>
+    </div></article>
+    <article class="xr-student-card"><div>
+      <h2>会议时间轴</h2><p>拖动模拟滑轨位置，跳转至党的代表大会与中央全会学习节点。</p>
+      <a class="button button-primary" href="{% url 'xr:equipment_slide' %}">打开会议时间轴</a>
+    </div></article>
+  </section>
+{% endblock %}

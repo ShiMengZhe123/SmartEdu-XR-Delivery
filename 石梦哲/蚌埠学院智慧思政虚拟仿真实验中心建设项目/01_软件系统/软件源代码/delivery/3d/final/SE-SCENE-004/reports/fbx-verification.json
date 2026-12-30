@@ -1,0 +1,468 @@
+{
+  "passed": 25,
+  "results": [
+    {
+      "file": "fbx/SE-SCENE-004-Final-Full.fbx",
+      "takes": [
+        "Take 001",
+        "bicycle_drive",
+        "sewing_motion",
+        "machine_cycle",
+        "vehicle_route",
+        "reform_rail",
+        "city_growth",
+        "city_lighting",
+        "housing_comparison",
+        "wing_004_door",
+        "wing_004_xiaogang",
+        "wing_004_rail",
+        "wing_004_farming",
+        "wing_004_bridge",
+        "wing_004_trade",
+        "wing_004_digital",
+        "wing_004_guide_idle",
+        "wing_004_guide_welcome",
+        "wing_004_guide_point",
+        "wing_004_guide_nod",
+        "wing_004_guide_speak",
+        "wing_004_guide_finish"
+      ],
+      "mesh_count": 1288,
+      "uv_count": 1288,
+      "curve_count": 2,
+      "bounds_m": [
+        -15.3,
+        -0.2889999866485596,
+        -53.155,
+        15.3,
+        6.1000000000000005,
+        21.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-004-Architecture.fbx",
+      "takes": [],
+      "mesh_count": 474,
+      "uv_count": 474,
+      "curve_count": 0,
+      "bounds_m": [
+        -15.3,
+        -0.28899999618530275,
+        -53.155,
+        15.3,
+        6.1000000000000005,
+        21.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-004-Exhibition.fbx",
+      "takes": [],
+      "mesh_count": 814,
+      "uv_count": 814,
+      "curve_count": 0,
+      "bounds_m": [
+        -14.805,
+        0.0,
+        -50.67,
+        14.805,
+        4.811000001430512,
+        15.030000000000001
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-004-Bicycle.fbx",
+      "takes": [
+        "Take 001",
+        "bicycle_drive"
+      ],
+      "mesh_count": 36,
+      "uv_count": 36,
+      "curve_count": 4,
+      "bounds_m": [
+        -1.099999885559082,
+        7.62939453125e-08,
+        2.6299999809265135,
+        1.1,
+        1.151999988555908,
+        3.1700000190734863
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-004-TreadleSewing.fbx",
+      "takes": [
+        "Take 001",
+        "sewing_motion"
+      ],
+      "mesh_count": 22,
+      "uv_count": 22,
+      "curve_count": 3,
+      "bounds_m": [
+        -6.9750000000000005,
+        0.0,
+        1.115,
+        -5.025,
+        1.3759998893737793,
+        1.885
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-004-IndustrialWorkcell.fbx",
+      "takes": [
+        "Take 001",
+        "machine_cycle"
+      ],
+      "mesh_count": 16,
+      "uv_count": 16,
+      "curve_count": 3,
+      "bounds_m": [
+        9.5,
+        0.0,
+        -8.5,
+        12.700000000000001,
+        2.36,
+        -6.5
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-004-FutureCity.fbx",
+      "takes": [
+        "Take 001",
+        "vehicle_route",
+        "reform_rail",
+        "city_growth",
+        "city_lighting"
+      ],
+      "mesh_count": 192,
+      "uv_count": 192,
+      "curve_count": 21,
+      "bounds_m": [
+        3.69,
+        0.0,
+        3.665,
+        9.91,
+        2.105,
+        7.135
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-004-PeriodHome.fbx",
+      "takes": [
+        "Take 001",
+        "housing_comparison"
+      ],
+      "mesh_count": 82,
+      "uv_count": 82,
+      "curve_count": 18,
+      "bounds_m": [
+        -9.55,
+        0.0,
+        -6.565,
+        -2.85,
+        3.4860000014305115,
+        -3.1750000000000003
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_改革开放成就馆立体门头.fbx",
+      "takes": [],
+      "mesh_count": 7,
+      "uv_count": 7,
+      "curve_count": 0,
+      "bounds_m": [
+        -3.5,
+        -0.153,
+        14.924999999999997,
+        3.5,
+        5.035,
+        21.875
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "takes": [
+        "Take 001",
+        "wing_004_door"
+      ],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 2,
+      "bounds_m": [
+        -2.021999969482422,
+        0.06,
+        14.97,
+        2.021999969482422,
+        2.9779999999999998,
+        15.030000000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/小岗村专题区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_004_xiaogang"
+      ],
+      "mesh_count": 27,
+      "uv_count": 27,
+      "curve_count": 2,
+      "bounds_m": [
+        -11.200000000000003,
+        0.0,
+        -22.17,
+        -6.3000000000000025,
+        3.04,
+        -18.91
+      ]
+    },
+    {
+      "file": "中文独立模型/年代商业街区.fbx",
+      "takes": [],
+      "mesh_count": 39,
+      "uv_count": 39,
+      "curve_count": 0,
+      "bounds_m": [
+        6.515000000000002,
+        0.0,
+        -22.17,
+        10.985000000000003,
+        3.04,
+        -19.535
+      ]
+    },
+    {
+      "file": "中文独立模型/交通发展展区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_004_rail"
+      ],
+      "mesh_count": 57,
+      "uv_count": 57,
+      "curve_count": 3,
+      "bounds_m": [
+        -11.950000000000003,
+        0.0,
+        -31.67,
+        -5.5500000000000025,
+        3.04,
+        -28.745
+      ]
+    },
+    {
+      "file": "中文独立模型/农业现代化展区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_004_farming"
+      ],
+      "mesh_count": 27,
+      "uv_count": 27,
+      "curve_count": 2,
+      "bounds_m": [
+        6.3000000000000025,
+        0.0,
+        -31.67,
+        11.200000000000003,
+        3.04,
+        -28.41
+      ]
+    },
+    {
+      "file": "中文独立模型/基础设施建设区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_004_bridge"
+      ],
+      "mesh_count": 32,
+      "uv_count": 32,
+      "curve_count": 1,
+      "bounds_m": [
+        -11.450000000000003,
+        0.0,
+        -41.17,
+        -6.0500000000000025,
+        3.04,
+        -38.220000000000006
+      ]
+    },
+    {
+      "file": "中文独立模型/对外开放及贸易区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_004_trade"
+      ],
+      "mesh_count": 33,
+      "uv_count": 33,
+      "curve_count": 3,
+      "bounds_m": [
+        6.0500000000000025,
+        0.0,
+        -41.17,
+        11.450000000000003,
+        3.04,
+        -37.935
+      ]
+    },
+    {
+      "file": "中文独立模型/科技及数字经济区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_004_digital"
+      ],
+      "mesh_count": 21,
+      "uv_count": 21,
+      "curve_count": 1,
+      "bounds_m": [
+        -10.850000000000003,
+        0.0,
+        -50.67,
+        -6.650000000000002,
+        3.04,
+        -47.96
+      ]
+    },
+    {
+      "file": "中文独立模型/综合发展实践区.fbx",
+      "takes": [],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 0,
+      "bounds_m": [
+        6.750000000000003,
+        0.0,
+        -50.67,
+        10.750000000000002,
+        3.04,
+        -47.96
+      ]
+    },
+    {
+      "file": "中文独立模型/年代家庭生活区.fbx",
+      "takes": [
+        "Take 001",
+        "housing_comparison"
+      ],
+      "mesh_count": 82,
+      "uv_count": 82,
+      "curve_count": 18,
+      "bounds_m": [
+        -9.55,
+        0.0,
+        -6.565,
+        -2.85,
+        3.4860000014305115,
+        -3.1750000000000003
+      ]
+    },
+    {
+      "file": "中文独立模型/工业发展展区.fbx",
+      "takes": [
+        "Take 001",
+        "machine_cycle"
+      ],
+      "mesh_count": 16,
+      "uv_count": 16,
+      "curve_count": 3,
+      "bounds_m": [
+        9.5,
+        0.0,
+        -8.5,
+        12.700000000000001,
+        2.36,
+        -6.5
+      ]
+    },
+    {
+      "file": "中文独立模型/城市发展展区.fbx",
+      "takes": [
+        "Take 001",
+        "vehicle_route",
+        "reform_rail",
+        "city_growth",
+        "city_lighting"
+      ],
+      "mesh_count": 192,
+      "uv_count": 192,
+      "curve_count": 21,
+      "bounds_m": [
+        3.69,
+        0.0,
+        3.665,
+        9.91,
+        2.105,
+        7.135
+      ]
+    },
+    {
+      "file": "中文独立模型/人民生活成就区.fbx",
+      "takes": [],
+      "mesh_count": 15,
+      "uv_count": 15,
+      "curve_count": 0,
+      "bounds_m": [
+        -11.845000000000002,
+        0.0,
+        9.600000000000001,
+        -8.755,
+        2.7,
+        10.920000000000002
+      ]
+    },
+    {
+      "file": "中文独立模型/传统自行车.fbx",
+      "takes": [
+        "Take 001",
+        "bicycle_drive"
+      ],
+      "mesh_count": 36,
+      "uv_count": 36,
+      "curve_count": 4,
+      "bounds_m": [
+        -1.099999885559082,
+        7.62939453125e-08,
+        2.6299999809265135,
+        1.1,
+        1.151999988555908,
+        3.1700000190734863
+      ]
+    },
+    {
+      "file": "中文独立模型/脚踏缝纫机.fbx",
+      "takes": [
+        "Take 001",
+        "sewing_motion"
+      ],
+      "mesh_count": 22,
+      "uv_count": 22,
+      "curve_count": 3,
+      "bounds_m": [
+        -6.9750000000000005,
+        0.0,
+        1.115,
+        -5.025,
+        1.3759998893737793,
+        1.885
+      ]
+    },
+    {
+      "file": "中文独立模型/数字人_成就馆讲解员.fbx",
+      "takes": [
+        "Take 001",
+        "wing_004_guide_idle",
+        "wing_004_guide_welcome",
+        "wing_004_guide_point",
+        "wing_004_guide_nod",
+        "wing_004_guide_speak",
+        "wing_004_guide_finish"
+      ],
+      "mesh_count": 20,
+      "uv_count": 20,
+      "curve_count": 2,
+      "bounds_m": [
+        3.0980792701382875,
+        0.005,
+        11.527229649410147,
+        4.561915605090406,
+        1.8266005912780763,
+        11.995148228512166
+      ]
+    }
+  ]
+}

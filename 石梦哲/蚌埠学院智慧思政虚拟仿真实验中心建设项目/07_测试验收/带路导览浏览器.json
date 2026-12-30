@@ -1,0 +1,17 @@
+{
+  "orderedVoicePlayback": 2,
+  "pauseContinueSkipStop": true,
+  "waitedForStudent": true,
+  "blockedWall": true,
+  "savedAndReloaded": true,
+  "hotspots": 3,
+  "draftStudentDenied": true,
+  "authorizedStudentLoaded": true,
+  "actualTimelineAdvanced": true,
+  "errors": [],
+  "authoredGuideObjects": 3,
+  "leadTravelZ": [
+    10.0,
+    3.7
+  ]
+}

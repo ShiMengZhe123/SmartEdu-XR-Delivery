@@ -1,0 +1,301 @@
+{
+  "scene_id": "SE-SCENE-002",
+  "reference_commit": "ead19a7",
+  "browser": "Microsoft Edge via Playwright",
+  "entry": "http://127.0.0.1:8793/learning/xr/demo-se-scene-002/",
+  "before": {
+    "mode": "before",
+    "hash": "dbf40b13ac19333939fd0858bf650569a87bce4a3ee5a3df0a91f03c0a91fc56",
+    "clips": [
+      "timber_door",
+      "oil_lamp",
+      "printing_press",
+      "historic_map_route",
+      "archive_open",
+      "memorial_guide",
+      "wing_002_door",
+      "wing_002_chronicle",
+      "wing_002_base",
+      "wing_002_dabie",
+      "wing_002_signals",
+      "wing_002_guide_idle",
+      "wing_002_guide_welcome",
+      "wing_002_guide_point",
+      "wing_002_guide_nod",
+      "wing_002_guide_speak",
+      "wing_002_guide_finish"
+    ],
+    "loops": [
+      "oil_lamp",
+      "printing_press",
+      "archive_open",
+      "wing_002_signals",
+      "wing_002_guide_idle"
+    ],
+    "guideNodes": 14,
+    "capture": [
+      {
+        "id": "entry",
+        "existingCameraInCollider": false,
+        "draws": 1159,
+        "triangles": 76308
+      },
+      {
+        "id": "chronicle",
+        "existingCameraInCollider": false,
+        "draws": 124,
+        "triangles": 8456
+      },
+      {
+        "id": "base",
+        "existingCameraInCollider": false,
+        "draws": 128,
+        "triangles": 7592
+      },
+      {
+        "id": "dabie",
+        "existingCameraInCollider": false,
+        "draws": 78,
+        "triangles": 5012
+      },
+      {
+        "id": "life",
+        "existingCameraInCollider": false,
+        "draws": 53,
+        "triangles": 2936
+      },
+      {
+        "id": "signals",
+        "existingCameraInCollider": false,
+        "draws": 42,
+        "triangles": 2854
+      },
+      {
+        "id": "practice",
+        "existingCameraInCollider": false,
+        "draws": 19,
+        "triangles": 1418
+      },
+      {
+        "id": "conference",
+        "existingCameraInCollider": false,
+        "draws": 390,
+        "triangles": 25916
+      },
+      {
+        "id": "lane",
+        "existingCameraInCollider": false,
+        "draws": 512,
+        "triangles": 31558
+      },
+      {
+        "id": "archive",
+        "existingCameraInCollider": false,
+        "draws": 183,
+        "triangles": 14944
+      },
+      {
+        "id": "printing",
+        "existingCameraInCollider": false,
+        "draws": 122,
+        "triangles": 8454
+      },
+      {
+        "id": "memorial",
+        "existingCameraInCollider": false,
+        "draws": 727,
+        "triangles": 44564
+      },
+      {
+        "id": "foyer",
+        "existingCameraInCollider": false,
+        "draws": 908,
+        "triangles": 54334
+      },
+      {
+        "id": "digital",
+        "existingCameraInCollider": false,
+        "draws": 193,
+        "triangles": 12186
+      }
+    ],
+    "errors": []
+  },
+  "after": {
+    "mode": "after",
+    "hash": "37cabad484f2ab783b141b17024e04177dd51ac99aff0ec02418d61a5de012af",
+    "clips": [
+      "timber_door",
+      "oil_lamp",
+      "printing_press",
+      "historic_map_route",
+      "archive_open",
+      "memorial_guide",
+      "wing_002_door",
+      "wing_002_chronicle",
+      "wing_002_base",
+      "wing_002_dabie",
+      "wing_002_signals",
+      "wing_002_guide_idle",
+      "wing_002_guide_welcome",
+      "wing_002_guide_point",
+      "wing_002_guide_nod",
+      "wing_002_guide_speak",
+      "wing_002_guide_finish"
+    ],
+    "loops": [
+      "oil_lamp",
+      "printing_press",
+      "archive_open",
+      "wing_002_signals",
+      "wing_002_guide_idle"
+    ],
+    "guideNodes": 14,
+    "capture": [
+      {
+        "id": "entry",
+        "existingCameraInCollider": false,
+        "draws": 1294,
+        "triangles": 124519
+      },
+      {
+        "id": "chronicle",
+        "existingCameraInCollider": false,
+        "draws": 169,
+        "triangles": 15054
+      },
+      {
+        "id": "base",
+        "existingCameraInCollider": false,
+        "draws": 165,
+        "triangles": 13625
+      },
+      {
+        "id": "dabie",
+        "existingCameraInCollider": false,
+        "draws": 103,
+        "triangles": 7608
+      },
+      {
+        "id": "life",
+        "existingCameraInCollider": false,
+        "draws": 72,
+        "triangles": 6341
+      },
+      {
+        "id": "signals",
+        "existingCameraInCollider": false,
+        "draws": 50,
+        "triangles": 3638
+      },
+      {
+        "id": "practice",
+        "existingCameraInCollider": false,
+        "draws": 28,
+        "triangles": 2587
+      },
+      {
+        "id": "conference",
+        "existingCameraInCollider": false,
+        "draws": 444,
+        "triangles": 51062
+      },
+      {
+        "id": "lane",
+        "existingCameraInCollider": false,
+        "draws": 569,
+        "triangles": 66160
+      },
+      {
+        "id": "archive",
+        "existingCameraInCollider": false,
+        "draws": 186,
+        "triangles": 15232
+      },
+      {
+        "id": "printing",
+        "existingCameraInCollider": false,
+        "draws": 130,
+        "triangles": 11094
+      },
+      {
+        "id": "memorial",
+        "existingCameraInCollider": false,
+        "draws": 844,
+        "triangles": 90339
+      },
+      {
+        "id": "foyer",
+        "existingCameraInCollider": false,
+        "draws": 1029,
+        "triangles": 100757
+      },
+      {
+        "id": "digital",
+        "existingCameraInCollider": false,
+        "draws": 197,
+        "triangles": 12866
+      }
+    ],
+    "errors": [],
+    "interactions": {
+      "global": true,
+      "guide": true,
+      "archiveCard": true,
+      "practicePanel": true,
+      "cyclesObserved": [
+        2,
+        1,
+        1,
+        1,
+        3
+      ],
+      "proximity": {
+        "accessible": 8,
+        "started": "timber_door"
+      },
+      "existingMapViews": 12,
+      "continuousWalk": [
+        [
+          -3.100000000000001,
+          1.7,
+          12.311445922560123
+        ],
+        [
+          -3.100000000000001,
+          1.7,
+          11.626345922560127
+        ],
+        [
+          -3.100000000000001,
+          1.7,
+          10.94192592231694
+        ],
+        [
+          -3.100000000000001,
+          1.7,
+          10.257165922398004
+        ],
+        [
+          -3.100000000000001,
+          1.7,
+          9.525485922235884
+        ],
+        [
+          -3.100000000000001,
+          1.7,
+          8.84072592231695
+        ]
+      ],
+      "desktopAndMobileHashes": true
+    }
+  },
+  "manual_playback_and_practice": {
+    "manualClip": "timber_door",
+    "playPauseResumeRestore": true,
+    "practiceOrder": true
+  },
+  "existing_named_clips": 17,
+  "official_archives_checked": 20,
+  "django_system_check": "no issues"
+}

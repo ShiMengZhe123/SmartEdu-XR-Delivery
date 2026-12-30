@@ -1,0 +1,15 @@
+{% extends "accounts/base_auth.html" %}
+
+{% block title %}无权访问 | SmartEdu{% endblock %}
+
+{% block auth_content %}
+  <section class="state-panel" aria-labelledby="forbidden-title">
+    <p class="state-code">403 · 无权访问</p>
+    <h1 id="forbidden-title">当前账号无权访问该页面。</h1>
+    <p>该请求已在服务端拒绝。若你认为这是误判，请联系业务管理员核查角色或账号状态。</p>
+    <div class="state-actions">
+      <a class="button button-primary" href="{% url 'accounts:workspace' %}">返回我的工作台</a>
+      <a class="text-button" href="{% url 'portal:home' %}">返回学院门户</a>
+    </div>
+  </section>
+{% endblock %}

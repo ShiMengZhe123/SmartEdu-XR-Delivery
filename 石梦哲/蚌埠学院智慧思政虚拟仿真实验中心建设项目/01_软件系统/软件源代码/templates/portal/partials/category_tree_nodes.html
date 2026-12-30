@@ -1,0 +1,26 @@
+{% for node in nodes %}
+  {% if node.has_children %}
+    <details class="category-tree-branch" open>
+      <summary>
+        <span class="tree-caret" aria-hidden="true"></span>
+        <a class="category-tree-link {% if selected_category.pk == node.category.pk %}is-selected{% endif %}"
+           href="?selected={{ node.category.pk }}">
+          {{ node.category.name }}
+        </a>
+        {% if not node.category.is_visible %}<span class="tree-status">隐藏</span>{% endif %}
+      </summary>
+      <div class="category-tree-children">
+        {% include "portal/partials/category_tree_nodes.html" with nodes=node.children %}
+      </div>
+    </details>
+  {% else %}
+    <div class="category-tree-leaf">
+      <span class="tree-caret tree-caret-empty" aria-hidden="true"></span>
+      <a class="category-tree-link {% if selected_category.pk == node.category.pk %}is-selected{% endif %}"
+         href="?selected={{ node.category.pk }}">
+        {{ node.category.name }}
+      </a>
+      {% if not node.category.is_visible %}<span class="tree-status">隐藏</span>{% endif %}
+    </div>
+  {% endif %}
+{% endfor %}

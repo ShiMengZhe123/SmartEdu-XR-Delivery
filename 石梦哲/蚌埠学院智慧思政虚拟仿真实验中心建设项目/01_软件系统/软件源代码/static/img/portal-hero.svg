@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-label="学院数字教学空间概念插画">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a2848"/>
+      <stop offset=".62" stop-color="#123b63"/>
+      <stop offset="1" stop-color="#071b32"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8c28f"/>
+      <stop offset="1" stop-color="#a78a55"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ead9a7" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#c5ad77" stop-opacity=".08"/>
+    </radialGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#cfe1e8" stroke-opacity=".1" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="720" fill="url(#sky)"/>
+  <rect width="960" height="720" fill="url(#grid)"/>
+  <circle cx="752" cy="150" r="190" fill="url(#sun)"/>
+  <circle cx="752" cy="150" r="102" fill="none" stroke="#d8c28f" stroke-opacity=".65"/>
+  <circle cx="752" cy="150" r="79" fill="none" stroke="#f7f2e6" stroke-opacity=".18"/>
+
+  <g fill="none" stroke="#dbe7ec" stroke-opacity=".24">
+    <path d="M64 272 272 122l211 150"/>
+    <path d="M40 328 272 156l242 172"/>
+    <path d="M0 408 272 215l306 193"/>
+  </g>
+
+  <g stroke="#d8c28f" stroke-opacity=".7" fill="none">
+    <path d="M113 209 235 118l118 91"/>
+    <path d="M183 290h358"/>
+    <path d="M236 356V240h254v116"/>
+  </g>
+
+  <g>
+    <path d="M204 566V318h370v248" fill="#0b2e50" stroke="#d8c28f" stroke-opacity=".78" stroke-width="2"/>
+    <path d="M238 566V350h302v216" fill="#143f67" stroke="#f7f2e6" stroke-opacity=".25"/>
+    <path d="M273 566V402c0-25 20-45 45-45s45 20 45 45v164" fill="#071b32" stroke="#d8c28f" stroke-opacity=".7" stroke-width="2"/>
+    <path d="M390 566V402c0-25 20-45 45-45s45 20 45 45v164" fill="#071b32" stroke="#d8c28f" stroke-opacity=".7" stroke-width="2"/>
+    <path d="M246 344h286M246 330h286" stroke="#f7f2e6" stroke-opacity=".28"/>
+    <path d="M195 566h390" stroke="#d8c28f" stroke-width="2"/>
+    <path d="M172 586h436M148 608h482M126 630h526" stroke="#d8c28f" stroke-opacity=".35"/>
+  </g>
+
+  <g transform="translate(562 252)" fill="none" stroke="#cfe1e8">
+    <rect width="248" height="170" rx="4" fill="#0b2e50" fill-opacity=".82" stroke-opacity=".55"/>
+    <path d="M22 38h204M22 61h122M22 84h176M22 107h94" stroke-opacity=".35"/>
+    <circle cx="191" cy="34" r="7" stroke="#d8c28f"/>
+    <path d="m190 34 8 8M190 42l8-8" stroke="#d8c28f"/>
+  </g>
+
+  <g fill="#c5ad77">
+    <circle cx="622" cy="199" r="4"/>
+    <circle cx="676" cy="235" r="3"/>
+    <circle cx="728" cy="201" r="5"/>
+    <circle cx="798" cy="260" r="3"/>
+    <circle cx="834" cy="216" r="4"/>
+  </g>
+  <g fill="none" stroke="#d8c28f" stroke-opacity=".5">
+    <path d="M622 199 676 235l52-34 70 59 36-44"/>
+    <path d="M622 199 728 201l70 59"/>
+  </g>
+
+  <g transform="translate(154 500)">
+    <path d="M0 102c83-12 163 13 250 77 87-64 167-89 250-77v51c-89 1-172 29-250 83-78-54-161-82-250-83v-51Z" fill="#071b32" stroke="#d8c28f" stroke-opacity=".8" stroke-width="2"/>
+    <path d="M250 179V77" stroke="#f7f2e6" stroke-opacity=".55"/>
+    <path d="M23 111c73 0 142 20 207 61M477 111c-73 0-142 20-207 61" fill="none" stroke="#d8c28f" stroke-opacity=".32"/>
+  </g>
+
+  <g fill="none" stroke="#f7f2e6" stroke-opacity=".15">
+    <circle cx="88" cy="500" r="48"/>
+    <circle cx="88" cy="500" r="73"/>
+    <circle cx="828" cy="506" r="58"/>
+    <circle cx="828" cy="506" r="86"/>
+  </g>
+</svg>

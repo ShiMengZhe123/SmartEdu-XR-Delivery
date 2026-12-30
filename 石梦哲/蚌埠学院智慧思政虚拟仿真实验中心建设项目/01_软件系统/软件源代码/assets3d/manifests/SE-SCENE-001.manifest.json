@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 2,
+  "sceneId": "SE-SCENE-001",
+  "title": "党史教育展馆",
+  "status": "candidate-awaiting-art-and-owner-review",
+  "formalScenarioCount": 0,
+  "candidateScenarioCount": 1,
+  "artDirectionSource": "Codex original baseline; ChatGPT concept review pending",
+  "procurementReference": "采购需求第1项 思政教育教学中心平台；第11项融媒体门户保留",
+  "sourceCommit": "3f75aa46c26c320df9989e2995345843eccd35a6",
+  "productionTool": {
+    "name": "Autodesk Maya",
+    "version": "2025",
+    "mayaPython": "3.11.4"
+  },
+  "units": "meters",
+  "upAxis": "Y",
+  "scene": {
+    "path": "assets3d/maya/scenes/SE-SCENE-001.ma",
+    "bytes": 491656,
+    "sha256": "8ef8aa8b6b7e521bcfa72e451ac5dac37ad256eaf0206de7403f4b3220dbfde2"
+  },
+  "statistics": {
+    "transformCount": 432,
+    "meshCount": 348,
+    "uvMeshCount": 348,
+    "materialCount": 26,
+    "textureCount": 5,
+    "cameraCount": 4,
+    "hotspotCount": 14
+  },
+  "fbxExports": [
+    {
+      "key": "full",
+      "node": "SE_SCENE_001_ROOT",
+      "path": "assets3d/exports/fbx/SE-SCENE-001/SE-SCENE-001-Full.fbx",
+      "bytes": 4773536,
+      "sha256": "c9f28bf00ed4d0e97a8acf634a8d38949a9219c721d2c8bf75487b2cd7e337f2"
+    },
+    {
+      "key": "architecture",
+      "node": "GRP_ARCHITECTURE",
+      "path": "assets3d/exports/fbx/SE-SCENE-001/SE-SCENE-001-Architecture.fbx",
+      "bytes": 2217232,
+      "sha256": "6d04e16cf430a354ff36ad236c5bca15507bf5f22d926ce8fa36bc9bc36bdb7f"
+    },
+    {
+      "key": "exhibition_a",
+      "node": "GRP_EXHIBITION_A",
+      "path": "assets3d/exports/fbx/SE-SCENE-001/SE-SCENE-001-Exhibition-A.fbx",
+      "bytes": 1550528,
+      "sha256": "e56e9e436bb8d3985f2dc8567863a4c6c607d6ec8de38c096f05f0bda568c28c"
+    },
+    {
+      "key": "cabinet",
+      "node": "ASSET_CABINET_001",
+      "path": "assets3d/exports/fbx/SE-SCENE-001/SE-ASSET-Cabinet-001.fbx",
+      "bytes": 223312,
+      "sha256": "9df6f16cf93269cd4a500b7eddfac2bf95c8e7a3073e08ab4faeaa506b740fde"
+    },
+    {
+      "key": "display_panel",
+      "node": "ASSET_DISPLAY_PANEL_001",
+      "path": "assets3d/exports/fbx/SE-SCENE-001/SE-ASSET-DisplayPanel-001.fbx",
+      "bytes": 70832,
+      "sha256": "7d201cedfff2508dc0fcd5c984046438f08b9c41ff761604d3e672235c5160f3"
+    },
+    {
+      "key": "bench",
+      "node": "ASSET_BENCH_001",
+      "path": "assets3d/exports/fbx/SE-SCENE-001/SE-ASSET-Bench-001.fbx",
+      "bytes": 88016,
+      "sha256": "0aafabd52297e77e0a5c7cd479ca0ffa0a8301e3692cab2c5a18a95727e15174"
+    },
+    {
+      "key": "sculpture",
+      "node": "ASSET_SCULPTURE_001",
+      "path": "assets3d/exports/fbx/SE-SCENE-001/SE-ASSET-Sculpture-001.fbx",
+      "bytes": 393696,
+      "sha256": "a09f3a9b0e205c1e1e24a6405ec16e08325f149b189c45e9ad7ceacd1c55bf62"
+    }
+  ],
+  "materials": "assets3d/maya/materials/SE-SCENE-001/materials.json",
+  "textures": [
+    {
+      "path": "assets3d/maya/textures/SE-SCENE-001/hero_inscription.png",
+      "bytes": 29890,
+      "sha256": "fc686eff19f080c2a13017bfa5c05edb6f9c46dbd9b31a6bf1e48303890139a3",
+      "license": "Original SmartEdu XR generated texture"
+    },
+    {
+      "path": "assets3d/maya/textures/SE-SCENE-001/panel_01.png",
+      "bytes": 16195,
+      "sha256": "38c906b9946ca655ed9ef5239f0613744fc88011ce2b0815cee0483b8c48fdec",
+      "license": "Original SmartEdu XR generated texture"
+    },
+    {
+      "path": "assets3d/maya/textures/SE-SCENE-001/panel_02.png",
+      "bytes": 13468,
+      "sha256": "601f6904b6f51c3d3043193fce2dcaa8ba6172b476453e8fdb2c27abd6878933",
+      "license": "Original SmartEdu XR generated texture"
+    },
+    {
+      "path": "assets3d/maya/textures/SE-SCENE-001/panel_03.png",
+      "bytes": 13113,
+      "sha256": "f775cd3ef6755ac7d45cfa3d74f003fb0789ac3da621b3e64b76d06d998c53f2",
+      "license": "Original SmartEdu XR generated texture"
+    },
+    {
+      "path": "assets3d/maya/textures/SE-SCENE-001/panel_04.png",
+      "bytes": 14308,
+      "sha256": "2a67b6349015370429e4912fd5298a7d3fc1fd342d1f5d4e9bfd27516f819c41",
+      "license": "Original SmartEdu XR generated texture"
+    }
+  ],
+  "sceneHierarchy": "assets3d/manifests/SE-SCENE-001-scene-tree.json",
+  "renderCameras": [
+    "CAM_Entrance",
+    "CAM_InteriorWide",
+    "CAM_KeyExhibit",
+    "CAM_TopStructure"
+  ],
+  "generatedAt": "2026-12-02T01:52:41.556493+00:00",
+  "renders": [
+    {
+      "path": "assets3d/maya/renders/SE-SCENE-001/01-entrance.png",
+      "bytes": 155134,
+      "sha256": "d4d948c6880a758563a3500b50e36243d80511c8a1e6e1062c2afc1641a15243"
+    },
+    {
+      "path": "assets3d/maya/renders/SE-SCENE-001/02-interior-wide.png",
+      "bytes": 244512,
+      "sha256": "a192e40df57422d8eca0c1912f5d1a24983d3b6995ad65850c8818f3bcb84f44"
+    },
+    {
+      "path": "assets3d/maya/renders/SE-SCENE-001/03-key-exhibit.png",
+      "bytes": 324631,
+      "sha256": "b293cce79abea031e86a1bf5fe871f1be7ee5e362b98fed7efbd3072b68a4999"
+    },
+    {
+      "path": "assets3d/maya/renders/SE-SCENE-001/04-top-structure.png",
+      "bytes": 119642,
+      "sha256": "691fa169414829671244ca3762790793ef072915e4071ed8320552620196ac57"
+    }
+  ],
+  "reimportValidation": {
+    "status": "passed",
+    "checkedAt": "2026-12-02T02:02:09.776636+00:00",
+    "fileCount": 7
+  },
+  "glb": {
+    "path": "assets3d/exports/glb/SE-SCENE-001/SE-SCENE-001-Full.glb",
+    "bytes": 3472528,
+    "sha256": "c7a2528189ba543e6a6a34a1d3caf2123ba87506962295123ea6e0d1b71fc2e8",
+    "nodes": 429,
+    "meshes": 340,
+    "materials": 26,
+    "textures": 5,
+    "images": 5,
+    "hotspots": [
+      "HOTSPOT_CAB_01",
+      "HOTSPOT_CAB_02",
+      "HOTSPOT_CAB_03",
+      "HOTSPOT_CAB_04",
+      "HOTSPOT_CENTER_01",
+      "HOTSPOT_DISPLAY_PANEL_001",
+      "HOTSPOT_DISPLAY_PANEL_002",
+      "HOTSPOT_DISPLAY_PANEL_003",
+      "HOTSPOT_DISPLAY_PANEL_004",
+      "HOTSPOT_HERO_01",
+      "HOTSPOT_PLINTH_01",
+      "HOTSPOT_PLINTH_02",
+      "HOTSPOT_PLINTH_03",
+      "HOTSPOT_PLINTH_04"
+    ]
+  },
+  "verification": {
+    "status": "passed",
+    "report": "assets3d/manifests/SE-SCENE-001-asset-verification.json",
+    "checkedAt": "2026-12-02T02:02:16.472626+00:00"
+  }
+}

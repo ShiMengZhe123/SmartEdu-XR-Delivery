@@ -1,0 +1,11 @@
+{
+  "name": "smartedu-xr-three-preview",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Local Three.js validation viewer for Maya-exported GLB assets",
+  "license": "MIT",
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}

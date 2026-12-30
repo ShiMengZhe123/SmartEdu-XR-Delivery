@@ -1,0 +1,139 @@
+{
+  "maya": "2025",
+  "renderer": "Viewport 2.0",
+  "textures": 48,
+  "previews": [
+    {
+      "camera": "CAM_Entrance",
+      "label": "入口序厅",
+      "path": "viewport-previews/01_入口效果图.png",
+      "bytes": 266334,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "label": "科技发展长廊",
+      "path": "viewport-previews/03_重点展区效果图.png",
+      "bytes": 62288,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_precision",
+      "label": "精密机械实验区",
+      "path": "viewport-previews/精密机械实验区.png",
+      "bytes": 101873,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_FeatureExhibit",
+      "label": "新能源汽车区",
+      "path": "viewport-previews/04_特色展品效果图.png",
+      "bytes": 119464,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_manufacturing",
+      "label": "智能制造区",
+      "path": "viewport-previews/智能制造区.png",
+      "bytes": 116904,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_city",
+      "label": "智慧城市展区",
+      "path": "viewport-previews/智慧城市展区.png",
+      "bytes": 58515,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_communication",
+      "label": "现代通信展区",
+      "path": "viewport-previews/现代通信展区.png",
+      "bytes": 57782,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Digital",
+      "label": "综合仿真实训区",
+      "path": "viewport-previews/05_数字互动区效果图.png",
+      "bytes": 50285,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "label": "航天科技大厅",
+      "path": "viewport-previews/02_室内广角效果图.png",
+      "bytes": 462347,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_orbital",
+      "label": "空间站体验区",
+      "path": "viewport-previews/空间站体验区.png",
+      "bytes": 391025,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_robot",
+      "label": "工业机器人区",
+      "path": "viewport-previews/工业机器人区.png",
+      "bytes": 529506,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_rail",
+      "label": "轨道交通展区",
+      "path": "viewport-previews/轨道交通展区.png",
+      "bytes": 446699,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_energy",
+      "label": "智慧能源区",
+      "path": "viewport-previews/智慧能源区.png",
+      "bytes": 427814,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_research",
+      "label": "科研创新实验室",
+      "path": "viewport-previews/科研创新实验室.png",
+      "bytes": 712718,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_ai",
+      "label": "人工智能展区",
+      "path": "viewport-previews/人工智能展区.png",
+      "bytes": 855748,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "label": "原馆及北翼俯视",
+      "path": "viewport-previews/06_整体建筑俯视图.png",
+      "bytes": 123719,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_Detail",
+      "label": "精密机械实验区特写",
+      "path": "viewport-previews/07_精细展品特写.png",
+      "bytes": 351620,
+      "frame": 1,
+      "review_view": "Maya 2025 Viewport 2.0 · 本轮展品特写"
+    },
+    {
+      "camera": "CAM_Wing_Guide",
+      "label": "科技讲解员",
+      "path": "viewport-previews/科技讲解员.png",
+      "bytes": 309218,
+      "frame": 1
+    }
+  ],
+  "current_refinement_preview": {
+    "file": "viewport-previews/07_精细展品特写.png",
+    "sha256": "0b323e36ed72ef008dd9cf7830daa1bc4814af6d71d11baa58c2661c4c6bb5ff",
+    "bytes": 351620
+  }
+}

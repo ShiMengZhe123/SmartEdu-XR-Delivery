@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}预览 {{ article.title }} | SmartEdu{% endblock %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{% static 'css/public-portal.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="article-preview-banner">
+  <strong>内部预览</strong>
+  <span>当前状态：{{ article.get_status_display }}。此页面不会替代审核发布，公开用户无法访问。</span>
+  {% if request.user.role == "editor" %}<a href="{% url 'portal:article_editor_list' %}">返回文章管理</a>{% else %}<a href="{% url 'portal:article_review_list' %}">返回审核列表</a>{% endif %}
+</div>
+<article class="public-article-page">
+  <nav class="public-breadcrumb" aria-label="文章栏目路径"><a href="{% url 'portal:home' %}">首页</a>{% for item in breadcrumbs %}<span aria-hidden="true">/</span><span>{{ item.name }}</span>{% endfor %}</nav>
+  <header class="public-article-header"><p class="public-section-index">{{ article.category.name }}</p><h1>{{ article.title }}</h1><p class="public-article-summary">{{ article.summary }}</p><div class="public-article-meta"><span>状态：{{ article.get_status_display }}</span><span>{{ article.author.display_name|default:article.author.username }}</span></div></header>
+  {% if article.cover %}<figure class="public-article-cover"><img src="{% url 'portal:article_cover' article.pk %}" alt="{{ article.title }}封面"></figure>{% endif %}
+  <div class="public-article-content">{{ article_content }}</div>
+</article>
+{% endblock %}

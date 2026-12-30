@@ -1,0 +1,12 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ page_title }} | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/learning.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading learning-page-heading"><p class="section-index">课程互动</p><h1>{{ page_title }}</h1><p>请清晰描述遇到的问题，教师回复后会显示在问答记录中。</p></header>
+  <section class="form-card learning-form-card">
+    <form method="post" class="account-form">{% csrf_token %}{% include "accounts/_form_fields.html" %}<div class="form-actions"><button class="button button-primary" type="submit">提交问题</button><a class="text-button" href="{% url 'learning:question_list' %}">取消并返回</a></div></form>
+  </section>
+{% endblock %}

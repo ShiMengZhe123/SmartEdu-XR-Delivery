@@ -1,0 +1,41 @@
+{
+  "sceneId": "SE-SCENE-001",
+  "renderer": "Viewport 2.0 / playblast",
+  "resolution": "1440x900",
+  "topViewCeilingHidden": true,
+  "generatedAt": "2026-12-02T01:52:57.566560+00:00",
+  "views": [
+    {
+      "camera": "CAM_Entrance",
+      "name": "01-entrance",
+      "path": "assets3d/maya/renders/SE-SCENE-001/01-entrance.png",
+      "success": true,
+      "bytes": 155134,
+      "view": "entrance"
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "name": "02-interior-wide",
+      "path": "assets3d/maya/renders/SE-SCENE-001/02-interior-wide.png",
+      "success": true,
+      "bytes": 244512,
+      "view": "interior_wide"
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "name": "03-key-exhibit",
+      "path": "assets3d/maya/renders/SE-SCENE-001/03-key-exhibit.png",
+      "success": true,
+      "bytes": 324631,
+      "view": "key_exhibit"
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "name": "04-top-structure",
+      "path": "assets3d/maya/renders/SE-SCENE-001/04-top-structure.png",
+      "success": true,
+      "bytes": 119642,
+      "view": "top_structure"
+    }
+  ]
+}

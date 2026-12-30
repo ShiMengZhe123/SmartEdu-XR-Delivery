@@ -1,0 +1,222 @@
+{
+  "scene_id": "SE-SCENE-007",
+  "title": "法治教育展馆",
+  "subtitle": "尊法 · 学法 · 守法 · 用法",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创图形与教学示意。引述的法律和地方史条目附资料来源，正式课程出版前由负责人复核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-007-B01",
+      "title": "序厅与法治素养",
+      "subtitle": "法治教育展馆 · 法治导览",
+      "body": "法治教育展馆以宪法意识、权利义务、程序规则、证据思维和案例研习为主线。",
+      "topic": "法治导览",
+      "hotspot_id": "se-scene-007-topic-01"
+    },
+    {
+      "id": "SE-SCENE-007-B02",
+      "title": "宪法基石",
+      "subtitle": "法治教育展馆 · 宪法",
+      "body": "现行宪法第五条规定国家实行依法治国，建设社会主义法治国家，并规定一切法律、行政法规和地方性法规都不得同宪法相抵触。",
+      "topic": "宪法第五条",
+      "hotspot_id": "se-scene-007-topic-02",
+      "source": {
+        "title": "全国人大·国家法律法规数据库 · 宪法第五条",
+        "url": "https://flk.npc.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-007-B03",
+      "title": "法律体系",
+      "subtitle": "法治教育展馆 · 法律体系",
+      "body": "学习法律体系时需区分法律层级、调整对象、适用条件与效力范围。",
+      "topic": "法律体系",
+      "hotspot_id": "se-scene-007-topic-03"
+    },
+    {
+      "id": "SE-SCENE-007-B04",
+      "title": "公民权利义务",
+      "subtitle": "法治教育展馆 · 权利义务",
+      "body": "宪法第三十三条规定，中华人民共和国公民在法律面前一律平等。结合第四十六条，讨论受教育权利与受教育义务如何同时存在。",
+      "topic": "宪法第三十三、四十六条",
+      "hotspot_id": "se-scene-007-topic-04",
+      "source": {
+        "title": "全国人大·国家法律法规数据库 · 宪法第三十三、四十六条",
+        "url": "https://flk.npc.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-007-B05",
+      "title": "合同规则",
+      "subtitle": "法治教育展馆 · 合同",
+      "body": "民法典第四百六十九条规定，当事人订立合同可以采用书面形式、口头形式或者其他形式。符合该条条件的数据电文视为书面形式。",
+      "topic": "民法典第四百六十九条",
+      "hotspot_id": "se-scene-007-topic-05",
+      "source": {
+        "title": "全国人大·国家法律法规数据库 · 民法典第四百六十九条",
+        "url": "https://flk.npc.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-007-B06",
+      "title": "劳动与就业",
+      "subtitle": "法治教育展馆 · 劳动法治",
+      "body": "劳动合同法第十条规定，建立劳动关系应当订立书面劳动合同。已建立劳动关系且未同时订立书面劳动合同的，应当自用工之日起一个月内订立。",
+      "topic": "劳动合同法第十条",
+      "hotspot_id": "se-scene-007-topic-06",
+      "source": {
+        "title": "全国人大·国家法律法规数据库 · 劳动合同法第十条",
+        "url": "https://flk.npc.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-007-B07",
+      "title": "网络法治",
+      "subtitle": "法治教育展馆 · 网络法治",
+      "body": "个人信息保护法第六条要求处理个人信息应当具有明确、合理的目的，并与处理目的直接相关，采取对个人权益影响最小的方式。",
+      "topic": "个人信息保护法第六条",
+      "hotspot_id": "se-scene-007-topic-07",
+      "source": {
+        "title": "全国人大·国家法律法规数据库 · 个人信息保护法第六条",
+        "url": "https://flk.npc.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-007-B08",
+      "title": "校园法治",
+      "subtitle": "法治教育展馆 · 校园法治",
+      "body": "校园案例应保护当事人隐私，突出规则意识、冲突化解和依法求助。",
+      "topic": "校园法治",
+      "hotspot_id": "se-scene-007-topic-08"
+    },
+    {
+      "id": "SE-SCENE-007-B09",
+      "title": "模拟法庭流程",
+      "subtitle": "法治教育展馆 · 模拟法庭",
+      "body": "本场模拟民事案件。依据民事诉讼法的审理程序，练习法庭调查、举证质证和法庭辩论。课堂角色与情节均为教学设置。",
+      "topic": "民事诉讼法·普通程序",
+      "hotspot_id": "se-scene-007-topic-09",
+      "source": {
+        "title": "全国人大·国家法律法规数据库 · 民事诉讼法·普通程序",
+        "url": "https://flk.npc.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-007-B10",
+      "title": "证据与程序",
+      "subtitle": "法治教育展馆 · 证据程序",
+      "body": "民事诉讼法第六十六条列举当事人陈述、书证、物证、视听资料、电子数据等证据类别，并要求证据查证属实方可作为认定事实的根据。",
+      "topic": "民事诉讼法第六十六条",
+      "hotspot_id": "se-scene-007-topic-10",
+      "source": {
+        "title": "全国人大·国家法律法规数据库 · 民事诉讼法第六十六条",
+        "url": "https://flk.npc.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-007-B11",
+      "title": "案例研判",
+      "subtitle": "法治教育展馆 · 案例研习",
+      "body": "案例研判应区分事实、争点、规则、推理和结论，并列出仍待核实的信息。",
+      "topic": "案例研习",
+      "hotspot_id": "se-scene-007-topic-11"
+    },
+    {
+      "id": "SE-SCENE-007-B12",
+      "title": "学习承诺",
+      "subtitle": "法治教育展馆 · 行动任务",
+      "body": "完成学习者可选择一项校园规则问题，提出依法讨论和解决的可执行建议。",
+      "topic": "行动任务",
+      "hotspot_id": "se-scene-007-topic-12"
+    },
+    {
+      "id": "SE-SCENE-007-B13",
+      "title": "法治序厅任务",
+      "body": "选择宪法、民法、劳动保护或个人信息专题；在案例记录中列明拟查法律、条号和条文适用的事实。",
+      "topic": "法治序厅任务",
+      "hotspot_id": "se-scene-007-topic-13"
+    },
+    {
+      "id": "SE-SCENE-007-B14",
+      "title": "合同案例材料",
+      "body": "围绕虚构的校园物品借用，分别列出双方身份、意思表示、交付记录和仍有争议的事实。",
+      "topic": "合同案例材料",
+      "hotspot_id": "se-scene-007-topic-14"
+    },
+    {
+      "id": "SE-SCENE-007-B15",
+      "title": "劳动用工材料",
+      "body": "为虚构兼职情境列出应核实的工作性质、主体、时间和报酬，随后查阅劳动合同法原文。",
+      "topic": "劳动用工材料",
+      "hotspot_id": "se-scene-007-topic-15"
+    },
+    {
+      "id": "SE-SCENE-007-B16",
+      "title": "个人信息案例",
+      "body": "课堂调查前检查每项拟采信息的用途、必要性和保留期限，用匿名样表替代真实个人数据开展讨论。",
+      "topic": "个人信息案例",
+      "hotspot_id": "se-scene-007-topic-16"
+    },
+    {
+      "id": "SE-SCENE-007-B17",
+      "title": "原告与被告席",
+      "body": "在模拟民事法庭中由两方分别陈述请求和理由，并针对核心争议准备材料，不使用真实同学信息。",
+      "topic": "原告与被告席",
+      "hotspot_id": "se-scene-007-topic-17"
+    },
+    {
+      "id": "SE-SCENE-007-B18",
+      "title": "书记员席",
+      "body": "按教师设置的模拟流程记录人员到场、争议事项、证据展示和课堂要点。",
+      "topic": "书记员席",
+      "hotspot_id": "se-scene-007-topic-18"
+    },
+    {
+      "id": "SE-SCENE-007-B19",
+      "title": "合议席",
+      "body": "将研习材料按事实、争点、证据和拟引用规则整理，在评议中说明结论来自哪些材料。",
+      "topic": "合议席",
+      "hotspot_id": "se-scene-007-topic-19"
+    },
+    {
+      "id": "SE-SCENE-007-B20",
+      "title": "旁听席记录",
+      "body": "旁听学习者记录有待明确的事实和证据，课堂复盘时分别说明观察与推论。",
+      "topic": "旁听席记录",
+      "hotspot_id": "se-scene-007-topic-20"
+    },
+    {
+      "id": "SE-SCENE-007-B21",
+      "title": "证据材料索引",
+      "body": "给每份虚构材料编号，记录类型、来源、提供人、证明目的和拟核对的问题。",
+      "topic": "证据材料索引",
+      "hotspot_id": "se-scene-007-topic-21"
+    },
+    {
+      "id": "SE-SCENE-007-B22",
+      "title": "法律文献检索",
+      "body": "通过国家法律法规数据库核对效力级别、公布机关、修订时间和具体条文，并注明查阅版本。",
+      "topic": "法律文献检索",
+      "hotspot_id": "se-scene-007-topic-22",
+      "source": {
+        "title": "全国人大·国家法律法规数据库",
+        "url": "https://flk.npc.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-007-B23",
+      "title": "相似情境比较",
+      "body": "调整一项虚构场景事实，讨论规则适用可能如何变化。准确说明尚缺的材料和查证方式。",
+      "topic": "相似情境比较",
+      "hotspot_id": "se-scene-007-topic-23"
+    },
+    {
+      "id": "SE-SCENE-007-B24",
+      "title": "法治课堂复盘",
+      "body": "整理规则引用、事实认定和证据讨论三栏记录，复盘时注明模拟程序和正式审理的教学边界。",
+      "topic": "法治课堂复盘",
+      "hotspot_id": "se-scene-007-topic-24"
+    }
+  ],
+  "licensing": "项目原创纹样和示意图。中文字体来自本机 Microsoft YaHei，未随资产分发字体文件。"
+}

@@ -1,0 +1,17 @@
+.presentation { display: grid; gap: .75rem; }
+.presentation-toolbar { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; }
+.presentation-stack { display: grid; gap: .75rem; align-content: start; }
+.presentation-stack label:not(:has(input[type="checkbox"])) { display: grid; gap: .35rem; }
+.presentation-layout { display: grid; gap: 1rem; grid-template-columns: minmax(0, 2fr) minmax(15rem, 1fr); }
+.presentation-page-grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1rem; }
+.presentation img { display: block; max-width: 100%; max-height: 66vh; object-fit: contain; margin: auto; }
+.presentation [hidden] { display: none !important; }
+.presentation-text, .presentation-caption, [data-lesson-answer] { white-space: pre-wrap; overflow-wrap: anywhere; }
+.presentation-caption { background: #142238; color: white; border-radius: .4rem; padding: .8rem; }
+.presentation iframe { width: 100%; min-height: 38vh; border: 0; }
+.presentation textarea, .presentation input:not([type="checkbox"]), .presentation select { max-width: 100%; }
+.presentation input[type="number"] { width: 6rem; }
+[data-lesson-answers] { display: grid; gap: .4rem; margin-bottom: .5rem; }
+@media (max-width: 800px) {
+  .presentation-layout, .presentation-page-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="融媒体内容编辑空间插画">
+  <rect width="720" height="420" fill="#e9eeef"/>
+  <path d="M0 354h720" stroke="#8da1a8" stroke-opacity=".45"/>
+  <path d="M56 54h608v292H56z" fill="#f7f5ef" stroke="#b9c1c2" stroke-width="2"/>
+  <path d="M56 94h608" stroke="#b39a64" stroke-width="2"/>
+  <circle cx="82" cy="74" r="7" fill="#b39a64"/>
+  <circle cx="104" cy="74" r="7" fill="#8fa6ad"/>
+  <circle cx="126" cy="74" r="7" fill="#123b63"/>
+  <g transform="translate(92 126)">
+    <rect width="268" height="18" fill="#b39a64" opacity=".32"/>
+    <rect y="40" width="220" height="11" fill="#0a2848" opacity=".72"/>
+    <rect y="70" width="340" height="7" fill="#7f949d" opacity=".48"/>
+    <rect y="92" width="308" height="7" fill="#7f949d" opacity=".48"/>
+    <rect y="114" width="328" height="7" fill="#7f949d" opacity=".48"/>
+    <rect y="146" width="164" height="98" fill="#c6d6da"/>
+    <rect x="180" y="146" width="160" height="10" fill="#0a2848" opacity=".65"/>
+    <rect x="180" y="174" width="180" height="7" fill="#7f949d" opacity=".5"/>
+    <rect x="180" y="196" width="156" height="7" fill="#7f949d" opacity=".5"/>
+  </g>
+  <g transform="translate(470 136)">
+    <rect width="154" height="126" fill="#0a2848"/>
+    <path d="M20 28h114M20 50h84M20 72h104" stroke="#d8c28f" stroke-opacity=".62" stroke-width="4"/>
+    <rect x="20" y="94" width="64" height="18" fill="#b39a64"/>
+  </g>
+  <g transform="translate(506 290) rotate(-18)">
+    <path d="M0 74 24 0l35 12L35 86z" fill="#123b63"/>
+    <path d="m0 74 13 3-9 17z" fill="#b39a64"/>
+  </g>
+</svg>

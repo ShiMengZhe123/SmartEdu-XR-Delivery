@@ -1,0 +1,44 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ page_title }} | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/assessments.css' %}?v=question-layout">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading assessment-page-heading">
+    <p class="section-index">教学测评 · {{ kind_label }}</p>
+    <h1>{{ page_title }}</h1>
+    <p>从当前课程题库选择题目。发布后题目快照和分值将保持不变，历史成绩不受后续题库修改影响。</p>
+  </header>
+
+  <section class="form-card assessment-form-card wide-form-card">
+    <form method="post" class="account-form assessment-form" novalidate>
+      {% csrf_token %}
+      {% if form.non_field_errors %}
+        <div class="form-alert" role="alert">{% for error in form.non_field_errors %}<p>{{ error }}</p>{% endfor %}</div>
+      {% endif %}
+      {% for field in form %}
+        <div class="form-row {% if field.name == 'questions' %}question-selection-field{% endif %}">
+          <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+          {{ field }}
+          {% if field.name == "questions" %}
+            <p class="field-help">题目按当前勾选顺序生成快照；创建后可在详情页调整顺序和每题分值。</p>
+          {% endif %}
+          {% if field.help_text %}<p class="field-help">{{ field.help_text|safe }}</p>{% endif %}
+          {% for error in field.errors %}<p class="field-error" role="alert">{{ error }}</p>{% endfor %}
+        </div>
+      {% endfor %}
+      <div class="form-actions">
+        <button class="button button-primary" type="submit">保存{{ kind_label }}草稿</button>
+        <a class="text-button" href="{% if kind == 'exam' %}{% url 'assessments:exam_list' %}{% else %}{% url 'assessments:assignment_list' %}{% endif %}">取消并返回</a>
+      </div>
+    </form>
+  </section>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/assessments.js' %}" defer></script>
+{% endblock %}

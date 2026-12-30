@@ -1,0 +1,30 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ task.title }} | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/learning.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="record-heading learning-record-heading">
+    <div><p class="section-index">实践任务 · {{ task.course.title }}</p><h1>{{ task.title }}</h1><p>{{ task.description|linebreaksbr }}</p><div class="record-meta"><span class="practice-status status-{{ task.status }}">{{ task.get_status_display }}</span><span>满分 {{ task.max_score }}</span><span>截止 {{ task.due_at|date:"Y年n月j日 H:i" }}</span></div></div>
+    <a class="button button-secondary" href="{% url 'learning:student_practice_list' %}">返回任务列表</a>
+  </header>
+  {% if submission.status == "published" %}
+    <section class="result-score-banner practice-result-banner"><div><span>实践成绩</span><strong>{{ submission.score }}</strong><small>/ {{ task.max_score }}</small></div><div><span>成绩发布</span><strong>{{ submission.published_at|date:"n月j日" }}</strong></div></section>
+    {% if submission.feedback %}<section class="course-notice course-notice-success"><strong>教师评语</strong><p>{{ submission.feedback }}</p></section>{% endif %}
+  {% elif submission and submission.status == "submitted" %}
+    <section class="course-notice"><strong>实践报告已提交</strong><p>教师完成批阅并发布成绩后，可在此查看成绩和评语。</p></section>
+  {% elif submission and submission.status == "graded" %}
+    <section class="course-notice"><strong>教师已完成评分</strong><p>成绩尚未正式发布。</p></section>
+  {% endif %}
+  <section class="content-block practice-submit-panel">
+    <div class="block-heading"><div><p class="section-index">实践报告</p><h2>{% if submission %}更新提交{% else %}提交实践成果{% endif %}</h2></div>{% if submission and submission.attachment %}<a class="text-link" href="{% url 'learning:practice_attachment' submission.pk %}">查看已上传附件</a>{% endif %}</div>
+    {% if submission and submission.status in "graded,published" %}<p class="muted-copy">该提交已批阅，不能继续修改。</p>{% else %}
+      <form method="post" enctype="multipart/form-data" action="{% url 'learning:student_practice_submit' task.pk %}" class="account-form practice-submit-form">
+        {% csrf_token %}{% include "accounts/_form_fields.html" with form=form %}
+        <p class="field-help">附件支持 PDF、Office、图片、UTF-8 文本和 MP4/WebM，单文件不超过 50 MB；附件仅通过权限校验后访问。</p>
+        <button class="button button-primary" type="submit">提交实践报告</button>
+      </form>
+    {% endif %}
+  </section>
+{% endblock %}

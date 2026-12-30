@@ -1,0 +1,126 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+{% block title %}AI 交互课件 · {{ course.title }}{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/course-presentation.css' %}">{% endblock %}
+{% block account_content %}
+<div class="presentation">
+  <p><a href="{{ course.get_absolute_url }}">返回课程</a></p>
+  <h1>AI 交互课件</h1>
+  <p>{{ course.title }}</p>
+  {% if presentation %}
+    <div class="presentation-toolbar">
+      <strong data-job-label role="status">{{ presentation.get_status_display }}</strong>
+      <a href="{% url 'courses:presentation_source' course.slug %}">下载原件</a>
+      {% if presentation.pages.exists %}
+        <a href="{% url 'courses:presentation_player' course.slug %}">预览课程</a>
+        <a href="{% url 'courses:presentation_export' course.slug 'word' %}">导出讲稿 Word</a>
+        <a href="{% url 'courses:presentation_export' course.slug 'excel' %}">导出课程结构 Excel</a>
+        <a href="{% url 'courses:presentation_export' course.slug 'project' %}">导出课程工程</a>
+        <a href="{% url 'courses:presentation_records' course.slug %}">查看学习记录</a>
+      {% endif %}
+    </div>
+    {% if presentation.status == "ready" %}
+      <form method="post" class="presentation-toolbar">
+        {% csrf_token %}
+        <button class="button button-secondary" formaction="{% url 'courses:presentation_export' course.slug '720' %}" type="submit">导出 720p MP4</button>
+        <button class="button button-secondary" formaction="{% url 'courses:presentation_export' course.slug '1080' %}" type="submit">导出 1080p MP4</button>
+      </form>
+    {% endif %}
+    <p data-job-error role="alert">{{ presentation.error }}</p>
+    {% if can_edit %}
+      {% if presentation.status == "uploaded" or presentation.status == "parsed" or presentation.status == "failed" or presentation.status == "parsing" or presentation.status == "generating" %}
+      <form data-presentation-job data-status="{{ presentation.status }}" method="post" action="{% url 'courses:presentation_job' course.slug %}" class="presentation-toolbar">
+        {% csrf_token %}
+        {% if presentation.status == "uploaded" or presentation.status == "failed" %}
+          <button class="button button-secondary" name="job" value="parse">解析课件</button>
+        {% endif %}
+        {% if presentation.pages.exists and presentation.status != "generating" %}
+          <button class="button button-primary" name="job" value="generate">使用本机 Qwen 生成讲稿</button>
+        {% endif %}
+      </form>
+      {% endif %}
+      {% if presentation.pages.exists %}
+      <form method="post" action="{% url 'courses:presentation_save' course.slug %}" class="presentation-stack">
+        {% csrf_token %}
+        <section class="content-block presentation-stack">
+          <label>讲演标题 <input name="title" value="{{ presentation.title }}" maxlength="140"></label>
+          <label>教学目标 <textarea name="objectives" rows="3" maxlength="4000">{{ presentation.objectives }}</textarea></label>
+          <label>学习总结 <textarea name="summary" rows="3" maxlength="5000">{{ presentation.summary }}</textarea></label>
+          <div class="presentation-toolbar">
+            <label><input type="checkbox" name="show_subtitles" {% if presentation.show_subtitles %}checked{% endif %}> 默认显示字幕</label>
+            <label><input type="checkbox" name="show_avatar" {% if presentation.show_avatar %}checked{% endif %}> 默认显示原创数字人</label>
+          </div>
+          <label>讲解音色
+            <select name="voice"><option value="">只显示文字和字幕</option>
+              {% if presentation.voice and presentation.voice not in voices %}<option selected value="{{ presentation.voice }}">{{ presentation.voice }}（当前服务器不可生成）</option>{% endif %}
+              {% for voice in voices %}<option value="{{ voice }}" {% if voice == presentation.voice %}selected{% endif %}>{{ voice }}</option>{% endfor %}
+            </select>
+          </label>
+          {% if not voices %}<p>当前服务器没有可用的本机普通话音色。</p>{% endif %}
+          <p>选定音色并保存讲稿后，可按页生成讲解音频。</p>
+          <label>选填访问密码
+            <input name="access_password" type="password" autocomplete="new-password" minlength="8" maxlength="128"
+                   placeholder="{% if presentation.access_password_hash %}留空保留现有密码{% endif %}">
+          </label>
+          {% if presentation.access_password_hash %}<label><input type="checkbox" name="remove_password"> 清除访问密码</label>{% endif %}
+        </section>
+        {% for page in presentation.pages.all %}
+          <details class="content-block presentation-page" {% if forloop.first %}open{% endif %}>
+            <summary>原文第 {{ page.number }} 页 · {{ page.title }}</summary>
+            {% if page.warning %}<p role="status">{{ page.warning }}</p>{% endif %}
+            <div class="presentation-page-grid">
+              <div class="presentation-stack">
+                {% if page.image %}<img src="{% url 'courses:presentation_image' course.slug page.number %}" loading="lazy" alt="原文第 {{ page.number }} 页">{% endif %}
+                {% if page.audio %}<audio controls preload="metadata" src="{% url 'courses:presentation_audio' course.slug page.number %}"></audio>{% endif %}
+                {% if presentation.voice and page.narration and presentation.status == 'draft' or presentation.voice and page.narration and presentation.status == 'ready' %}
+                  <button class="button button-secondary" type="submit" formnovalidate formaction="{% url 'courses:presentation_audio' course.slug page.number %}">用已保存的讲稿生成第 {{ page.number }} 页讲解</button>
+                {% endif %}
+                <details><summary>查看原文</summary><div class="presentation-text">{{ page.text }}</div></details>
+              </div>
+              <div class="presentation-stack">
+                <label>页标题 <input name="page-{{ page.pk }}-title" value="{{ page.title }}" maxlength="160"></label>
+                <label>章节 <input name="page-{{ page.pk }}-chapter" value="{{ page.chapter }}" maxlength="160"></label>
+                <div class="presentation-toolbar">
+                  <label>播放顺序 <input name="page-{{ page.pk }}-position" type="number" min="1" max="{{ presentation.pages.count }}" value="{{ page.position|add:1 }}"></label>
+                  <label>讲解时间（秒） <input name="page-{{ page.pk }}-seconds" type="number" min="5" max="600" value="{{ page.seconds }}"></label>
+                </div>
+                <label>讲稿 <textarea name="page-{{ page.pk }}-narration" rows="4" maxlength="8000">{{ page.narration }}</textarea></label>
+                <label>知识点 <textarea name="page-{{ page.pk }}-key_points" rows="2" maxlength="1600">{{ page.key_points }}</textarea></label>
+                <label>备选课堂问题 <textarea name="page-{{ page.pk }}-proposal" rows="2" maxlength="500">{{ page.proposed_question }}</textarea></label>
+                <label>页末课堂题
+                  <select name="page-{{ page.pk }}-question">
+                    <option value="">无需答题</option>
+                    {% for item in question_bank %}
+                    <option value="{{ item.pk }}" {% if page.checkpoint.id == item.pk %}selected{% endif %}>{{ item.get_question_type_display }} · {{ item.stem|truncatechars:80 }}</option>
+                    {% endfor %}
+                  </select>
+                </label>
+                <label><input type="checkbox" name="page-{{ page.pk }}-correct" {% if page.checkpoint.require_correct %}checked{% endif %}> 答对才可继续</label>
+              </div>
+            </div>
+          </details>
+        {% endfor %}
+        <div class="presentation-toolbar">
+          <button class="button button-secondary" name="action" value="draft">保存草稿</button>
+          <button class="button button-primary" name="action" value="confirm">教师确认</button>
+        </div>
+      </form>
+      {% endif %}
+    {% else %}
+      <p>此课程的课件当前为只读，可预览或导出。</p>
+    {% endif %}
+  {% else %}
+    {% if can_edit %}
+      <form method="post" enctype="multipart/form-data" class="content-block presentation-stack">
+        {% csrf_token %}
+        <label>上传教学资料 <input name="source" type="file" accept=".pdf,.pptx,.docx" required></label>
+        <p>支持带文本的 PDF、PPTX 和 DOCX，最多 35 MB。旧版 PPT 请先另存为 PPTX 或 PDF。</p>
+        <button class="button button-primary" type="submit">上传课件</button>
+      </form>
+    {% else %}
+      <p>此课程暂无 AI 交互课件。草稿或退回状态下可上传。</p>
+    {% endif %}
+  {% endif %}
+</div>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'js/course-presentation.js' %}" defer></script>{% endblock %}

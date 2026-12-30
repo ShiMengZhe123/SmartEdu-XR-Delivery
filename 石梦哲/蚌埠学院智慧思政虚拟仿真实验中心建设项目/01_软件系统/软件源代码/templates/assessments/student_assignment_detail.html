@@ -1,0 +1,26 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ assessment.title }} | SmartEdu{% endblock %}
+
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/assessments.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="record-heading assessment-record-heading">
+    <div><p class="section-index">课程作业 · {{ assessment.course.title }}</p><h1>{{ assessment.title }}</h1><p>{{ assessment.description|default:"教师未填写作业说明。" }}</p><div class="record-meta"><span>{{ assessment.items.count }} 题</span><span>总分 {{ assessment.total_score }}</span><span>截止 {{ assessment.due_at|date:"Y年n月j日 H:i" }}</span>{% if submission %}<span class="assessment-status status-{{ submission.status }}">{{ submission.get_status_display }}</span>{% endif %}</div></div>
+    <a class="button button-secondary" href="{% url 'assessments:student_assignments' %}">返回作业列表</a>
+  </header>
+  <section class="content-block student-assessment-intro">
+    <div class="block-heading"><div><p class="section-index">作答须知</p><h2>开始前请确认</h2></div></div>
+    <ul class="assessment-rules"><li>作业只允许正式提交一次，提交前可保存草稿。</li><li>截止时间由服务端校验，页面倒计时仅用于提示。</li><li>成绩发布前不展示标准答案；主观题由教师批阅。</li></ul>
+    {% if submission and submission.status == "in_progress" %}
+      <a class="button button-primary" href="{% url 'assessments:student_take_assessment' submission.pk %}">继续作答</a>
+    {% elif submission %}
+      <a class="button button-primary" href="{% url 'assessments:student_submission_result' submission.pk %}">查看提交结果</a>
+    {% elif assessment.status == "published" %}
+      <form method="post" action="{% url 'assessments:student_start_assessment' 'assignment' assessment.pk %}">{% csrf_token %}<button class="button button-primary" type="submit">开始作答</button></form>
+    {% else %}
+      <span class="assessment-status status-closed">作业已关闭，不能开始新作答</span>
+    {% endif %}
+  </section>
+{% endblock %}

@@ -1,0 +1,276 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}编辑 {{ scene.title }} | SmartEdu{% endblock %}
+
+{% block header_nav %}
+  <nav class="primary-nav xr-editor-topnav" aria-label="场景编辑导航">
+    <a href="{% url 'xr:scene_library' %}">返回场景列表</a>
+    <span class="xr-topnav-status" data-save-state>已加载 V{{ scene.revision }}</span>
+    <button class="xr-topnav-button" type="button" data-action="save">保存场景</button>
+    <a href="{% url 'accounts:workspace' %}">返回工作台</a>
+  </nav>
+{% endblock %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{% static 'css/xr.css' %}?v=20261209-editor-labels">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "{% static 'vendor/three/build/three.module.js' %}",
+        "three/addons/": "{% static 'vendor/three/examples/jsm/' %}"
+      }
+    }
+  </script>
+{% endblock %}
+
+{% block content %}
+  <div class="xr-editor" data-scene-editor data-revision="{{ scene.revision }}" data-save-url="{% url 'xr:scene_save' scene.slug %}">
+    <form hidden data-csrf-form>{% csrf_token %}</form>
+    <header class="xr-editor-bar">
+      <div class="xr-editor-title">
+        <p>场景编辑 / {{ scene.get_status_display }}</p>
+        <h1>{{ scene.title }}</h1>
+      </div>
+      <div class="xr-editor-tools" role="toolbar" aria-label="对象操作">
+        <button type="button" data-mode="translate" class="is-active">移动</button>
+        <button type="button" data-mode="rotate">旋转</button>
+        <button type="button" data-mode="scale">缩放</button>
+        <span class="xr-tool-divider" aria-hidden="true"></span>
+        <button type="button" data-action="undo">撤销</button>
+        <button type="button" data-action="redo">重做</button>
+        <button type="button" data-action="duplicate">复制</button>
+        <button type="button" data-action="delete">删除</button>
+        <label class="xr-inline-switch">
+          <input type="checkbox" data-grid-snap checked>
+          <span>网格吸附 0.25 米</span>
+        </label>
+        <label class="xr-inline-switch">
+          <input type="checkbox" data-wall-snap>
+          <span>墙面吸附</span>
+        </label>
+      </div>
+      <div class="xr-editor-actions">
+        <button type="button" class="button button-secondary" data-action="save">保存</button>
+        {% if request.user.is_superuser or request.user.role == "admin" %}
+          <form method="post" action="{% url 'xr:scene_publish' scene.slug %}">
+            {% csrf_token %}
+            <button type="submit" class="button button-primary">发布到班级</button>
+          </form>
+        {% endif %}
+      </div>
+    </header>
+
+    <div class="xr-editor-grid">
+      <aside class="xr-asset-library" aria-label="三维素材库">
+        <div class="xr-panel-heading">
+          <h2>素材库</h2>
+          <span>{{ assets|length }} 项</span>
+        </div>
+        <label class="xr-search">
+          <span class="visually-hidden">搜索素材</span>
+          <input type="search" placeholder="搜索素材名称或分类" data-asset-search>
+        </label>
+        <div class="xr-asset-list" data-asset-list>
+          {% for asset in assets %}
+            <button
+              class="xr-asset-item"
+              type="button"
+              draggable="true"
+              data-asset-id="{{ asset.pk }}"
+              data-asset-search-text="{{ asset.name }} {{ asset.get_category_display }}"
+            >
+              <span class="xr-asset-thumb">
+                {% if asset.preview_image %}
+                  <img src="{% url 'xr:asset_preview' asset.pk %}" alt="">
+                {% else %}
+                  <span aria-hidden="true"></span>
+                {% endif %}
+              </span>
+              <span>
+                <strong>{{ asset.name }}</strong>
+                <small>{{ asset.get_category_display }} · V{{ asset.version }}</small>
+              </span>
+              <b aria-hidden="true">+</b>
+            </button>
+          {% empty %}
+            <div class="xr-empty-state xr-empty-compact">
+              <strong>素材库为空</strong>
+              <p>请由管理员上传真实 FBX 与 GLB 素材。</p>
+            </div>
+          {% endfor %}
+        </div>
+        <div class="xr-library-note">
+          <strong>资产规则</strong>
+          <p>FBX 是可编辑交换源，GLB 用于浏览器实时加载；保存时记录两者对应的素材编号。</p>
+        </div>
+      </aside>
+
+      <section class="xr-viewport-panel" aria-label="三维编辑视口">
+        <div class="xr-viewport-toolbar">
+          <span data-selection-label>未选择对象</span>
+          <div>
+            <button type="button" data-action="focus">聚焦选中</button>
+            <button type="button" data-action="reset-camera">重置视角</button>
+            <button type="button" data-action="add-hotspot">添加热点</button>
+          </div>
+        </div>
+        <div class="xr-canvas-wrap" data-canvas-wrap>
+          <canvas data-scene-canvas aria-label="三维教学场景编辑视口"></canvas>
+          <div class="xr-loading" data-loading>
+            <span class="xr-loading-ring" aria-hidden="true"></span>
+            <strong>正在加载三维场景</strong>
+            <small>正在读取模型和场景设置</small>
+          </div>
+          <div class="xr-viewport-hint">拖入素材、单击选择对象；拖动坐标轴调整位置与方向。</div>
+        </div>
+        <div class="xr-hotspot-strip">
+          <div>
+            <strong>交互热点</strong>
+            <span data-hotspot-count>0 个</span>
+          </div>
+          <ul data-hotspot-list></ul>
+          <details>
+            <summary>数字人自动讲解路线</summary>
+            <p>编辑数字人的讲解点并填写讲稿，再把点位加入路线。路线随场景保存。</p>
+            <label>选择点位 <select data-guide-pick></select></label>
+            <button class="button button-secondary" type="button" data-guide-add>加入路线</button>
+            <ol data-guide-order></ol>
+            <label>带路讲解员 <select data-guide-leader></select></label>
+            <p>指定带路讲解员后，点位沿同一楼层依次访问。请把点位放在可步行的通道上。</p>
+          </details>
+        </div>
+      </section>
+
+      <aside class="xr-inspector" aria-label="对象属性">
+        <div class="xr-panel-heading">
+          <h2>对象属性</h2>
+          <span data-object-id>无选中对象</span>
+        </div>
+        <div class="xr-inspector-empty" data-inspector-empty>
+          <strong>选择一个场景对象</strong>
+          <p>在视口中单击对象，即可调整位置、旋转、缩放和材质颜色。</p>
+        </div>
+        <form class="xr-inspector-form" data-inspector-form hidden>
+          <label>
+            <span>对象名称</span>
+            <input type="text" maxlength="120" data-property="name">
+          </label>
+          <fieldset>
+            <legend>位置（米）</legend>
+            <div class="xr-vector-inputs">
+              <label><span>X</span><input type="number" step="0.05" data-transform="position" data-axis="0"></label>
+              <label><span>Y</span><input type="number" step="0.05" data-transform="position" data-axis="1"></label>
+              <label><span>Z</span><input type="number" step="0.05" data-transform="position" data-axis="2"></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>旋转（度）</legend>
+            <div class="xr-vector-inputs">
+              <label><span>X</span><input type="number" step="1" data-transform="rotation" data-axis="0"></label>
+              <label><span>Y</span><input type="number" step="1" data-transform="rotation" data-axis="1"></label>
+              <label><span>Z</span><input type="number" step="1" data-transform="rotation" data-axis="2"></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>缩放</legend>
+            <div class="xr-vector-inputs">
+              <label><span>X</span><input type="number" min="0.01" max="100" step="0.05" data-transform="scale" data-axis="0"></label>
+              <label><span>Y</span><input type="number" min="0.01" max="100" step="0.05" data-transform="scale" data-axis="1"></label>
+              <label><span>Z</span><input type="number" min="0.01" max="100" step="0.05" data-transform="scale" data-axis="2"></label>
+            </div>
+          </fieldset>
+          <label class="xr-color-field">
+            <span>材质颜色</span>
+            <input type="color" data-property="material_color">
+          </label>
+          <label class="xr-inline-switch">
+            <input type="checkbox" data-property="visible">
+            <span>在场景中显示</span>
+          </label>
+        </form>
+
+        <div class="xr-hotspot-editor" data-hotspot-editor hidden>
+          <h3>编辑热点</h3>
+          <label><span>热点标题</span><input type="text" maxlength="120" data-hotspot="label"></label>
+          <label><span>展示内容</span><textarea rows="4" maxlength="2000" data-hotspot="content"></textarea></label>
+          <label>触发对象 <select data-motion-bind-object></select></label>
+          <label>动画片段 <select data-motion-bind-clip></select></label>
+          <label>触发方式
+            <select data-motion-bind-trigger>
+              <option value="select">选择动画</option>
+              <option value="play">打开热点立即播放</option>
+            </select>
+          </label>
+          <label>课程资料
+            <select data-hotspot-resource>
+              <option value="">仅显示热点介绍</option>
+              {% for item in media_resources %}
+                <option value="{{ item.pk }}">{{ item.course.title }} · {{ item.title }}</option>
+              {% endfor %}
+            </select>
+          </label>
+          <label>资料触发
+            <select data-hotspot-media-event>
+              <option value="click">学生点击</option>
+              <option value="near">靠近时在侧栏展示</option>
+              <option value="enter">进入范围</option>
+              <option value="leave">离开范围</option>
+              <option value="start">进入场景</option>
+              <option value="complete">完成指定实训</option>
+            </select>
+          </label>
+          <label>触发距离（米）<input data-hotspot-media-radius type="number" min="1" max="12" step="0.5" value="3"></label>
+          <label>完成触发的实训
+            <select data-hotspot-media-practice>
+              <option value="">请选择实训</option>
+              {% for practice in rule_practices %}<option value="{{ practice.id }}">{{ practice.scene }} · {{ practice.title }}</option>{% endfor %}
+            </select>
+          </label>
+          {% for position in "1234" %}
+            <label>行为 {{ position }}
+              <select data-hotspot-media-action>
+                <option value="">未设置</option><option value="intro">展示介绍</option>
+                <option value="media">展示资料</option><option value="animation">播放绑定动画</option>
+                <option value="panorama">跳转至全景</option>
+              </select>
+            </label>
+          {% endfor %}
+          <label>教学提示 <textarea rows="3" maxlength="500" data-motion-bind-note></textarea></label>
+          <button type="button" class="button button-secondary" data-action="delete-hotspot">删除热点</button>
+        </div>
+
+        <section class="xr-revisions">
+          <div class="xr-panel-heading">
+            <h3>历史版本</h3>
+            <span>V{{ scene.revision }}</span>
+          </div>
+          <ol>
+            {% for item in revisions %}
+              <li>
+                <span><strong>V{{ item.revision }}</strong><small>{{ item.created_at|date:"Y年n月j日 H:i" }}</small></span>
+                {% if item.revision != scene.revision %}
+                  <form method="post" action="{% url 'xr:scene_revision_restore' scene.slug item.revision %}" data-confirm="恢复 V{{ item.revision }} 会生成新的场景版本，是否继续？">
+                    {% csrf_token %}
+                    <button type="submit">恢复</button>
+                  </form>
+                {% else %}
+                  <em>当前</em>
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ol>
+        </section>
+      </aside>
+    </div>
+
+    <div class="xr-toast" data-toast role="status" aria-live="polite"></div>
+    {{ scene_definition|json_script:"xr-scene-definition" }}
+    {{ assets_payload|json_script:"xr-assets-data" }}
+  </div>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/xr-editor.js' %}?v=closeout" type="module"></script>
+  <script src="{% static 'js/confirm-actions.js' %}" defer></script>
+{% endblock %}

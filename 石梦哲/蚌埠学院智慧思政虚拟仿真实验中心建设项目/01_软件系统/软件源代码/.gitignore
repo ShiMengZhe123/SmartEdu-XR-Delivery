@@ -1,0 +1,58 @@
+# Virtual environments and project-local runtimes
+.venv/
+.runtime/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Verified pre-work-package database backups
+backups/
+
+# Django local state
+db.sqlite3
+db.sqlite3-*
+media/*
+!media/.gitkeep
+staticfiles/
+*.log
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# IDE and operating system files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Temporary task and diagnostic files
+.codex_*.tmp
+work/
+outputs/
+output/
+tools/school-research/output/
+.playwright-cli/
+**/node_modules/
+**/bin/
+**/obj/
+.vs/
+collaboration/**/*.zip
+delivery/windows-client/
+delivery/中文资产交付/
+delivery/正式交付/
+
+# Intermediate Maya/GLB exports and converter texture extraction caches
+delivery/3d/SE-SCENE-001-V2-candidate-0[1-8]/
+delivery/3d/**/*.fbm/

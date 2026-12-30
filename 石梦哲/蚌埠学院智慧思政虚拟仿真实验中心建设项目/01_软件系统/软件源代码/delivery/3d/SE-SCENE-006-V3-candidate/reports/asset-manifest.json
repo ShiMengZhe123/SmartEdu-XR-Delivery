@@ -1,0 +1,832 @@
+{
+  "scene_id": "SE-SCENE-006",
+  "title": "中华文化传承馆",
+  "version": "V3",
+  "room_size_m": [
+    30,
+    5.2,
+    30
+  ],
+  "status": "production-candidate-unreviewed",
+  "shape": "courtyard",
+  "units": "m",
+  "up_axis": "Y",
+  "source": "model-source\\SE-SCENE-006.ma",
+  "source_sha256": "0dfa9b5734a0bd234543a34c3da16ed5875c0784f20353a4964d01516757b0f2",
+  "exports": [
+    {
+      "key": "Full",
+      "fbx": "fbx\\SE-SCENE-006-Full.fbx",
+      "bytes": 9404944,
+      "sha256": "4157db7d317a30495c731bd7f656bac0962e6b142f76e6b197da98b0f9336624",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-006-Full.glb",
+      "glb_sha256": "95a5dcd4b38be3769f22dc8d93a8f13ede7a930f4ef355032c753ba2cec7672c",
+      "glb_bytes": 8331300
+    },
+    {
+      "key": "Architecture",
+      "fbx": "fbx\\SE-SCENE-006-Architecture.fbx",
+      "bytes": 2692560,
+      "sha256": "55bea2f08000ff51b93593393f1cecc21565bb56e0505d6f74f79c7b871c45c3",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-006-Architecture.glb",
+      "glb_sha256": "dee808e2b370dc691e57a06fc8e9c63655d2986b11842a5af5c03a7c084cafcf",
+      "glb_bytes": 2021476
+    },
+    {
+      "key": "Exhibition",
+      "fbx": "fbx\\SE-SCENE-006-Exhibition.fbx",
+      "bytes": 7041664,
+      "sha256": "7a509ebecb02c906d181972836ea78d35df4a4a7855f732705536ceb31a4008b",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-006-Exhibition.glb",
+      "glb_sha256": "0227d261e34ebc2775f8b19f8af8f02a1191d4e1dd971996e3d34db1ac751ce5",
+      "glb_bytes": 6606144
+    },
+    {
+      "key": "Central",
+      "fbx": "fbx\\SE-SCENE-006-Central.fbx",
+      "bytes": 3403216,
+      "sha256": "bfc39287f9bc73d861a6bfbc0a01f916578ae853cfa6ad772dce93eb465296fe",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-006-Central.glb",
+      "glb_sha256": "b803b94d9c7b52e940902bed958d3a70c8db8b7b646e3688ce89138851da0e37",
+      "glb_bytes": 3069316
+    },
+    {
+      "key": "TeachingBoards",
+      "fbx": "fbx\\SE-SCENE-006-TeachingBoards.fbx",
+      "bytes": 3920784,
+      "sha256": "9d8a4041c0369afeac196344f273625293ff49005e2576c073c01a40cd0fc5fc",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-006-TeachingBoards.glb",
+      "glb_sha256": "9f74d8824b3694a5d2a7f5007160a5cf681267a7378e228b1996b3b5c0b03fae",
+      "glb_bytes": 3790304
+    },
+    {
+      "key": "TimberGateway",
+      "fbx": "fbx\\SE-SCENE-006-TimberGateway.fbx",
+      "bytes": 2230864,
+      "sha256": "0f3292b0e034573e9ff95ec82ff824910b4d3d6d16886ae78be52b3bc6df8691",
+      "origin": [
+        0,
+        0,
+        3.1
+      ],
+      "glb": "glb\\SE-SCENE-006-TimberGateway.glb",
+      "glb_sha256": "97b2ebcf3d1cf83248fb4e2e353911b61719ee0a01f2b2397deaf46f69017a4b",
+      "glb_bytes": 1945808
+    },
+    {
+      "key": "PorcelainVessels",
+      "fbx": "fbx\\SE-SCENE-006-PorcelainVessels.fbx",
+      "bytes": 635024,
+      "sha256": "526e83a67931f91e2aeace5a7bd521e7825504d64f8d5f5d9e929305c1da91ee",
+      "origin": [
+        11.1,
+        0,
+        -7.5
+      ],
+      "glb": "glb\\SE-SCENE-006-PorcelainVessels.glb",
+      "glb_sha256": "515ab802d68dc5c69cf7a64130a5aa7fd5e6f4eab9a64ba6c9bd7aade7182d87",
+      "glb_bytes": 582452
+    },
+    {
+      "key": "BronzeWare",
+      "fbx": "fbx\\SE-SCENE-006-BronzeWare.fbx",
+      "bytes": 500624,
+      "sha256": "8fd5a548c4cb431940f4cc0d922e8353b7262a96a2a809ce1a4523954708e378",
+      "origin": [
+        -7.3,
+        0,
+        -5.8
+      ],
+      "glb": "glb\\SE-SCENE-006-BronzeWare.glb",
+      "glb_sha256": "02ca844a217b9f32f98b49cc9f04f4fa0ce465d6104ce50f12c67a8a4a177a62",
+      "glb_bytes": 440100
+    },
+    {
+      "key": "LiteratiStudio",
+      "fbx": "fbx\\SE-SCENE-006-LiteratiStudio.fbx",
+      "bytes": 710000,
+      "sha256": "5e50fac74116a3ef4c6602611eb8ef6f1ad240ed0f8af65f7dbfbca7b002f117",
+      "origin": [
+        7.45,
+        0,
+        3.3
+      ],
+      "glb": "glb\\SE-SCENE-006-LiteratiStudio.glb",
+      "glb_sha256": "edfa6a0b65a1b0f9aa1c4627f69bbcbd48a4aa4f7f4043d16980d9c10c0e15c4",
+      "glb_bytes": 679676
+    },
+    {
+      "key": "JoineryWorkshop",
+      "fbx": "fbx\\SE-SCENE-006-JoineryWorkshop.fbx",
+      "bytes": 486784,
+      "sha256": "4e53f62a067834528bb6847c2227a61e087ace46820d71334c74cc2cb7bd4bd6",
+      "origin": [
+        -7.2,
+        0,
+        1.6
+      ],
+      "glb": "glb\\SE-SCENE-006-JoineryWorkshop.glb",
+      "glb_sha256": "c10b6dd6ea1a2bcc2d268e30b191e95fb081cdb1e7db2a39f6150a16319c4131",
+      "glb_bytes": 466824
+    },
+    {
+      "key": "DigitalStation",
+      "fbx": "fbx\\SE-SCENE-006-DigitalStation.fbx",
+      "bytes": 495088,
+      "sha256": "c7c7331a756fb16c4f7509ad067aa347c7e6edb2a06c924c05ee132732964d19",
+      "origin": [
+        -10.3,
+        0,
+        9.8
+      ],
+      "glb": "glb\\SE-SCENE-006-DigitalStation.glb",
+      "glb_sha256": "7ab58790f1b6bb9bb0b1a006df8f9aa538e229088238834e11b3d00bf81bf8ea",
+      "glb_bytes": 461952
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "se-scene-006-topic-01",
+      "label": "序厅与文化脉络",
+      "position": [
+        -14.06,
+        1.65,
+        -13.4
+      ],
+      "content": "中华文化传承馆从典籍、器物、建筑、礼乐、工艺与当代生活六个维度组织学习。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-02",
+      "label": "典籍与文字",
+      "position": [
+        -14.06,
+        1.65,
+        -10.963636363636365
+      ],
+      "content": "典籍展区关注文本结构、版本流传和阅读方法。展陈文字为原创教学示意，正式古籍图片待授权。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-03",
+      "label": "书画观赏",
+      "position": [
+        -14.06,
+        1.65,
+        -8.527272727272727
+      ],
+      "content": "观察书画时需关注材质、笔法、章法、题跋与保存状态，不以复制品替代真伪鉴定。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-04",
+      "label": "青铜器",
+      "position": [
+        -14.06,
+        1.65,
+        -6.090909090909091
+      ],
+      "content": "青铜器展区通过器形、纹饰、铸造和礼制功能建立观察框架，不臆造具体出土信息。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-05",
+      "label": "瓷器",
+      "position": [
+        -14.06,
+        1.65,
+        -3.6545454545454543
+      ],
+      "content": "瓷器学习可从胎、釉、造型、纹饰与烧制工艺切入。展品为原创曲面模型，不作真实文物认定。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-06",
+      "label": "榫卯结构",
+      "position": [
+        -14.06,
+        1.65,
+        -1.2181818181818187
+      ],
+      "content": "榫卯通过构件咬合传递受力，展区设置分解结构、节点大样与装配顺序。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-07",
+      "label": "传统建筑",
+      "position": [
+        -14.06,
+        1.65,
+        1.2181818181818187
+      ],
+      "content": "传统建筑展区关注屋顶、梁架、台基、院落和材料体系，并通过剖面模型解释空间组织。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-08",
+      "label": "礼乐文化",
+      "position": [
+        -14.06,
+        1.65,
+        3.6545454545454543
+      ],
+      "content": "礼乐展区以仪式空间、乐器和秩序观念为线索，避免脱离历史语境的单一解释。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-09",
+      "label": "非遗工艺",
+      "position": [
+        -14.06,
+        1.65,
+        6.090909090909092
+      ],
+      "content": "工艺学习关注材料、工具、步骤、质量标准与传承方式，并尊重代表性传承人的权利。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-10",
+      "label": "文物保护",
+      "position": [
+        -14.06,
+        1.65,
+        8.52727272727273
+      ],
+      "content": "文物保护需要温湿度、光照、材质和操作规范协同。展柜照明应避免直接损伤敏感材料。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-11",
+      "label": "当代转化",
+      "position": [
+        -14.06,
+        1.65,
+        10.963636363636363
+      ],
+      "content": "传统文化可通过公共教育、设计创新和生活实践实现当代转化，但需避免符号化消费。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-12",
+      "label": "学习总结",
+      "position": [
+        -14.06,
+        1.65,
+        13.4
+      ],
+      "content": "选择一个器物或建筑构件，完成造型观察、工艺分析和当代应用设想。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-13",
+      "label": "门楼与庭院",
+      "position": [
+        14.06,
+        1.65,
+        -13.4
+      ],
+      "content": "观察台基、柱列、屋面与门扇连接的次序，比较入口过渡和沿廊流线服务的活动。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-14",
+      "label": "木格栅与窗棂",
+      "position": [
+        14.06,
+        1.65,
+        -10.963636363636365
+      ],
+      "content": "窗棂和格栅组织采光和围护。选择一种格样记录其重复方式、材料走向与连接位置。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-15",
+      "label": "回廊构件",
+      "position": [
+        14.06,
+        1.65,
+        -8.527272727272727
+      ],
+      "content": "观察檐口、梁、柱和地面之间的标高关系，讨论回廊如何提供遮阳和雨天连续通行。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-16",
+      "label": "家具连接观察",
+      "position": [
+        14.06,
+        1.65,
+        -6.090909090909091
+      ],
+      "content": "对照几案和椅具，描述腿足、牙板、横撑和坐面形成稳定结构的方式。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-17",
+      "label": "青花瓷形制",
+      "position": [
+        14.06,
+        1.65,
+        -3.6545454545454543
+      ],
+      "content": "按口、颈、肩、腹、圈足观察器形，再找出纹饰在不同曲率区域的连续方式。器物为原创教学示意。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-18",
+      "label": "陶瓷装饰",
+      "position": [
+        14.06,
+        1.65,
+        -1.2181818181818187
+      ],
+      "content": "比较线描、色带和重复纹样的位置，讨论器形、釉色与纹饰在视觉上的相互关系。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-19",
+      "label": "青铜礼器形制",
+      "position": [
+        14.06,
+        1.65,
+        1.2181818181818187
+      ],
+      "content": "区分口沿、器腹、足和耳，观察纹饰分区与结构部件；模型不对应特定馆藏器物。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-20",
+      "label": "竹简编连",
+      "position": [
+        14.06,
+        1.65,
+        3.6545454545454543
+      ],
+      "content": "辨认简片、编绳与书写方向，讨论编连顺序与保管条件对阅读和传承的作用。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-21",
+      "label": "线装书与手卷",
+      "position": [
+        14.06,
+        1.65,
+        6.090909090909092
+      ],
+      "content": "观察书口、封面、线孔和卷轴，比较册页与手卷在阅读顺序和保存形式上的差异。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-22",
+      "label": "文房用具",
+      "position": [
+        14.06,
+        1.65,
+        8.52727272727273
+      ],
+      "content": "观察毛笔、砚台和笔架的功能差异，说明工具形制如何服务取墨、书写和收存。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-23",
+      "label": "斗拱与榫卯",
+      "position": [
+        14.06,
+        1.65,
+        10.963636363636363
+      ],
+      "content": "在拆解构件中标记承托面、咬合面和受力方向，按从下到上的顺序重排组件。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-006-topic-24",
+      "label": "传统工艺课堂",
+      "position": [
+        14.06,
+        1.65,
+        13.4
+      ],
+      "content": "从材料选择到成形和装饰拆分一个工艺流程，说明哪些环节适合展示以及如何标明来源。",
+      "target_url": ""
+    },
+    {
+      "id": "006-TimberGateway",
+      "label": "中式门楼与庭院回廊",
+      "position": [
+        0,
+        2.05,
+        3.7
+      ],
+      "content": "辨别台基、柱网、梁架、瓦垄和回廊，记录受力路径。",
+      "target_url": ""
+    },
+    {
+      "id": "006-PorcelainVessels",
+      "label": "青花瓷及陶瓷结构",
+      "position": [
+        11.1,
+        1.4,
+        -6.695
+      ],
+      "content": "观察口沿、瓶颈、瓶腹、圈足、内壁和连续青花纹样。展件均为教学示意。",
+      "target_url": ""
+    },
+    {
+      "id": "006-BronzeWare",
+      "label": "青铜礼器教学示意",
+      "position": [
+        -7.3,
+        1.4,
+        -4.984999999999999
+      ],
+      "content": "辨认器耳、足、口沿和腹部，不对应具体馆藏器物。",
+      "target_url": ""
+    },
+    {
+      "id": "006-LiteratiStudio",
+      "label": "竹简、书卷和文房体验",
+      "position": [
+        7.45,
+        1.27,
+        4.65
+      ],
+      "content": "观察竹简编连、线装书盖和笔砚，按取墨、执笔、收存整理使用流程。",
+      "target_url": ""
+    },
+    {
+      "id": "006-JoineryWorkshop",
+      "label": "榫卯与斗拱体验",
+      "position": [
+        -7.2,
+        1.43,
+        2.775
+      ],
+      "content": "辨认榫头、卯口、斗和拱，按从承柱到支撑檐口的次序阅读结构。",
+      "target_url": ""
+    },
+    {
+      "id": "006-DigitalStation",
+      "label": "数字互动区",
+      "position": [
+        -10.3,
+        1.5,
+        10.620000000000001
+      ],
+      "content": "阅读主题展板并在课程中记录问题。",
+      "target_url": ""
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "position": [
+        -2.1,
+        1.78,
+        13.8
+      ],
+      "target": [
+        0,
+        1.7,
+        -3
+      ],
+      "focal_length": 22
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "position": [
+        9.3,
+        2.75,
+        9.9
+      ],
+      "target": [
+        0,
+        1.6,
+        -2
+      ],
+      "focal_length": 21
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "position": [
+        8.0,
+        2.08,
+        -3.5
+      ],
+      "target": [
+        11.1,
+        1.45,
+        -7.5
+      ],
+      "focal_length": 27
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "position": [
+        3.2,
+        2.66,
+        8.2
+      ],
+      "target": [
+        0,
+        1.96,
+        3.1
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Digital",
+      "position": [
+        -7.6000000000000005,
+        2.05,
+        13.600000000000001
+      ],
+      "target": [
+        -10.3,
+        1.5,
+        9.8
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "position": [
+        37.5,
+        37,
+        41.4
+      ],
+      "target": [
+        0,
+        -0.1,
+        0
+      ],
+      "focal_length": 34
+    }
+  ],
+  "collision_proxies": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        5.2,
+        30
+      ],
+      "position": [
+        -15.0,
+        2.6,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        5.2,
+        30
+      ],
+      "position": [
+        15.0,
+        2.6,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_NorthWall_002",
+      "size": [
+        30,
+        5.2,
+        0.32
+      ],
+      "position": [
+        0,
+        2.6,
+        -15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        12.75,
+        5.2,
+        0.38
+      ],
+      "position": [
+        -8.625,
+        2.6,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        12.75,
+        5.2,
+        0.38
+      ],
+      "position": [
+        8.625,
+        2.6,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_005",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        -2.48,
+        1.6,
+        -2.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_006",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        -2.48,
+        1.6,
+        0.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_007",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        -2.48,
+        1.6,
+        3.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_008",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        2.48,
+        1.6,
+        -2.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_009",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        2.48,
+        1.6,
+        0.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_010",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        2.48,
+        1.6,
+        3.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PorcelainVessels_011",
+      "size": [
+        3.28,
+        1.68,
+        0.91
+      ],
+      "position": [
+        11.1,
+        0.84,
+        -7.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_BronzeWare_012",
+      "size": [
+        2.75,
+        1.68,
+        0.93
+      ],
+      "position": [
+        -7.3,
+        0.84,
+        -5.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_LiteratiStudio_013",
+      "size": [
+        3.45,
+        1.5,
+        2.0
+      ],
+      "position": [
+        7.45,
+        0.75,
+        3.3
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_JoineryWorkshop_014",
+      "size": [
+        3.65,
+        2.6,
+        1.65
+      ],
+      "position": [
+        -7.2,
+        1.3,
+        1.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_015",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -10.3,
+        1.35,
+        9.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_016",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -10.3,
+        0.54,
+        10.610000000000001
+      ],
+      "rotation": 0
+    }
+  ],
+  "mesh_count": 946,
+  "license_note": "Original procedural geometry and approved project-local textures; sign/font licenses require final release review."
+}

@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "fbx_sha256": "5ae4bbcb9993b9018f7755b8ba2609d5b00a6c8d6ba66a006aeb2ac581e52dd7",
+  "glb_sha256": "7a2d031e133950397fe50d4ee1ab830fdd19a9ba80f4ecbb364842e75d1d19f8",
+  "fbx_meshes": 16,
+  "fbx_joints": 19,
+  "fbx_skin_clusters": 15,
+  "fbx_animation_curves": 12,
+  "glb_animations": 1,
+  "glb_skins": 15,
+  "glb_meshes": 16,
+  "glb_nodes": 38,
+  "animations": {
+    "idle": {
+      "start": 1,
+      "end": 40,
+      "description": "轻微待机摇摆"
+    },
+    "walk": {
+      "start": 50,
+      "end": 90,
+      "description": "基础行走循环"
+    },
+    "talk": {
+      "start": 100,
+      "end": 140,
+      "description": "讲解手势与头部动作"
+    },
+    "lip_flap": {
+      "start": 150,
+      "end": 166,
+      "description": "下颌基础口型"
+    }
+  }
+}

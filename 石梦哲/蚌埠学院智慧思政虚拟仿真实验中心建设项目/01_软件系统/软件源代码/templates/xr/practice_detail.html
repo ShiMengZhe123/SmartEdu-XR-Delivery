@@ -1,0 +1,27 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+{% block title %}{{ activity.title }} | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/xr.css' %}">{% endblock %}
+{% block account_content %}
+<header class="xr-page-heading"><div><p><a href="{% url 'xr:practice_index' %}">返回实训资源</a></p>
+<h1>{{ activity.title }}</h1><p>{{ scene.title }} · {{ activity.category }}</p></div></header>
+<section class="content-block">
+  <h2>操作步骤</h2><p>{{ activity.goal }}</p>
+  <ol><li>打开三维演示，在播放器中使用播放、暂停或时间轴查看动画。</li>
+  <li>{{ activity.observe }}</li><li>返回本页，确认观察并提交答案。</li></ol>
+  <p><a class="button button-primary" href="{{ scene_url }}" target="_blank" rel="noopener">打开三维演示（新窗口）</a></p>
+</section>
+<section class="content-block">
+  <h2>观察评价</h2>
+  {% if attempt.passed_at %}<p>已通过 · {{ attempt.passed_at|date:"Y年n月j日 H:i" }} · 已提交 {{ attempt.attempts }} 次</p>{% elif attempt %}<p>已提交 {{ attempt.attempts }} 次，待通过。</p>{% endif %}
+  {% if feedback %}<p role="status">{{ feedback }}</p>{% endif %}
+  {% if request.user.role == "student" %}
+  <form method="post" class="compact-form">{% csrf_token %}
+    <label><input type="checkbox" name="observed" value="1" required> 我已操作并观察三维演示。</label>
+    <fieldset><legend>{{ activity.question }}</legend>
+    {% for key, text in choices %}<p><label><input type="radio" name="answer" value="{{ key }}" required> {{ text }}</label></p>{% endfor %}</fieldset>
+    <button class="button button-primary">提交答案</button>
+  </form>
+  {% endif %}
+</section>
+{% endblock %}

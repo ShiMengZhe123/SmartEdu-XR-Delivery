@@ -1,0 +1,218 @@
+{
+  "source": {
+    "file": "model-source/SE-SCENE-005-Final.ma",
+    "sha256": "e472ce862dfdf46beab0fd1518e1ad511bb00cf318d6dfbdb75342318317251e",
+    "bytes": 8536553
+  },
+  "exports": [
+    {
+      "key": "Architecture",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-005-Final-Architecture.fbx",
+      "glb": "components/SE-SCENE-005-Final-Architecture.glb",
+      "sha256": "3e9fbb246ed630eb5b418e13316a8330da146d2829cc651c90a3f25e96307b9b",
+      "bytes": 2782704,
+      "glb_sha256": "d7b9fdbcba8f95c733edf0349f3b6e1ec7a34e55c28ba3930c8d7092862d784f",
+      "glb_bytes": 2055508,
+      "reimport_meshes": 410,
+      "reimport_uv_meshes": 410,
+      "glb_meshes": 410,
+      "material_corrections": 11,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-Architecture.fbx"
+    },
+    {
+      "key": "Exhibition",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-005-Final-Exhibition.fbx",
+      "glb": "components/SE-SCENE-005-Final-Exhibition.glb",
+      "sha256": "687689cfa59ea81734d1e687a3fbdec978c52c36cc8bbfcb159ba8d4227ef91e",
+      "bytes": 7912480,
+      "glb_sha256": "5432195e16fed040662be079614961573c33743cda545b962785090a527d68ab",
+      "glb_bytes": 5781184,
+      "reimport_meshes": 688,
+      "reimport_uv_meshes": 688,
+      "glb_meshes": 460,
+      "material_corrections": 35,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-Exhibition.fbx"
+    },
+    {
+      "key": "Central",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-005-Final-Central.fbx",
+      "glb": "components/SE-SCENE-005-Final-Central.glb",
+      "sha256": "80318d750e3b0c0c58dd38f4f68ddc322bd1d0a9b752d0a244957535e7ff0093",
+      "bytes": 2366288,
+      "glb_sha256": "178f841b7c14ec9f8749865fdd519a494ba366b256efe5c549ac2f8c7f59b25e",
+      "glb_bytes": 2064528,
+      "reimport_meshes": 285,
+      "reimport_uv_meshes": 285,
+      "glb_meshes": 285,
+      "material_corrections": 10,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-Central.fbx"
+    },
+    {
+      "key": "TeachingBoards",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-005-Final-TeachingBoards.fbx",
+      "glb": "components/SE-SCENE-005-Final-TeachingBoards.glb",
+      "sha256": "470c4f7b4f178079f5827c60bc213bdc50951cdcead81005d6d637723beabd0b",
+      "bytes": 4081088,
+      "glb_sha256": "175262386cb8c9059125aa0d8d14ea083e00a5532c5449a10f1028946761ad0d",
+      "glb_bytes": 3914428,
+      "reimport_meshes": 168,
+      "reimport_uv_meshes": 168,
+      "glb_meshes": 168,
+      "material_corrections": 27,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-TeachingBoards.fbx"
+    },
+    {
+      "key": "Spacecraft",
+      "origin": [
+        -6.7,
+        0,
+        -4.1
+      ],
+      "fbx": "components/SE-SCENE-005-Final-Spacecraft.fbx",
+      "glb": "components/SE-SCENE-005-Final-Spacecraft.glb",
+      "sha256": "f08c5b5daf79cab921e3507c96e0f8c32c2bb595ca2f99e98e77e471bb93ae24",
+      "bytes": 157520,
+      "glb_sha256": "f0691403226430e62655cf50f08b4eed137ccfc324e290c218ed8746b1435559",
+      "glb_bytes": 107380,
+      "reimport_meshes": 15,
+      "reimport_uv_meshes": 15,
+      "glb_meshes": 15,
+      "material_corrections": 4,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-Spacecraft.fbx"
+    },
+    {
+      "key": "OrbitalStation",
+      "origin": [
+        -5.2,
+        0,
+        3.3
+      ],
+      "fbx": "components/SE-SCENE-005-Final-OrbitalStation.fbx",
+      "glb": "components/SE-SCENE-005-Final-OrbitalStation.glb",
+      "sha256": "ca366ad1abd78aebf870b1b51122ed8d45130f4bdf9d5b92f06be2265085d6cd",
+      "bytes": 502192,
+      "glb_sha256": "7e61ee1182e77042153a756451cb3ada384de94404a9ec42808c6a630e177d31",
+      "glb_bytes": 452804,
+      "reimport_meshes": 71,
+      "reimport_uv_meshes": 71,
+      "glb_meshes": 71,
+      "material_corrections": 4,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-OrbitalStation.fbx"
+    },
+    {
+      "key": "RobotCell",
+      "origin": [
+        11.1,
+        0,
+        -7.0
+      ],
+      "fbx": "components/SE-SCENE-005-Final-RobotCell.fbx",
+      "glb": "components/SE-SCENE-005-Final-RobotCell.glb",
+      "sha256": "57d1306d49fd7533598a43a82a05758034ebecc1265e2dd32b4b3d973da9714f",
+      "bytes": 449776,
+      "glb_sha256": "b5502fe1a9679bd5e23b9f5469d84a13e5d123a3d74c124e348103150201af58",
+      "glb_bytes": 324852,
+      "reimport_meshes": 60,
+      "reimport_uv_meshes": 60,
+      "glb_meshes": 60,
+      "material_corrections": 5,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-RobotCell.fbx"
+    },
+    {
+      "key": "RailVehicle",
+      "origin": [
+        2.75,
+        0,
+        5.8
+      ],
+      "fbx": "components/SE-SCENE-005-Final-RailVehicle.fbx",
+      "glb": "components/SE-SCENE-005-Final-RailVehicle.glb",
+      "sha256": "3b40c62306c1a8d3cbd9252406184713a623b2bc2ed0c3c36dae59ae1bbe65b8",
+      "bytes": 515872,
+      "glb_sha256": "d881c2e0c11ce0c6413c642526785e5c14da1920854e08d82933cbe88f68570b",
+      "glb_bytes": 392148,
+      "reimport_meshes": 57,
+      "reimport_uv_meshes": 57,
+      "glb_meshes": 57,
+      "material_corrections": 7,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-RailVehicle.fbx"
+    },
+    {
+      "key": "RenewableEnergy",
+      "origin": [
+        8.1,
+        0,
+        1.0
+      ],
+      "fbx": "components/SE-SCENE-005-Final-RenewableEnergy.fbx",
+      "glb": "components/SE-SCENE-005-Final-RenewableEnergy.glb",
+      "sha256": "665d29abd5d14bd76fd8270255e2a9a06a1193048cea81e8c3bd2217dab5c4ed",
+      "bytes": 260528,
+      "glb_sha256": "c5ec23632207f675d02710d7391ec5dfc46eb437d2f6c70271ac6bef49394d43",
+      "glb_bytes": 231460,
+      "reimport_meshes": 35,
+      "reimport_uv_meshes": 35,
+      "glb_meshes": 35,
+      "material_corrections": 3,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-RenewableEnergy.fbx"
+    },
+    {
+      "key": "ResearchBench",
+      "origin": [
+        -1.7,
+        0,
+        -8.1
+      ],
+      "fbx": "components/SE-SCENE-005-Final-ResearchBench.fbx",
+      "glb": "components/SE-SCENE-005-Final-ResearchBench.glb",
+      "sha256": "481a2f4449d3814e66bd16de457dba2a0e41c6e85051d5f92d7daa5e725feb57",
+      "bytes": 346768,
+      "glb_sha256": "f8b5d7d77b3474c11046a6a8064bf35e20318aff456952f7072b2d62d4770c36",
+      "glb_bytes": 319876,
+      "reimport_meshes": 32,
+      "reimport_uv_meshes": 32,
+      "glb_meshes": 32,
+      "material_corrections": 3,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-ResearchBench.fbx"
+    },
+    {
+      "key": "DigitalStation",
+      "origin": [
+        -10.3,
+        0,
+        8.8
+      ],
+      "fbx": "components/SE-SCENE-005-Final-DigitalStation.fbx",
+      "glb": "components/SE-SCENE-005-Final-DigitalStation.glb",
+      "sha256": "9aa94507a41f1a130364e95dc67388680e82bc5544d7229343f075aaf1b57fa6",
+      "bytes": 496976,
+      "glb_sha256": "e26f1a05f9a919501ab794feb13536bf4e865357ef2a43b23f047e0ddff01fd7",
+      "glb_bytes": 462336,
+      "reimport_meshes": 15,
+      "reimport_uv_meshes": 15,
+      "glb_meshes": 15,
+      "material_corrections": 4,
+      "historical_fbx": "delivery/3d/SE-SCENE-005-V3-candidate/fbx/SE-SCENE-005-DigitalStation.fbx"
+    }
+  ]
+}

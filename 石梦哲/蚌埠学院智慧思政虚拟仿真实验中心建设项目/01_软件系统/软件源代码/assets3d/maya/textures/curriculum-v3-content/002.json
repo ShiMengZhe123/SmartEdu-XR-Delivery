@@ -1,0 +1,105 @@
+{
+  "scene_id": "SE-SCENE-002",
+  "title": "革命历史纪念馆",
+  "subtitle": "铭记历史 · 珍惜和平 · 面向未来",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创教学示意排版；正式史料、图片与文物资料须审核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-002-B01",
+      "title": "序厅与学习导览",
+      "subtitle": "革命历史纪念馆 · 学习导览",
+      "body": "纪念馆以革命历史、群众实践和英烈记忆为主线。参观时需区分史实、解释与纪念表达，并以课程审核后的权威资料为准。",
+      "topic": "学习导览",
+      "hotspot_id": "se-scene-002-topic-01"
+    },
+    {
+      "id": "SE-SCENE-002-B02",
+      "title": "近代革命历史背景",
+      "subtitle": "革命历史纪念馆 · 历史背景",
+      "body": "近代中国面临民族危机和社会转型。学习应结合时代条件理解不同救国方案的主张、行动与历史局限。",
+      "topic": "历史背景",
+      "hotspot_id": "se-scene-002-topic-02"
+    },
+    {
+      "id": "SE-SCENE-002-B03",
+      "title": "革命组织与群众动员",
+      "subtitle": "革命历史纪念馆 · 组织实践",
+      "body": "革命实践把进步思想和群众行动联系起来。展陈以组织建设、社会调查和青年参与为线索。",
+      "topic": "组织实践",
+      "hotspot_id": "se-scene-002-topic-03"
+    },
+    {
+      "id": "SE-SCENE-002-B04",
+      "title": "重要会议与道路探索",
+      "subtitle": "革命历史纪念馆 · 道路探索",
+      "body": "革命道路在长期实践中逐步形成。展厅强调会议决策、调查研究与组织调整之间的联系。",
+      "topic": "道路探索",
+      "hotspot_id": "se-scene-002-topic-04"
+    },
+    {
+      "id": "SE-SCENE-002-B05",
+      "title": "革命根据地建设",
+      "subtitle": "革命历史纪念馆 · 根据地",
+      "body": "根据地建设涉及政权组织、群众工作、生产保障和教育文化。具体史实须使用经过审核的党史资料。",
+      "topic": "根据地",
+      "hotspot_id": "se-scene-002-topic-05"
+    },
+    {
+      "id": "SE-SCENE-002-B06",
+      "title": "长征与革命转危为安",
+      "subtitle": "革命历史纪念馆 · 长征精神",
+      "body": "长征展区以理想信念、纪律协作和艰难环境中的组织力为重点，不把复杂历史简化为单一故事。",
+      "topic": "长征精神",
+      "hotspot_id": "se-scene-002-topic-06"
+    },
+    {
+      "id": "SE-SCENE-002-B07",
+      "title": "全民族抗战",
+      "subtitle": "革命历史纪念馆 · 民族抗战",
+      "body": "抗日战争展区关注民族团结、社会动员和持久抗战。正式图片、数据与人物材料待课程审核后配置。",
+      "topic": "民族抗战",
+      "hotspot_id": "se-scene-002-topic-07"
+    },
+    {
+      "id": "SE-SCENE-002-B08",
+      "title": "解放战争与人民选择",
+      "subtitle": "革命历史纪念馆 · 人民选择",
+      "body": "解放战争展区从战略判断、群众支前和组织建设切入，帮助学习者理解人民立场与历史进程。",
+      "topic": "人民选择",
+      "hotspot_id": "se-scene-002-topic-08"
+    },
+    {
+      "id": "SE-SCENE-002-B09",
+      "title": "英烈纪念与口述史",
+      "subtitle": "革命历史纪念馆 · 英烈记忆",
+      "body": "英烈纪念应尊重史实与亲属权益。口述史材料需说明来源、授权、采集时间和审核状态。",
+      "topic": "英烈记忆",
+      "hotspot_id": "se-scene-002-topic-09"
+    },
+    {
+      "id": "SE-SCENE-002-B10",
+      "title": "革命文物档案",
+      "subtitle": "革命历史纪念馆 · 文物档案",
+      "body": "文物的年代、来源、材质和保存状况共同构成证据链。展签应明确复制件、示意图或真实原件。",
+      "topic": "文物档案",
+      "hotspot_id": "se-scene-002-topic-10"
+    },
+    {
+      "id": "SE-SCENE-002-B11",
+      "title": "历史研究方法",
+      "subtitle": "革命历史纪念馆 · 研究方法",
+      "body": "阅读历史材料时需确认作者、时间、来源和语境，比较不同材料，并避免用单一证据替代整体判断。",
+      "topic": "研究方法",
+      "hotspot_id": "se-scene-002-topic-11"
+    },
+    {
+      "id": "SE-SCENE-002-B12",
+      "title": "参观总结",
+      "subtitle": "革命历史纪念馆 · 学习总结",
+      "body": "参观后可从历史条件、人民立场、组织实践和当代责任四个方面完成学习记录与小组讨论。",
+      "topic": "学习总结",
+      "hotspot_id": "se-scene-002-topic-12"
+    }
+  ]
+}

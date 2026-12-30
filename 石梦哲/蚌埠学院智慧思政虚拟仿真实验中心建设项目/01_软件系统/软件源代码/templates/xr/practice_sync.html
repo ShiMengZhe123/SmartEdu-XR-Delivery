@@ -1,0 +1,20 @@
+{% extends "accounts/base_accounts.html" %}
+{% block title %}同步离线实训 | SmartEdu{% endblock %}
+{% block account_content %}
+<header class="xr-page-heading"><div>
+  <p><a href="{% url 'xr:practice_index' %}">返回实训资源</a></p>
+  <h1>同步离线实训</h1>
+</div></header>
+<section class="content-block">
+  <p>恢复网络后，用下载练习时的学生账号登录，将离线场馆生成的记录粘贴到下方。平台核对操作和答案后保存结果。</p>
+  {% if result %}<p role="status" data-saved="{{ result.saved|yesno:'yes,no' }}">
+    {% if result.saved %}{% if result.passed %}已通过。{% else %}已保存，尚未通过。{% endif %}{% endif %}
+    {% if result.repeated %}这是已提交的记录。{% endif %}{{ result.text }}
+  </p>{% endif %}
+  <form method="post" class="compact-form">{% csrf_token %}
+    <label for="practice-record">离线实训记录</label>
+    <textarea id="practice-record" class="form-input" maxlength="100000" name="record" rows="8" required></textarea>
+    <button class="button button-primary">同步并判分</button>
+  </form>
+</section>
+{% endblock %}

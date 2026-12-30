@@ -1,0 +1,1008 @@
+{
+  "scene_id": "SE-SCENE-003",
+  "title": "中国精神谱系馆",
+  "version": "V3",
+  "room_size_m": [
+    28,
+    6.2,
+    30
+  ],
+  "status": "production-candidate-unreviewed",
+  "shape": "spirit",
+  "units": "m",
+  "up_axis": "Y",
+  "source": "model-source\\SE-SCENE-003.ma",
+  "source_sha256": "66eadfc670a615093482a8034489cd68ac5bd08c24566ea672105ca0767baf2a",
+  "exports": [
+    {
+      "key": "Full",
+      "fbx": "fbx\\SE-SCENE-003-Full.fbx",
+      "bytes": 8095184,
+      "sha256": "602b23c025383226ec5074ddab4b734eee6a5d089befbc285b5e07abe9fa785e",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-003-Full.glb",
+      "glb_sha256": "cfe62efb6d608b328843fb9a80c6e0f06b3927148e0e7ef82a46a4e6d01c93da",
+      "glb_bytes": 7332380
+    },
+    {
+      "key": "Architecture",
+      "fbx": "fbx\\SE-SCENE-003-Architecture.fbx",
+      "bytes": 2933616,
+      "sha256": "1b59bd95fc831654d1b1ff812514b4103e33f5c8ac94304bf3f6d8b4c90e2298",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-003-Architecture.glb",
+      "glb_sha256": "a7542a2b5a9c0a77b8fe43a09c51cbafb14d33ccf660795cd16d159b1193b200",
+      "glb_bytes": 2290908
+    },
+    {
+      "key": "Exhibition",
+      "fbx": "fbx\\SE-SCENE-003-Exhibition.fbx",
+      "bytes": 5653088,
+      "sha256": "bef7db53a4d120384f712a3c3c18e102ef4949db755ad934d273ebeaa0d22850",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-003-Exhibition.glb",
+      "glb_sha256": "7ae2677e62a764d54791fd9c89de3d8bae48f522bff492f4f31e6d00820296e0",
+      "glb_bytes": 5497428
+    },
+    {
+      "key": "Central",
+      "fbx": "fbx\\SE-SCENE-003-Central.fbx",
+      "bytes": 2455840,
+      "sha256": "eed72287d2c46138d13ea40f7bca5501682a67e543e4772f7bfba9fbb685513d",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-003-Central.glb",
+      "glb_sha256": "f834cea809d6c2002d9a0f89b76be7804aaae46a837fd86e3d79e33c486824d2",
+      "glb_bytes": 2388612
+    },
+    {
+      "key": "TeachingBoards",
+      "fbx": "fbx\\SE-SCENE-003-TeachingBoards.fbx",
+      "bytes": 4098864,
+      "sha256": "e7ce70814b78e5bd69416b072e435e475ceabba541b411e6077caff46c044115",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-003-TeachingBoards.glb",
+      "glb_sha256": "31caebab45b709b3236ee3fe491ed0c71b067312be7c2a6b12f9f1ce768271c3",
+      "glb_bytes": 3968404
+    },
+    {
+      "key": "SpiritAlcove1",
+      "fbx": "fbx\\SE-SCENE-003-SpiritAlcove1.fbx",
+      "bytes": 746832,
+      "sha256": "333a0de24e3ce1de0b46b76f8788e493fbccba633b0a3fd548cd9df10fe9f36b",
+      "origin": [
+        -7.7,
+        0,
+        -8.5
+      ],
+      "glb": "glb\\SE-SCENE-003-SpiritAlcove1.glb",
+      "glb_sha256": "6a5070763733bb492fe3b23c6d355b92c71299f358e0465bf4e4f58e4b3a6467",
+      "glb_bytes": 715072
+    },
+    {
+      "key": "SpiritAlcove2",
+      "fbx": "fbx\\SE-SCENE-003-SpiritAlcove2.fbx",
+      "bytes": 741504,
+      "sha256": "7783e4e7c60d1b36e48e5b797ee0a16163bbb9714b1f4cbd47f06be8badfd065",
+      "origin": [
+        7.7,
+        0,
+        -8.5
+      ],
+      "glb": "glb\\SE-SCENE-003-SpiritAlcove2.glb",
+      "glb_sha256": "0d1fc821326b0075a35ab6c81605594683e8f09b883e647da2983f47686dbf3c",
+      "glb_bytes": 709728
+    },
+    {
+      "key": "SpiritAlcove3",
+      "fbx": "fbx\\SE-SCENE-003-SpiritAlcove3.fbx",
+      "bytes": 579952,
+      "sha256": "e5c2a6bff7ff612d88e5f7e81832536dcc75e06e8153aa4de3b54ecd5a082612",
+      "origin": [
+        -7.7,
+        0,
+        -3.4000000000000004
+      ],
+      "glb": "glb\\SE-SCENE-003-SpiritAlcove3.glb",
+      "glb_sha256": "4f9f7c4d10098eafcb2f1abedca3b092730d6647f1090598435edfddc9d12769",
+      "glb_bytes": 549896
+    },
+    {
+      "key": "SpiritAlcove4",
+      "fbx": "fbx\\SE-SCENE-003-SpiritAlcove4.fbx",
+      "bytes": 582128,
+      "sha256": "1c0cdd72f8bf58b5cd32cb90ce73e76cffcfbb850bd1749dbe8d2dd49834e22b",
+      "origin": [
+        7.7,
+        0,
+        -3.4000000000000004
+      ],
+      "glb": "glb\\SE-SCENE-003-SpiritAlcove4.glb",
+      "glb_sha256": "b75e73f5cc4143cdfb57e74a1f7dfce4e323e30953db1313f8c4462ec332009f",
+      "glb_bytes": 552060
+    },
+    {
+      "key": "SpiritAlcove5",
+      "fbx": "fbx\\SE-SCENE-003-SpiritAlcove5.fbx",
+      "bytes": 574640,
+      "sha256": "d591aff379ca546755dd9f53b3521cceee8c113da2acd0548caea3e4435b784d",
+      "origin": [
+        -7.7,
+        0,
+        1.6999999999999993
+      ],
+      "glb": "glb\\SE-SCENE-003-SpiritAlcove5.glb",
+      "glb_sha256": "c141d0d8e6cfade5ec6457b2896b9f9ec68d2f2c25ab7090b19f5eb6816369de",
+      "glb_bytes": 544564
+    },
+    {
+      "key": "SpiritAlcove6",
+      "fbx": "fbx\\SE-SCENE-003-SpiritAlcove6.fbx",
+      "bytes": 586192,
+      "sha256": "204e9a50b4c437e6bf525b325b81199919632eeaf70875537d8bc53de47d1843",
+      "origin": [
+        7.7,
+        0,
+        1.6999999999999993
+      ],
+      "glb": "glb\\SE-SCENE-003-SpiritAlcove6.glb",
+      "glb_sha256": "ee97b94f2f1292b35cae12525a31ba8085d15011df6c4597be889f3c409d736f",
+      "glb_bytes": 556096
+    },
+    {
+      "key": "SpiralLantern",
+      "fbx": "fbx\\SE-SCENE-003-SpiralLantern.fbx",
+      "bytes": 473712,
+      "sha256": "a780a24be2e9352f680808e6695c54f83348ef4df3e1485fd039ead7ee67e7de",
+      "origin": [
+        0,
+        0,
+        -1.4
+      ],
+      "glb": "glb\\SE-SCENE-003-SpiralLantern.glb",
+      "glb_sha256": "d9dc18d2a12fcf01789df08ea6e9ea9a96251180704fda8235c77f6ec92b9e5d",
+      "glb_bytes": 417428
+    },
+    {
+      "key": "DigitalStation",
+      "fbx": "fbx\\SE-SCENE-003-DigitalStation.fbx",
+      "bytes": 493920,
+      "sha256": "a4a07f7ec7fdcff081cfd167874abb4e2eff535a6c0b43f360bce8fdb68bb229",
+      "origin": [
+        -9.3,
+        0,
+        9.8
+      ],
+      "glb": "glb\\SE-SCENE-003-DigitalStation.glb",
+      "glb_sha256": "b09fbcbf21d0507f52688eb5c32f3e5b789deaaf36ac898e35907a20aeaad44c",
+      "glb_bytes": 460780
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "se-scene-003-topic-01",
+      "label": "序厅与精神坐标",
+      "position": [
+        -13.06,
+        1.65,
+        -13.4
+      ],
+      "content": "精神谱系馆以理想信念、爱国主义、奋斗奉献和改革创新为主线，帮助学习者理解精神品质与时代实践的联系。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-02",
+      "label": "精神谱系概述",
+      "position": [
+        -13.06,
+        1.65,
+        -10.963636363636365
+      ],
+      "content": "学习精神谱系应联系具体历史条件、人物行动和社会实践，避免只记忆口号或脱离语境的口号式表达。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-03",
+      "label": "理想信念",
+      "position": [
+        -13.06,
+        1.65,
+        -8.527272727272727
+      ],
+      "content": "理想信念展区关注目标认同、价值选择与长期行动之间的关系，并设置情境讨论与自我反思任务。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-04",
+      "label": "爱国主义",
+      "position": [
+        -13.06,
+        1.65,
+        -6.090909090909091
+      ],
+      "content": "爱国主义需要与理性认识、国家发展和公共责任结合。展陈不采用未经授权的历史图片。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-05",
+      "label": "改革创新",
+      "position": [
+        -13.06,
+        1.65,
+        -3.6545454545454543
+      ],
+      "content": "改革创新展区从问题发现、持续试验、协同攻关和成果转化四个环节组织学习。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-06",
+      "label": "奋斗奉献",
+      "position": [
+        -13.06,
+        1.65,
+        -1.2181818181818187
+      ],
+      "content": "奋斗精神通过劳动实践、岗位责任和公共服务体现。学习者可记录身边的真实实践案例。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-07",
+      "label": "科学家精神",
+      "position": [
+        -13.06,
+        1.65,
+        1.2181818181818187
+      ],
+      "content": "科学家精神展区采用原创科研装置示意与问题链，不虚构人物事迹或不具来源的数据。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-08",
+      "label": "劳动精神",
+      "position": [
+        -13.06,
+        1.65,
+        3.6545454545454543
+      ],
+      "content": "劳动教育展区关注技能形成、团队协作、质量意识与安全生产，并配置可讨论的实践情境。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-09",
+      "label": "脱贫攻坚精神",
+      "position": [
+        -13.06,
+        1.65,
+        6.090909090909092
+      ],
+      "content": "展区以调查研究、精准施策、群众参与和持续发展为主题，正式案例与数据待权威资料审核。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-10",
+      "label": "精神人物叙事",
+      "position": [
+        -13.06,
+        1.65,
+        8.52727272727273
+      ],
+      "content": "人物故事应说明材料来源并保护个人隐私。学习重点是行动选择、时代条件与精神品质之间的关系。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-11",
+      "label": "沉浸式精神环廊",
+      "position": [
+        -13.06,
+        1.65,
+        10.963636363636363
+      ],
+      "content": "环廊通过连续图文、节点灯光与讨论问题形成学习路径，学生可选择主题进行对照阅读。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-12",
+      "label": "当代实践",
+      "position": [
+        -13.06,
+        1.65,
+        13.4
+      ],
+      "content": "将精神学习转化为可执行行动：提出一个问题、查找可靠资料、完成一次服务或形成一项改进建议。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-13",
+      "label": "伟大建党精神",
+      "position": [
+        13.06,
+        1.65,
+        -13.4
+      ],
+      "content": "联系建党历史，从理想信念、使命担当、奋斗精神和人民立场四个角度概括伟大建党精神的历史内涵。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-14",
+      "label": "井冈山精神",
+      "position": [
+        13.06,
+        1.65,
+        -10.963636363636365
+      ],
+      "content": "阅读井冈山革命根据地相关课程资料，从实际条件、道路探索和群众工作三个层面理解历史实践。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-15",
+      "label": "长征精神",
+      "position": [
+        13.06,
+        1.65,
+        -8.527272727272727
+      ],
+      "content": "将学习材料放回具体时间与地理条件，理解队伍在困难环境中的信念坚持、组织协作和群众联系。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-16",
+      "label": "延安精神",
+      "position": [
+        13.06,
+        1.65,
+        -6.090909090909091
+      ],
+      "content": "围绕实事求是、为人民服务和自力更生设置问题，寻找教学材料中与这些主题相对应的具体实践。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-17",
+      "label": "西柏坡精神",
+      "position": [
+        13.06,
+        1.65,
+        -3.6545454545454543
+      ],
+      "content": "学习西柏坡时期的工作重心和组织准备，讨论如何在形势变化中保持清醒、纪律与责任意识。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-18",
+      "label": "雷锋精神",
+      "position": [
+        13.06,
+        1.65,
+        -1.2181818181818187
+      ],
+      "content": "以服务他人和岗位尽责为讨论切入点，从行动的持续性、真实效果和参与者反馈评议实践活动。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-19",
+      "label": "两弹一星精神",
+      "position": [
+        13.06,
+        1.65,
+        1.2181818181818187
+      ],
+      "content": "从关键技术攻关、分工协作、试验条件和人才培养，理解科研任务为何需要跨专业长期配合。 资料来源：中国政府网",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-20",
+      "label": "新时代精神主题",
+      "position": [
+        13.06,
+        1.65,
+        3.6545454545454543
+      ],
+      "content": "从脱贫攻坚、载人航天等专题中选择案例，比较目标、时代条件、组织方式和公共价值。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-21",
+      "label": "人物证据墙",
+      "position": [
+        13.06,
+        1.65,
+        6.090909090909092
+      ],
+      "content": "以一篇经过核实的人物材料为起点，分别写出时代情境、行动选择和可追溯的出处。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-22",
+      "label": "专题比较",
+      "position": [
+        13.06,
+        1.65,
+        8.52727272727273
+      ],
+      "content": "选取两个历史专题，用相同的问题比较具体任务、资源条件与协同方式，记录共同点和差异。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-23",
+      "label": "共同体与实践",
+      "position": [
+        13.06,
+        1.65,
+        10.963636363636363
+      ],
+      "content": "选择一项校园公共服务，确定参与者与受益人，列出可观察结果和收集反馈的方式。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-003-topic-24",
+      "label": "沉浸环廊复盘",
+      "position": [
+        13.06,
+        1.65,
+        13.4
+      ],
+      "content": "从各专题选取两条展项证据，写出一段有出处的解释，并提出一个尚需核实的问题。",
+      "target_url": ""
+    },
+    {
+      "id": "003-SpiritAlcove1",
+      "label": "伟大建党精神",
+      "position": [
+        -7.7,
+        1.75,
+        -7.55
+      ],
+      "content": "联系建党历史，从理想信念、使命担当、奋斗精神和人民立场四个角度概括伟大建党精神的历史内涵。",
+      "target_url": ""
+    },
+    {
+      "id": "003-SpiritAlcove2",
+      "label": "井冈山与长征精神",
+      "position": [
+        7.7,
+        1.75,
+        -7.55
+      ],
+      "content": "阅读井冈山革命根据地相关课程资料，从实际条件、道路探索和群众工作三个层面理解历史实践。",
+      "target_url": ""
+    },
+    {
+      "id": "003-SpiritAlcove3",
+      "label": "延安与西柏坡精神",
+      "position": [
+        -7.7,
+        1.75,
+        -2.45
+      ],
+      "content": "将学习材料放回具体时间与地理条件，理解队伍在困难环境中的信念坚持、组织协作和群众联系。",
+      "target_url": ""
+    },
+    {
+      "id": "003-SpiritAlcove4",
+      "label": "雷锋与两弹一星精神",
+      "position": [
+        7.7,
+        1.75,
+        -2.45
+      ],
+      "content": "围绕实事求是、为人民服务和自力更生设置问题，寻找教学材料中与这些主题相对应的具体实践。",
+      "target_url": ""
+    },
+    {
+      "id": "003-SpiritAlcove5",
+      "label": "新时代精神",
+      "position": [
+        -7.7,
+        1.75,
+        2.6499999999999995
+      ],
+      "content": "学习西柏坡时期的工作重心和组织准备，讨论如何在形势变化中保持清醒、纪律与责任意识。",
+      "target_url": ""
+    },
+    {
+      "id": "003-SpiritAlcove6",
+      "label": "人物故事研习",
+      "position": [
+        7.7,
+        1.75,
+        2.6499999999999995
+      ],
+      "content": "以服务他人和岗位尽责为讨论切入点，从行动的持续性、真实效果和参与者反馈评议实践活动。",
+      "target_url": ""
+    },
+    {
+      "id": "003-SpiralLantern",
+      "label": "精神谱系光廊",
+      "position": [
+        0,
+        2.0,
+        0.8999999999999999
+      ],
+      "content": "通过连续灯片观察六个专题的关系，选择专题形成一条阅读路线。",
+      "target_url": ""
+    },
+    {
+      "id": "003-DigitalStation",
+      "label": "数字互动区",
+      "position": [
+        -9.3,
+        1.5,
+        10.620000000000001
+      ],
+      "content": "阅读主题展板并在课程中记录问题。",
+      "target_url": ""
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "position": [
+        -2.1,
+        1.78,
+        13.8
+      ],
+      "target": [
+        0,
+        1.7,
+        -3
+      ],
+      "focal_length": 22
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "position": [
+        8.68,
+        2.75,
+        9.9
+      ],
+      "target": [
+        0,
+        1.6,
+        -2
+      ],
+      "focal_length": 21
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "position": [
+        7.0,
+        2.08,
+        -3.5
+      ],
+      "target": [
+        10.1,
+        1.45,
+        -7.5
+      ],
+      "focal_length": 27
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "position": [
+        3.2,
+        2.5,
+        3.6999999999999997
+      ],
+      "target": [
+        0,
+        1.8,
+        -1.4
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Digital",
+      "position": [
+        -6.6000000000000005,
+        2.05,
+        13.600000000000001
+      ],
+      "target": [
+        -9.3,
+        1.5,
+        9.8
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "position": [
+        35.0,
+        37,
+        41.4
+      ],
+      "target": [
+        0,
+        -0.1,
+        0
+      ],
+      "focal_length": 34
+    }
+  ],
+  "collision_proxies": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        6.2,
+        30
+      ],
+      "position": [
+        -14.0,
+        3.1,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        6.2,
+        30
+      ],
+      "position": [
+        14.0,
+        3.1,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_NorthWall_002",
+      "size": [
+        28,
+        6.2,
+        0.32
+      ],
+      "position": [
+        0,
+        3.1,
+        -15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        11.75,
+        6.2,
+        0.38
+      ],
+      "position": [
+        -8.125,
+        3.1,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        11.75,
+        6.2,
+        0.38
+      ],
+      "position": [
+        8.125,
+        3.1,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove1_005",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        -7.7,
+        1.4,
+        -8.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove2_006",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        7.7,
+        1.4,
+        -8.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove3_007",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        -7.7,
+        1.4,
+        -3.4000000000000004
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove4_008",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        7.7,
+        1.4,
+        -3.4000000000000004
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove5_009",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        -7.7,
+        1.4,
+        1.6999999999999993
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiritAlcove6_010",
+      "size": [
+        3.65,
+        2.8,
+        1.2
+      ],
+      "position": [
+        7.7,
+        1.4,
+        1.6999999999999993
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SpiralLantern_011",
+      "size": [
+        3.9,
+        4.2,
+        3.9
+      ],
+      "position": [
+        0,
+        2.1,
+        -1.4
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_012",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        -10.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_013",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        -10.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_014",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        -6.3999999999999995
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_015",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        -6.3999999999999995
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_016",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        -2.1999999999999993
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_017",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        -2.1999999999999993
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_018",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        2.0000000000000018
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_019",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        2.0000000000000018
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_020",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        6.200000000000001
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_021",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        6.200000000000001
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_022",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        -3.1,
+        1.9,
+        10.4
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ArcadePier_023",
+      "size": [
+        0.125,
+        3.8,
+        0.22
+      ],
+      "position": [
+        3.1,
+        1.9,
+        10.4
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_024",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -9.3,
+        1.35,
+        9.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_025",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -9.3,
+        0.54,
+        10.610000000000001
+      ],
+      "rotation": 0
+    }
+  ],
+  "mesh_count": 767,
+  "license_note": "Original procedural geometry and approved project-local textures; sign/font licenses require final release review."
+}

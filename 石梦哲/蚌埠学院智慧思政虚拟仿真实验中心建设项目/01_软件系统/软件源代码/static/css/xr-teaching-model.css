@@ -1,0 +1,35 @@
+.xr-teaching-view {
+  background: #1c2b3b;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.xr-teaching-view canvas {
+  display: block;
+  width: 100%;
+  height: clamp(280px, 56vh, 640px);
+  touch-action: none;
+}
+
+.xr-teaching-controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.xr-teaching-controls[hidden] {
+  display: none;
+}
+
+.xr-teaching-observations {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.xr-teaching-observations button {
+  white-space: normal;
+  text-align: left;
+}

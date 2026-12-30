@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ article.title }} | SmartEdu{% endblock %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{% static 'css/public-portal.css' %}">
+{% endblock %}
+
+{% block content %}
+<article class="public-article-page">
+  <nav class="public-breadcrumb" aria-label="文章栏目路径">
+    <a href="{% url 'portal:home' %}">首页</a>
+    {% for item in breadcrumbs %}<span aria-hidden="true">/</span><a href="{{ item.get_absolute_url }}">{{ item.name }}</a>{% endfor %}
+  </nav>
+  <header class="public-article-header">
+    <p class="public-section-index">{{ article.category.name }}</p>
+    <h1>{{ article.title }}</h1>
+    <p class="public-article-summary">{{ article.summary }}</p>
+    <div class="public-article-meta"><span>{{ article.published_at|date:"Y年n月j日 H:i" }}</span><span>{{ article.author.display_name|default:article.author.username }}</span></div>
+  </header>
+  {% if article.cover %}
+    <figure class="public-article-cover"><img src="{% url 'portal:article_cover' article.pk %}" alt="{{ article.title }}封面"></figure>
+  {% endif %}
+  <div class="public-article-content">{{ article_content }}</div>
+</article>
+{% endblock %}

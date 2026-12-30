@@ -1,0 +1,37 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}作答结果 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/assessments.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="record-heading assessment-record-heading">
+    <div><p class="section-index">{{ assessment.course.title }}</p><h1>{{ assessment.title }}</h1><p>第 {{ submission.attempt_number }} 次作答{% if submission.auto_submitted %} · 超时自动提交{% endif %}</p><div class="record-meta"><span class="assessment-status status-{{ submission.status }}">{{ submission.get_status_display }}</span><span>提交于 {{ submission.submitted_at|date:"Y年n月j日 H:i" }}</span>{% if submission.is_published %}<span>得分 {{ submission.total_score }} / {{ assessment.total_score }}</span>{% endif %}</div></div>
+    <a class="button button-secondary" href="{% if submission.exam_id %}{% url 'assessments:student_exams' %}{% else %}{% url 'assessments:student_assignments' %}{% endif %}">返回任务列表</a>
+  </header>
+  {% if submission.is_published %}
+    <section class="result-score-banner">
+      <div><span>最终得分</span><strong>{{ submission.total_score }}</strong><small>/ {{ assessment.total_score }}</small></div>
+      <div><span>客观题</span><strong>{{ submission.objective_score }}</strong></div>
+      <div><span>主观题</span><strong>{{ submission.subjective_score }}</strong></div>
+      <div><span>成绩发布</span><strong>{{ submission.published_at|date:"n月j日" }}</strong></div>
+    </section>
+    {% if submission.feedback %}<section class="course-notice course-notice-success"><strong>教师总评</strong><p>{{ submission.feedback }}</p></section>{% endif %}
+    <div class="result-answer-list">
+      {% for answer in answers %}
+        <article class="grading-card">
+          <div class="assessment-item-head"><span class="question-order">{{ forloop.counter|stringformat:"02d" }}</span><div><span class="assessment-badge">{{ answer.item.get_question_type_display }}</span><h3>{{ answer.item.title }}</h3></div><strong>{{ answer.final_score }} / {{ answer.item.score }}</strong></div>
+          <div class="answer-comparison"><div><span>我的答案</span><p>{{ answer.answer_display|linebreaksbr }}</p></div><div><span>标准答案</span><p>{{ answer.item.correct_answer_display|linebreaksbr }}</p></div></div>
+          {% if answer.teacher_comment %}<p class="teacher-comment">教师评语：{{ answer.teacher_comment }}</p>{% endif %}
+          {% if answer.item.explanation %}<details class="answer-reference"><summary>查看解析</summary><p>{{ answer.item.explanation }}</p></details>{% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="assessment-empty">
+      <h2>作答已提交，等待教师处理</h2>
+      <p>{% if submission.status == "submitted" %}教师完成主观题批阅并确认发布后，你可以查看最终得分、答案与解析。{% else %}成绩已评分，等待教师最终发布。{% endif %}</p>
+    </section>
+  {% endif %}
+{% endblock %}

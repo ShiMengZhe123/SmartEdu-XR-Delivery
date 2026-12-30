@@ -1,0 +1,68 @@
+{
+  "type": "全景交互场馆",
+  "scene": "SE-SCENE-002",
+  "source": "delivery/3d/final/SE-SCENE-002/glb/SE-SCENE-002-Final-Full.glb",
+  "source_sha256": "37cabad484f2ab783b141b17024e04177dd51ac99aff0ec02418d61a5de012af",
+  "projection": "单目 360 度等距柱状投影",
+  "size": [
+    2048,
+    1024
+  ],
+  "capture": "Microsoft Edge WebGL 以六面相机从现行真实 GLB 生成。视频由实际相机行进连续捕获后转码。",
+  "nodes": [
+    {
+      "title": "入口序厅与纪念浮雕",
+      "file": "foyer.jpg",
+      "position": [
+        0,
+        1.7,
+        12
+      ],
+      "sha256": "78b6b607c609b6cc7d3f86cc1f415f4a314127e9bed2d183a66530a34a5b1718"
+    },
+    {
+      "title": "历史文献档案区",
+      "file": "archives.jpg",
+      "position": [
+        7.6,
+        1.7,
+        8.7
+      ],
+      "sha256": "7610ba76689643e32ef2e88930fb2f1141464b441948e4f1888a0778f4a0f07b"
+    },
+    {
+      "title": "大别山红色精神专题区",
+      "file": "dabie.jpg",
+      "position": [
+        -8.1,
+        1.7,
+        -33.7
+      ],
+      "sha256": "d80089caa6020ea917a7f75bc898e586952fbe5652aa817af0db49215305fff2"
+    }
+  ],
+  "video": {
+    "title": "革命历史纪念馆序厅行进全景",
+    "file": "revolution-walk.mp4",
+    "start": [
+      -0.75,
+      1.7,
+      13
+    ],
+    "end": [
+      0.75,
+      1.7,
+      9.85
+    ],
+    "frames": 156,
+    "duration_seconds": 9.46,
+    "sha256": "b64aca965cb34b3483228d20524a11a16a95ead1e61f2c9b1ef11a7ad43e6521"
+  },
+  "acceptance": {
+    "android_device": false,
+    "vr_device": false,
+    "rights_verified": false,
+    "school_reviewed": false,
+    "procurement_accepted": false
+  }
+}

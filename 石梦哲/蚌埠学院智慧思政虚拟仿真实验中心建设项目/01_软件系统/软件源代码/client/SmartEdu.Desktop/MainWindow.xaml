@@ -1,0 +1,483 @@
+<Window x:Class="SmartEdu.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="智慧思政教育教学中心平台 | SmartEdu XR"
+        Width="1200" Height="800"
+        MinWidth="1120" MinHeight="720"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource WarmPaper}"
+        FontFamily="{StaticResource BodyFont}"
+        Activated="Window_Activated"
+        Deactivated="Window_Deactivated"
+        Closing="Window_Closing">
+  <Window.Resources>
+    <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+    <Style x:Key="NavButton" TargetType="Button">
+      <Setter Property="Height" Value="44"/>
+      <Setter Property="Margin" Value="0,3"/>
+      <Setter Property="Padding" Value="15,8"/>
+      <Setter Property="HorizontalContentAlignment" Value="Left"/>
+      <Setter Property="Background" Value="Transparent"/>
+      <Setter Property="Foreground" Value="#D5E0E8"/>
+      <Setter Property="BorderThickness" Value="0"/>
+      <Setter Property="FontSize" Value="13"/>
+      <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+    <Style x:Key="MetricBorder" TargetType="Border">
+      <Setter Property="Background" Value="{StaticResource Surface}"/>
+      <Setter Property="BorderBrush" Value="{StaticResource Line}"/>
+      <Setter Property="BorderThickness" Value="1"/>
+      <Setter Property="Padding" Value="18"/>
+      <Setter Property="Margin" Value="0,0,12,12"/>
+    </Style>
+    <Style x:Key="SectionTitle" TargetType="TextBlock">
+      <Setter Property="Foreground" Value="{StaticResource Blue900}"/>
+      <Setter Property="FontSize" Value="22"/>
+      <Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="Margin" Value="0,0,0,14"/>
+    </Style>
+    <Style TargetType="ListBox">
+      <Setter Property="Background" Value="Transparent"/>
+      <Setter Property="BorderThickness" Value="0"/>
+      <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled"/>
+    </Style>
+    <Style x:Key="ListItemBorder" TargetType="Border">
+      <Setter Property="Background" Value="{StaticResource Surface}"/>
+      <Setter Property="BorderBrush" Value="{StaticResource Line}"/>
+      <Setter Property="BorderThickness" Value="1"/>
+      <Setter Property="Padding" Value="14"/>
+      <Setter Property="Margin" Value="0,0,0,8"/>
+    </Style>
+  </Window.Resources>
+
+  <Grid>
+    <Grid.ColumnDefinitions>
+      <ColumnDefinition Width="226"/>
+      <ColumnDefinition Width="*"/>
+    </Grid.ColumnDefinitions>
+
+    <Border Grid.Column="0" Background="{StaticResource DeepBlue}">
+      <Grid Margin="18,24,18,20">
+        <Grid.RowDefinitions>
+          <RowDefinition Height="Auto"/>
+          <RowDefinition Height="*"/>
+          <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <StackPanel Margin="8,0,8,28">
+          <TextBlock Text="SmartEdu XR" Foreground="White" FontSize="24" FontWeight="SemiBold"/>
+          <TextBlock Text="智慧思政教育教学中心平台"
+                     Foreground="#AFC1CE" FontSize="10" Margin="0,5,0,0"/>
+        </StackPanel>
+        <StackPanel Grid.Row="1">
+          <Button Style="{StaticResource NavButton}" Tag="dashboard" Click="NavButton_Click" Content="教学首页"/>
+          <Button Style="{StaticResource NavButton}" Tag="cloud" Click="NavButton_Click" Content="云端内容"/>
+          <Button Style="{StaticResource NavButton}" Tag="courses" Click="NavButton_Click" Content="我的课程"/>
+          <Button Style="{StaticResource NavButton}" Tag="local" Click="NavButton_Click" Content="我的本地内容"/>
+          <Button Style="{StaticResource NavButton}" Tag="downloads" Click="NavButton_Click" Content="下载管理"/>
+          <Button Style="{StaticResource NavButton}" Tag="learning" Click="NavButton_Click" Content="学习记录"/>
+          <Button Style="{StaticResource NavButton}" Tag="notifications" Click="NavButton_Click" Content="消息通知"/>
+          <Button Style="{StaticResource NavButton}" Tag="profile" Click="NavButton_Click" Content="个人中心"/>
+          <Button Style="{StaticResource NavButton}" Tag="settings" Click="NavButton_Click" Content="系统设置"/>
+          <Border Height="1" Background="#28425B" Margin="8,18"/>
+          <TextBlock Text="教学扩展" Foreground="#8099AC" FontSize="9" Margin="16,0,0,7"/>
+          <Button Style="{StaticResource NavButton}" Tag="/ai/" Click="WebModuleButton_Click" Content="AI 教学助手"/>
+          <Button Style="{StaticResource NavButton}" Tag="/ai/digital-human/" Click="WebModuleButton_Click" Content="数字人预览"/>
+          <Button Style="{StaticResource NavButton}" Click="OpenGallery" Content="虚拟场馆"/>
+        </StackPanel>
+        <StackPanel Grid.Row="2" Margin="8,0">
+          <TextBlock x:Name="SideUserName" Text="未登录"
+                     Foreground="White" FontWeight="SemiBold"/>
+          <TextBlock x:Name="SideUserRole" Text=""
+                     Foreground="#AFC1CE" FontSize="10" Margin="0,3,0,11"/>
+          <Button Content="安全退出" Style="{StaticResource NavButton}"
+                  Click="LogoutButton_Click" Padding="0" Height="30"/>
+        </StackPanel>
+      </Grid>
+    </Border>
+
+    <Grid Grid.Column="1">
+      <Grid.RowDefinitions>
+        <RowDefinition Height="78"/>
+        <RowDefinition Height="*"/>
+      </Grid.RowDefinitions>
+      <Border Background="{StaticResource Surface}" BorderBrush="{StaticResource Line}"
+              BorderThickness="0,0,0,1" Padding="28,0">
+        <Grid>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+          </Grid.ColumnDefinitions>
+          <StackPanel VerticalAlignment="Center">
+            <TextBlock x:Name="PageTitle" Text="教学首页"
+                       Foreground="{StaticResource Blue900}" FontSize="25" FontWeight="SemiBold"/>
+            <TextBlock x:Name="PageSubtitle" Text="今日教学概览"
+                       Foreground="{StaticResource Muted}" FontSize="10" Margin="0,3,0,0"/>
+          </StackPanel>
+          <Border Grid.Column="1" Background="#E5EDEE" Padding="10,6" Margin="0,0,12,0"
+                  VerticalAlignment="Center">
+            <TextBlock x:Name="NetworkStatus" Text="正在连接服务"
+                       Foreground="{StaticResource Blue900}" FontSize="10"/>
+          </Border>
+          <Border Grid.Column="2" Background="{StaticResource DeepBlue}" Padding="12,7"
+                  VerticalAlignment="Center">
+            <TextBlock x:Name="HeaderUser" Text="教学账号"
+                       Foreground="White" FontSize="11"/>
+          </Border>
+        </Grid>
+      </Border>
+
+      <Grid Grid.Row="1" Margin="28,22,28,28">
+        <Grid x:Name="DashboardPage">
+            <StackPanel>
+              <Border Background="{StaticResource Surface}" BorderBrush="{StaticResource Line}"
+                      BorderThickness="1" Padding="22" Margin="0,0,0,16">
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                  </Grid.ColumnDefinitions>
+                  <StackPanel>
+                    <TextBlock x:Name="WelcomeTitle" Text="教学工作台"
+                               Foreground="{StaticResource Blue900}" FontSize="31" FontWeight="Light"/>
+                    <TextBlock Text="课程、资源、学习记录与下载任务集中呈现。所有数据来自当前账号的真实授权。"
+                               Foreground="{StaticResource Muted}" FontSize="11" Margin="0,8,0,0"/>
+                  </StackPanel>
+                  <Button Grid.Column="1" Content="同步学习记录"
+                          Style="{StaticResource SecondaryButton}"
+                          VerticalAlignment="Center" Click="SyncButton_Click"/>
+                </Grid>
+              </Border>
+              <UniformGrid Columns="4" Margin="0,0,-12,6">
+                <Border Style="{StaticResource MetricBorder}">
+                  <StackPanel><TextBlock Text="已授权课程" Foreground="{StaticResource Muted}" FontSize="10"/>
+                    <TextBlock x:Name="CourseCountText" Text="0" Foreground="{StaticResource Blue900}"
+                               FontSize="30" FontWeight="Light" Margin="0,6,0,0"/></StackPanel>
+                </Border>
+                <Border Style="{StaticResource MetricBorder}">
+                  <StackPanel><TextBlock Text="云端资源" Foreground="{StaticResource Muted}" FontSize="10"/>
+                    <TextBlock x:Name="ResourceCountText" Text="0" Foreground="{StaticResource Blue900}"
+                               FontSize="30" FontWeight="Light" Margin="0,6,0,0"/></StackPanel>
+                </Border>
+                <Border Style="{StaticResource MetricBorder}">
+                  <StackPanel><TextBlock Text="本地资源" Foreground="{StaticResource Muted}" FontSize="10"/>
+                    <TextBlock x:Name="LocalCountText" Text="0" Foreground="{StaticResource Blue900}"
+                               FontSize="30" FontWeight="Light" Margin="0,6,0,0"/></StackPanel>
+                </Border>
+                <Border Style="{StaticResource MetricBorder}">
+                  <StackPanel><TextBlock Text="待同步记录" Foreground="{StaticResource Muted}" FontSize="10"/>
+                    <TextBlock x:Name="PendingSyncText" Text="0" Foreground="{StaticResource Blue900}"
+                               FontSize="30" FontWeight="Light" Margin="0,6,0,0"/></StackPanel>
+                </Border>
+              </UniformGrid>
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="1.3*"/>
+                  <ColumnDefinition Width="0.7*"/>
+                </Grid.ColumnDefinitions>
+                <Border Style="{StaticResource CardBorder}" Margin="0,0,14,0">
+                  <StackPanel>
+                    <TextBlock Text="我的课程" Style="{StaticResource SectionTitle}"/>
+            <WrapPanel Margin="0,0,0,10">
+              <Button Content="原生交互课件" Click="OpenLesson" Style="{StaticResource SecondaryButton}"/>
+              <Button x:Name="ExportCourseButton" Content="导出交互课件" Click="ExportLesson" Visibility="Collapsed"
+                      Style="{StaticResource SecondaryButton}" Margin="8,0,0,0"/>
+              <Button x:Name="OpenCourseProjectButton" Content="打开本地课程工程" Click="OpenLessonProject" Visibility="Collapsed"
+                      Style="{StaticResource SecondaryButton}" Margin="8,0,0,0"/>
+            </WrapPanel>
+                    <ListBox x:Name="DashboardCourseList" MaxHeight="280"
+                             SelectionChanged="CourseList_SelectionChanged"
+                             MouseDoubleClick="CourseList_MouseDoubleClick">
+                      <ListBox.ItemTemplate>
+                        <DataTemplate>
+                          <Border Style="{StaticResource ListItemBorder}">
+                            <Grid>
+                              <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                              <StackPanel>
+                                <TextBlock Text="{Binding Title}" Foreground="{StaticResource Blue900}"
+                                           FontWeight="SemiBold"/>
+                                <TextBlock Text="{Binding Summary}" Foreground="{StaticResource Muted}"
+                                           FontSize="10" Margin="0,4,0,0"/>
+                              </StackPanel>
+                              <TextBlock Grid.Column="1" Text="{Binding ProgressText}"
+                                         Foreground="{StaticResource Blue700}" FontSize="10"/>
+                            </Grid>
+                          </Border>
+                        </DataTemplate>
+                      </ListBox.ItemTemplate>
+                    </ListBox>
+                  </StackPanel>
+                </Border>
+                <Border Grid.Column="1" Style="{StaticResource CardBorder}">
+                  <StackPanel>
+                    <TextBlock Text="已发布成绩" Style="{StaticResource SectionTitle}"/>
+                    <ListBox x:Name="DashboardGradeList" MaxHeight="280">
+                      <ListBox.ItemTemplate>
+                        <DataTemplate>
+                          <Border Style="{StaticResource ListItemBorder}">
+                            <StackPanel>
+                              <TextBlock Text="{Binding Title}" Foreground="{StaticResource Blue900}" FontWeight="SemiBold"/>
+                              <TextBlock Text="{Binding Summary}" Foreground="{StaticResource Muted}"
+                                         FontSize="10" TextWrapping="Wrap" Margin="0,4,0,0"/>
+                            </StackPanel>
+                          </Border>
+                        </DataTemplate>
+                      </ListBox.ItemTemplate>
+                    </ListBox>
+                  </StackPanel>
+                </Border>
+              </Grid>
+            </StackPanel>
+        </Grid>
+
+        <Grid x:Name="CloudPage" Visibility="Collapsed">
+          <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+          <StackPanel>
+            <TextBlock Text="云端教学资源" Style="{StaticResource SectionTitle}"/>
+            <TextBlock Text="仅显示当前账号已获授权的课程资源。下载前必须取得离线授权。"
+                       Foreground="{StaticResource Muted}" FontSize="11" Margin="0,-6,0,15"/>
+          </StackPanel>
+          <ListBox Grid.Row="1" x:Name="ResourceListBox">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <Border Style="{StaticResource ListItemBorder}">
+                  <Grid>
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="*"/><ColumnDefinition Width="150"/><ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel>
+                      <TextBlock Text="{Binding Title}" Foreground="{StaticResource Blue900}" FontWeight="SemiBold"/>
+                      <TextBlock Text="{Binding Summary}" Foreground="{StaticResource Muted}"
+                                 FontSize="10" Margin="0,4,0,0"/>
+                      <TextBlock Text="{Binding License}" Foreground="{StaticResource Muted}"
+                                 FontSize="9" Margin="0,3,0,0"/>
+                    </StackPanel>
+                    <TextBlock Grid.Column="1" Text="{Binding PlaybackStatus}"
+                               Foreground="{StaticResource Blue700}" FontSize="10" VerticalAlignment="Center"/>
+                    <Button Grid.Column="2" Content="选择下载" Style="{StaticResource SecondaryButton}"
+                            Tag="{Binding}" Click="ChooseDownload_Click" VerticalAlignment="Center"/>
+                  </Grid>
+                </Border>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </Grid>
+
+        <Grid x:Name="CoursesPage" Visibility="Collapsed">
+          <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+          <StackPanel>
+            <TextBlock Text="我的课程" Style="{StaticResource SectionTitle}"/>
+            <Button Content="原生交互课件" Click="OpenLesson" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left" Margin="0,0,0,10"/>
+            <TextBlock Text="选择课程后开始记录客户端学习心跳；暂停或离开窗口后停止计时。"
+                       Foreground="{StaticResource Muted}" FontSize="11" Margin="0,-6,0,15"/>
+          </StackPanel>
+          <ListBox Grid.Row="1" x:Name="CourseListBox" SelectionChanged="CourseList_SelectionChanged">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <Border Style="{StaticResource ListItemBorder}">
+                  <StackPanel>
+                    <TextBlock Text="{Binding Title}" Foreground="{StaticResource Blue900}" FontSize="16" FontWeight="SemiBold"/>
+                    <TextBlock Text="{Binding Description}" Foreground="{StaticResource Muted}"
+                               FontSize="10" TextWrapping="Wrap" Margin="0,5,0,0"/>
+                    <TextBlock Text="{Binding ProgressText}" Foreground="{StaticResource Blue700}"
+                               FontSize="10" Margin="0,7,0,0"/>
+                  </StackPanel>
+                </Border>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </Grid>
+
+        <Grid x:Name="LocalPage" Visibility="Collapsed">
+          <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+          <Grid>
+            <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+            <StackPanel><TextBlock Text="我的本地内容" Style="{StaticResource SectionTitle}"/>
+              <TextBlock Text="已下载资源保存在本机，并在离线授权有效期内继续可打开。"
+                         Foreground="{StaticResource Muted}" FontSize="11" Margin="0,-6,0,15"/></StackPanel>
+            <Button Grid.Column="1" Content="打开所选资源" Style="{StaticResource PrimaryButton}"
+                    Click="OpenLocalButton_Click" VerticalAlignment="Top"/>
+          </Grid>
+          <ListBox Grid.Row="1" x:Name="LocalResourceListBox">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <Border Style="{StaticResource ListItemBorder}">
+                  <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="220"/></Grid.ColumnDefinitions>
+                    <StackPanel>
+                      <TextBlock Text="{Binding Title}" Foreground="{StaticResource Blue900}" FontWeight="SemiBold"/>
+                      <TextBlock Text="{Binding OriginalFilename}" Foreground="{StaticResource Muted}"
+                                 FontSize="10" Margin="0,4,0,0"/>
+                      <TextBlock Text="{Binding LocalPath}" Foreground="{StaticResource Muted}"
+                                 FontSize="9" TextTrimming="CharacterEllipsis" Margin="0,3,0,0"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="1">
+                      <TextBlock Text="{Binding OfflineGrantExpiresAt, StringFormat=离线授权至 {0:yyyy-MM-dd HH:mm}}"
+                                 Foreground="{StaticResource Blue700}" FontSize="10"/>
+                      <TextBlock Text="{Binding ChecksumSha256}" Foreground="{StaticResource Muted}"
+                                 FontSize="8" TextTrimming="CharacterEllipsis" Margin="0,5,0,0"/>
+                    </StackPanel>
+                  </Grid>
+                </Border>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </Grid>
+
+        <Grid x:Name="DownloadsPage" Visibility="Collapsed">
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/>
+          </Grid.RowDefinitions>
+          <StackPanel><TextBlock Text="下载管理" Style="{StaticResource SectionTitle}"/>
+            <TextBlock Text="支持真实进度、取消、失败重试和 HTTP Range 断点续传。"
+                       Foreground="{StaticResource Muted}" FontSize="11" Margin="0,-6,0,15"/></StackPanel>
+          <ListBox Grid.Row="1" x:Name="DownloadResourceListBox">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <Border Style="{StaticResource ListItemBorder}">
+                  <StackPanel>
+                    <TextBlock Text="{Binding Title}" Foreground="{StaticResource Blue900}" FontWeight="SemiBold"/>
+                    <TextBlock Text="{Binding Summary}" Foreground="{StaticResource Muted}"
+                               FontSize="10" Margin="0,4,0,0"/>
+                  </StackPanel>
+                </Border>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+          <Border Grid.Row="2" Background="{StaticResource Surface}" BorderBrush="{StaticResource Line}"
+                  BorderThickness="1" Padding="16">
+            <Grid>
+              <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+              <TextBlock x:Name="DownloadStatus" Text="请选择要下载的云端资源。"
+                         Foreground="{StaticResource Blue900}" FontSize="11"/>
+              <ProgressBar x:Name="DownloadProgressBar" Grid.Row="1" Height="12"
+                           Minimum="0" Maximum="100" Margin="0,10,0,10"/>
+              <StackPanel Grid.Row="2" Orientation="Horizontal">
+                <Button x:Name="StartDownloadButton" Content="开始下载"
+                        AutomationProperties.AutomationId="StartDownload"
+                        Style="{StaticResource PrimaryButton}" Click="StartDownloadButton_Click"/>
+                <Button x:Name="CancelDownloadButton" Content="取消"
+                        Style="{StaticResource SecondaryButton}" Margin="10,0,0,0"
+                        Click="CancelDownloadButton_Click" IsEnabled="False"/>
+                <Button x:Name="RetryDownloadButton" Content="重试"
+                        Style="{StaticResource SecondaryButton}" Margin="10,0,0,0"
+                        Click="RetryDownloadButton_Click" IsEnabled="False"/>
+              </StackPanel>
+            </Grid>
+          </Border>
+        </Grid>
+
+        <Grid x:Name="LearningPage" Visibility="Collapsed">
+          <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+          <StackPanel><TextBlock Text="学习记录" Style="{StaticResource SectionTitle}"/>
+            <TextBlock Text="客户端离线产生的学习事件保存在本地队列，联网后以事件 ID 幂等同步。"
+                       Foreground="{StaticResource Muted}" FontSize="11" Margin="0,-6,0,15"/></StackPanel>
+          <Border Grid.Row="1" Style="{StaticResource CardBorder}">
+            <StackPanel>
+              <TextBlock x:Name="LearningSummaryText" Text="尚未开始计时"
+                         Foreground="{StaticResource Blue900}" FontSize="17"/>
+              <TextBlock x:Name="LearningPendingText" Text="待同步事件：0"
+                         Foreground="{StaticResource Muted}" FontSize="11" Margin="0,8,0,14"/>
+              <Button Content="立即同步学习记录" Style="{StaticResource PrimaryButton}"
+                      HorizontalAlignment="Left" Click="SyncButton_Click"/>
+              <TextBlock Text="说明：学习计时仅在课程被选中且窗口处于活动状态时产生；每次心跳最多 15 秒。"
+                         Foreground="{StaticResource Muted}" FontSize="10"
+                         TextWrapping="Wrap" Margin="0,18,0,0"/>
+            </StackPanel>
+          </Border>
+        </Grid>
+
+        <Grid x:Name="NotificationsPage" Visibility="Collapsed">
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+          </Grid.RowDefinitions>
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*"/>
+              <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <StackPanel>
+              <TextBlock Text="消息通知" Style="{StaticResource SectionTitle}"/>
+              <TextBlock Text="课程、测评、实践、答疑与三维教学空间的状态变化。"
+                         Foreground="{StaticResource Muted}" FontSize="11" Margin="0,-6,0,15"/>
+            </StackPanel>
+            <Button Grid.Column="1" Content="刷新消息" Style="{StaticResource SecondaryButton}"
+                    VerticalAlignment="Top" Click="RefreshNotificationsButton_Click"/>
+          </Grid>
+          <ListBox Grid.Row="1" x:Name="NotificationListBox">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <Border Style="{StaticResource ListItemBorder}">
+                  <Grid>
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="*"/>
+                      <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel>
+                      <TextBlock Text="{Binding Title}" Foreground="{StaticResource Blue900}"
+                                 FontWeight="SemiBold"/>
+                      <TextBlock Text="{Binding Summary}" Foreground="{StaticResource Muted}"
+                                 FontSize="10" TextWrapping="Wrap" Margin="0,4,0,0"/>
+                    </StackPanel>
+                    <Button Grid.Column="1" Content="标记已读" Tag="{Binding}"
+                            Style="{StaticResource SecondaryButton}" Margin="12,0,0,0"
+                            Click="MarkNotificationReadButton_Click"
+                            Visibility="{Binding IsUnread, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+                  </Grid>
+                </Border>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </Grid>
+
+        <Grid x:Name="ProfilePage" Visibility="Collapsed">
+          <StackPanel>
+            <TextBlock Text="个人中心" Style="{StaticResource SectionTitle}"/>
+            <Border Style="{StaticResource CardBorder}" MaxWidth="720" HorizontalAlignment="Left">
+              <StackPanel>
+                <TextBlock x:Name="ProfileName" Text="-" Foreground="{StaticResource Blue900}"
+                           FontSize="24" FontWeight="SemiBold"/>
+                <TextBlock x:Name="ProfileRole" Text="-" Foreground="{StaticResource Gold}"
+                           FontSize="11" Margin="0,5,0,18"/>
+                <TextBlock x:Name="ProfileUsername" Text="账号：-" Foreground="{StaticResource Muted}" Margin="0,4"/>
+                <TextBlock x:Name="ProfileOrganization" Text="组织：-" Foreground="{StaticResource Muted}" Margin="0,4"/>
+                <TextBlock Text="密码修改请前往网页端“个人信息 → 修改密码”，客户端不保存明文密码。"
+                           Foreground="{StaticResource Muted}" FontSize="10"
+                           TextWrapping="Wrap" Margin="0,18,0,0"/>
+              </StackPanel>
+            </Border>
+          </StackPanel>
+        </Grid>
+
+        <Grid x:Name="SettingsPage" Visibility="Collapsed">
+          <StackPanel>
+            <TextBlock Text="系统设置" Style="{StaticResource SectionTitle}"/>
+            <Border Style="{StaticResource CardBorder}" MaxWidth="760" HorizontalAlignment="Left">
+              <StackPanel>
+                <TextBlock Text="教学服务地址" Foreground="{StaticResource Blue900}" FontWeight="SemiBold"/>
+                <TextBox x:Name="SettingsServerUrl" Margin="0,7,0,0" Height="40"/>
+                <StackPanel Orientation="Horizontal" Margin="0,14,0,0">
+                  <Button Content="检测服务" Style="{StaticResource SecondaryButton}"
+                          Click="HealthButton_Click"/>
+                  <Button Content="保存服务地址" Style="{StaticResource PrimaryButton}"
+                          Margin="10,0,0,0" Click="SaveSettingsButton_Click"/>
+                </StackPanel>
+                <TextBlock x:Name="SettingsStatus" Foreground="{StaticResource Muted}"
+                           FontSize="10" Margin="0,12,0,0" TextWrapping="Wrap"/>
+                <Border Height="1" Background="{StaticResource Line}" Margin="0,18"/>
+                <TextBlock Text="客户端版本 0.1.0" Foreground="{StaticResource Blue900}" FontWeight="SemiBold"/>
+                <TextBlock Text="本地资源目录" Foreground="{StaticResource Muted}" FontSize="10" Margin="0,6,0,2"/>
+                <TextBlock x:Name="LocalPathText" Foreground="{StaticResource Blue700}"
+                           FontSize="10" TextWrapping="Wrap"/>
+                <TextBlock Text="访问令牌和刷新令牌使用 Windows 当前用户 DPAPI 加密保存；资源下载授权在本地清单中记录到期时间。"
+                           Foreground="{StaticResource Muted}" FontSize="10"
+                           TextWrapping="Wrap" Margin="0,16,0,0"/>
+              </StackPanel>
+            </Border>
+          </StackPanel>
+        </Grid>
+      </Grid>
+    </Grid>
+  </Grid>
+</Window>

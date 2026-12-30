@@ -1,0 +1,39 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+{% block title %}革命历史纪念馆全景 | SmartEdu{% endblock %}
+{% block account_extra_head %}
+<link rel="stylesheet" href="{% static 'css/xr.css' %}">
+<script type="importmap">{"imports":{"three":"{% static 'vendor/three/build/three.module.js' %}","three/addons/":"{% static 'vendor/three/examples/jsm/' %}"}}</script>
+{% endblock %}
+{% block account_content %}
+<header class="xr-page-heading">
+  <div><h1>革命历史纪念馆全景</h1><p>拖动改变朝向。可按顺序参观，也可直接跳至任一全景点。</p></div>
+  <a class="button button-secondary" href="{% url 'xr:scene_player' scene.slug %}">进入三维场馆</a>
+</header>
+{% if items %}
+<section class="xr-player-stage" data-panorama-tour>
+  {{ items|json_script:"gallery-panorama-media" }}
+  <div class="xr-canvas-wrap" data-panorama-canvas></div>
+  <div class="xr-form">
+    <label>全景点位<select class="form-input" data-panorama-select></select></label>
+    <div>
+      <button type="button" class="button button-secondary" data-panorama-prev>上一场景</button>
+      <button type="button" class="button button-secondary" data-panorama-next>下一场景</button>
+    </div>
+    <div data-panorama-video-controls hidden>
+      <div class="xr-form">
+        <label>播放进度<input type="range" step="0.1" min="0" value="0" data-panorama-seek></label>
+        <output data-panorama-time></output>
+        <div>
+          <button type="button" class="button button-secondary" data-panorama-back>快退 5 秒</button>
+          <button type="button" class="button button-primary" data-panorama-play>播放</button>
+          <button type="button" class="button button-secondary" data-panorama-forward>快进 5 秒</button>
+        </div>
+      </div>
+    </div>
+    <p role="status" data-panorama-status></p>
+  </div>
+</section>
+<script type="module" src="{% static 'js/xr-panorama-tour.js' %}"></script>
+{% else %}<p>当前暂无可读取的全景素材。</p>{% endif %}
+{% endblock %}

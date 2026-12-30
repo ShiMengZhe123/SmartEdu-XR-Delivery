@@ -1,0 +1,1504 @@
+{
+  "scene_id": "SE-SCENE-008",
+  "title": "沉浸式思政课堂",
+  "version": "Final-review",
+  "frame_rate": 24,
+  "unit": "m",
+  "model": {
+    "file": "model-source/SE-SCENE-008-Final.ma",
+    "sha256": "f6a94bd02c8c9230f7b799a4b5e6a1e2cad9ad985fa6880f01cf3878ee115089",
+    "bytes": 11815083
+  },
+  "full_fbx": "fbx/SE-SCENE-008-Final-Full.fbx",
+  "runtime_glb": "glb/SE-SCENE-008-Final-Full.glb",
+  "runtime_sha256": "35b863df9c935f5aca316fafee98fcaff5c93d2a6cdde84ccbdf6da02d6dd2f8",
+  "static_split_source": "delivery/3d/SE-SCENE-008-V3-candidate",
+  "clips": [
+    {
+      "id": "classroom_idle",
+      "title": "数字人待机",
+      "asset_id": "DigitalStation",
+      "type": "skeletal",
+      "start_frame": 1,
+      "end_frame": 73,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "008-digitalstation",
+      "teaching": "观察站姿和基本待机动作。",
+      "focus": {
+        "target": [
+          -5.008,
+          1.35,
+          3.82
+        ],
+        "position": [
+          -1.505,
+          3.452,
+          16.062
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "数字互动台",
+      "collision_nodes": [
+        "ADV_ClassroomGuide"
+      ]
+    },
+    {
+      "id": "classroom_walk",
+      "title": "数字人行走",
+      "asset_id": "DigitalStation",
+      "type": "skeletal",
+      "start_frame": 82,
+      "end_frame": 154,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "008-digitalstation",
+      "teaching": "观察摆臂和摆腿时序。",
+      "focus": {
+        "target": [
+          -5.008,
+          1.35,
+          3.82
+        ],
+        "position": [
+          -1.505,
+          3.452,
+          16.062
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "数字互动台",
+      "collision_nodes": [
+        "ADV_ClassroomGuide"
+      ]
+    },
+    {
+      "id": "classroom_sit",
+      "title": "数字人坐下",
+      "asset_id": "DigitalStation",
+      "type": "skeletal",
+      "start_frame": 163,
+      "end_frame": 259,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "008-digitalstation",
+      "teaching": "观察屈膝、髋关节收合和躯干姿态。",
+      "focus": {
+        "target": [
+          -5.008,
+          1.35,
+          3.82
+        ],
+        "position": [
+          -1.505,
+          3.452,
+          16.062
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "数字互动台",
+      "collision_nodes": [
+        "ADV_ClassroomGuide"
+      ]
+    },
+    {
+      "id": "classroom_stand",
+      "title": "数字人站立",
+      "asset_id": "DigitalStation",
+      "type": "skeletal",
+      "start_frame": 268,
+      "end_frame": 364,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "008-digitalstation",
+      "teaching": "观察站起过程中的姿态转换。",
+      "focus": {
+        "target": [
+          -5.008,
+          1.35,
+          3.82
+        ],
+        "position": [
+          -1.505,
+          3.452,
+          16.062
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "数字互动台",
+      "collision_nodes": [
+        "ADV_ClassroomGuide"
+      ]
+    },
+    {
+      "id": "classroom_raise",
+      "title": "数字人举手",
+      "asset_id": "DigitalStation",
+      "type": "skeletal",
+      "start_frame": 373,
+      "end_frame": 469,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "008-digitalstation",
+      "teaching": "练习课堂发言前举手示意。",
+      "focus": {
+        "target": [
+          -5.008,
+          1.35,
+          3.82
+        ],
+        "position": [
+          -1.505,
+          3.452,
+          16.062
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "数字互动台",
+      "collision_nodes": [
+        "ADV_ClassroomGuide"
+      ]
+    },
+    {
+      "id": "classroom_talk",
+      "title": "数字人讲解动作",
+      "asset_id": "DigitalStation",
+      "type": "skeletal",
+      "start_frame": 478,
+      "end_frame": 550,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "008-digitalstation",
+      "teaching": "根据讲解手势整理课堂要点。",
+      "focus": {
+        "target": [
+          -5.008,
+          1.35,
+          3.82
+        ],
+        "position": [
+          -1.505,
+          3.452,
+          16.062
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "数字互动台",
+      "collision_nodes": [
+        "ADV_ClassroomGuide"
+      ]
+    },
+    {
+      "id": "classroom_display",
+      "title": "智慧课堂教学大屏",
+      "asset_id": "TeachingPodium",
+      "type": "object",
+      "start_frame": 559,
+      "end_frame": 655,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "008-teachingpodium",
+      "teaching": "依次显示观察、讨论、归纳三个课堂环节。",
+      "focus": {
+        "target": [
+          0.0,
+          1.998,
+          -7.6
+        ],
+        "position": [
+          4.365,
+          4.617,
+          7.459
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "教学讲台与电子白板"
+    },
+    {
+      "id": "cr_doors",
+      "title": "玻璃滑门开合",
+      "asset_id": "cr-doors",
+      "asset_title": "入口玻璃滑门",
+      "hotspot_id": "cr-doors",
+      "start_frame": 680,
+      "end_frame": 776,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [
+        "LH_classroom_door_west",
+        "LH_classroom_door_east"
+      ],
+      "focus": {
+        "position": [
+          0,
+          1.86,
+          15.4
+        ],
+        "target": [
+          0,
+          1.58,
+          12.1
+        ]
+      },
+      "teaching": "观察门扇沿上导轨平移。",
+      "steps": [
+        "在入口感应区停留",
+        "观察门扇打开",
+        "等待并查看复原"
+      ]
+    }
+  ],
+  "split_fbx": [
+    {
+      "file": "fbx/SE-SCENE-008-Final-Full.fbx",
+      "key": "Full",
+      "takes": [
+        "classroom_idle",
+        "classroom_walk",
+        "classroom_sit",
+        "classroom_stand",
+        "classroom_raise",
+        "classroom_talk",
+        "classroom_display",
+        "cr_doors"
+      ],
+      "sha256": "e04a6ba53c0669e0586c9475c401eaa06e8578ffd43ef60888bd7771136c00d5",
+      "bytes": 13277920
+    },
+    {
+      "file": "fbx/SE-SCENE-008-Architecture.fbx",
+      "key": "Architecture",
+      "takes": [],
+      "sha256": "fbbb1fe871eb863cf04da6d59712c469131f0571c2d58a89028b39be2e6992fc",
+      "bytes": 3009296
+    },
+    {
+      "file": "fbx/SE-SCENE-008-Exhibition.fbx",
+      "key": "Exhibition",
+      "takes": [],
+      "sha256": "829b49f71b284c3fa5c5a57209e2c5f52f40215b9eb64492c6db98c189bbbba6",
+      "bytes": 10242144
+    },
+    {
+      "file": "fbx/SE-SCENE-008-DigitalStation.fbx",
+      "key": "DigitalStation",
+      "takes": [
+        "classroom_idle",
+        "classroom_walk",
+        "classroom_sit",
+        "classroom_stand",
+        "classroom_raise",
+        "classroom_talk"
+      ],
+      "sha256": "d9db9731275f2c54a55fa9f61994a69748df8a30ec17cf64cd426ffd04ea3690",
+      "bytes": 1228160
+    },
+    {
+      "file": "fbx/SE-SCENE-008-TeachingPodium.fbx",
+      "key": "TeachingPodium",
+      "takes": [
+        "classroom_display"
+      ],
+      "sha256": "dc72cd4a12abd6005c6c85b70b51dc1c204748469e5cc9cb1dd810017c7b491c",
+      "bytes": 1050960
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "title": "入口序厅",
+      "position": [
+        0,
+        2.18,
+        17.6
+      ],
+      "target": [
+        0,
+        3.63,
+        12.5
+      ],
+      "focal_length": 24
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "title": "主智慧课堂",
+      "position": [
+        0,
+        2.25,
+        7.6
+      ],
+      "target": [
+        0,
+        1.92,
+        -7.5
+      ],
+      "focal_length": 24
+    },
+    {
+      "name": "CAM_Digital",
+      "title": "AI数字人教学区",
+      "position": [
+        -8.0,
+        1.75,
+        9.5
+      ],
+      "target": [
+        -9.3,
+        1.42,
+        6.8
+      ],
+      "focal_length": 24
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "title": "沉浸式环幕教学厅",
+      "position": [
+        -9.35,
+        2.3,
+        -19.1
+      ],
+      "target": [
+        -9.35,
+        2.15,
+        -24
+      ],
+      "focal_length": 24
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "title": "小组研讨区",
+      "position": [
+        9.75,
+        1.75,
+        1.85
+      ],
+      "target": [
+        9.75,
+        1.18,
+        4.22
+      ],
+      "focal_length": 24
+    },
+    {
+      "name": "CAM_Classroom_practice",
+      "title": "虚拟实践教学区",
+      "position": [
+        0,
+        2.1,
+        -19.3
+      ],
+      "target": [
+        0,
+        1.28,
+        -23.9
+      ],
+      "focal_length": 24
+    },
+    {
+      "name": "CAM_Classroom_study",
+      "title": "AI自主学习区",
+      "position": [
+        -9.8,
+        1.8,
+        -3.0
+      ],
+      "target": [
+        -11.65,
+        1.23,
+        -5.7
+      ],
+      "focal_length": 24
+    },
+    {
+      "name": "CAM_Classroom_resources",
+      "title": "数字教学资源区",
+      "position": [
+        -9,
+        1.9,
+        -9.8
+      ],
+      "target": [
+        -12.2,
+        1.35,
+        -10.7
+      ],
+      "focal_length": 24
+    },
+    {
+      "name": "CAM_Classroom_control",
+      "title": "教师智能控制中心",
+      "position": [
+        9.4,
+        2,
+        -19.3
+      ],
+      "target": [
+        9.4,
+        1.45,
+        -24.4
+      ],
+      "focal_length": 24
+    },
+    {
+      "name": "CAM_Classroom_results",
+      "title": "教学成果展示区",
+      "position": [
+        10.4,
+        1.9,
+        -6.0
+      ],
+      "target": [
+        12.65,
+        2.15,
+        -8.2
+      ],
+      "focal_length": 24
+    },
+    {
+      "name": "CAM_TopStructure",
+      "title": "课堂与北侧教学空间总览",
+      "position": [
+        44,
+        52,
+        42
+      ],
+      "target": [
+        0,
+        0,
+        -6.6
+      ],
+      "focal_length": 32
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        5.0,
+        24
+      ],
+      "position": [
+        -14.0,
+        2.5,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        5.0,
+        24
+      ],
+      "position": [
+        14.0,
+        2.5,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        11.75,
+        5.0,
+        0.38
+      ],
+      "position": [
+        -8.125,
+        2.5,
+        12.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        11.75,
+        5.0,
+        0.38
+      ],
+      "position": [
+        8.125,
+        2.5,
+        12.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_TeacherStorage_005",
+      "size": [
+        0.75,
+        0.96,
+        0.54
+      ],
+      "position": [
+        -6.9,
+        0.48,
+        -8.74
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_TeacherStorage_006",
+      "size": [
+        0.75,
+        0.96,
+        0.54
+      ],
+      "position": [
+        6.9,
+        0.48,
+        -8.74
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_TeacherLectern_007",
+      "size": [
+        1.75,
+        1.4,
+        0.78
+      ],
+      "position": [
+        -3.62,
+        0.7,
+        -7.4
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DiscussionHub_072",
+      "size": [
+        3.05,
+        1.53,
+        3.2
+      ],
+      "position": [
+        9.75,
+        0.765,
+        4.22
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_073",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -9.3,
+        1.35,
+        6.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_074",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -9.3,
+        0.54,
+        7.609999999999999
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_LH_AnnexLinkWest",
+      "position": [
+        -3.26,
+        2.25,
+        -12
+      ],
+      "size": [
+        20.86,
+        4.5,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_AnnexLinkEast",
+      "position": [
+        12.22,
+        2.25,
+        -12
+      ],
+      "size": [
+        3.08,
+        4.5,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_AnnexNorth",
+      "position": [
+        0,
+        2.23,
+        -28
+      ],
+      "size": [
+        28,
+        4.46,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_AnnexSide",
+      "position": [
+        -13.84,
+        2.23,
+        -20
+      ],
+      "size": [
+        0.32,
+        4.46,
+        16
+      ]
+    },
+    {
+      "name": "COL_LH_AnnexSide",
+      "position": [
+        13.84,
+        2.23,
+        -20
+      ],
+      "size": [
+        0.32,
+        4.46,
+        16
+      ]
+    },
+    {
+      "name": "COL_LH_AcousticPartition",
+      "position": [
+        -4.65,
+        2.23,
+        -22.61
+      ],
+      "size": [
+        0.22,
+        4.46,
+        10.45
+      ]
+    },
+    {
+      "name": "COL_LH_AcousticPartition",
+      "position": [
+        4.65,
+        2.23,
+        -22.61
+      ],
+      "size": [
+        0.22,
+        4.46,
+        10.45
+      ]
+    },
+    {
+      "name": "COL_LH_CinemaSeat_-10.98_0",
+      "position": [
+        -10.98,
+        0.48,
+        -22.0
+      ],
+      "size": [
+        0.71,
+        0.89,
+        0.56
+      ]
+    },
+    {
+      "name": "COL_LH_CinemaSeat_-10.15_0",
+      "position": [
+        -10.15,
+        0.48,
+        -22.0
+      ],
+      "size": [
+        0.71,
+        0.89,
+        0.56
+      ]
+    },
+    {
+      "name": "COL_LH_CinemaSeat_-8.55_0",
+      "position": [
+        -8.55,
+        0.48,
+        -22.0
+      ],
+      "size": [
+        0.71,
+        0.89,
+        0.56
+      ]
+    },
+    {
+      "name": "COL_LH_CinemaSeat_-7.72_0",
+      "position": [
+        -7.72,
+        0.48,
+        -22.0
+      ],
+      "size": [
+        0.71,
+        0.89,
+        0.56
+      ]
+    },
+    {
+      "name": "COL_LH_CinemaSeat_-10.98_1",
+      "position": [
+        -10.98,
+        0.48,
+        -20.69
+      ],
+      "size": [
+        0.71,
+        0.89,
+        0.56
+      ]
+    },
+    {
+      "name": "COL_LH_CinemaSeat_-10.15_1",
+      "position": [
+        -10.15,
+        0.48,
+        -20.69
+      ],
+      "size": [
+        0.71,
+        0.89,
+        0.56
+      ]
+    },
+    {
+      "name": "COL_LH_CinemaSeat_-8.55_1",
+      "position": [
+        -8.55,
+        0.48,
+        -20.69
+      ],
+      "size": [
+        0.71,
+        0.89,
+        0.56
+      ]
+    },
+    {
+      "name": "COL_LH_CinemaSeat_-7.72_1",
+      "position": [
+        -7.72,
+        0.48,
+        -20.69
+      ],
+      "size": [
+        0.71,
+        0.89,
+        0.56
+      ]
+    },
+    {
+      "name": "COL_LH_PracticeBench_-2.65",
+      "position": [
+        -2.65,
+        0.49,
+        -24.7
+      ],
+      "size": [
+        2.25,
+        0.98,
+        1.01
+      ]
+    },
+    {
+      "name": "COL_LH_PracticeBench_2.65",
+      "position": [
+        2.65,
+        0.49,
+        -24.7
+      ],
+      "size": [
+        2.25,
+        0.98,
+        1.01
+      ]
+    },
+    {
+      "name": "COL_LH_ControlDesk",
+      "position": [
+        9.4,
+        0.5,
+        -24.6
+      ],
+      "size": [
+        5.5,
+        1.0,
+        1.14
+      ]
+    },
+    {
+      "name": "COL_LH_StudyBays",
+      "position": [
+        -11.63,
+        0.58,
+        -6.86
+      ],
+      "size": [
+        1.49,
+        1.16,
+        4.44
+      ]
+    },
+    {
+      "name": "COL_LH_Bookshelves",
+      "position": [
+        -11.84,
+        1.1,
+        -11.39
+      ],
+      "size": [
+        2.78,
+        2.2,
+        0.41
+      ]
+    },
+    {
+      "name": "COL_ClassroomDesk_0_-1",
+      "position": [
+        -4.15,
+        0.43,
+        -4.38
+      ],
+      "size": [
+        5.66,
+        0.86,
+        0.66
+      ]
+    },
+    {
+      "name": "COL_ClassroomSeat_0_-1",
+      "position": [
+        -4.15,
+        0.43,
+        -3.73
+      ],
+      "size": [
+        5.03,
+        0.86,
+        0.54
+      ]
+    },
+    {
+      "name": "COL_ClassroomDesk_0_1",
+      "position": [
+        4.15,
+        0.43,
+        -4.38
+      ],
+      "size": [
+        5.66,
+        0.86,
+        0.66
+      ]
+    },
+    {
+      "name": "COL_ClassroomSeat_0_1",
+      "position": [
+        4.15,
+        0.43,
+        -3.73
+      ],
+      "size": [
+        5.03,
+        0.86,
+        0.54
+      ]
+    },
+    {
+      "name": "COL_ClassroomDesk_1_-1",
+      "position": [
+        -4.15,
+        0.43,
+        -2.11
+      ],
+      "size": [
+        5.66,
+        0.86,
+        0.66
+      ]
+    },
+    {
+      "name": "COL_ClassroomSeat_1_-1",
+      "position": [
+        -4.15,
+        0.43,
+        -1.46
+      ],
+      "size": [
+        5.03,
+        0.86,
+        0.54
+      ]
+    },
+    {
+      "name": "COL_ClassroomDesk_1_1",
+      "position": [
+        4.15,
+        0.43,
+        -2.11
+      ],
+      "size": [
+        5.66,
+        0.86,
+        0.66
+      ]
+    },
+    {
+      "name": "COL_ClassroomSeat_1_1",
+      "position": [
+        4.15,
+        0.43,
+        -1.46
+      ],
+      "size": [
+        5.03,
+        0.86,
+        0.54
+      ]
+    },
+    {
+      "name": "COL_ClassroomDesk_2_-1",
+      "position": [
+        -4.15,
+        0.43,
+        0.16000000000000003
+      ],
+      "size": [
+        5.66,
+        0.86,
+        0.66
+      ]
+    },
+    {
+      "name": "COL_ClassroomSeat_2_-1",
+      "position": [
+        -4.15,
+        0.43,
+        0.81
+      ],
+      "size": [
+        5.03,
+        0.86,
+        0.54
+      ]
+    },
+    {
+      "name": "COL_ClassroomDesk_2_1",
+      "position": [
+        4.15,
+        0.43,
+        0.16000000000000003
+      ],
+      "size": [
+        5.66,
+        0.86,
+        0.66
+      ]
+    },
+    {
+      "name": "COL_ClassroomSeat_2_1",
+      "position": [
+        4.15,
+        0.43,
+        0.81
+      ],
+      "size": [
+        5.03,
+        0.86,
+        0.54
+      ]
+    },
+    {
+      "name": "COL_ClassroomDesk_3_-1",
+      "position": [
+        -4.15,
+        0.43,
+        2.43
+      ],
+      "size": [
+        5.66,
+        0.86,
+        0.66
+      ]
+    },
+    {
+      "name": "COL_ClassroomSeat_3_-1",
+      "position": [
+        -4.15,
+        0.43,
+        3.08
+      ],
+      "size": [
+        5.03,
+        0.86,
+        0.54
+      ]
+    },
+    {
+      "name": "COL_ClassroomDesk_3_1",
+      "position": [
+        4.15,
+        0.43,
+        2.43
+      ],
+      "size": [
+        5.66,
+        0.86,
+        0.66
+      ]
+    },
+    {
+      "name": "COL_ClassroomSeat_3_1",
+      "position": [
+        4.15,
+        0.43,
+        3.08
+      ],
+      "size": [
+        5.03,
+        0.86,
+        0.54
+      ]
+    },
+    {
+      "name": "COL_ClassroomDesk_4_-1",
+      "position": [
+        -4.15,
+        0.43,
+        4.699999999999999
+      ],
+      "size": [
+        5.66,
+        0.86,
+        0.66
+      ]
+    },
+    {
+      "name": "COL_ClassroomSeat_4_-1",
+      "position": [
+        -4.15,
+        0.43,
+        5.35
+      ],
+      "size": [
+        5.03,
+        0.86,
+        0.54
+      ]
+    },
+    {
+      "name": "COL_ClassroomDesk_4_1",
+      "position": [
+        4.15,
+        0.43,
+        4.699999999999999
+      ],
+      "size": [
+        5.66,
+        0.86,
+        0.66
+      ]
+    },
+    {
+      "name": "COL_ClassroomSeat_4_1",
+      "position": [
+        4.15,
+        0.43,
+        5.35
+      ],
+      "size": [
+        5.03,
+        0.86,
+        0.54
+      ]
+    }
+  ],
+  "fbx_reimport": {
+    "takes": [
+      "Take 001",
+      "classroom_idle",
+      "classroom_walk",
+      "classroom_sit",
+      "classroom_stand",
+      "classroom_raise",
+      "classroom_talk",
+      "classroom_display",
+      "cr_doors"
+    ],
+    "mesh_count": 1673,
+    "uv_count": 1673,
+    "curve_count": 2,
+    "bounds_m": [
+      -14.3,
+      -0.27899999618530275,
+      -28.16,
+      14.3,
+      5.1000000000000005,
+      13.040000000000001
+    ]
+  },
+  "glb_validation": {
+    "animations": {
+      "classroom_idle": {
+        "channels": 2,
+        "duration_seconds": 3.0
+      },
+      "classroom_walk": {
+        "channels": 6,
+        "duration_seconds": 3.0
+      },
+      "classroom_sit": {
+        "channels": 6,
+        "duration_seconds": 4.0
+      },
+      "classroom_stand": {
+        "channels": 6,
+        "duration_seconds": 4.0
+      },
+      "classroom_raise": {
+        "channels": 3,
+        "duration_seconds": 4.0
+      },
+      "classroom_talk": {
+        "channels": 4,
+        "duration_seconds": 3.0
+      },
+      "classroom_display": {
+        "channels": 6,
+        "duration_seconds": 4.0
+      },
+      "cr_doors": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      }
+    },
+    "nodes": 1775,
+    "meshes": 1673,
+    "materials": 65,
+    "images": 24,
+    "pbr_materials": 65,
+    "bytes": 11482812
+  },
+  "motion_validation": {
+    "classroom_idle": {
+      "channels": 2,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "classroom_walk": {
+      "channels": 6,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "classroom_sit": {
+      "channels": 6,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "classroom_stand": {
+      "channels": 6,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "classroom_raise": {
+      "channels": 3,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "classroom_talk": {
+      "channels": 4,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "classroom_display": {
+      "channels": 6,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "cr_doors": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    }
+  },
+  "mobile": {
+    "bytes": 11027132,
+    "textures_reduced": 20,
+    "desktop_texture_pixels": 25188096,
+    "mobile_texture_pixels": 7888896,
+    "geometry_profile": "same_meshes",
+    "max_texture_edge": 1024,
+    "file": "glb/SE-SCENE-008-Final-Mobile.glb",
+    "sha256": "9a292b080cea809631189f7bf424bf1db61ac35f25c632395b93f6efd09e1508"
+  },
+  "final_art": {
+    "shaders": [
+      "ADV_M_Black",
+      "ADV_M_Brass",
+      "ADV_M_CeilingBaffle",
+      "ADV_M_CeilingWarm",
+      "ADV_M_Ivory",
+      "ADV_M_Oak",
+      "MAT_black_008",
+      "MAT_blue_008",
+      "MAT_board_01_008",
+      "MAT_board_02_008",
+      "MAT_board_03_008",
+      "MAT_board_04_008",
+      "MAT_board_05_008",
+      "MAT_board_06_008",
+      "MAT_board_07_008",
+      "MAT_board_08_008",
+      "MAT_brass_008",
+      "MAT_bronze_008",
+      "MAT_ceiling_008",
+      "MAT_clay_008",
+      "MAT_floor_008",
+      "MAT_green_008",
+      "MAT_hero_008",
+      "MAT_ink_008",
+      "MAT_light_008",
+      "MAT_orange_008",
+      "MAT_paper_008",
+      "MAT_porcelain_008",
+      "MAT_red_008",
+      "MAT_steel_008",
+      "MAT_stone_008",
+      "MAT_tile_008",
+      "MAT_timeline_008",
+      "MAT_wall_008",
+      "MAT_white_008",
+      "MAT_wood_008"
+    ],
+    "board_faces": [
+      "Board_01Face_0380",
+      "Board_02Face_0387",
+      "Board_03Face_0394",
+      "Board_04Face_0401",
+      "Board_05Face_0408",
+      "Board_06Face_0415",
+      "Board_07Face_0422",
+      "Board_08Face_0429"
+    ],
+    "featured_object": "TeachingPodium",
+    "feature_bounds": {
+      "center": [
+        0.0,
+        1.9980000007152559,
+        -7.6
+      ],
+      "extent": [
+        14.55,
+        3.9960000014305117,
+        3.55
+      ]
+    },
+    "motion_changes": {}
+  },
+  "independent_fbx": [
+    {
+      "key": "StudentSeat_01_01",
+      "file": "中文独立模型/教学设施_智能课桌与人体工学座椅.fbx",
+      "sha256": "9e01f74754d8898fa177ebfe5145c05dbd7da0a238c80bb62a3aa2f1fd8ddc41",
+      "bytes": 229568,
+      "takes": []
+    },
+    {
+      "key": "TeachingPodium",
+      "file": "中文独立模型/教学设施_多功能教师讲台.fbx",
+      "sha256": "318e6e1f8675fe4e7dc87709086975e17ffacfb9beef921d39b5fe5acb021b1c",
+      "bytes": 1050864,
+      "takes": [
+        "classroom_display"
+      ]
+    },
+    {
+      "key": "DiscussionHub",
+      "file": "中文独立模型/研讨系统_模块化研讨桌.fbx",
+      "sha256": "cc3436ca0e6c44dc86ba81d3ae325c3923edbc1229abf09b47fb252137ebbc00",
+      "bytes": 1014224,
+      "takes": []
+    },
+    {
+      "key": "DigitalStation",
+      "file": "中文独立模型/数字人_课堂教学技术角色.fbx",
+      "sha256": "09dcf9cc5eab7dea255d0683878e7ed3577b8f3ddb746dbb31478b87ff1b73a5",
+      "bytes": 1228080,
+      "takes": [
+        "classroom_idle",
+        "classroom_walk",
+        "classroom_sit",
+        "classroom_stand",
+        "classroom_raise",
+        "classroom_talk"
+      ]
+    },
+    {
+      "key": "LH_portal",
+      "file": "中文独立模型/沉浸式思政课堂立体门头.fbx",
+      "sha256": "23700d7dc99f5db38a30dbac8ed4cd3c9fadb76169c2aa26dd73b8adc3a15aac",
+      "bytes": 81024,
+      "takes": []
+    },
+    {
+      "key": "LH_classroom_entry_door",
+      "file": "中文独立模型/入口玻璃滑门.fbx",
+      "sha256": "737628f5f16bd77763640c1d16e2ffc346c7427c234d8bbae53f8227a119720a",
+      "bytes": 101696,
+      "takes": [
+        "cr_doors"
+      ]
+    },
+    {
+      "key": "LH_classroom_cinema",
+      "file": "中文独立模型/270度环形教学屏.fbx",
+      "sha256": "4c51189b812c4e9d570c47238ed60a21b295594f03a44601d04547c456303dd3",
+      "bytes": 446704,
+      "takes": []
+    },
+    {
+      "key": "LH_classroom_practice",
+      "file": "中文独立模型/虚拟实践工作站.fbx",
+      "sha256": "eff836af85c43079428335f4b958661d074114addca897568fcccbaf6c545927",
+      "bytes": 136816,
+      "takes": []
+    },
+    {
+      "key": "LH_classroom_control",
+      "file": "中文独立模型/多屏教师控制台.fbx",
+      "sha256": "ffdbd9c24802b0ca65457b83b98e7b81641c94f1236a9eea47cca5752c012960",
+      "bytes": 288752,
+      "takes": []
+    },
+    {
+      "key": "LH_classroom_study",
+      "file": "中文独立模型/独立学习工位与耳机.fbx",
+      "sha256": "65d8b985de8f8e137ff7c903818c211ab06159a08e5a6ee2d0ca424143347c76",
+      "bytes": 208896,
+      "takes": []
+    },
+    {
+      "key": "LH_classroom_resources",
+      "file": "中文独立模型/数字教学教材资源架.fbx",
+      "sha256": "062bb4c665823c314e6169f4642323f6113b8b8bb84b1e667eebba3d766d6075",
+      "bytes": 475200,
+      "takes": []
+    },
+    {
+      "key": "LH_classroom_results",
+      "file": "中文独立模型/教学成果展示墙.fbx",
+      "sha256": "358dc63e7e368c18d157c74be7ea303158966b6468c04770eef552dbd343e2fb",
+      "bytes": 77360,
+      "takes": []
+    }
+  ],
+  "footprint": {
+    "base_m2": 672,
+    "annex_m2": 448,
+    "total_m2": 1120
+  }
+}

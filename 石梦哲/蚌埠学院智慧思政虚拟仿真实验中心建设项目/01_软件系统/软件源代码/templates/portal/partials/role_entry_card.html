@@ -1,0 +1,24 @@
+{% load static %}
+{% if entry.available %}
+  <a class="role-entry-card {% if request.user.is_authenticated %}is-current{% endif %}" href="{{ entry.url }}">
+    <div class="role-entry-top">
+      <span class="role-entry-number">{{ entry.number }}</span>
+      <svg class="role-entry-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#{{ entry.icon }}"></use></svg>
+    </div>
+    <p class="role-entry-label">{{ entry.label }}</p>
+    <h3>{{ entry.title }}</h3>
+    <p>{{ entry.description }}</p>
+    <span class="role-entry-action">{{ entry.action_label }}</span>
+  </a>
+{% else %}
+  <article class="role-entry-card is-unavailable">
+    <div class="role-entry-top">
+      <span class="role-entry-number">{{ entry.number }}</span>
+      <svg class="role-entry-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#{{ entry.icon }}"></use></svg>
+    </div>
+    <p class="role-entry-label">{{ entry.label }}</p>
+    <h3>{{ entry.title }}</h3>
+    <p>{{ entry.description }}</p>
+    <span class="role-entry-unavailable">{{ entry.action_label }}</span>
+  </article>
+{% endif %}

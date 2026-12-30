@@ -1,0 +1,49 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}考试管理 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/assessments.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading heading-with-action assessment-page-heading">
+    <div>
+      <p class="section-index">教学测评</p>
+      <h1>考试管理</h1>
+      <p>手动组卷并配置考试时长、答题次数与开放区间。截止时间由服务端强制校验。</p>
+    </div>
+    <a class="button button-primary" href="{% url 'assessments:exam_create' %}">新建考试</a>
+  </header>
+  <form method="get" class="filter-bar assessment-filter" role="search">
+    <div><label for="exam-query">搜索考试</label><input class="form-input" id="exam-query" name="q" value="{{ query }}" placeholder="考试名称或课程"></div>
+    <div><label for="exam-status">状态</label><select class="form-input" id="exam-status" name="status"><option value="">全部状态</option>{% for value, label in status_choices %}<option value="{{ value }}" {% if status_filter == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></div>
+    <div class="filter-actions"><button class="button button-primary" type="submit">筛选</button><a class="text-button" href="{% url 'assessments:exam_list' %}">重置</a></div>
+  </form>
+  {% if exams %}
+    <div class="assessment-list">
+      {% for exam in exams %}
+        <article class="assessment-list-card">
+          <div class="assessment-list-main">
+            <div class="assessment-list-meta"><span class="assessment-status status-{{ exam.status }}">{{ exam.get_status_display }}</span><span>{{ exam.course.title }}</span></div>
+            <h2><a href="{% url 'assessments:exam_detail' exam.pk %}">{{ exam.title }}</a></h2>
+            <p>{{ exam.description|default:"未填写考试说明。"|truncatechars:100 }}</p>
+            <dl>
+              <div><dt>开放区间</dt><dd>{{ exam.open_at|date:"n月j日 H:i" }} 至 {{ exam.due_at|date:"n月j日 H:i" }}</dd></div>
+              <div><dt>时长 / 次数</dt><dd>{{ exam.duration_minutes }} 分钟 / {{ exam.max_attempts }} 次</dd></div>
+              <div><dt>题目 / 总分</dt><dd>{{ exam.items.count }} 题 / {{ exam.total_score }} 分</dd></div>
+              <div><dt>提交</dt><dd>{{ exam.submissions.count }} 份</dd></div>
+            </dl>
+          </div>
+          <div class="assessment-list-actions">
+            <a class="button button-secondary button-small" href="{% url 'assessments:exam_detail' exam.pk %}">查看考试</a>
+            {% if exam.status == "draft" %}<a class="text-link" href="{% url 'assessments:exam_edit' exam.pk %}">编辑草稿</a>{% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="assessment-empty"><h2>还没有考试</h2><p>从题库手动组卷创建第一场考试。</p><a class="button button-primary" href="{% url 'assessments:exam_create' %}">新建考试</a></section>
+  {% endif %}
+{% endblock %}

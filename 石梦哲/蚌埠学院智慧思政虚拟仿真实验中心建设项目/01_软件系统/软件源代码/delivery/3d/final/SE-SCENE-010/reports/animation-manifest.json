@@ -1,0 +1,1996 @@
+{
+  "scene_id": "SE-SCENE-010",
+  "title": "地方历史文化馆",
+  "version": "Final-review",
+  "frame_rate": 24,
+  "unit": "m",
+  "model": {
+    "file": "model-source/SE-SCENE-010-Final.ma",
+    "sha256": "a5e583bc3bc3248b168ddbc78200b5785bc6f75a162d2a4197123e8ee4a83228",
+    "bytes": 10973792
+  },
+  "full_fbx": "fbx/SE-SCENE-010-Final-Full.fbx",
+  "runtime_glb": "glb/SE-SCENE-010-Final-Full.glb",
+  "runtime_sha256": "c6b38ec7b7876fdd90effdf03eaef230a8201b7df354c08b7ca3b783f073283e",
+  "static_split_source": "delivery/3d/SE-SCENE-010-V3-candidate",
+  "clips": [
+    {
+      "id": "archaeology_layers",
+      "title": "考古探方地层",
+      "asset_id": "Archaeology",
+      "type": "object",
+      "start_frame": 1,
+      "end_frame": 97,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "010-archaeology",
+      "teaching": "依次观察示意层位、界面和登记位置。展件无真实出土编号。",
+      "focus": {
+        "target": [
+          10.833,
+          0.827,
+          -7.5
+        ],
+        "position": [
+          12.028,
+          1.544,
+          -2.795
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "陶器石器骨器考古展柜"
+    },
+    {
+      "id": "local_vessel_rotate",
+      "title": "陶器旋转观察",
+      "asset_id": "Archaeology",
+      "type": "object",
+      "start_frame": 106,
+      "end_frame": 178,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "010-archaeology",
+      "teaching": "观察陶器口沿、腹部轮廓和纹样分区。",
+      "focus": {
+        "target": [
+          10.833,
+          0.827,
+          -7.5
+        ],
+        "position": [
+          12.028,
+          1.544,
+          -2.795
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "陶器石器骨器考古展柜"
+    },
+    {
+      "id": "local_artifact_explode",
+      "title": "考古器物结构观察",
+      "asset_id": "Archaeology",
+      "type": "object",
+      "start_frame": 187,
+      "end_frame": 283,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "010-archaeology",
+      "teaching": "分别观察陶、石和骨器示意件，复原后比较陈列位置。",
+      "focus": {
+        "target": [
+          10.833,
+          0.827,
+          -7.5
+        ],
+        "position": [
+          12.028,
+          1.544,
+          -2.795
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "陶器石器骨器考古展柜"
+    },
+    {
+      "id": "huai_river_flow",
+      "title": "淮河水面运动",
+      "asset_id": "HuaiNavigation",
+      "type": "object",
+      "start_frame": 292,
+      "end_frame": 364,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "010-huainavigation",
+      "teaching": "观察水纹和顺水方向。速度与比例为教学示意。",
+      "focus": {
+        "target": [
+          0.0,
+          0.573,
+          3.188
+        ],
+        "position": [
+          2.265,
+          1.931,
+          11.387
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "淮河舟船和桥梁"
+    },
+    {
+      "id": "boat_route",
+      "title": "舟船路径移动",
+      "asset_id": "HuaiNavigation",
+      "type": "object",
+      "start_frame": 373,
+      "end_frame": 469,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "010-huainavigation",
+      "teaching": "沿水面移动观察船体、桨和桥的位置关系。",
+      "focus": {
+        "target": [
+          0.0,
+          0.573,
+          3.188
+        ],
+        "position": [
+          2.265,
+          1.931,
+          11.387
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "淮河舟船和桥梁",
+      "collision_nodes": [
+        "ADV_RiverBoat"
+      ]
+    },
+    {
+      "id": "local_city_history",
+      "title": "地方城市历史变化",
+      "asset_id": "BengbuTransport",
+      "type": "object",
+      "start_frame": 478,
+      "end_frame": 574,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "010-bengbutransport",
+      "teaching": "依次辨认道路、桥梁和街区，联系公开资料讨论交通变化。",
+      "focus": {
+        "target": [
+          8.0,
+          1.052,
+          4.6
+        ],
+        "position": [
+          9.686,
+          2.064,
+          10.908
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "蚌埠城市与交通沙盘"
+    },
+    {
+      "id": "local_gallery_guide",
+      "title": "地方文化导览",
+      "asset_id": "HuaiHistoryWall",
+      "type": "object",
+      "start_frame": 583,
+      "end_frame": 679,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "010-huaihistorywall",
+      "teaching": "依次查地图、历史资料和考古观察表。",
+      "focus": {
+        "target": [
+          -7.36,
+          1.736,
+          -7.965
+        ],
+        "position": [
+          -5.515,
+          2.843,
+          -1.138
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "淮河地图和历史展墙"
+    },
+    {
+      "id": "guide_idle",
+      "title": "待机",
+      "asset_id": "lh-guide",
+      "asset_title": "地方文化技术讲解员",
+      "hotspot_id": "lh-guide",
+      "start_frame": 736,
+      "end_frame": 784,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -0.55,
+          1.54,
+          13.75
+        ],
+        "target": [
+          -2.8,
+          1.32,
+          10.77
+        ]
+      }
+    },
+    {
+      "id": "guide_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "lh-guide",
+      "asset_title": "地方文化技术讲解员",
+      "hotspot_id": "lh-guide",
+      "start_frame": 793,
+      "end_frame": 865,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -0.55,
+          1.54,
+          13.75
+        ],
+        "target": [
+          -2.8,
+          1.32,
+          10.77
+        ]
+      }
+    },
+    {
+      "id": "guide_point",
+      "title": "指引展区",
+      "asset_id": "lh-guide",
+      "asset_title": "地方文化技术讲解员",
+      "hotspot_id": "lh-guide",
+      "start_frame": 874,
+      "end_frame": 934,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -0.55,
+          1.54,
+          13.75
+        ],
+        "target": [
+          -2.8,
+          1.32,
+          10.77
+        ]
+      }
+    },
+    {
+      "id": "guide_nod",
+      "title": "点头",
+      "asset_id": "lh-guide",
+      "asset_title": "地方文化技术讲解员",
+      "hotspot_id": "lh-guide",
+      "start_frame": 943,
+      "end_frame": 983,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -0.55,
+          1.54,
+          13.75
+        ],
+        "target": [
+          -2.8,
+          1.32,
+          10.77
+        ]
+      }
+    },
+    {
+      "id": "guide_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "lh-guide",
+      "asset_title": "地方文化技术讲解员",
+      "hotspot_id": "lh-guide",
+      "start_frame": 992,
+      "end_frame": 1064,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -0.55,
+          1.54,
+          13.75
+        ],
+        "target": [
+          -2.8,
+          1.32,
+          10.77
+        ]
+      }
+    },
+    {
+      "id": "guide_finish",
+      "title": "结束讲解",
+      "asset_id": "lh-guide",
+      "asset_title": "地方文化技术讲解员",
+      "hotspot_id": "lh-guide",
+      "start_frame": 1073,
+      "end_frame": 1121,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -0.55,
+          1.54,
+          13.75
+        ],
+        "target": [
+          -2.8,
+          1.32,
+          10.77
+        ]
+      }
+    },
+    {
+      "id": "lh_door",
+      "title": "玻璃门开合",
+      "asset_id": "lh-doors",
+      "asset_title": "自动玻璃门",
+      "hotspot_id": "lh-doors",
+      "start_frame": 1140,
+      "end_frame": 1236,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [
+        "LH_door_left",
+        "LH_door_right"
+      ],
+      "teaching": "两扇门沿导轨平移，观察闭合位置与入口净宽。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          0,
+          1.75,
+          19
+        ],
+        "target": [
+          0.0,
+          1.6925,
+          15.18
+        ]
+      }
+    },
+    {
+      "id": "lh_waterwheel",
+      "title": "水车转动",
+      "asset_id": "lh-waterwheel",
+      "asset_title": "传统灌溉水车",
+      "hotspot_id": "lh-waterwheel",
+      "start_frame": 1245,
+      "end_frame": 1341,
+      "duration_seconds": 4,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "识别叶片、双轮圈、轮轴和承架，观察轴心保持不动。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          -10.203333333333333,
+          1.9775,
+          -19.81
+        ],
+        "target": [
+          -11.95,
+          1.5075,
+          -21.54
+        ]
+      }
+    },
+    {
+      "id": "lh_mill",
+      "title": "石磨研磨",
+      "asset_id": "lh-mill",
+      "asset_title": "手动石磨",
+      "hotspot_id": "lh-mill",
+      "start_frame": 1350,
+      "end_frame": 1446,
+      "duration_seconds": 4,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "下盘固定，上盘随推柄绕磨心转动。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          -8.670077648162842,
+          1.7,
+          -19.74
+        ],
+        "target": [
+          -10.310038843154906,
+          1.1998883605003356,
+          -21.47
+        ]
+      }
+    },
+    {
+      "id": "lh_cargo",
+      "title": "码头货箱装卸",
+      "asset_id": "lh-dock",
+      "asset_title": "码头装卸演示",
+      "hotspot_id": "lh-dock",
+      "start_frame": 1455,
+      "end_frame": 1551,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观察桥架、吊绳和货箱一起移动，讨论装卸与路线组织。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          8.130000000000003,
+          1.8817499995231628,
+          -19.82
+        ],
+        "target": [
+          10.170000000000002,
+          1.4117499995231628,
+          -21.55
+        ]
+      }
+    },
+    {
+      "id": "lh_sherds",
+      "title": "三片陶片配对",
+      "asset_id": "lh-sherds",
+      "asset_title": "刻划陶片与修复台",
+      "hotspot_id": "lh-sherds",
+      "start_frame": 1560,
+      "end_frame": 1656,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "按边缘曲率及接缝识别配对；刻划不提供含义释读。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          0.8250000000000004,
+          1.7,
+          -39.95
+        ],
+        "target": [
+          2.6900000000000004,
+          1.016462090914596,
+          -41.230000000000004
+        ]
+      }
+    },
+    {
+      "id": "lh_joinery",
+      "title": "榫头垂直装配",
+      "asset_id": "lh-joinery",
+      "asset_title": "传统木构榫卯装配台",
+      "hotspot_id": "lh-joinery",
+      "start_frame": 1665,
+      "end_frame": 1761,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观察榫头对准槽口再下压，避免直接旋转嵌入。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          0.5,
+          1.8875000000000002,
+          -39.89
+        ],
+        "target": [
+          -1.0,
+          1.4175000000000002,
+          -41.17
+        ]
+      }
+    },
+    {
+      "id": "lh_bells",
+      "title": "编钟依序摆动",
+      "asset_id": "lh-bells",
+      "asset_title": "钟离青铜编钟教学模型",
+      "hotspot_id": "lh-bells",
+      "start_frame": 1770,
+      "end_frame": 1866,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "比较钟体大小与模拟音高；展品未复制馆藏编钟，音色为教学合成。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          -0.6309999990463258,
+          1.8729999928474428,
+          -39.93
+        ],
+        "target": [
+          -2.585499999523163,
+          1.4029999928474428,
+          -41.21
+        ]
+      }
+    },
+    {
+      "id": "lh_train",
+      "title": "铁路客车沿轨道行驶",
+      "asset_id": "lh-rail",
+      "asset_title": "铁路客车与轨道",
+      "hotspot_id": "lh-rail",
+      "start_frame": 1875,
+      "end_frame": 1971,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观察车厢、车窗、转向架和轮轨配合。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          6.349999999999998,
+          1.7,
+          -30.08
+        ],
+        "target": [
+          10.2,
+          1.2067499997615814,
+          -31.36
+        ]
+      }
+    },
+    {
+      "id": "lh_gong",
+      "title": "悬锣受击摆动",
+      "asset_id": "lh-gong",
+      "asset_title": "传统悬挂铜锣",
+      "hotspot_id": "lh-gong",
+      "start_frame": 1980,
+      "end_frame": 2076,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "比较悬绳、锣缘和锣心，和鼓的发声部件对照。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          -6.864000000953675,
+          1.9105000028610228,
+          -30.34
+        ],
+        "target": [
+          -8.600000000000001,
+          1.4405000028610229,
+          -31.62
+        ]
+      }
+    },
+    {
+      "id": "lh_page",
+      "title": "地方书籍翻阅",
+      "asset_id": "lh-book",
+      "asset_title": "地方历史书籍翻阅模型",
+      "hotspot_id": "lh-book",
+      "start_frame": 2085,
+      "end_frame": 2181,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "沿书脊翻阅纸页，正文为示意版式。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          -9.175,
+          1.7,
+          -10.23
+        ],
+        "target": [
+          -10.72,
+          1.0027500000074505,
+          -11.51
+        ]
+      }
+    },
+    {
+      "id": "lh_folder",
+      "title": "档案封套展开",
+      "asset_id": "lh-folder",
+      "asset_title": "地方年代档案封套",
+      "hotspot_id": "lh-folder",
+      "start_frame": 2190,
+      "end_frame": 2286,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观察封套、翻盖与棉绳扣的结构。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          -8.31,
+          1.7,
+          -10.24
+        ],
+        "target": [
+          -9.83,
+          0.9905000001192092,
+          -11.52
+        ]
+      }
+    },
+    {
+      "id": "lh_roof",
+      "title": "木构瓦屋顶拆解",
+      "asset_id": "lh-roof",
+      "asset_title": "瓦屋顶与梁柱剖面",
+      "hotspot_id": "lh-roof",
+      "start_frame": 2295,
+      "end_frame": 2391,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "抬升瓦屋顶后可看到两道梁与支撑柱，瓦片顺坡排列。",
+      "steps": [
+        "观察起始结构",
+        "播放并观察运动",
+        "复原后比较"
+      ],
+      "focus": {
+        "position": [
+          -8.36,
+          1.853079641342163,
+          6.409999999999999
+        ],
+        "target": [
+          -10.25,
+          1.383079641342163,
+          5.13
+        ]
+      }
+    }
+  ],
+  "split_fbx": [
+    {
+      "file": "fbx/SE-SCENE-010-Final-Full.fbx",
+      "key": "Full",
+      "takes": [
+        "archaeology_layers",
+        "local_vessel_rotate",
+        "local_artifact_explode",
+        "huai_river_flow",
+        "boat_route",
+        "local_city_history",
+        "local_gallery_guide",
+        "guide_idle",
+        "guide_welcome",
+        "guide_point",
+        "guide_nod",
+        "guide_speak",
+        "guide_finish",
+        "lh_door",
+        "lh_waterwheel",
+        "lh_mill",
+        "lh_cargo",
+        "lh_sherds",
+        "lh_joinery",
+        "lh_bells",
+        "lh_train",
+        "lh_gong",
+        "lh_page",
+        "lh_folder",
+        "lh_roof"
+      ],
+      "sha256": "3f851b36d3bdba26c8b0532edfa5aa5bb78cafcc440abff31c5acf57710d0067",
+      "bytes": 21773104
+    },
+    {
+      "file": "fbx/SE-SCENE-010-Architecture.fbx",
+      "key": "Architecture",
+      "takes": [],
+      "sha256": "ffc22a7c3f64d3ebe9fbabed9149ea6c0158a17e653787d59e58e9b3fa8ffbcf",
+      "bytes": 3903856
+    },
+    {
+      "file": "fbx/SE-SCENE-010-Exhibition.fbx",
+      "key": "Exhibition",
+      "takes": [],
+      "sha256": "cf0bf17ea2030cb043d40ab81e865d1bd030e32c03087b871f2b340ce5fe0d63",
+      "bytes": 11200640
+    },
+    {
+      "file": "fbx/SE-SCENE-010-Archaeology.fbx",
+      "key": "Archaeology",
+      "takes": [
+        "archaeology_layers",
+        "local_vessel_rotate",
+        "local_artifact_explode"
+      ],
+      "sha256": "b980f20c887b1a6297757df191f05b8410b508e3f70bf30657c773af7ca15681",
+      "bytes": 942160
+    },
+    {
+      "file": "fbx/SE-SCENE-010-HuaiNavigation.fbx",
+      "key": "HuaiNavigation",
+      "takes": [
+        "huai_river_flow",
+        "boat_route"
+      ],
+      "sha256": "3901af4e78bcda9182e7af260d5d6d5ed35fd7fe36967648f541c304f073401d",
+      "bytes": 1053248
+    },
+    {
+      "file": "fbx/SE-SCENE-010-BengbuTransport.fbx",
+      "key": "BengbuTransport",
+      "takes": [
+        "local_city_history"
+      ],
+      "sha256": "8e0bb67b51c13431fbb261a742a875f644cc812b75e43a69c265df3c5da31bf8",
+      "bytes": 1606000
+    },
+    {
+      "file": "fbx/SE-SCENE-010-HuaiHistoryWall.fbx",
+      "key": "HuaiHistoryWall",
+      "takes": [
+        "local_gallery_guide"
+      ],
+      "sha256": "0fc304656bac366ad5fcc70af710e5d063dfcedbcd4a3006348bbd7692e8697c",
+      "bytes": 602240
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "title": "入口序厅",
+      "position": [
+        0,
+        2.15,
+        21.3
+      ],
+      "target": [
+        0,
+        3.25,
+        15.2
+      ],
+      "focal_length": 26
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "title": "淮河文化主题厅",
+      "position": [
+        -4.9,
+        2.48,
+        6.7
+      ],
+      "target": [
+        0,
+        1.04,
+        3.1
+      ],
+      "focal_length": 26
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "title": "地方历史展区",
+      "position": [
+        -5.85,
+        2.43,
+        -11.1
+      ],
+      "target": [
+        -8.1,
+        1.6,
+        -8
+      ],
+      "focal_length": 26
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "title": "双墩考古文化展区",
+      "position": [
+        10.7,
+        2.55,
+        -4.4
+      ],
+      "target": [
+        10.9,
+        1.2,
+        -7.6
+      ],
+      "focal_length": 26
+    },
+    {
+      "name": "CAM_Digital",
+      "title": "传统建筑展区",
+      "position": [
+        -4.5,
+        2.24,
+        -0.65
+      ],
+      "target": [
+        -8.45,
+        1.4,
+        1.1
+      ],
+      "focal_length": 26
+    },
+    {
+      "name": "CAM_LH_farm",
+      "title": "农耕文明展区",
+      "position": [
+        -4.2,
+        2.5,
+        -20.1
+      ],
+      "target": [
+        -10.2,
+        1.22,
+        -21.2
+      ],
+      "focal_length": 26
+    },
+    {
+      "name": "CAM_LH_boats",
+      "title": "舟船桥梁展区",
+      "position": [
+        4.2,
+        2.5,
+        -20.1
+      ],
+      "target": [
+        10.2,
+        1.25,
+        -21.2
+      ],
+      "focal_length": 26
+    },
+    {
+      "name": "CAM_LH_city",
+      "title": "城市发展展区",
+      "position": [
+        4.3,
+        2.6,
+        -29.5
+      ],
+      "target": [
+        10.2,
+        1.28,
+        -32.3
+      ],
+      "focal_length": 26
+    },
+    {
+      "name": "CAM_LH_folk",
+      "title": "非遗民俗展区",
+      "position": [
+        -4.3,
+        2.6,
+        -29.5
+      ],
+      "target": [
+        -10.2,
+        1.28,
+        -32.3
+      ],
+      "focal_length": 26
+    },
+    {
+      "name": "CAM_LH_practice",
+      "title": "互动实践教学区",
+      "position": [
+        0.2,
+        2.65,
+        -36.4
+      ],
+      "target": [
+        0,
+        1.18,
+        -41.0
+      ],
+      "focal_length": 26
+    },
+    {
+      "name": "CAM_TopStructure",
+      "title": "全馆俯视",
+      "position": [
+        49,
+        60,
+        51
+      ],
+      "target": [
+        0,
+        0.2,
+        -13
+      ],
+      "focal_length": 34
+    },
+    {
+      "name": "CAM_LH_detail",
+      "title": "编钟与修复台特写",
+      "position": [
+        -2.8,
+        2,
+        -38.75
+      ],
+      "target": [
+        -2.65,
+        1.42,
+        -41.21
+      ],
+      "focal_length": 32
+    },
+    {
+      "name": "CAM_LH_guide",
+      "title": "本地讲解员",
+      "position": [
+        -0.55,
+        1.54,
+        13.75
+      ],
+      "target": [
+        -2.8,
+        1.32,
+        10.77
+      ],
+      "focal_length": 32
+    },
+    {
+      "name": "CAM_LH_walk",
+      "title": "主通道步行视角",
+      "position": [
+        0.1,
+        1.7,
+        -13
+      ],
+      "target": [
+        0,
+        1.4,
+        -33
+      ],
+      "focal_length": 27
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        5.0,
+        30
+      ],
+      "position": [
+        -15.0,
+        2.5,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        5.0,
+        30
+      ],
+      "position": [
+        15.0,
+        2.5,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_NorthWall_002",
+      "size": [
+        30,
+        5.0,
+        0.32
+      ],
+      "position": [
+        0,
+        2.5,
+        -15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        12.75,
+        5.0,
+        0.38
+      ],
+      "position": [
+        -8.625,
+        2.5,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        12.75,
+        5.0,
+        0.38
+      ],
+      "position": [
+        8.625,
+        2.5,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Archaeology_005",
+      "size": [
+        3.45,
+        1.68,
+        1.0
+      ],
+      "position": [
+        11.1,
+        0.84,
+        -7.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_HuaiHistoryWall_006",
+      "size": [
+        6.3,
+        2.82,
+        0.52
+      ],
+      "position": [
+        -7.5,
+        1.41,
+        -8.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_HuaiTimberHouse_007",
+      "size": [
+        5.4,
+        3.6,
+        3.8
+      ],
+      "position": [
+        -8.5,
+        1.8,
+        1.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_HuaiNavigation_008",
+      "size": [
+        7.7,
+        1.52,
+        3.55
+      ],
+      "position": [
+        0,
+        0.76,
+        3.22
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_BengbuTransport_009",
+      "size": [
+        5.65,
+        2.1,
+        4.22
+      ],
+      "position": [
+        8.0,
+        1.05,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_010",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -10.3,
+        1.35,
+        9.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_011",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -10.3,
+        0.54,
+        10.610000000000001
+      ],
+      "rotation": 0
+    }
+  ],
+  "fbx_reimport": {
+    "takes": [
+      "Take 001",
+      "archaeology_layers",
+      "local_vessel_rotate",
+      "local_artifact_explode",
+      "huai_river_flow",
+      "boat_route",
+      "local_city_history",
+      "local_gallery_guide",
+      "guide_idle",
+      "guide_welcome",
+      "guide_point",
+      "guide_nod",
+      "guide_speak",
+      "guide_finish",
+      "lh_door",
+      "lh_waterwheel",
+      "lh_mill",
+      "lh_cargo",
+      "lh_sherds",
+      "lh_joinery",
+      "lh_bells",
+      "lh_train",
+      "lh_gong",
+      "lh_page",
+      "lh_folder",
+      "lh_roof"
+    ],
+    "mesh_count": 1696,
+    "uv_count": 1696,
+    "curve_count": 1,
+    "bounds_m": [
+      -15.3,
+      -0.275,
+      -43.15000000953675,
+      15.3,
+      5.1000000000000005,
+      18.455
+    ]
+  },
+  "glb_validation": {
+    "animations": {
+      "archaeology_layers": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "local_vessel_rotate": {
+        "channels": 1,
+        "duration_seconds": 3.0
+      },
+      "local_artifact_explode": {
+        "channels": 9,
+        "duration_seconds": 4.0
+      },
+      "huai_river_flow": {
+        "channels": 17,
+        "duration_seconds": 3.0
+      },
+      "boat_route": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "local_city_history": {
+        "channels": 86,
+        "duration_seconds": 4.0
+      },
+      "local_gallery_guide": {
+        "channels": 8,
+        "duration_seconds": 4.0
+      },
+      "guide_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "guide_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "guide_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "guide_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "guide_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "guide_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      },
+      "lh_door": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "lh_waterwheel": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "lh_mill": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "lh_cargo": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "lh_sherds": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "lh_joinery": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "lh_bells": {
+        "channels": 4,
+        "duration_seconds": 4.0
+      },
+      "lh_train": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "lh_gong": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "lh_page": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "lh_folder": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "lh_roof": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      }
+    },
+    "nodes": 1833,
+    "meshes": 1695,
+    "materials": 98,
+    "images": 45,
+    "pbr_materials": 98,
+    "bytes": 11767972
+  },
+  "motion_validation": {
+    "archaeology_layers": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "local_vessel_rotate": {
+      "channels": 1,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "local_artifact_explode": {
+      "channels": 9,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "huai_river_flow": {
+      "channels": 17,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "boat_route": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "local_city_history": {
+      "channels": 86,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "local_gallery_guide": {
+      "channels": 8,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "guide_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "guide_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "guide_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "guide_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "guide_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "guide_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "lh_door": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_waterwheel": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_mill": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_cargo": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_sherds": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_joinery": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_bells": {
+      "channels": 4,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_train": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_gong": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_page": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_folder": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "lh_roof": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    }
+  },
+  "mobile": {
+    "bytes": 10315996,
+    "textures_reduced": 39,
+    "desktop_texture_pixels": 64880640,
+    "mobile_texture_pixels": 18441216,
+    "geometry_profile": "same_meshes",
+    "max_texture_edge": 1024,
+    "file": "glb/SE-SCENE-010-Final-Mobile.glb",
+    "sha256": "61c0bf95fcfcbc93d666e6f1a2122ac23f8b84390c75c278deb468e4d1c1229b"
+  },
+  "final_art": {
+    "shaders": [
+      "ADV_M_Black",
+      "ADV_M_Brass",
+      "ADV_M_CeilingBaffle",
+      "ADV_M_CeilingWarm",
+      "ADV_M_Ivory",
+      "ADV_M_Stone",
+      "MAT_black_010",
+      "MAT_blue_010",
+      "MAT_board_01_010",
+      "MAT_board_02_010",
+      "MAT_board_03_010",
+      "MAT_board_04_010",
+      "MAT_board_05_010",
+      "MAT_board_06_010",
+      "MAT_board_07_010",
+      "MAT_board_08_010",
+      "MAT_board_09_010",
+      "MAT_board_10_010",
+      "MAT_board_11_010",
+      "MAT_board_12_010",
+      "MAT_board_13_010",
+      "MAT_board_14_010",
+      "MAT_board_15_010",
+      "MAT_board_16_010",
+      "MAT_board_17_010",
+      "MAT_board_18_010",
+      "MAT_board_19_010",
+      "MAT_board_20_010",
+      "MAT_board_21_010",
+      "MAT_board_22_010",
+      "MAT_board_23_010",
+      "MAT_board_24_010",
+      "MAT_brass_010",
+      "MAT_bronze_010",
+      "MAT_ceiling_010",
+      "MAT_clay_010",
+      "MAT_floor_010",
+      "MAT_green_010",
+      "MAT_hero_010",
+      "MAT_ink_010",
+      "MAT_light_010",
+      "MAT_orange_010",
+      "MAT_paper_010",
+      "MAT_porcelain_010",
+      "MAT_red_010",
+      "MAT_steel_010",
+      "MAT_stone_010",
+      "MAT_tile_010",
+      "MAT_timeline_010",
+      "MAT_wall_010",
+      "MAT_white_010",
+      "MAT_wood_010"
+    ],
+    "board_faces": [
+      "Board_01Face_0437",
+      "Board_02Face_0444",
+      "Board_03Face_0451",
+      "Board_04Face_0458",
+      "Board_05Face_0465",
+      "Board_06Face_0472",
+      "Board_07Face_0479",
+      "Board_08Face_0486",
+      "Board_09Face_0493",
+      "Board_10Face_0500",
+      "Board_11Face_0507",
+      "Board_12Face_0514",
+      "Board_13Face_0521",
+      "Board_14Face_0528",
+      "Board_15Face_0535",
+      "Board_16Face_0542",
+      "Board_17Face_0549",
+      "Board_18Face_0556",
+      "Board_19Face_0563",
+      "Board_20Face_0570",
+      "Board_21Face_0577",
+      "Board_22Face_0584",
+      "Board_23Face_0591",
+      "Board_24Face_0598"
+    ],
+    "featured_object": "HuaiNavigation",
+    "feature_bounds": {
+      "center": [
+        0.0,
+        0.5725,
+        3.1875
+      ],
+      "extent": [
+        7.55,
+        1.145,
+        3.625
+      ]
+    },
+    "motion_changes": {}
+  },
+  "independent_fbx": [
+    {
+      "key": "title",
+      "file": "中文独立模型/入口序厅_地方历史文化馆立体门头.fbx",
+      "bytes": 76480,
+      "sha256": "211c1e5de20ff1f68033f291a445026de1150177b3d79ee22ccd7dcbda3e2d43",
+      "takes": []
+    },
+    {
+      "key": "gate",
+      "file": "中文独立模型/入口序厅_现代中式入口门楼.fbx",
+      "bytes": 148160,
+      "sha256": "e9ca003af89fdaff012f3eafa581417204cad8acb39e50b48ba2805e31cd3f26",
+      "takes": []
+    },
+    {
+      "key": "doors",
+      "file": "中文独立模型/入口序厅_自动玻璃门.fbx",
+      "bytes": 82768,
+      "sha256": "1e453cf848c689eee2c8475a0f4f47ff99c0f8349f7787eb0ac7d33fdbff124a",
+      "takes": [
+        "lh_door"
+      ]
+    },
+    {
+      "key": "desk",
+      "file": "中文独立模型/入口序厅_木质接待服务台.fbx",
+      "bytes": 109744,
+      "sha256": "8b0fe419e164f651226f306a894134ec206481007a276c2fde90fb1e951b1173",
+      "takes": []
+    },
+    {
+      "key": "map",
+      "file": "中文独立模型/入口序厅_电子展馆导览地图.fbx",
+      "bytes": 83504,
+      "sha256": "0883bd39360d743a48d265fd6dac3a18ca1eea202ce6e77d5567cef7d7218f3a",
+      "takes": []
+    },
+    {
+      "key": "old-probe",
+      "file": "中文独立模型/双墩考古文化展区_考古发掘探方.fbx",
+      "bytes": 62416,
+      "sha256": "99e22fdec38861e08c187ccfa8477c19e20ddcb453f28180496a690cf327006c",
+      "takes": []
+    },
+    {
+      "key": "old-pot",
+      "file": "中文独立模型/双墩考古文化展区_史前陶器观察.fbx",
+      "bytes": 763568,
+      "sha256": "a477bcd3796eec94d3b58850d9842350989a638bb6e14aac249536254c223801",
+      "takes": []
+    },
+    {
+      "key": "old-wall",
+      "file": "中文独立模型/地方历史展区_淮河地域与历史时间轴.fbx",
+      "bytes": 586624,
+      "sha256": "d6a8d239b58100eef559f1fe4a594794c8900bfbe394c5c2d74cbdafc317ef45",
+      "takes": []
+    },
+    {
+      "key": "old-home",
+      "file": "中文独立模型/传统建筑展区_地方传统民居.fbx",
+      "bytes": 1254000,
+      "sha256": "17a811f382acf80bbc377eff89306054dcae0158ea5355746606e181676f9f16",
+      "takes": []
+    },
+    {
+      "key": "old-boat",
+      "file": "中文独立模型/淮河文化主题厅_传统木舟.fbx",
+      "bytes": 378208,
+      "sha256": "268c9620c7db277c14458b074725983442e421d79beacacf2d27ff520e915912",
+      "takes": []
+    },
+    {
+      "key": "old-bridge",
+      "file": "中文独立模型/淮河文化主题厅_地方石桥.fbx",
+      "bytes": 628064,
+      "sha256": "69b34b1dc539e966d90f6358dbea89823cb0c6b7c5c9726f5342b6fb865ec13d",
+      "takes": []
+    },
+    {
+      "key": "old-water",
+      "file": "中文独立模型/淮河文化主题厅_动态淮河水面.fbx",
+      "bytes": 977520,
+      "sha256": "ac83cfce552c54363e2aea279969291645bd422a5d9ca99db285095dca999245",
+      "takes": []
+    },
+    {
+      "key": "old-city",
+      "file": "中文独立模型/城市发展展区_蚌埠城市与交通沙盘.fbx",
+      "bytes": 1419632,
+      "sha256": "1b1c7109021f9984c6b01849743d6c2faa1a1c5ae84832eb17272f751cdd5a43",
+      "takes": []
+    },
+    {
+      "key": "old-console",
+      "file": "中文独立模型/地方历史展区_地方文化查询屏.fbx",
+      "bytes": 501344,
+      "sha256": "cf9376c8c8c2d6c5fa87b44489b13354e924d56800d73e7e3997d236174bd29b",
+      "takes": []
+    },
+    {
+      "key": "waterwheel",
+      "file": "中文独立模型/农耕文明展区_传统灌溉水车.fbx",
+      "bytes": 226672,
+      "sha256": "99756c57d2d37510be525b596d7ec8ffb0a62d9417ed75a4f90c9a1be73fc9f8",
+      "takes": [
+        "lh_waterwheel"
+      ]
+    },
+    {
+      "key": "mill",
+      "file": "中文独立模型/农耕文明展区_手动石磨.fbx",
+      "bytes": 61152,
+      "sha256": "ae57fde435b4db9dcd18d871d3041dc81692887f300131ba22dde765a1b845c3",
+      "takes": [
+        "lh_mill"
+      ]
+    },
+    {
+      "key": "rake",
+      "file": "中文独立模型/农耕文明展区_传统木耙.fbx",
+      "bytes": 104128,
+      "sha256": "ea1b64147fd4f09f746e4332218baf66a9ee70c3b26208dd89a15749324918db",
+      "takes": []
+    },
+    {
+      "key": "irrigation",
+      "file": "中文独立模型/农耕文明展区_传统农田灌溉沙盘.fbx",
+      "bytes": 79200,
+      "sha256": "0c24c0917ee3df44c7e4bddedc691759bf1dc87875d37607782d5e993354888d",
+      "takes": []
+    },
+    {
+      "key": "hull-section",
+      "file": "中文独立模型/舟船桥梁展区_木船船体剖面.fbx",
+      "bytes": 207392,
+      "sha256": "29dc6fb00d70e673c5591619b0ca224df80e35a21356e789c20fe8c1165444ac",
+      "takes": []
+    },
+    {
+      "key": "dock",
+      "file": "中文独立模型/舟船桥梁展区_码头装卸演示.fbx",
+      "bytes": 114160,
+      "sha256": "d498d59b66d7c7c47cab40d21e97f1fc0ae5eb02a44d0e569a7823ce21ec3b2f",
+      "takes": [
+        "lh_cargo"
+      ]
+    },
+    {
+      "key": "rail-bridge",
+      "file": "中文独立模型/舟船桥梁展区_淮河铁路桥结构示意.fbx",
+      "bytes": 161312,
+      "sha256": "54a02fa378eecd3bf7dfad65a379a6efbe2320f844bbaa3cc4362eaa33c7cb3c",
+      "takes": []
+    },
+    {
+      "key": "pottery",
+      "file": "中文独立模型/互动实践教学区_带内壁和底足的陶罐.fbx",
+      "bytes": 78576,
+      "sha256": "948b6db55ca9a7943850cf07c4af64ab2786fa7346c55af6c9700ff310a5e948",
+      "takes": []
+    },
+    {
+      "key": "sherds",
+      "file": "中文独立模型/互动实践教学区_刻划陶片与修复台.fbx",
+      "bytes": 138208,
+      "sha256": "f65c27187e99ed3cba4eb559de3ed2ade5db778532c9a4aa5f354e3ca4d9109c",
+      "takes": [
+        "lh_sherds"
+      ]
+    },
+    {
+      "key": "joinery",
+      "file": "中文独立模型/互动实践教学区_传统木构榫卯装配台.fbx",
+      "bytes": 78000,
+      "sha256": "059e609928a4797ce9f11dfb47dc9de796d1cc12fa106dbc40d6714f68ea18a3",
+      "takes": [
+        "lh_joinery"
+      ]
+    },
+    {
+      "key": "bells",
+      "file": "中文独立模型/互动实践教学区_钟离青铜编钟教学模型.fbx",
+      "bytes": 159040,
+      "sha256": "002f84c3e9af1ab402f410a8127d347be86f55bb277178ff59c3055c5d61168d",
+      "takes": [
+        "lh_bells"
+      ]
+    },
+    {
+      "key": "town",
+      "file": "中文独立模型/城市发展展区_老城与现代街区对照沙盘.fbx",
+      "bytes": 461936,
+      "sha256": "0fe6c0b9849992ff442962cf02da7fe7797ec9142b6c0d6a17410fc5893b8ab2",
+      "takes": []
+    },
+    {
+      "key": "rail",
+      "file": "中文独立模型/城市发展展区_铁路客车与轨道.fbx",
+      "bytes": 268624,
+      "sha256": "cc65cd69bcaa4bcc89b8ee2ef3372757cbb7ec0eb71f99b6c09ebdf367b35ab5",
+      "takes": [
+        "lh_train"
+      ]
+    },
+    {
+      "key": "stage",
+      "file": "中文独立模型/非遗民俗展区_花鼓灯表演舞台示意.fbx",
+      "bytes": 152016,
+      "sha256": "5e408a8f8456d259398d21490526f4095e19a58d246fb42410e658b539202eb5",
+      "takes": []
+    },
+    {
+      "key": "drums",
+      "file": "中文独立模型/非遗民俗展区_传统鼓组三件.fbx",
+      "bytes": 261440,
+      "sha256": "5fce15892bc1330a4ef16b1f7c0d2c367e0aec316424b8ce185b2441229a6a39",
+      "takes": []
+    },
+    {
+      "key": "gong",
+      "file": "中文独立模型/非遗民俗展区_传统悬挂铜锣.fbx",
+      "bytes": 77936,
+      "sha256": "6a977daebd7733bc60d9a96695bfb074392c275d6c1152a59e8c0b2e1090ca79",
+      "takes": [
+        "lh_gong"
+      ]
+    },
+    {
+      "key": "costume",
+      "file": "中文独立模型/非遗民俗展区_花鼓灯服饰结构示意.fbx",
+      "bytes": 64288,
+      "sha256": "e3e749740c58589b71bf53973cbccc7089aaf5e0f883d324c3090605aaed06b0",
+      "takes": []
+    },
+    {
+      "key": "book",
+      "file": "中文独立模型/地方历史展区_地方历史书籍翻阅模型.fbx",
+      "bytes": 96352,
+      "sha256": "576950fad7abb7d19922591fb4bc8b33a0d0aecaf010946d18c9da9dd18872b2",
+      "takes": [
+        "lh_page"
+      ]
+    },
+    {
+      "key": "folder",
+      "file": "中文独立模型/地方历史展区_地方年代档案封套.fbx",
+      "bytes": 50240,
+      "sha256": "f6866f06dbe1551ba537dbf7f659a365383a8008b1c40a707280ac1f5aba7570",
+      "takes": [
+        "lh_folder"
+      ]
+    },
+    {
+      "key": "roof",
+      "file": "中文独立模型/传统建筑展区_瓦屋顶与梁柱剖面.fbx",
+      "bytes": 248064,
+      "sha256": "c0ce554948c758958d3b6fbde9ecf2d3d130f98a4cc8ffc6adb8c7076ce3219b",
+      "takes": [
+        "lh_roof"
+      ]
+    },
+    {
+      "key": "guide",
+      "file": "中文独立模型/入口序厅_地方文化技术讲解员.fbx",
+      "bytes": 690320,
+      "sha256": "b958ace39fc14c7cd5bb8cfbb71ae2dddabbec217ce683396b6861071405e054",
+      "takes": [
+        "guide_idle",
+        "guide_welcome",
+        "guide_point",
+        "guide_nod",
+        "guide_speak",
+        "guide_finish"
+      ]
+    }
+  ],
+  "guide": {
+    "maya": "model-source/SE-SCENE-010-Guide.ma",
+    "maya_sha256": "604f99c723b6d7d86f670d7dc6ebaf368a711523ec36dbf7960c7ed42831b330",
+    "glb": "glb/SE-SCENE-010-Guide.glb",
+    "glb_sha256": "26fe2d271bf201a6019fac53e4354c2636596e3329e2681218d05a652e942a02",
+    "clips": [
+      "guide_idle",
+      "guide_welcome",
+      "guide_point",
+      "guide_nod",
+      "guide_speak",
+      "guide_finish"
+    ]
+  },
+  "footprint": {
+    "previous_m2": 900,
+    "annex_m2": 840,
+    "gross_m2": 1740,
+    "width_m": 30,
+    "depth_m": 58
+  },
+  "teaching_exhibits": 35
+}

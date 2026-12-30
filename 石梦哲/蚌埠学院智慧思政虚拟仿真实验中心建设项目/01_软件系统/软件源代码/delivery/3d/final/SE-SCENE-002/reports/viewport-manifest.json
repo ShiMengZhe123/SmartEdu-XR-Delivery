@@ -1,0 +1,117 @@
+{
+  "maya": "2025",
+  "renderer": "Viewport 2.0",
+  "textures": 47,
+  "previews": [
+    {
+      "camera": "CAM_Entrance",
+      "label": "入口序厅",
+      "path": "viewport-previews/01_入口效果图.png",
+      "bytes": 304475,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "label": "革命历史长廊",
+      "path": "viewport-previews/03_重点展区效果图.png",
+      "bytes": 106671,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_base",
+      "label": "红色根据地专题",
+      "path": "viewport-previews/红色根据地专题.png",
+      "bytes": 64357,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_FeatureExhibit",
+      "label": "大别山精神专题区",
+      "path": "viewport-previews/04_特色展品效果图.png",
+      "bytes": 70228,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_life",
+      "label": "历史生活复原区",
+      "path": "viewport-previews/历史生活复原区.png",
+      "bytes": 297263,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_signals",
+      "label": "历史通信展区",
+      "path": "viewport-previews/历史通信展区.png",
+      "bytes": 89707,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Digital",
+      "label": "沉浸式实践教学区",
+      "path": "viewport-previews/05_数字互动区效果图.png",
+      "bytes": 94783,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "label": "历史会议室",
+      "path": "viewport-previews/02_室内广角效果图.png",
+      "bytes": 645719,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_lane",
+      "label": "历史街巷",
+      "path": "viewport-previews/历史街巷.png",
+      "bytes": 523132,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_archive",
+      "label": "历史文献档案区",
+      "path": "viewport-previews/历史文献档案区.png",
+      "bytes": 839386,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_printing",
+      "label": "革命文化传播区",
+      "path": "viewport-previews/革命文化传播区.png",
+      "bytes": 753423,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_memorial",
+      "label": "英模事迹纪念区",
+      "path": "viewport-previews/英模事迹纪念区.png",
+      "bytes": 460134,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "label": "原馆及北翼俯视",
+      "path": "viewport-previews/06_整体建筑俯视图.png",
+      "bytes": 130300,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_Detail",
+      "label": "历史通信展区特写",
+      "path": "viewport-previews/07_精细展品特写.png",
+      "bytes": 103636,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_Guide",
+      "label": "纪念馆讲解员",
+      "path": "viewport-previews/纪念馆讲解员.png",
+      "bytes": 686242,
+      "frame": 1
+    }
+  ],
+  "current_refinement_preview": {
+    "file": "viewport-previews/历史文献档案区.png",
+    "sha256": "ac18e30a989eef7cd7333c3625f89018f19a060e393d7993409098680e4803cd",
+    "bytes": 839386
+  }
+}

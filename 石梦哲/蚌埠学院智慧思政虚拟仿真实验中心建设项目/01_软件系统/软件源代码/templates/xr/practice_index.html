@@ -1,0 +1,43 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+{% block title %}三维实训资源 | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/xr.css' %}">{% endblock %}
+{% block account_content %}
+<header class="xr-page-heading">
+  <div><h1>三维实训资源</h1><p>使用馆内模型、展板和课堂材料完成独立练习。</p></div>
+  {% if request.user.role == "student" %}
+    <a class="button button-secondary" href="{% url 'xr:practice_sync' %}">同步离线实训</a>
+  {% endif %}
+</header>
+<nav class="filter-bar" aria-label="教学资源目录">
+  <a class="button button-secondary" href="{% url 'xr:resource_library' %}">3D 思政资源库</a>
+  <a class="button button-secondary" href="{% url 'xr:anhui_library' %}">安徽思政专题</a>
+  {% if panorama_available %}<a class="button button-secondary" href="{% url 'xr:panorama_tour' %}">纪念馆全景导览</a>{% endif %}
+</nav>
+{% if request.user.role == "student" %}
+  <p data-practice-resume data-student="{{ request.user.pk }}" data-sync="{% url 'xr:practice_sync_json' %}" role="status"></p>
+  <script src="{% static 'js/xr-offline-prepare.js' %}" type="module"></script>
+{% endif %}
+<form class="filter-bar" role="search">
+  <label>搜索练习<input class="form-input" name="q" value="{{ search }}" maxlength="100"></label>
+  <label>场馆<select class="form-input" name="gallery"><option value="">全部场馆</option>
+    {% for code, title in seen_galleries %}<option value="{{ code }}" {% if code == gallery %}selected{% endif %}>{{ title }}</option>{% endfor %}
+  </select></label>
+  <label>分类<select class="form-input" name="category"><option value="">全部分类</option>
+    {% for item in categories %}<option {% if item == category %}selected{% endif %}>{{ item }}</option>{% endfor %}
+  </select></label>
+  <button class="button button-primary">查找</button>
+</form>
+<section class="xr-student-grid">
+{% for activity, scene, completed in activities %}
+  <article class="xr-student-card">
+    {% if scene.base_asset.preview_image %}<div class="xr-project-cover"><img src="{% url 'xr:asset_preview' scene.base_asset.pk %}" alt="" loading="lazy"></div>{% endif %}
+    <div><span>{{ activity.category }}{% if completed %} · 已通过{% endif %}</span>
+    <h2>{{ activity.title }}</h2><p>{{ activity.goal }}</p>
+    <a class="button button-primary" href="{% url 'xr:practice_detail' activity.id %}">打开练习</a></div>
+  </article>
+{% empty %}
+  <p>暂无符合条件的授权练习。</p>
+{% endfor %}
+</section>
+{% endblock %}

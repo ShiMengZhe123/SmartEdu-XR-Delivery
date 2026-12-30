@@ -1,0 +1,384 @@
+{
+  "passed": 21,
+  "results": [
+    {
+      "file": "fbx/SE-SCENE-007-Final-Full.fbx",
+      "takes": [
+        "Take 001",
+        "law_book_turn",
+        "case_evidence",
+        "mock_court_roles",
+        "mock_court_procedure",
+        "justice_scales",
+        "wing_007_door",
+        "wing_007_civil",
+        "wing_007_criminal",
+        "wing_007_evidence",
+        "wing_007_privacy",
+        "wing_007_guide_idle",
+        "wing_007_guide_welcome",
+        "wing_007_guide_point",
+        "wing_007_guide_nod",
+        "wing_007_guide_speak",
+        "wing_007_guide_finish"
+      ],
+      "mesh_count": 1320,
+      "uv_count": 1320,
+      "curve_count": 2,
+      "bounds_m": [
+        -14.3,
+        -0.2889999866485596,
+        -42.155,
+        14.3,
+        6.1000000000000005,
+        21.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-007-Architecture.fbx",
+      "takes": [],
+      "mesh_count": 459,
+      "uv_count": 459,
+      "curve_count": 0,
+      "bounds_m": [
+        -14.3,
+        -0.28899999618530275,
+        -42.155,
+        14.3,
+        6.1000000000000005,
+        21.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-007-Exhibition.fbx",
+      "takes": [],
+      "mesh_count": 861,
+      "uv_count": 861,
+      "curve_count": 0,
+      "bounds_m": [
+        -13.805,
+        0.0,
+        -40.9625,
+        13.805,
+        4.811000001430512,
+        15.030000000000001
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-007-Documents.fbx",
+      "takes": [
+        "Take 001",
+        "law_book_turn"
+      ],
+      "mesh_count": 46,
+      "uv_count": 46,
+      "curve_count": 1,
+      "bounds_m": [
+        8.825000000000001,
+        8.881784197001253e-18,
+        -7.91,
+        11.375,
+        1.6535000002384186,
+        -7.09
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-007-Courtroom.fbx",
+      "takes": [
+        "Take 001",
+        "case_evidence",
+        "mock_court_roles"
+      ],
+      "mesh_count": 90,
+      "uv_count": 90,
+      "curve_count": 8,
+      "bounds_m": [
+        -3.5500000000000003,
+        0.0,
+        -8.045,
+        3.5500000000000003,
+        3.7460000014305117,
+        -3.2199999703301323
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-007-ClerkBench.fbx",
+      "takes": [
+        "Take 001",
+        "mock_court_procedure"
+      ],
+      "mesh_count": 42,
+      "uv_count": 42,
+      "curve_count": 8,
+      "bounds_m": [
+        -5.315,
+        0.0,
+        -5.2250000000000005,
+        -3.585,
+        1.3085000038146972,
+        -3.9339999999999997
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-007-JusticeScales.fbx",
+      "takes": [
+        "Take 001",
+        "justice_scales"
+      ],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 1,
+      "bounds_m": [
+        6.15,
+        0.0,
+        3.63,
+        8.45,
+        2.23,
+        4.570000305175781
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_法治教育展馆立体门头.fbx",
+      "takes": [],
+      "mesh_count": 7,
+      "uv_count": 7,
+      "curve_count": 0,
+      "bounds_m": [
+        -3.5,
+        -0.153,
+        14.924999999999997,
+        3.5,
+        5.035,
+        21.875
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "takes": [
+        "Take 001",
+        "wing_007_door"
+      ],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 2,
+      "bounds_m": [
+        -2.021999969482422,
+        0.06,
+        14.97,
+        2.021999969482422,
+        2.9779999999999998,
+        15.030000000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/民事法律教育区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_007_civil"
+      ],
+      "mesh_count": 18,
+      "uv_count": 18,
+      "curve_count": 1,
+      "bounds_m": [
+        -10.46,
+        0.0,
+        -20.712500000000002,
+        -5.960000000000001,
+        3.04,
+        -17.8775
+      ]
+    },
+    {
+      "file": "中文独立模型/刑事法律教育区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_007_criminal"
+      ],
+      "mesh_count": 18,
+      "uv_count": 18,
+      "curve_count": 1,
+      "bounds_m": [
+        5.960000000000001,
+        0.0,
+        -20.712500000000002,
+        10.46,
+        3.04,
+        -17.8775
+      ]
+    },
+    {
+      "file": "中文独立模型/行政法律教育区.fbx",
+      "takes": [],
+      "mesh_count": 15,
+      "uv_count": 15,
+      "curve_count": 0,
+      "bounds_m": [
+        -10.63,
+        0.0,
+        -27.462500000000002,
+        -5.790000000000001,
+        3.04,
+        -24.7325
+      ]
+    },
+    {
+      "file": "中文独立模型/证据教学区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_007_evidence"
+      ],
+      "mesh_count": 22,
+      "uv_count": 22,
+      "curve_count": 1,
+      "bounds_m": [
+        5.960000000000001,
+        0.0,
+        -27.462500000000002,
+        10.46,
+        3.04,
+        -24.6275
+      ]
+    },
+    {
+      "file": "中文独立模型/人民调解室.fbx",
+      "takes": [],
+      "mesh_count": 36,
+      "uv_count": 36,
+      "curve_count": 0,
+      "bounds_m": [
+        -10.06,
+        0.0,
+        -34.2125,
+        -6.360000000000001,
+        3.04,
+        -30.837500000000002
+      ]
+    },
+    {
+      "file": "中文独立模型/校园法治区.fbx",
+      "takes": [],
+      "mesh_count": 45,
+      "uv_count": 45,
+      "curve_count": 0,
+      "bounds_m": [
+        5.810000000000001,
+        0.0,
+        -34.2125,
+        10.61,
+        3.04,
+        -31.212500000000002
+      ]
+    },
+    {
+      "file": "中文独立模型/网络法治与权益区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_007_privacy"
+      ],
+      "mesh_count": 35,
+      "uv_count": 35,
+      "curve_count": 1,
+      "bounds_m": [
+        -10.51,
+        0.0,
+        -40.9625,
+        -5.910000000000001,
+        3.04,
+        -38.2525
+      ]
+    },
+    {
+      "file": "中文独立模型/模拟法庭.fbx",
+      "takes": [
+        "Take 001",
+        "case_evidence",
+        "mock_court_roles"
+      ],
+      "mesh_count": 90,
+      "uv_count": 90,
+      "curve_count": 8,
+      "bounds_m": [
+        -3.5500000000000003,
+        0.0,
+        -8.045,
+        3.5500000000000003,
+        3.7460000014305117,
+        -3.2199999703301323
+      ]
+    },
+    {
+      "file": "中文独立模型/宪法教育厅.fbx",
+      "takes": [
+        "Take 001",
+        "law_book_turn"
+      ],
+      "mesh_count": 46,
+      "uv_count": 46,
+      "curve_count": 1,
+      "bounds_m": [
+        8.825000000000001,
+        8.881784197001253e-18,
+        -7.91,
+        11.375,
+        1.6535000002384186,
+        -7.09
+      ]
+    },
+    {
+      "file": "中文独立模型/法治历史长廊.fbx",
+      "takes": [
+        "Take 001",
+        "justice_scales"
+      ],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 1,
+      "bounds_m": [
+        6.15,
+        0.0,
+        3.63,
+        8.45,
+        2.23,
+        4.570000305175781
+      ]
+    },
+    {
+      "file": "中文独立模型/综合法治实践区.fbx",
+      "takes": [],
+      "mesh_count": 15,
+      "uv_count": 15,
+      "curve_count": 0,
+      "bounds_m": [
+        -10.845000000000002,
+        0.0,
+        9.600000000000001,
+        -7.755000000000002,
+        2.7,
+        10.920000000000002
+      ]
+    },
+    {
+      "file": "中文独立模型/数字人_法治教学讲解员.fbx",
+      "takes": [
+        "Take 001",
+        "wing_007_guide_idle",
+        "wing_007_guide_welcome",
+        "wing_007_guide_point",
+        "wing_007_guide_nod",
+        "wing_007_guide_speak",
+        "wing_007_guide_finish"
+      ],
+      "mesh_count": 20,
+      "uv_count": 20,
+      "curve_count": 2,
+      "bounds_m": [
+        3.127776594773362,
+        0.005,
+        11.510258921360744,
+        4.592220922089679,
+        1.8266005912780763,
+        11.970933864600045
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Documentation-only tooling. Not required by the Django runtime or clients.
+python-docx==1.2.0

@@ -1,0 +1,1 @@
+python("import runpy; runpy.run_path('D:/PycharmProjects/SmartEdu/assets3d/maya/scripts/run_se_scene_001_v3_gui.py')");

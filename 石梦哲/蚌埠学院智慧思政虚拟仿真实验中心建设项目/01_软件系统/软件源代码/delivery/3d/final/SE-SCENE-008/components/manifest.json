@@ -1,0 +1,161 @@
+{
+  "source": {
+    "file": "model-source/SE-SCENE-008-Final.ma",
+    "sha256": "f6a94bd02c8c9230f7b799a4b5e6a1e2cad9ad985fa6880f01cf3878ee115089",
+    "bytes": 11815083
+  },
+  "exports": [
+    {
+      "key": "Architecture",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-008-Final-Architecture.fbx",
+      "glb": "components/SE-SCENE-008-Final-Architecture.glb",
+      "sha256": "c9111f6de8481ab3e6347cd17fa934d3aee2945a63ad0332fb6d35cdcf6467fe",
+      "bytes": 2745920,
+      "glb_sha256": "43c2bfea1fb00c5c369bc9881a5618818ce5017470c52a8e9bec904b13c00d39",
+      "glb_bytes": 2137084,
+      "reimport_meshes": 368,
+      "reimport_uv_meshes": 368,
+      "glb_meshes": 368,
+      "material_corrections": 12,
+      "historical_fbx": "delivery/3d/SE-SCENE-008-V3-candidate/fbx/SE-SCENE-008-Architecture.fbx"
+    },
+    {
+      "key": "Exhibition",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-008-Final-Exhibition.fbx",
+      "glb": "components/SE-SCENE-008-Final-Exhibition.glb",
+      "sha256": "92056bed2bdfd9cb55ec2f8aea69a7d8a0b85ed97821d03cb9bc9662b76c31e3",
+      "bytes": 9937248,
+      "glb_sha256": "8c65b29488abe6726f7c1e72f9d3caabe6ab0246284276d1bc2ac6c0991122c6",
+      "glb_bytes": 6917324,
+      "reimport_meshes": 1269,
+      "reimport_uv_meshes": 1269,
+      "glb_meshes": 847,
+      "material_corrections": 21,
+      "historical_fbx": "delivery/3d/SE-SCENE-008-V3-candidate/fbx/SE-SCENE-008-Exhibition.fbx"
+    },
+    {
+      "key": "Central",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-008-Final-Central.fbx",
+      "glb": "components/SE-SCENE-008-Final-Central.glb",
+      "sha256": "fc7b66e1fc7fd4fc7a152b0ed0ef9eed9626a30ef84d32747f683631cfcf954d",
+      "bytes": 5794752,
+      "glb_sha256": "e79e1abedaaaa3fdc59afa786fd6dfe85ed17d33590e194c4d0c520e959b24a0",
+      "glb_bytes": 5614108,
+      "reimport_meshes": 778,
+      "reimport_uv_meshes": 778,
+      "glb_meshes": 778,
+      "material_corrections": 12,
+      "historical_fbx": "delivery/3d/SE-SCENE-008-V3-candidate/fbx/SE-SCENE-008-Central.fbx"
+    },
+    {
+      "key": "TeachingBoards",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-008-Final-TeachingBoards.fbx",
+      "glb": "components/SE-SCENE-008-Final-TeachingBoards.glb",
+      "sha256": "67df4fbfbb71eb68133d9926d23f9b7fd9bd8125fdb4a90b090b490872991e4d",
+      "bytes": 1510704,
+      "glb_sha256": "ec3d086bf8b15ee06b6a5fa295095c5ee01bf6c36d76b1110ab3d5fca7d68928",
+      "glb_bytes": 1435888,
+      "reimport_meshes": 56,
+      "reimport_uv_meshes": 56,
+      "glb_meshes": 56,
+      "material_corrections": 11,
+      "historical_fbx": "delivery/3d/SE-SCENE-008-V3-candidate/fbx/SE-SCENE-008-TeachingBoards.fbx"
+    },
+    {
+      "key": "TeachingPodium",
+      "origin": [
+        0,
+        0,
+        -6.65
+      ],
+      "fbx": "components/SE-SCENE-008-Final-TeachingPodium.fbx",
+      "glb": "components/SE-SCENE-008-Final-TeachingPodium.glb",
+      "sha256": "5717ea15e9522495bcb0e42f299ca7baa20bc2d14f4367fe8502665cd22cecfa",
+      "bytes": 1013296,
+      "glb_sha256": "f1b72a92a6cc8c5b669ad14b3e5ebd3e9b7e3ba58dd18290f8a99de99ecc779e",
+      "glb_bytes": 907016,
+      "reimport_meshes": 71,
+      "reimport_uv_meshes": 71,
+      "glb_meshes": 71,
+      "material_corrections": 10,
+      "historical_fbx": "delivery/3d/SE-SCENE-008-V3-candidate/fbx/SE-SCENE-008-TeachingPodium.fbx"
+    },
+    {
+      "key": "StudentSeats",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-008-Final-StudentSeats.fbx",
+      "glb": "components/SE-SCENE-008-Final-StudentSeats.glb",
+      "sha256": "4ef0920989d2ba7f0a143e261b783064f132a59745f8eb07025600ffa676aa67",
+      "bytes": 4289360,
+      "glb_sha256": "8972c69a8c301a0291dab7c2b697f039cfc941a0335f6452bce4dcb2b493fbef",
+      "glb_bytes": 4217092,
+      "reimport_meshes": 608,
+      "reimport_uv_meshes": 608,
+      "glb_meshes": 608,
+      "material_corrections": 7,
+      "historical_fbx": "delivery/3d/SE-SCENE-008-V3-candidate/fbx/SE-SCENE-008-StudentSeats.fbx"
+    },
+    {
+      "key": "DiscussionHub",
+      "origin": [
+        9.75,
+        0,
+        4.22
+      ],
+      "fbx": "components/SE-SCENE-008-Final-DiscussionHub.fbx",
+      "glb": "components/SE-SCENE-008-Final-DiscussionHub.glb",
+      "sha256": "480d797afa5f7e9d9947e8fb93ae2cecb4137f0b8f9680338bc16d4c0e35cc34",
+      "bytes": 1012672,
+      "glb_sha256": "c57c0990c4283c5a536fd5bd102e601b89c94ae9eb8b296769b09cd8a51e4f24",
+      "glb_bytes": 969764,
+      "reimport_meshes": 68,
+      "reimport_uv_meshes": 68,
+      "glb_meshes": 68,
+      "material_corrections": 7,
+      "historical_fbx": "delivery/3d/SE-SCENE-008-V3-candidate/fbx/SE-SCENE-008-DiscussionHub.fbx"
+    },
+    {
+      "key": "DigitalStation",
+      "origin": [
+        -9.3,
+        0,
+        6.8
+      ],
+      "fbx": "components/SE-SCENE-008-Final-DigitalStation.fbx",
+      "glb": "components/SE-SCENE-008-Final-DigitalStation.glb",
+      "sha256": "a57bf44bcc0cd74be71d7fa086bc5f5c2e561b5c2b8947482820f24bcbb0ac68",
+      "bytes": 691216,
+      "glb_sha256": "a34ad7068e23472f6531c13e104b33f7c2ff45f25e36fd20d288a74325e5d79a",
+      "glb_bytes": 630528,
+      "reimport_meshes": 31,
+      "reimport_uv_meshes": 31,
+      "glb_meshes": 31,
+      "material_corrections": 4,
+      "historical_fbx": "delivery/3d/SE-SCENE-008-V3-candidate/fbx/SE-SCENE-008-DigitalStation.fbx"
+    }
+  ]
+}

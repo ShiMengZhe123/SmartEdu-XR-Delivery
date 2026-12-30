@@ -1,0 +1,409 @@
+{
+  "passed": 22,
+  "results": [
+    {
+      "file": "fbx/SE-SCENE-002-Final-Full.fbx",
+      "takes": [
+        "Take 001",
+        "timber_door",
+        "oil_lamp",
+        "printing_press",
+        "historic_map_route",
+        "archive_open",
+        "memorial_guide",
+        "wing_002_door",
+        "wing_002_chronicle",
+        "wing_002_base",
+        "wing_002_dabie",
+        "wing_002_signals",
+        "wing_002_guide_idle",
+        "wing_002_guide_welcome",
+        "wing_002_guide_point",
+        "wing_002_guide_nod",
+        "wing_002_guide_speak",
+        "wing_002_guide_finish"
+      ],
+      "mesh_count": 1357,
+      "uv_count": 1357,
+      "curve_count": 2,
+      "bounds_m": [
+        -13.3,
+        -0.2889999866485596,
+        -53.155,
+        13.3,
+        5.9,
+        23.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-002-Architecture.fbx",
+      "takes": [],
+      "mesh_count": 469,
+      "uv_count": 469,
+      "curve_count": 0,
+      "bounds_m": [
+        -13.3,
+        -0.2889999866485596,
+        -53.155,
+        13.3,
+        5.9,
+        23.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-002-Exhibition.fbx",
+      "takes": [],
+      "mesh_count": 888,
+      "uv_count": 888,
+      "curve_count": 0,
+      "bounds_m": [
+        -12.805,
+        0.0,
+        -49.495000000000005,
+        12.820999755859376,
+        4.811000001430512,
+        17.03
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-002-BrickLane.fbx",
+      "takes": [
+        "Take 001",
+        "timber_door"
+      ],
+      "mesh_count": 148,
+      "uv_count": 148,
+      "curve_count": 1,
+      "bounds_m": [
+        -8.890000610351562,
+        0.0,
+        -7.547170495409111,
+        -1.2149999999999996,
+        3.5009997558593753,
+        -4.245000000000001
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-002-CommunicationAndLight.fbx",
+      "takes": [
+        "Take 001",
+        "oil_lamp",
+        "printing_press"
+      ],
+      "mesh_count": 45,
+      "uv_count": 45,
+      "curve_count": 2,
+      "bounds_m": [
+        7.525,
+        8.881784197001253e-18,
+        -8.96,
+        10.675,
+        1.6535000002384186,
+        -8.040000000000001
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-002-MeetingRoom.fbx",
+      "takes": [
+        "Take 001",
+        "historic_map_route"
+      ],
+      "mesh_count": 147,
+      "uv_count": 147,
+      "curve_count": 8,
+      "bounds_m": [
+        2.425000152587891,
+        0.0,
+        -6.015000000000001,
+        7.374999847412109,
+        3.5060000014305115,
+        -2.224
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-002-Documents.fbx",
+      "takes": [
+        "Take 001",
+        "archive_open"
+      ],
+      "mesh_count": 74,
+      "uv_count": 74,
+      "curve_count": 1,
+      "bounds_m": [
+        6.825,
+        0.0,
+        4.6899999999999995,
+        12.820999755859376,
+        1.6535000002384186,
+        8.245000000000001
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-002-MemorialRelief.fbx",
+      "takes": [
+        "Take 001",
+        "memorial_guide"
+      ],
+      "mesh_count": 42,
+      "uv_count": 42,
+      "curve_count": 18,
+      "bounds_m": [
+        -2.4000001525878907,
+        0.0,
+        5.2699999923706065,
+        2.4000001525878907,
+        3.45,
+        7.950872080912451
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_革命历史纪念馆立体门头.fbx",
+      "takes": [],
+      "mesh_count": 14,
+      "uv_count": 14,
+      "curve_count": 0,
+      "bounds_m": [
+        -3.5,
+        -0.15300000476837158,
+        16.924999999999997,
+        3.5,
+        5.035,
+        23.875
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "takes": [
+        "Take 001",
+        "wing_002_door"
+      ],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 2,
+      "bounds_m": [
+        -2.021999969482422,
+        0.06,
+        16.97,
+        2.021999969482422,
+        2.9779999999999998,
+        17.03
+      ]
+    },
+    {
+      "file": "中文独立模型/革命历史长廊.fbx",
+      "takes": [
+        "Take 001",
+        "wing_002_chronicle"
+      ],
+      "mesh_count": 32,
+      "uv_count": 32,
+      "curve_count": 1,
+      "bounds_m": [
+        -9.769999847412112,
+        0.0,
+        -25.495,
+        -5.570000152587893,
+        3.04,
+        -22.785
+      ]
+    },
+    {
+      "file": "中文独立模型/红色根据地专题.fbx",
+      "takes": [
+        "Take 001",
+        "wing_002_base"
+      ],
+      "mesh_count": 37,
+      "uv_count": 37,
+      "curve_count": 2,
+      "bounds_m": [
+        5.220000000000002,
+        0.0,
+        -25.495,
+        10.120000000000003,
+        3.04,
+        -22.235
+      ]
+    },
+    {
+      "file": "中文独立模型/大别山精神专题区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_002_dabie"
+      ],
+      "mesh_count": 44,
+      "uv_count": 44,
+      "curve_count": 2,
+      "bounds_m": [
+        -10.120000000000003,
+        0.0,
+        -37.495,
+        -5.220000000000002,
+        3.04,
+        -34.235
+      ]
+    },
+    {
+      "file": "中文独立模型/历史生活复原区.fbx",
+      "takes": [],
+      "mesh_count": 35,
+      "uv_count": 35,
+      "curve_count": 0,
+      "bounds_m": [
+        5.4201898193359375,
+        0.0,
+        -37.495,
+        9.92,
+        3.04,
+        -34.36
+      ]
+    },
+    {
+      "file": "中文独立模型/历史通信展区.fbx",
+      "takes": [
+        "Take 001",
+        "wing_002_signals"
+      ],
+      "mesh_count": 41,
+      "uv_count": 41,
+      "curve_count": 1,
+      "bounds_m": [
+        -9.420000000000002,
+        0.0,
+        -49.495000000000005,
+        -5.920000000000003,
+        3.04,
+        -46.785000000000004
+      ]
+    },
+    {
+      "file": "中文独立模型/沉浸式实践教学区.fbx",
+      "takes": [],
+      "mesh_count": 19,
+      "uv_count": 19,
+      "curve_count": 0,
+      "bounds_m": [
+        5.670000000000003,
+        0.0,
+        -49.495000000000005,
+        9.670000000000002,
+        3.04,
+        -46.785000000000004
+      ]
+    },
+    {
+      "file": "中文独立模型/历史会议室.fbx",
+      "takes": [
+        "Take 001",
+        "historic_map_route"
+      ],
+      "mesh_count": 147,
+      "uv_count": 147,
+      "curve_count": 8,
+      "bounds_m": [
+        2.425000152587891,
+        0.0,
+        -6.015000000000001,
+        7.374999847412109,
+        3.5060000014305115,
+        -2.224
+      ]
+    },
+    {
+      "file": "中文独立模型/历史街巷.fbx",
+      "takes": [
+        "Take 001",
+        "timber_door"
+      ],
+      "mesh_count": 148,
+      "uv_count": 148,
+      "curve_count": 1,
+      "bounds_m": [
+        -8.890000610351562,
+        0.0,
+        -7.547170495409111,
+        -1.2149999999999996,
+        3.5009997558593753,
+        -4.245000000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/历史文献档案区.fbx",
+      "takes": [
+        "Take 001",
+        "archive_open"
+      ],
+      "mesh_count": 74,
+      "uv_count": 74,
+      "curve_count": 1,
+      "bounds_m": [
+        6.825,
+        0.0,
+        4.6899999999999995,
+        12.820999755859376,
+        1.6535000002384186,
+        8.245000000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/革命文化传播区.fbx",
+      "takes": [
+        "Take 001",
+        "oil_lamp",
+        "printing_press"
+      ],
+      "mesh_count": 45,
+      "uv_count": 45,
+      "curve_count": 2,
+      "bounds_m": [
+        7.525,
+        8.881784197001253e-18,
+        -8.96,
+        10.675,
+        1.6535000002384186,
+        -8.040000000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/英模事迹纪念区.fbx",
+      "takes": [
+        "Take 001",
+        "memorial_guide"
+      ],
+      "mesh_count": 42,
+      "uv_count": 42,
+      "curve_count": 18,
+      "bounds_m": [
+        -2.4000001525878907,
+        0.0,
+        5.2699999923706065,
+        2.4000001525878907,
+        3.45,
+        7.950872080912451
+      ]
+    },
+    {
+      "file": "中文独立模型/数字人_纪念馆讲解员.fbx",
+      "takes": [
+        "Take 001",
+        "wing_002_guide_idle",
+        "wing_002_guide_welcome",
+        "wing_002_guide_point",
+        "wing_002_guide_nod",
+        "wing_002_guide_speak",
+        "wing_002_guide_finish"
+      ],
+      "mesh_count": 20,
+      "uv_count": 20,
+      "curve_count": 2,
+      "bounds_m": [
+        3.1676967824522313,
+        0.005,
+        13.46337266705589,
+        4.632305267743414,
+        1.8266005912780763,
+        13.918568295289475
+      ]
+    }
+  ]
+}

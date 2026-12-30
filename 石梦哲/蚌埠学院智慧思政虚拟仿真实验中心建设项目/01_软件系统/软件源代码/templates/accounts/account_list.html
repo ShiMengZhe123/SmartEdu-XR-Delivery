@@ -1,0 +1,121 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}业务账号管理 | SmartEdu{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading heading-with-action">
+    <div>
+      <p class="section-index">账号与权限</p>
+      <h1>业务账号管理</h1>
+      <p>搜索、筛选并维护平台业务账号。技术维护账号在列表中只读显示。</p>
+    </div>
+    <a class="button button-primary" href="{% url 'accounts:account_create' %}">
+      <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-plus"></use></svg>
+      新增业务账号
+    </a>
+  </header>
+
+  <form method="get" class="filter-bar" aria-label="账号搜索与筛选">
+    <div>
+      <label for="account-search">搜索账号</label>
+      <input id="account-search" class="form-input" type="search" name="q" value="{{ query }}" placeholder="账号、姓名、邮箱或组织">
+    </div>
+    <div>
+      <label for="role-filter">业务角色</label>
+      <select id="role-filter" class="form-input" name="role">
+        <option value="">全部角色</option>
+        {% for value, label in role_choices %}
+          <option value="{{ value }}" {% if role_filter == value %}selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div>
+      <label for="status-filter">账号状态</label>
+      <select id="status-filter" class="form-input" name="status">
+        <option value="">全部状态</option>
+        <option value="active" {% if status_filter == "active" %}selected{% endif %}>已启用</option>
+        <option value="inactive" {% if status_filter == "inactive" %}selected{% endif %}>已停用</option>
+      </select>
+    </div>
+    <div class="filter-actions">
+      <button class="button button-primary" type="submit">
+        <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-search"></use></svg>
+        查询
+      </button>
+      <a class="button button-secondary" href="{% url 'accounts:account_list' %}">重置</a>
+    </div>
+  </form>
+
+  <div class="table-summary">
+    <span>共 {{ accounts|length }} 个账号</span>
+    {% if query or role_filter or status_filter %}
+      <span>当前结果已应用筛选条件</span>
+    {% else %}
+      <span>显示全部业务账号</span>
+    {% endif %}
+  </div>
+
+  <div class="table-wrap">
+    <table class="account-table">
+      <thead>
+        <tr>
+          <th scope="col">账号</th>
+          <th scope="col">业务角色</th>
+          <th scope="col">账号状态</th>
+          <th scope="col">身份类型</th>
+          <th scope="col">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for account in accounts %}
+          {% firstof account.display_name account.username as account_name %}
+          <tr>
+            <td>
+              <div class="table-identity">
+                <span class="table-avatar" aria-hidden="true">{{ account_name|slice:":1" }}</span>
+                <div>
+                  <strong>{{ account_name }}</strong>
+                  <span>{{ account.username }}{% if account.organization %} · {{ account.organization }}{% endif %}</span>
+                </div>
+              </div>
+            </td>
+            <td>{{ account.get_role_display }}</td>
+            <td>
+              <span class="state-pill {% if account.is_active %}state-active{% else %}state-inactive{% endif %}">
+                {% if account.is_active %}已启用{% else %}已停用{% endif %}
+              </span>
+            </td>
+            <td>
+              {% if account.is_superuser %}
+                <span class="technical-badge">技术超级管理员</span>
+              {% else %}
+                普通业务账号
+              {% endif %}
+            </td>
+            <td class="row-actions">
+              {% if account.is_superuser %}
+                <span class="read-only-label">技术账号只读</span>
+              {% elif account.pk == request.user.pk %}
+                <a href="{% url 'accounts:profile' %}">个人信息</a>
+              {% else %}
+                <a href="{% url 'accounts:account_edit' account.pk %}">编辑</a>
+                <a href="{% url 'accounts:account_password_reset' account.pk %}">重置密码</a>
+                <form method="post" action="{% url 'accounts:account_toggle_active' account.pk %}" onsubmit="return confirm('{% if account.is_active %}确认停用该账号吗？停用后该账号将立即退出登录。{% else %}确认启用该账号吗？{% endif %}');">
+                  {% csrf_token %}
+                  <button class="link-button {% if account.is_active %}danger-link{% endif %}" type="submit">
+                    {% if account.is_active %}停用{% else %}启用{% endif %}
+                  </button>
+                </form>
+              {% endif %}
+            </td>
+          </tr>
+        {% empty %}
+          <tr>
+            <td colspan="5" class="empty-state">没有符合筛选条件的账号。</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% endblock %}

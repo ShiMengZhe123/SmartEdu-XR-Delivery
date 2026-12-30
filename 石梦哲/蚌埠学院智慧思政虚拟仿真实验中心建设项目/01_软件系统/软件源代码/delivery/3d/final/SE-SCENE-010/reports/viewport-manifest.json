@@ -1,0 +1,112 @@
+{
+  "maya": "2025",
+  "renderer": "Viewport 2.0",
+  "textures": 51,
+  "joints": 19,
+  "previews": [
+    {
+      "camera": "CAM_Entrance",
+      "label": "入口序厅",
+      "path": "viewport-previews/01_入口效果图.png",
+      "bytes": 318535,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "label": "淮河文化主题厅",
+      "path": "viewport-previews/02_室内广角效果图.png",
+      "bytes": 786209,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "label": "地方历史展区",
+      "path": "viewport-previews/03_重点展区效果图.png",
+      "bytes": 840273,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_FeatureExhibit",
+      "label": "双墩考古文化展区",
+      "path": "viewport-previews/04_特色展品效果图.png",
+      "bytes": 522673,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Digital",
+      "label": "传统建筑展区",
+      "path": "viewport-previews/05_数字互动区效果图.png",
+      "bytes": 226492,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_LH_farm",
+      "label": "农耕文明展区",
+      "path": "viewport-previews/08_农耕文明展区.png",
+      "bytes": 118403,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_LH_boats",
+      "label": "舟船桥梁展区",
+      "path": "viewport-previews/09_舟船桥梁展区.png",
+      "bytes": 132159,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_LH_city",
+      "label": "城市发展展区",
+      "path": "viewport-previews/10_城市发展展区.png",
+      "bytes": 107441,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_LH_folk",
+      "label": "非遗民俗展区",
+      "path": "viewport-previews/11_非遗民俗展区.png",
+      "bytes": 140085,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_LH_practice",
+      "label": "互动实践教学区",
+      "path": "viewport-previews/12_互动实践教学区.png",
+      "bytes": 73338,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "label": "全馆俯视",
+      "path": "viewport-previews/06_整体建筑俯视图.png",
+      "bytes": 271172,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_LH_detail",
+      "label": "编钟与修复台特写",
+      "path": "viewport-previews/07_精细展品特写.png",
+      "bytes": 373078,
+      "frame": 1,
+      "review_view": "Maya 2025 Viewport 2.0 · 本轮展品特写"
+    },
+    {
+      "camera": "CAM_LH_guide",
+      "label": "本地讲解员",
+      "path": "viewport-previews/13_讲解员动作特写.png",
+      "bytes": 599865,
+      "frame": 827
+    },
+    {
+      "camera": "CAM_LH_walk",
+      "label": "主通道步行视角",
+      "path": "viewport-previews/14_主通道步行视角.png",
+      "bytes": 81606,
+      "frame": 1
+    }
+  ],
+  "current_refinement_preview": {
+    "file": "viewport-previews/07_精细展品特写.png",
+    "sha256": "3205242da5dfd969bf03b07c6b944c2995d36dbb75cc23a963ce8e33ee880e2e",
+    "bytes": 373078
+  }
+}

@@ -1,0 +1,104 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}三维场景管理 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/xr.css' %}?v=20261202-v2">
+{% endblock %}
+
+{% block account_content %}
+  <header class="xr-page-heading">
+    <div>
+      <p class="section-index">虚拟仿真实训 · 场景资源</p>
+      <h1>三维教学场景</h1>
+      <p>使用已审核的三维素材搭建教学空间。场景发布后，仅授权班级学生可以进入。</p>
+    </div>
+    <span class="xr-count">{{ scenes|length }} 个场景 · {{ asset_count }} 项可用素材</span>
+  </header>
+  <nav class="filter-bar" aria-label="教学资源目录">
+    <a class="button button-secondary" href="{% url 'xr:resource_library' %}">3D 思政资源库</a>
+    <a class="button button-secondary" href="{% url 'xr:anhui_library' %}">安徽思政专题</a>
+    <a class="button button-secondary" href="{% url 'xr:equipment_index' %}">设备配套教学</a>
+  </nav>
+
+  <section class="xr-library-grid">
+    <div class="xr-project-list">
+      {% for scene in scenes %}
+        <article class="xr-project-card">
+          <div class="xr-project-cover">
+            {% if scene.base_asset.preview_image %}
+              <img src="{% url 'xr:asset_preview' scene.base_asset.pk %}" alt="">
+            {% else %}
+              <span>三维教学空间</span>
+            {% endif %}
+          </div>
+          <div class="xr-project-body">
+            <div class="xr-project-meta">
+              <span class="status-badge status-{{ scene.status }}">{{ scene.get_status_display }}</span>
+              <span>V{{ scene.revision }}</span>
+            </div>
+            <h2>{{ scene.title }}</h2>
+            <p>{{ scene.description|default:"尚未填写场景说明。"|truncatechars:100 }}</p>
+            <dl>
+              <div><dt>负责人</dt><dd>{{ scene.owner.display_name|default:scene.owner.username }}</dd></div>
+              <div><dt>更新时间</dt><dd>{{ scene.updated_at|date:"Y年n月j日 H:i" }}</dd></div>
+            </dl>
+            {% if scene.pk in protected_gallery_ids %}
+              <a class="button button-primary" href="{% url 'xr:scene_player' scene.slug %}">查看正式展馆</a>
+            {% else %}
+              <a class="button button-primary" href="{% url 'xr:scene_editor' scene.slug %}">进入场景编辑</a>
+            {% endif %}
+          </div>
+        </article>
+      {% empty %}
+        <div class="xr-empty-state">
+          <strong>还没有三维场景</strong>
+          <p>先选择一项真实 GLB 素材，再创建可编辑的教学空间。</p>
+        </div>
+      {% endfor %}
+    </div>
+
+    <aside class="xr-create-panel">
+      <div class="xr-panel-title">
+        <p class="section-index">新建场景</p>
+        <h2>从真实模型开始</h2>
+      </div>
+      {% if assets %}
+        <form method="post" action="{% url 'xr:scene_create' %}" class="xr-form">
+          {% csrf_token %}
+          {% for field in form %}
+            <label for="{{ field.id_for_label }}">
+              <span>{{ field.label }}</span>
+              {{ field }}
+              {% for error in field.errors %}<em>{{ error }}</em>{% endfor %}
+            </label>
+          {% endfor %}
+          {% for error in form.non_field_errors %}<p class="form-error">{{ error }}</p>{% endfor %}
+          <button class="button button-primary" type="submit">创建并开始编辑</button>
+        </form>
+      {% else %}
+        <div class="xr-empty-state xr-empty-compact">
+          <strong>暂无可用三维素材</strong>
+          <p>管理员上传并启用 FBX 与 GLB 素材后，即可创建场景。</p>
+        </div>
+      {% endif %}
+
+      <div class="xr-asset-summary">
+        <h3>当前素材库</h3>
+        <ul>
+          {% for asset in assets|slice:":8" %}
+            <li>
+              <span><strong>{{ asset.name }}</strong><small>{{ asset.get_category_display }} · V{{ asset.version }}</small></span>
+              {% if asset.preview_image %}
+                <img src="{% url 'xr:asset_preview' asset.pk %}" alt="">
+              {% endif %}
+            </li>
+          {% empty %}
+            <li class="xr-muted">暂无素材</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </aside>
+  </section>
+{% endblock %}

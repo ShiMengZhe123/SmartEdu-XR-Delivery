@@ -1,0 +1,1974 @@
+{
+  "scene_id": "SE-SCENE-006",
+  "title": "中华文化传承馆",
+  "version": "Final-review",
+  "frame_rate": 24,
+  "unit": "m",
+  "model": {
+    "file": "model-source/SE-SCENE-006-Final.ma",
+    "sha256": "59e8c2d0cda6caaf36652c094a81acdbc358ff358b3729fab7802e2fba11e6d0",
+    "bytes": 10472411
+  },
+  "full_fbx": "fbx/SE-SCENE-006-Final-Full.fbx",
+  "runtime_glb": "glb/SE-SCENE-006-Final-Full.glb",
+  "runtime_sha256": "822ebdc562a23e39fb245c5d4ce15aba6119664895d25f8fd71dc7253d5f4def",
+  "static_split_source": "delivery/3d/SE-SCENE-006-V3-candidate",
+  "clips": [
+    {
+      "id": "porcelain_rotate",
+      "title": "瓷器旋转观察",
+      "asset_id": "PorcelainVessels",
+      "type": "object",
+      "start_frame": 1,
+      "end_frame": 73,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "006-porcelainvessels",
+      "teaching": "观察瓶口、束颈、腹部纹饰和底足。",
+      "focus": {
+        "target": [
+          11.1,
+          0.827,
+          -7.5
+        ],
+        "position": [
+          12.084,
+          1.417,
+          -3.486
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "青花瓷与陶瓷展柜"
+    },
+    {
+      "id": "mortise_tenon_explode",
+      "title": "榫卯结构拆解",
+      "asset_id": "JoineryWorkshop",
+      "type": "object",
+      "start_frame": 82,
+      "end_frame": 178,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "006-joineryworkshop",
+      "teaching": "分开榫舌、肩部和卯槽侧壁，辨认接触面。",
+      "focus": {
+        "target": [
+          -7.2,
+          0.927,
+          1.6
+        ],
+        "position": [
+          -6.135,
+          1.566,
+          5.879
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "木作榫卯与斗拱"
+    },
+    {
+      "id": "mortise_tenon_assembly",
+      "title": "榫卯结构组装",
+      "asset_id": "JoineryWorkshop",
+      "type": "object",
+      "start_frame": 187,
+      "end_frame": 283,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "006-joineryworkshop",
+      "teaching": "让榫端沿插入方向回到卯口，核对装配顺序。",
+      "focus": {
+        "target": [
+          -7.2,
+          0.927,
+          1.6
+        ],
+        "position": [
+          -6.135,
+          1.566,
+          5.879
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "木作榫卯与斗拱"
+    },
+    {
+      "id": "dougong_layers",
+      "title": "斗拱结构分层",
+      "asset_id": "JoineryWorkshop",
+      "type": "object",
+      "start_frame": 292,
+      "end_frame": 388,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "006-joineryworkshop",
+      "teaching": "逐层观察承托块和垂直交错臂。",
+      "focus": {
+        "target": [
+          -7.2,
+          0.927,
+          1.6
+        ],
+        "position": [
+          -6.135,
+          1.566,
+          5.879
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "木作榫卯与斗拱"
+    },
+    {
+      "id": "scroll_unroll",
+      "title": "传统卷轴展开",
+      "asset_id": "LiteratiStudio",
+      "type": "object",
+      "start_frame": 397,
+      "end_frame": 493,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "006-literatistudio",
+      "teaching": "观察卷轴芯与展开幅面的位置变化。",
+      "focus": {
+        "target": [
+          7.45,
+          0.502,
+          3.611
+        ],
+        "position": [
+          8.44,
+          1.096,
+          7.644
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "竹简书卷与文房工作台"
+    },
+    {
+      "id": "timber_window",
+      "title": "传统格窗开合",
+      "asset_id": "TimberGateway",
+      "type": "object",
+      "start_frame": 502,
+      "end_frame": 598,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "006-timbergateway",
+      "teaching": "找到木格窗的边框、格栅与转轴。",
+      "focus": {
+        "target": [
+          0.0,
+          1.891,
+          0.15
+        ],
+        "position": [
+          2.632,
+          3.47,
+          9.547
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "中式门楼和庭院回廊"
+    },
+    {
+      "id": "pottery_process",
+      "title": "陶瓷成形观察",
+      "asset_id": "PorcelainVessels",
+      "type": "object",
+      "start_frame": 607,
+      "end_frame": 703,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "006-porcelainvessels",
+      "teaching": "用高度和轮廓变化讨论成形。模型演示不等同真实烧制。",
+      "focus": {
+        "target": [
+          11.1,
+          0.827,
+          -7.5
+        ],
+        "position": [
+          12.084,
+          1.417,
+          -3.486
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "青花瓷与陶瓷展柜"
+    },
+    {
+      "id": "wing_006_door",
+      "title": "玻璃门开合",
+      "asset_id": "wg-doors",
+      "asset_title": "入口玻璃滑门",
+      "hotspot_id": "wg-doors",
+      "start_frame": 723,
+      "end_frame": 819,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [
+        "LH_006_door_west",
+        "LH_006_door_east"
+      ],
+      "focus": {
+        "position": [
+          0,
+          1.78,
+          18.65
+        ],
+        "target": [
+          0,
+          2.2,
+          15.19
+        ]
+      },
+      "teaching": "观察两扇玻璃门沿导轨分开并复位。",
+      "steps": [
+        "播放滑门",
+        "观察两侧导轨",
+        "复原门扇"
+      ]
+    },
+    {
+      "id": "wing_006_ceramics",
+      "title": "陶瓷文化区结构演示",
+      "asset_id": "wg-ceramics",
+      "asset_title": "陶瓷文化区",
+      "hotspot_id": "wg-ceramics",
+      "start_frame": 831,
+      "end_frame": 927,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.750000000000002,
+          1.79,
+          -16.955
+        ],
+        "target": [
+          -8.750000000000002,
+          1.52,
+          -19.655
+        ]
+      },
+      "teaching": "观察圈足、肩腹、瓶颈、口沿及内外壁。蓝纹为原创教学演示纹样。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_006_painting",
+      "title": "中国绘画区结构演示",
+      "asset_id": "wg-painting",
+      "asset_title": "中国绘画区",
+      "hotspot_id": "wg-painting",
+      "start_frame": 939,
+      "end_frame": 1035,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.750000000000002,
+          1.79,
+          -16.955
+        ],
+        "target": [
+          8.750000000000002,
+          1.52,
+          -19.655
+        ]
+      },
+      "teaching": "观察空间构件及陈设，可在导览面板打开教学活动。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_006_paper",
+      "title": "印刷及造纸区结构演示",
+      "asset_id": "wg-paper",
+      "asset_title": "印刷及造纸区",
+      "hotspot_id": "wg-paper",
+      "start_frame": 1047,
+      "end_frame": 1143,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.750000000000002,
+          1.79,
+          -26.455
+        ],
+        "target": [
+          -8.750000000000002,
+          1.52,
+          -29.155
+        ]
+      },
+      "teaching": "观察空间构件及陈设，可在导览面板打开教学活动。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_006_furniture",
+      "title": "传统家具区结构演示",
+      "asset_id": "wg-furniture",
+      "asset_title": "传统家具区",
+      "hotspot_id": "wg-furniture",
+      "start_frame": 1155,
+      "end_frame": 1251,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.750000000000002,
+          1.79,
+          -26.455
+        ],
+        "target": [
+          8.750000000000002,
+          1.52,
+          -29.155
+        ]
+      },
+      "teaching": "观察空间构件及陈设，可在导览面板打开教学活动。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_006_weaving",
+      "title": "传统织造区结构演示",
+      "asset_id": "wg-weaving",
+      "asset_title": "传统织造区",
+      "hotspot_id": "wg-weaving",
+      "start_frame": 1263,
+      "end_frame": 1359,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.750000000000002,
+          1.79,
+          -35.955000000000005
+        ],
+        "target": [
+          -8.750000000000002,
+          1.52,
+          -38.655
+        ]
+      },
+      "teaching": "观察梭子横穿经线，踏板随阶段摆动，卷布轴在一个循环末端推进少量。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_006_guide_idle",
+      "title": "待机",
+      "asset_id": "wg-guide",
+      "asset_title": "文化讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1383,
+      "end_frame": 1431,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观察织机梭子穿过经线的方向，再去榫卯区查看原有木构装配。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    },
+    {
+      "id": "wing_006_guide_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "wg-guide",
+      "asset_title": "文化讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1440,
+      "end_frame": 1512,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观察织机梭子穿过经线的方向，再去榫卯区查看原有木构装配。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    },
+    {
+      "id": "wing_006_guide_point",
+      "title": "指引展区",
+      "asset_id": "wg-guide",
+      "asset_title": "文化讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1521,
+      "end_frame": 1581,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观察织机梭子穿过经线的方向，再去榫卯区查看原有木构装配。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    },
+    {
+      "id": "wing_006_guide_nod",
+      "title": "点头",
+      "asset_id": "wg-guide",
+      "asset_title": "文化讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1590,
+      "end_frame": 1630,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观察织机梭子穿过经线的方向，再去榫卯区查看原有木构装配。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    },
+    {
+      "id": "wing_006_guide_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "wg-guide",
+      "asset_title": "文化讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1639,
+      "end_frame": 1711,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观察织机梭子穿过经线的方向，再去榫卯区查看原有木构装配。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    },
+    {
+      "id": "wing_006_guide_finish",
+      "title": "结束讲解",
+      "asset_id": "wg-guide",
+      "asset_title": "文化讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1720,
+      "end_frame": 1768,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观察织机梭子穿过经线的方向，再去榫卯区查看原有木构装配。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    }
+  ],
+  "split_fbx": [
+    {
+      "file": "fbx/SE-SCENE-006-Final-Full.fbx",
+      "key": "Full",
+      "takes": [
+        "porcelain_rotate",
+        "mortise_tenon_explode",
+        "mortise_tenon_assembly",
+        "dougong_layers",
+        "scroll_unroll",
+        "timber_window",
+        "pottery_process",
+        "wing_006_door",
+        "wing_006_ceramics",
+        "wing_006_painting",
+        "wing_006_paper",
+        "wing_006_furniture",
+        "wing_006_weaving",
+        "wing_006_guide_idle",
+        "wing_006_guide_welcome",
+        "wing_006_guide_point",
+        "wing_006_guide_nod",
+        "wing_006_guide_speak",
+        "wing_006_guide_finish"
+      ],
+      "sha256": "ed8d6eb2d9e0034704d78e5a779c7367652184c95cce1f5081bd21feedcd050f",
+      "bytes": 14919840
+    },
+    {
+      "file": "fbx/SE-SCENE-006-Architecture.fbx",
+      "key": "Architecture",
+      "takes": [],
+      "sha256": "d840493e17d20457dfd5f60f962d972007c6afa39ecfb96c3da456a6e04a0dc3",
+      "bytes": 3160560
+    },
+    {
+      "file": "fbx/SE-SCENE-006-Exhibition.fbx",
+      "key": "Exhibition",
+      "takes": [],
+      "sha256": "452796cd67bc9730687b7e58014de811755c60ed5328724bcb034f2b2f87d263",
+      "bytes": 9981024
+    },
+    {
+      "file": "fbx/SE-SCENE-006-PorcelainVessels.fbx",
+      "key": "PorcelainVessels",
+      "takes": [
+        "porcelain_rotate",
+        "pottery_process"
+      ],
+      "sha256": "328c5fe5d2ce1fa84aace9c041023966307461cf68ba87834dbc60540ee0f887",
+      "bytes": 694992
+    },
+    {
+      "file": "fbx/SE-SCENE-006-JoineryWorkshop.fbx",
+      "key": "JoineryWorkshop",
+      "takes": [
+        "mortise_tenon_explode",
+        "mortise_tenon_assembly",
+        "dougong_layers"
+      ],
+      "sha256": "b05bb3ffa32345cb5f9817433a71de2cb47bff3d5dcd9af7867811509ede39ca",
+      "bytes": 714160
+    },
+    {
+      "file": "fbx/SE-SCENE-006-LiteratiStudio.fbx",
+      "key": "LiteratiStudio",
+      "takes": [
+        "scroll_unroll"
+      ],
+      "sha256": "d3da14115c4a352df29e69eeb525c61ea003f3b9ae47a287b4741c7e254a4520",
+      "bytes": 746560
+    },
+    {
+      "file": "fbx/SE-SCENE-006-TimberGateway.fbx",
+      "key": "TimberGateway",
+      "takes": [
+        "timber_window"
+      ],
+      "sha256": "e8db50523368216b129907bca058bacf2ab8b731f10166c941fce17e35cee940",
+      "bytes": 2392352
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "title": "入口序厅",
+      "position": [
+        0,
+        2.05,
+        21.35
+      ],
+      "target": [
+        0,
+        3.61,
+        15.51
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "title": "陶瓷文化区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -16.955
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -20.035
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_painting",
+      "title": "中国绘画区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -16.955
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -20.035
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "title": "印刷及造纸区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -26.455
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -29.535
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_furniture",
+      "title": "传统家具区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -26.455
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -29.535
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_weaving",
+      "title": "传统织造区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -35.955000000000005
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -39.035000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_liuchixiang",
+      "title": "家风廉政专题区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -35.955000000000005
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -39.035000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_folklore",
+      "title": "非遗民俗区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -45.455000000000005
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -48.535000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Digital",
+      "title": "综合文化实践区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -45.455000000000005
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -48.535000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "title": "中式庭院",
+      "position": [
+        -3.0,
+        1.85,
+        5.936478009196804
+      ],
+      "target": [
+        0.0,
+        1.8909999895095828,
+        0.1499999981509612
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_joinery",
+      "title": "榫卯工艺区",
+      "position": [
+        -10.2,
+        1.85,
+        3.775
+      ],
+      "target": [
+        -7.199999999999999,
+        0.927,
+        1.6
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_bronze",
+      "title": "青铜文化区",
+      "position": [
+        -10.3,
+        1.85,
+        -3.935000000000001
+      ],
+      "target": [
+        -7.300000000000001,
+        0.8267500001192093,
+        -5.800000000000001
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_calligraphy",
+      "title": "书法文化区",
+      "position": [
+        4.449999999999999,
+        1.85,
+        5.936
+      ],
+      "target": [
+        7.449999999999999,
+        0.502,
+        3.6105
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_architecture",
+      "title": "传统建筑区",
+      "position": [
+        -13.3,
+        1.85,
+        12.320000000000002
+      ],
+      "target": [
+        -10.3,
+        1.35,
+        10.260000000000002
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "title": "原馆及北翼俯视",
+      "position": [
+        54,
+        83,
+        80
+      ],
+      "target": [
+        0,
+        0,
+        -19.0
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Wing_Detail",
+      "title": "传统织造区特写",
+      "position": [
+        -7.900000000000002,
+        2.14,
+        -35.265
+      ],
+      "target": [
+        -8.750000000000002,
+        1.52,
+        -38.655
+      ],
+      "focal_length": 31
+    },
+    {
+      "name": "CAM_Wing_Guide",
+      "title": "文化讲解员",
+      "position": [
+        4.71,
+        1.6,
+        14.370000000000001
+      ],
+      "target": [
+        3.86,
+        1.25,
+        11.72
+      ],
+      "focal_length": 40
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        5.2,
+        30
+      ],
+      "position": [
+        -15.0,
+        2.6,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        5.2,
+        30
+      ],
+      "position": [
+        15.0,
+        2.6,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        12.75,
+        5.2,
+        0.38
+      ],
+      "position": [
+        -8.625,
+        2.6,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        12.75,
+        5.2,
+        0.38
+      ],
+      "position": [
+        8.625,
+        2.6,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_005",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        -2.48,
+        1.6,
+        -2.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_006",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        -2.48,
+        1.6,
+        0.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_007",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        -2.48,
+        1.6,
+        3.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_008",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        2.48,
+        1.6,
+        -2.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_009",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        2.48,
+        1.6,
+        0.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PavilionPost_010",
+      "size": [
+        0.38,
+        3.2,
+        0.38
+      ],
+      "position": [
+        2.48,
+        1.6,
+        3.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PorcelainVessels_011",
+      "size": [
+        3.28,
+        1.68,
+        0.91
+      ],
+      "position": [
+        11.1,
+        0.84,
+        -7.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_BronzeWare_012",
+      "size": [
+        2.75,
+        1.68,
+        0.93
+      ],
+      "position": [
+        -7.3,
+        0.84,
+        -5.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_LiteratiStudio_013",
+      "size": [
+        3.45,
+        1.5,
+        2.0
+      ],
+      "position": [
+        7.45,
+        0.75,
+        3.3
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_JoineryWorkshop_014",
+      "size": [
+        3.65,
+        2.6,
+        1.65
+      ],
+      "position": [
+        -7.2,
+        1.3,
+        1.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_015",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -10.3,
+        1.35,
+        9.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_016",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -10.3,
+        0.54,
+        10.610000000000001
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_LH_WingOuterSide-15.0",
+      "position": [
+        -15.0,
+        2.4,
+        -34.0
+      ],
+      "size": [
+        0.32,
+        4.8,
+        38
+      ]
+    },
+    {
+      "name": "COL_LH_WingOuterSide15.0",
+      "position": [
+        15.0,
+        2.4,
+        -34.0
+      ],
+      "size": [
+        0.32,
+        4.8,
+        38
+      ]
+    },
+    {
+      "name": "COL_LH_WingNorth",
+      "position": [
+        0,
+        2.4,
+        -53.0
+      ],
+      "size": [
+        30,
+        4.8,
+        0.31
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier0",
+      "position": [
+        0,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        9.15,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier-14.05",
+      "position": [
+        -14.05,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier14.05",
+      "position": [
+        14.05,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_LH_006_ceramics",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -20.035
+      ],
+      "size": [
+        4.45,
+        0.96,
+        1.55
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition0",
+      "position": [
+        -8.775,
+        1.65,
+        -24.5
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_006_painting",
+      "position": [
+        8.750000000000002,
+        0.45,
+        -20.035
+      ],
+      "size": [
+        4.2,
+        0.96,
+        1.15
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition1",
+      "position": [
+        8.775,
+        1.65,
+        -24.5
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_006_paper",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -29.535
+      ],
+      "size": [
+        4.6,
+        0.96,
+        1.7
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition2",
+      "position": [
+        -8.775,
+        1.65,
+        -34.0
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_furniture",
+      "position": [
+        8.750000000000002,
+        1.14,
+        -29.535
+      ],
+      "size": [
+        3.28,
+        2.3,
+        0.88
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition3",
+      "position": [
+        8.775,
+        1.65,
+        -34.0
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_weaving",
+      "position": [
+        -8.750000000000002,
+        1.02,
+        -39.035000000000004
+      ],
+      "size": [
+        3.27,
+        2.04,
+        1.49
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition4",
+      "position": [
+        -8.775,
+        1.65,
+        -43.5
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_liuchixiang-1",
+      "position": [
+        7.190000000000001,
+        1.19,
+        -39.035000000000004
+      ],
+      "size": [
+        0.28,
+        2.38,
+        4.01
+      ]
+    },
+    {
+      "name": "COL_LH_liuchixiang1",
+      "position": [
+        10.310000000000002,
+        1.19,
+        -39.035000000000004
+      ],
+      "size": [
+        0.28,
+        2.38,
+        4.01
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition5",
+      "position": [
+        8.775,
+        1.65,
+        -43.5
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_006_folklore",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -48.535000000000004
+      ],
+      "size": [
+        4.6,
+        0.96,
+        1.6
+      ]
+    },
+    {
+      "name": "COL_LH_LH_006_practice",
+      "position": [
+        8.750000000000002,
+        0.45,
+        -48.535000000000004
+      ],
+      "size": [
+        4,
+        0.96,
+        1.15
+      ]
+    }
+  ],
+  "fbx_reimport": {
+    "takes": [
+      "Take 001",
+      "porcelain_rotate",
+      "mortise_tenon_explode",
+      "mortise_tenon_assembly",
+      "dougong_layers",
+      "scroll_unroll",
+      "timber_window",
+      "pottery_process",
+      "wing_006_door",
+      "wing_006_ceramics",
+      "wing_006_painting",
+      "wing_006_paper",
+      "wing_006_furniture",
+      "wing_006_weaving",
+      "wing_006_guide_idle",
+      "wing_006_guide_welcome",
+      "wing_006_guide_point",
+      "wing_006_guide_nod",
+      "wing_006_guide_speak",
+      "wing_006_guide_finish"
+    ],
+    "mesh_count": 1387,
+    "uv_count": 1387,
+    "curve_count": 2,
+    "bounds_m": [
+      -15.3,
+      -0.2889999866485596,
+      -53.155,
+      15.3,
+      5.3,
+      21.875
+    ]
+  },
+  "glb_validation": {
+    "animations": {
+      "porcelain_rotate": {
+        "channels": 1,
+        "duration_seconds": 3.0
+      },
+      "mortise_tenon_explode": {
+        "channels": 4,
+        "duration_seconds": 4.0
+      },
+      "mortise_tenon_assembly": {
+        "channels": 4,
+        "duration_seconds": 4.0
+      },
+      "dougong_layers": {
+        "channels": 10,
+        "duration_seconds": 4.0
+      },
+      "scroll_unroll": {
+        "channels": 5,
+        "duration_seconds": 4.0
+      },
+      "timber_window": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "pottery_process": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_006_door": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_006_ceramics": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_006_painting": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_006_paper": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_006_furniture": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_006_weaving": {
+        "channels": 3,
+        "duration_seconds": 4.0
+      },
+      "wing_006_guide_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "wing_006_guide_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_006_guide_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "wing_006_guide_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "wing_006_guide_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_006_guide_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      }
+    },
+    "nodes": 1479,
+    "meshes": 1386,
+    "materials": 87,
+    "images": 41,
+    "pbr_materials": 87,
+    "bytes": 10600628
+  },
+  "motion_validation": {
+    "porcelain_rotate": {
+      "channels": 1,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "mortise_tenon_explode": {
+      "channels": 4,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "mortise_tenon_assembly": {
+      "channels": 4,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "dougong_layers": {
+      "channels": 10,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "scroll_unroll": {
+      "channels": 5,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "timber_window": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "pottery_process": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_006_door": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_006_ceramics": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_006_painting": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_006_paper": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_006_furniture": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_006_weaving": {
+      "channels": 3,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_006_guide_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "wing_006_guide_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_006_guide_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "wing_006_guide_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "wing_006_guide_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_006_guide_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    }
+  },
+  "mobile": {
+    "bytes": 9199796,
+    "textures_reduced": 35,
+    "desktop_texture_pixels": 59471360,
+    "mobile_texture_pixels": 17042432,
+    "geometry_profile": "same_meshes",
+    "max_texture_edge": 1024,
+    "file": "glb/SE-SCENE-006-Final-Mobile.glb",
+    "sha256": "40cec45eb1958e09ee3930a90e968b426ae58c944e95ef7af8c55e581aa58e17"
+  },
+  "final_art": {
+    "shaders": [
+      "ADV_M_Black",
+      "ADV_M_Brass",
+      "ADV_M_CeilingWarm",
+      "ADV_M_Oak",
+      "MAT_black_006",
+      "MAT_blue_006",
+      "MAT_board_01_006",
+      "MAT_board_02_006",
+      "MAT_board_03_006",
+      "MAT_board_04_006",
+      "MAT_board_05_006",
+      "MAT_board_06_006",
+      "MAT_board_07_006",
+      "MAT_board_08_006",
+      "MAT_board_09_006",
+      "MAT_board_10_006",
+      "MAT_board_11_006",
+      "MAT_board_12_006",
+      "MAT_board_13_006",
+      "MAT_board_14_006",
+      "MAT_board_15_006",
+      "MAT_board_16_006",
+      "MAT_board_17_006",
+      "MAT_board_18_006",
+      "MAT_board_19_006",
+      "MAT_board_20_006",
+      "MAT_board_21_006",
+      "MAT_board_22_006",
+      "MAT_board_23_006",
+      "MAT_board_24_006",
+      "MAT_brass_006",
+      "MAT_bronze_006",
+      "MAT_ceiling_006",
+      "MAT_clay_006",
+      "MAT_floor_006",
+      "MAT_green_006",
+      "MAT_hero_006",
+      "MAT_ink_006",
+      "MAT_light_006",
+      "MAT_orange_006",
+      "MAT_paper_006",
+      "MAT_porcelain_006",
+      "MAT_red_006",
+      "MAT_steel_006",
+      "MAT_stone_006",
+      "MAT_tile_006",
+      "MAT_timeline_006",
+      "MAT_wall_006",
+      "MAT_white_006",
+      "MAT_wood_006"
+    ],
+    "board_faces": [
+      "Board_01Face_0437",
+      "Board_02Face_0444",
+      "Board_03Face_0451",
+      "Board_04Face_0458",
+      "Board_05Face_0465",
+      "Board_06Face_0472",
+      "Board_07Face_0479",
+      "Board_08Face_0486",
+      "Board_09Face_0493",
+      "Board_10Face_0500",
+      "Board_11Face_0507",
+      "Board_12Face_0514",
+      "Board_13Face_0521",
+      "Board_14Face_0528",
+      "Board_15Face_0535",
+      "Board_16Face_0542",
+      "Board_17Face_0549",
+      "Board_18Face_0556",
+      "Board_19Face_0563",
+      "Board_20Face_0570",
+      "Board_21Face_0577",
+      "Board_22Face_0584",
+      "Board_23Face_0591",
+      "Board_24Face_0598"
+    ],
+    "featured_object": "PorcelainVessels",
+    "feature_bounds": {
+      "center": [
+        11.100000000000001,
+        0.8267500001192093,
+        -7.5
+      ],
+      "extent": [
+        3.2799999999999994,
+        1.6535000002384186,
+        0.9100000000000001
+      ]
+    },
+    "motion_changes": {}
+  },
+  "independent_fbx": [
+    {
+      "key": "LH_006_portal",
+      "file": "中文独立模型/入口系统_中华文化传承馆立体门头.fbx",
+      "sha256": "63347275c90ebc2b795f3a206fbd444ec0b8d2c41b4ed2e7b2fba3626d0eea23",
+      "bytes": 93440,
+      "takes": []
+    },
+    {
+      "key": "LH_006_doors",
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "sha256": "457fb2f96dd38aca3cac1ffe0772b6877562e9ade3132d5e03f9f2570f74e926",
+      "bytes": 91152,
+      "takes": [
+        "wing_006_door"
+      ]
+    },
+    {
+      "key": "LH_006_ceramics",
+      "file": "中文独立模型/陶瓷文化区.fbx",
+      "sha256": "95afbd9d6f753709781fd06f7942ce2c317a353d02a02fff852daa17ee50c212",
+      "bytes": 190976,
+      "takes": [
+        "wing_006_ceramics"
+      ]
+    },
+    {
+      "key": "LH_006_painting",
+      "file": "中文独立模型/中国绘画区.fbx",
+      "sha256": "e0ea97468156cfafce594235c4f6fb8fccb52435a3724b1667480c0a07ac4df8",
+      "bytes": 220208,
+      "takes": [
+        "wing_006_painting"
+      ]
+    },
+    {
+      "key": "LH_006_paper",
+      "file": "中文独立模型/印刷及造纸区.fbx",
+      "sha256": "8beb0da4e90ca4be1765d99bcb2a14b895c8189a0a7d76a650e6ddd05e61f2ea",
+      "bytes": 319136,
+      "takes": [
+        "wing_006_paper"
+      ]
+    },
+    {
+      "key": "LH_006_furniture",
+      "file": "中文独立模型/传统家具区.fbx",
+      "sha256": "24a1ae9f7cc28e2918c9e4f4553dccd3c17f58a1019f2b2afd899c2ea450ca0d",
+      "bytes": 295344,
+      "takes": [
+        "wing_006_furniture"
+      ]
+    },
+    {
+      "key": "LH_006_weaving",
+      "file": "中文独立模型/传统织造区.fbx",
+      "sha256": "1f0fd502afa9df1abc3d59191ead37fb4fe284d6cc5ff2c737a7c239dd57afb6",
+      "bytes": 443888,
+      "takes": [
+        "wing_006_weaving"
+      ]
+    },
+    {
+      "key": "LH_006_liuchixiang",
+      "file": "中文独立模型/家风廉政专题区.fbx",
+      "sha256": "b64fe36d9738b34040ab9b251118f88b7fb1359dcf2d88f7e0430b14059fff30",
+      "bytes": 584736,
+      "takes": []
+    },
+    {
+      "key": "LH_006_folklore",
+      "file": "中文独立模型/非遗民俗区.fbx",
+      "sha256": "660a25df0281cc6fd33a11b6b4ff22e0aea410bf4e1186bc4e6037d34311ec1b",
+      "bytes": 198448,
+      "takes": []
+    },
+    {
+      "key": "LH_006_practice",
+      "file": "中文独立模型/综合文化实践区.fbx",
+      "sha256": "92fdeb610e0e89e7c1890bb445ad5af3be6e26e112ebcb9db3259763ceb3d7de",
+      "bytes": 119280,
+      "takes": []
+    },
+    {
+      "key": "TimberGateway",
+      "file": "中文独立模型/中式庭院.fbx",
+      "sha256": "c0980536385e1efae53d1219948f89298e19e883c585ab862e8c3e163ac00403",
+      "bytes": 2392256,
+      "takes": [
+        "timber_window"
+      ]
+    },
+    {
+      "key": "JoineryWorkshop",
+      "file": "中文独立模型/榫卯工艺区.fbx",
+      "sha256": "c8330820383021a320cf096a591e65910bd0e6b9666c845ebc4e1b9b4f5cafae",
+      "bytes": 714160,
+      "takes": [
+        "mortise_tenon_explode",
+        "mortise_tenon_assembly",
+        "dougong_layers"
+      ]
+    },
+    {
+      "key": "PorcelainVessels",
+      "file": "中文独立模型/青花瓷教学陈列.fbx",
+      "sha256": "02d61d1825cb8e6e984bb141b7c84a25fa5b78a858453e50ac64cfef6def612e",
+      "bytes": 694912,
+      "takes": [
+        "porcelain_rotate",
+        "pottery_process"
+      ]
+    },
+    {
+      "key": "BronzeWare",
+      "file": "中文独立模型/青铜文化区.fbx",
+      "sha256": "470ac2498cb0d982c18efcde6042ee933b93068009a7e35086975bc03026a3dd",
+      "bytes": 501552,
+      "takes": []
+    },
+    {
+      "key": "LiteratiStudio",
+      "file": "中文独立模型/书法文化区.fbx",
+      "sha256": "02d5a0281dcb99b82027dc52de0f4dfe224344dc899665e2fbc6f180de2cb1b0",
+      "bytes": 746480,
+      "takes": [
+        "scroll_unroll"
+      ]
+    },
+    {
+      "key": "DigitalStation",
+      "file": "中文独立模型/传统建筑区.fbx",
+      "sha256": "b7f0a0c563e70647200797d6df17c7c14475fb480369612bc0b2f36d3c840bd3",
+      "bytes": 495424,
+      "takes": []
+    },
+    {
+      "key": "ADV_WingGuide006",
+      "file": "中文独立模型/数字人_文化讲解员.fbx",
+      "sha256": "c6ac9c727c1264773fc65c1776fc5b44d5a9d4e885e2b4185ada2749d22f4050",
+      "bytes": 690784,
+      "takes": [
+        "wing_006_guide_idle",
+        "wing_006_guide_welcome",
+        "wing_006_guide_point",
+        "wing_006_guide_nod",
+        "wing_006_guide_speak",
+        "wing_006_guide_finish"
+      ]
+    }
+  ],
+  "guide": {
+    "file": "model-source/SE-SCENE-006-Guide.ma",
+    "sha256": "63172dd14bfa482ac83729ddccfa43d7e7c33a4c253a0741baf82de95a2dac56",
+    "bytes": 453648
+  },
+  "footprint": {
+    "base_m2": 900,
+    "annex_m2": 1140,
+    "total_m2": 2040
+  }
+}

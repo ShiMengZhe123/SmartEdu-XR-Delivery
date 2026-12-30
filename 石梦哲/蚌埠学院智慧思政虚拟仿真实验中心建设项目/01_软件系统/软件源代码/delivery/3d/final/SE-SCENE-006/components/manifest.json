@@ -1,0 +1,199 @@
+{
+  "source": {
+    "file": "model-source/SE-SCENE-006-Final.ma",
+    "sha256": "59e8c2d0cda6caaf36652c094a81acdbc358ff358b3729fab7802e2fba11e6d0",
+    "bytes": 10472411
+  },
+  "exports": [
+    {
+      "key": "Architecture",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-006-Final-Architecture.fbx",
+      "glb": "components/SE-SCENE-006-Final-Architecture.glb",
+      "sha256": "2e8b3dffdb1d0f0ed81be5b1dadda8906d64a49ca3317d9bd3f57808807e061e",
+      "bytes": 2794896,
+      "glb_sha256": "617546337abe9e269baaaeea7d8719f732afcf4f4f3e2bf32356e38838455aac",
+      "glb_bytes": 2059672,
+      "reimport_meshes": 413,
+      "reimport_uv_meshes": 413,
+      "glb_meshes": 413,
+      "material_corrections": 9,
+      "historical_fbx": "delivery/3d/SE-SCENE-006-V3-candidate/fbx/SE-SCENE-006-Architecture.fbx"
+    },
+    {
+      "key": "Exhibition",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-006-Final-Exhibition.fbx",
+      "glb": "components/SE-SCENE-006-Final-Exhibition.glb",
+      "sha256": "03acb3e125237e921a71cd3615d6290f2ac0cf4658e7ea78f3ec7d468d72d6c2",
+      "bytes": 9693648,
+      "glb_sha256": "75310e08dee2ec1aeb00d76eb1cf25e4ecc8d915ec42070fcfcb9d7c7e031151",
+      "glb_bytes": 6705768,
+      "reimport_meshes": 919,
+      "reimport_uv_meshes": 919,
+      "glb_meshes": 584,
+      "material_corrections": 43,
+      "historical_fbx": "delivery/3d/SE-SCENE-006-V3-candidate/fbx/SE-SCENE-006-Exhibition.fbx"
+    },
+    {
+      "key": "Central",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-006-Final-Central.fbx",
+      "glb": "components/SE-SCENE-006-Final-Central.glb",
+      "sha256": "e37b153c13410b8ca2d1b9ff3801fd83c0c2892f713689782005f30315a50c7f",
+      "bytes": 3652256,
+      "glb_sha256": "751e1f72bdd8215fb2c5815706bc09d516721775cc6ddcd447495bad9e1d057b",
+      "glb_bytes": 3197980,
+      "reimport_meshes": 409,
+      "reimport_uv_meshes": 409,
+      "glb_meshes": 409,
+      "material_corrections": 19,
+      "historical_fbx": "delivery/3d/SE-SCENE-006-V3-candidate/fbx/SE-SCENE-006-Central.fbx"
+    },
+    {
+      "key": "TeachingBoards",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-006-Final-TeachingBoards.fbx",
+      "glb": "components/SE-SCENE-006-Final-TeachingBoards.glb",
+      "sha256": "09cea7884aed870ef9633baf5c88fd1b12c928f8cc796e1623fe9d93b9c25120",
+      "bytes": 3926816,
+      "glb_sha256": "f7b6e4194b4e0eb5a909a3d7182500e191ad062c7d2c4ac920afdcb64d93fc6a",
+      "glb_bytes": 3761996,
+      "reimport_meshes": 168,
+      "reimport_uv_meshes": 168,
+      "glb_meshes": 168,
+      "material_corrections": 27,
+      "historical_fbx": "delivery/3d/SE-SCENE-006-V3-candidate/fbx/SE-SCENE-006-TeachingBoards.fbx"
+    },
+    {
+      "key": "TimberGateway",
+      "origin": [
+        0,
+        0,
+        3.1
+      ],
+      "fbx": "components/SE-SCENE-006-Final-TimberGateway.fbx",
+      "glb": "components/SE-SCENE-006-Final-TimberGateway.glb",
+      "sha256": "381f26d55a8cd6839f84baf69c60748a7384984c7c11e739227b06a6bcee8683",
+      "bytes": 2368768,
+      "glb_sha256": "4c1704bb6034ca71cbc90e52cabab2362727afdddb7c1c6512aa1df93c821fe6",
+      "glb_bytes": 2031436,
+      "reimport_meshes": 255,
+      "reimport_uv_meshes": 255,
+      "glb_meshes": 255,
+      "material_corrections": 9,
+      "historical_fbx": "delivery/3d/SE-SCENE-006-V3-candidate/fbx/SE-SCENE-006-TimberGateway.fbx"
+    },
+    {
+      "key": "PorcelainVessels",
+      "origin": [
+        11.1,
+        0,
+        -7.5
+      ],
+      "fbx": "components/SE-SCENE-006-Final-PorcelainVessels.fbx",
+      "glb": "components/SE-SCENE-006-Final-PorcelainVessels.glb",
+      "sha256": "ed8e1f9e288765a39f962d7d8aaa1f7ddb2a24fe83cf58b4e218dffa996feacc",
+      "bytes": 658000,
+      "glb_sha256": "f18208ed567a4b2d42af93e89358c89cbfff213c0af8e591836417533f3e8841",
+      "glb_bytes": 586696,
+      "reimport_meshes": 24,
+      "reimport_uv_meshes": 24,
+      "glb_meshes": 24,
+      "material_corrections": 8,
+      "historical_fbx": "delivery/3d/SE-SCENE-006-V3-candidate/fbx/SE-SCENE-006-PorcelainVessels.fbx"
+    },
+    {
+      "key": "BronzeWare",
+      "origin": [
+        -7.3,
+        0,
+        -5.8
+      ],
+      "fbx": "components/SE-SCENE-006-Final-BronzeWare.fbx",
+      "glb": "components/SE-SCENE-006-Final-BronzeWare.glb",
+      "sha256": "9b59d1a576f2b927fabd3dad55e535769b17ec6772430450c11d732c6805b96e",
+      "bytes": 499968,
+      "glb_sha256": "cc8c2e6d33690e1dc7088783b00f4ee32b06ac1972caccd102ac78869e822ab9",
+      "glb_bytes": 435628,
+      "reimport_meshes": 26,
+      "reimport_uv_meshes": 26,
+      "glb_meshes": 26,
+      "material_corrections": 6,
+      "historical_fbx": "delivery/3d/SE-SCENE-006-V3-candidate/fbx/SE-SCENE-006-BronzeWare.fbx"
+    },
+    {
+      "key": "LiteratiStudio",
+      "origin": [
+        7.45,
+        0,
+        3.3
+      ],
+      "fbx": "components/SE-SCENE-006-Final-LiteratiStudio.fbx",
+      "glb": "components/SE-SCENE-006-Final-LiteratiStudio.glb",
+      "sha256": "019e984e06b94838217a16d5deaf74dca6f483a999aed7e8dde252e63bf31a5a",
+      "bytes": 711792,
+      "glb_sha256": "47f97e41536afc630a478b949974e09719e3f041ff47549239c21a887fa172f5",
+      "glb_bytes": 670720,
+      "reimport_meshes": 55,
+      "reimport_uv_meshes": 55,
+      "glb_meshes": 55,
+      "material_corrections": 9,
+      "historical_fbx": "delivery/3d/SE-SCENE-006-V3-candidate/fbx/SE-SCENE-006-LiteratiStudio.fbx"
+    },
+    {
+      "key": "JoineryWorkshop",
+      "origin": [
+        -7.2,
+        0,
+        1.6
+      ],
+      "fbx": "components/SE-SCENE-006-Final-JoineryWorkshop.fbx",
+      "glb": "components/SE-SCENE-006-Final-JoineryWorkshop.glb",
+      "sha256": "145d3e3a6fcaee883db1d4513ba876dfc5295cb163d57defafff29f6b6824954",
+      "bytes": 571440,
+      "glb_sha256": "d889b73928909fd097c213acaa0d0d0ee7fa9cbe18677a70ed9f00216295eaf6",
+      "glb_bytes": 519996,
+      "reimport_meshes": 34,
+      "reimport_uv_meshes": 34,
+      "glb_meshes": 34,
+      "material_corrections": 2,
+      "historical_fbx": "delivery/3d/SE-SCENE-006-V3-candidate/fbx/SE-SCENE-006-JoineryWorkshop.fbx"
+    },
+    {
+      "key": "DigitalStation",
+      "origin": [
+        -10.3,
+        0,
+        9.8
+      ],
+      "fbx": "components/SE-SCENE-006-Final-DigitalStation.fbx",
+      "glb": "components/SE-SCENE-006-Final-DigitalStation.glb",
+      "sha256": "07c325c8f4953eb3e638a721da7cd8aca312cff75709ba322d3bd06542658c82",
+      "bytes": 493840,
+      "glb_sha256": "e7344e7f568d774add68bd5c8bcad7e87d6fe53ad2f179177d450f7ab5ab8643",
+      "glb_bytes": 459212,
+      "reimport_meshes": 15,
+      "reimport_uv_meshes": 15,
+      "glb_meshes": 15,
+      "material_corrections": 4,
+      "historical_fbx": "delivery/3d/SE-SCENE-006-V3-candidate/fbx/SE-SCENE-006-DigitalStation.fbx"
+    }
+  ]
+}

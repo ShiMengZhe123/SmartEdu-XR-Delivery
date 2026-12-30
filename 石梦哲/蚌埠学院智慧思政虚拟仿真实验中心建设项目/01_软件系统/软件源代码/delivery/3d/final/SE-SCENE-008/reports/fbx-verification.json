@@ -1,0 +1,295 @@
+{
+  "passed": 17,
+  "results": [
+    {
+      "file": "fbx/SE-SCENE-008-Final-Full.fbx",
+      "takes": [
+        "Take 001",
+        "classroom_idle",
+        "classroom_walk",
+        "classroom_sit",
+        "classroom_stand",
+        "classroom_raise",
+        "classroom_talk",
+        "classroom_display",
+        "cr_doors"
+      ],
+      "mesh_count": 1673,
+      "uv_count": 1673,
+      "curve_count": 2,
+      "bounds_m": [
+        -14.3,
+        -0.27899999618530275,
+        -28.16,
+        14.3,
+        5.1000000000000005,
+        13.040000000000001
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-008-Architecture.fbx",
+      "takes": [],
+      "mesh_count": 404,
+      "uv_count": 404,
+      "curve_count": 0,
+      "bounds_m": [
+        -14.3,
+        -0.27899999618530275,
+        -28.16,
+        14.3,
+        5.1000000000000005,
+        13.040000000000001
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-008-Exhibition.fbx",
+      "takes": [],
+      "mesh_count": 1269,
+      "uv_count": 1269,
+      "curve_count": 0,
+      "bounds_m": [
+        -13.815,
+        0.0,
+        -26.68,
+        13.815,
+        4.811000001430512,
+        12.089000000953675
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-008-DigitalStation.fbx",
+      "takes": [
+        "Take 001",
+        "classroom_idle",
+        "classroom_walk",
+        "classroom_sit",
+        "classroom_stand",
+        "classroom_raise",
+        "classroom_talk"
+      ],
+      "mesh_count": 31,
+      "uv_count": 31,
+      "curve_count": 4,
+      "bounds_m": [
+        -10.845000000000002,
+        0.0,
+        6.179999980926514,
+        -5.869999980926514,
+        2.7,
+        7.92
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-008-TeachingPodium.fbx",
+      "takes": [
+        "Take 001",
+        "classroom_display"
+      ],
+      "mesh_count": 71,
+      "uv_count": 71,
+      "curve_count": 6,
+      "bounds_m": [
+        -7.275,
+        0.0,
+        -9.375,
+        7.275,
+        3.9960000014305117,
+        -5.825
+      ]
+    },
+    {
+      "file": "中文独立模型/教学设施_智能课桌与人体工学座椅.fbx",
+      "takes": [],
+      "mesh_count": 19,
+      "uv_count": 19,
+      "curve_count": 0,
+      "bounds_m": [
+        -6.979999961853028,
+        0.0,
+        -4.71,
+        -5.820000038146973,
+        1.128400011062622,
+        -3.4739999999999998
+      ]
+    },
+    {
+      "file": "中文独立模型/教学设施_多功能教师讲台.fbx",
+      "takes": [
+        "Take 001",
+        "classroom_display"
+      ],
+      "mesh_count": 71,
+      "uv_count": 71,
+      "curve_count": 6,
+      "bounds_m": [
+        -7.275,
+        0.0,
+        -9.375,
+        7.275,
+        3.9960000014305117,
+        -5.825
+      ]
+    },
+    {
+      "file": "中文独立模型/研讨系统_模块化研讨桌.fbx",
+      "takes": [],
+      "mesh_count": 68,
+      "uv_count": 68,
+      "curve_count": 0,
+      "bounds_m": [
+        8.385,
+        0.0,
+        2.7439999999999998,
+        11.115,
+        1.2385000038146974,
+        5.695999999999999
+      ]
+    },
+    {
+      "file": "中文独立模型/数字人_课堂教学技术角色.fbx",
+      "takes": [
+        "Take 001",
+        "classroom_idle",
+        "classroom_walk",
+        "classroom_sit",
+        "classroom_stand",
+        "classroom_raise",
+        "classroom_talk"
+      ],
+      "mesh_count": 31,
+      "uv_count": 31,
+      "curve_count": 4,
+      "bounds_m": [
+        -10.845000000000002,
+        0.0,
+        6.179999980926514,
+        -5.869999980926514,
+        2.7,
+        7.92
+      ]
+    },
+    {
+      "file": "中文独立模型/沉浸式思政课堂立体门头.fbx",
+      "takes": [],
+      "mesh_count": 5,
+      "uv_count": 5,
+      "curve_count": 0,
+      "bounds_m": [
+        -2.57,
+        0.0,
+        12.02,
+        2.57,
+        4.515,
+        13.040000000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/入口玻璃滑门.fbx",
+      "takes": [
+        "Take 001",
+        "cr_doors"
+      ],
+      "mesh_count": 12,
+      "uv_count": 12,
+      "curve_count": 2,
+      "bounds_m": [
+        -2.0955000000000004,
+        0.03,
+        12.030999999046326,
+        2.0955000000000004,
+        3.013000001907349,
+        12.089000000953675
+      ]
+    },
+    {
+      "file": "中文独立模型/270度环形教学屏.fbx",
+      "takes": [],
+      "mesh_count": 80,
+      "uv_count": 80,
+      "curve_count": 0,
+      "bounds_m": [
+        -13.55,
+        0.0,
+        -26.68,
+        -5.15,
+        3.14,
+        -20.22713623046875
+      ]
+    },
+    {
+      "file": "中文独立模型/虚拟实践工作站.fbx",
+      "takes": [],
+      "mesh_count": 18,
+      "uv_count": 18,
+      "curve_count": 0,
+      "bounds_m": [
+        -3.775,
+        0.0,
+        -25.46,
+        3.775,
+        1.405,
+        -21.14
+      ]
+    },
+    {
+      "file": "中文独立模型/多屏教师控制台.fbx",
+      "takes": [],
+      "mesh_count": 42,
+      "uv_count": 42,
+      "curve_count": 0,
+      "bounds_m": [
+        6.65,
+        0.0,
+        -25.17,
+        12.15,
+        1.455,
+        -24.03
+      ]
+    },
+    {
+      "file": "中文独立模型/独立学习工位与耳机.fbx",
+      "takes": [],
+      "mesh_count": 30,
+      "uv_count": 30,
+      "curve_count": 0,
+      "bounds_m": [
+        -12.375,
+        0.0,
+        -9.065000000000001,
+        -10.885,
+        1.3800000000000001,
+        -4.655
+      ]
+    },
+    {
+      "file": "中文独立模型/数字教学教材资源架.fbx",
+      "takes": [],
+      "mesh_count": 67,
+      "uv_count": 67,
+      "curve_count": 0,
+      "bounds_m": [
+        -13.234499998092652,
+        1.4210854715202004e-16,
+        -11.585,
+        -10.445500001907348,
+        2.2,
+        -11.195
+      ]
+    },
+    {
+      "file": "中文独立模型/教学成果展示墙.fbx",
+      "takes": [],
+      "mesh_count": 9,
+      "uv_count": 9,
+      "curve_count": 0,
+      "bounds_m": [
+        13.13,
+        1.0550000000000002,
+        -9.36,
+        13.57,
+        2.59,
+        -5.16
+      ]
+    }
+  ]
+}

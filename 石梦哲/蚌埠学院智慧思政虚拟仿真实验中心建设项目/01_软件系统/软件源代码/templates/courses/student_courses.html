@@ -1,0 +1,49 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}我的课程 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/courses.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading teaching-page-heading">
+    <div>
+      <p class="section-index">学生学习中心</p>
+      <h1>我的课程</h1>
+      <p>这里只显示已发布、且与你所在班级完成授权的课程。</p>
+    </div>
+    <a class="button button-secondary" href="{% url 'courses:student_class_list' %}">按班级查看</a>
+  </header>
+
+  {% if courses %}
+    <div class="course-card-grid">
+      {% for course in courses %}
+        <article class="course-card">
+          <a class="course-cover" href="{{ course.get_absolute_url }}">
+            {% if course.cover %}
+              <img src="{% url 'courses:course_cover' course.pk %}" alt="">
+            {% else %}
+              <span class="course-cover-placeholder"><svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-book"></use></svg>{{ course.title|slice:":1" }}</span>
+            {% endif %}
+            <span class="course-status course-status-published">已发布</span>
+          </a>
+          <div class="course-card-body">
+            <p class="course-kicker">{{ course.chapters.count }} 个章节 · {{ course.resources.count }} 个资源</p>
+            <h2><a href="{{ course.get_absolute_url }}">{{ course.title }}</a></h2>
+            <p>{{ course.description|default:"课程简介待补充。"|truncatechars:82 }}</p>
+            <div class="course-card-meta"><span>{{ course.teacher.display_name|default:course.teacher.username }}</span></div>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="course-empty-state">
+      <svg class="empty-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-book"></use></svg>
+      <h2>暂无可学习课程</h2>
+      <p>课程需通过管理员审核发布，并授权给你所在的班级。</p>
+      <a class="button button-secondary" href="{% url 'courses:student_class_list' %}">查看我的班级</a>
+    </section>
+  {% endif %}
+{% endblock %}

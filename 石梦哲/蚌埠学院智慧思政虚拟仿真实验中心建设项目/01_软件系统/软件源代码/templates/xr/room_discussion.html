@@ -1,0 +1,27 @@
+{% load static %}
+<details data-room-discussion data-endpoint="{% url 'xr:room_discussion' 'ROOM' %}"
+         data-worklet="{% static 'js/xr-discussion-pcm.js' %}">
+  <summary>语音研讨与纪要</summary>
+  <p data-discussion-status role="status">加入房间后可参与研讨。</p>
+  <div data-discussion-host hidden>
+    <label>研讨主题 <input type="text" maxlength="140" data-discussion-title></label>
+    <button type="button" class="button button-secondary" data-discussion-start>开始研讨</button>
+    <button type="button" class="button button-secondary" data-discussion-finish hidden>结束研讨并生成纪要</button>
+    <label data-discussion-archive-picker hidden>本房间已归档纪要 <select data-discussion-archives></select></label>
+    <a data-discussion-archive-download hidden>下载所选归档</a>
+  </div>
+  <div data-discussion-live hidden>
+    <p data-discussion-topic></p>
+    <p>同意后只采集本设备未静音的麦克风。原始音频不入库，房间成员可见实时转写，主持人可导出文字。</p>
+    <button type="button" class="button button-secondary" data-discussion-consent>同意并记录我的发言</button>
+  </div>
+  <ol data-discussion-timeline aria-live="polite" aria-relevant="additions"
+      style="max-height:14rem;overflow:auto"></ol>
+  <div data-discussion-review hidden>
+    <label>纪要草稿 <textarea rows="8" maxlength="24000" data-discussion-draft></textarea></label>
+    <p>请核对识别用词、发言归属和实际决定，再归档。发言原始转写单独附在导出文件中。</p>
+    <button type="button" class="button button-secondary" data-discussion-compose>从发言重新生成</button>
+    <button type="button" class="button button-secondary" data-discussion-save>保存校对</button>
+    <button type="button" class="button button-secondary" data-discussion-archive>确认归档</button>
+  </div>
+</details>

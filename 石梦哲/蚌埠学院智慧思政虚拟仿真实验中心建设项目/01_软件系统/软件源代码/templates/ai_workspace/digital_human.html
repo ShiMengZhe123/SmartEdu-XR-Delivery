@@ -1,0 +1,76 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}数字人预览 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/ai-workspace.css' %}?v=20261202">
+  <link rel="stylesheet" href="{% static 'css/digital-human.css' %}">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "{% static 'vendor/three/build/three.module.js' %}",
+        "three/addons/": "{% static 'vendor/three/examples/jsm/' %}"
+      }
+    }
+  </script>
+{% endblock %}
+
+{% block account_content %}
+  {% if not embedded %}
+  <header class="ai-heading">
+    <div>
+      <p class="section-index">数字人教学助手 · 动画预览</p>
+      <h1>{{ profile.name }}</h1>
+      <p>查看原创教学角色的待机、行走、讲解和口型动作。</p>
+    </div>
+    <a class="button button-secondary" href="{% url 'ai_workspace:home' %}">返回 AI 教学助手</a>
+  </header>
+  {% endif %}
+
+  <section class="digital-human-layout">
+    <div class="digital-human-viewport">
+      <canvas data-digital-human-canvas aria-label="原创数字人三维预览"></canvas>
+      <div class="digital-human-loading" data-digital-human-loading>正在加载数字人模型与骨骼动画</div>
+    </div>
+    <aside class="ai-panel digital-human-controls">
+      <h2>动画控制</h2>
+      <div class="digital-human-buttons">
+        <button class="button button-secondary" type="button" data-human-clip="idle">待机</button>
+        <button class="button button-secondary" type="button" data-human-clip="walk">行走</button>
+        <button class="button button-secondary" type="button" data-human-clip="talk">讲解</button>
+        <button class="button button-secondary" type="button" data-human-clip="lip_flap">口型</button>
+      </div>
+      <p class="ai-muted" data-human-status role="status" aria-live="polite">模型尚未加载</p>
+      <p class="ai-muted">此处提供动作预览。场馆问答可使用已安装的普通话音色朗读。</p>
+      {% if not embedded %}
+      <details>
+        <summary>普通话录音引导</summary>
+        <p>请确认录音人授权，在安静环境中使用自然语速，停顿后再读下一句。录完先试听，确认声音清楚、音量稳定。</p>
+        <ol>
+          <li>欢迎来到思政教育教学中心。请先观察展品，再记录它的名称和出处。</li>
+          <li>这两份材料有什么共同点？请说出一条依据，并标注你找到它的位置。</li>
+          <li>请将三张卡片按时间顺序排列。完成后，检查第二张和第三张的位置。</li>
+          <li>今天的研讨到这里。下一次，我们将比较不同资料对同一事件的描述。</li>
+        </ol>
+      </details>
+      <section data-voice-sample aria-label="普通话样本试听">
+        <h3>普通话样本试听</h3>
+        <p>选择本人或已获许可的样本。录音和选取的文件仅在当前浏览器试听。</p>
+        <label><input type="checkbox" data-sample-consent> 我已获得录音人许可</label>
+        <p><label>选择音频文件 <input type="file" accept="audio/*" data-sample-file disabled></label></p>
+        <button type="button" class="button button-secondary" data-sample-record disabled>开始录音</button>
+        <button type="button" class="button button-secondary" data-sample-clear disabled>清除样本</button>
+        <p data-sample-status role="status"></p>
+        <audio data-sample-playback controls hidden></audio>
+      </section>
+      {% endif %}
+    </aside>
+  </section>
+  <div data-digital-human-runtime-url="{{ runtime_url }}"></div>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/digital-human-preview.js' %}" type="module"></script>
+  {% if not embedded %}<script src="{% static 'js/digital-human-sample.js' %}" defer></script>{% endif %}
+{% endblock %}

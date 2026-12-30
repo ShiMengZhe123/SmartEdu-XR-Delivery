@@ -1,0 +1,34 @@
+<div class="party-space" data-party-space hidden>
+  <div class="party-space-markers" data-space-markers></div>
+  <div class="party-space-line" data-space-line hidden aria-hidden="true"></div>
+  <article class="party-space-card" data-space-card hidden aria-label="展品信息"></article>
+  <dialog class="party-space-reader" data-space-reader></dialog>
+</div>
+<section class="party-history" data-party-history hidden aria-label="展馆导览">
+  <div class="party-history-bar">
+    <span data-ph-current>入口序厅</span>
+    <button type="button" data-ph-panel="map">地图</button>
+    <button type="button" data-ph-panel="exhibits">展品</button>
+    <button type="button" data-ph-panel="guide">讲解</button>
+    <button type="button" data-ph-panel="study">任务</button>
+    <button type="button" data-ph-home>入口</button>
+    <button type="button" data-motion-global aria-pressed="false" hidden>暂停全部动画</button>
+    <label class="party-history-quality">
+      <span>画质</span>
+      <select data-ph-quality>
+        <option value="auto">自动</option>
+        <option value="light">流畅</option>
+        <option value="sharp">清晰</option>
+      </select>
+    </label>
+    <button type="button" data-ph-fullscreen>全屏</button>
+  </div>
+  <section class="party-history-panel" data-ph-content hidden>
+    <div class="party-history-panel-heading">
+      <h2 data-ph-heading></h2>
+      <button type="button" data-ph-close aria-label="退出当前交互">关闭</button>
+    </div>
+    <div data-ph-body></div>
+  </section>
+  <p class="party-history-announcement" data-ph-announcement role="status"></p>
+</section>

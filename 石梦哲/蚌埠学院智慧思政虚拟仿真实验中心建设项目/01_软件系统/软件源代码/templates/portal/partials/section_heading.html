@@ -1,0 +1,9 @@
+<div class="public-section-heading">
+  <p class="public-section-index">{{ eyebrow }}</p>
+  <div>
+    <h2{% if heading_id %} id="{{ heading_id }}"{% endif %}>{{ title }}</h2>
+    {% if description %}
+      <p>{{ description }}</p>
+    {% endif %}
+  </div>
+</div>

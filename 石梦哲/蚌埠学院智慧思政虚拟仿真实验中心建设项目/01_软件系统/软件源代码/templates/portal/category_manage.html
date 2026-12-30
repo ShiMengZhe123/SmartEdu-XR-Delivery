@@ -1,0 +1,226 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ page_title }} | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/category-management.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="category-page-heading">
+    <div>
+      <p class="section-index">门户内容结构</p>
+      <h1>栏目管理</h1>
+      <p>维护门户导航的层级、排序和显示状态。隐藏上级栏目后，其下级栏目也不会在门户公开显示。</p>
+    </div>
+    <a class="button button-primary" href="{% url 'portal:category_create' %}">
+      <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-plus"></use></svg>
+      新建一级栏目
+    </a>
+  </header>
+
+  <div class="category-workspace">
+    <aside class="category-tree-panel" aria-labelledby="category-tree-title">
+      <div class="tree-panel-heading">
+        <div>
+          <p class="section-index">栏目结构</p>
+          <h2 id="category-tree-title">全部栏目</h2>
+        </div>
+        <span>{{ category_count }} 项</span>
+      </div>
+
+      <form method="get" class="category-search" aria-label="栏目搜索和筛选">
+        <label for="category-query">搜索栏目</label>
+        <div class="category-search-row">
+          <input id="category-query" class="form-input" type="search" name="q" value="{{ query }}" placeholder="名称或标识">
+          <button class="tree-search-button" type="submit" aria-label="搜索栏目">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-search"></use></svg>
+          </button>
+        </div>
+        <label for="category-status">显示状态</label>
+        <select id="category-status" class="form-input" name="status">
+          <option value="">全部状态</option>
+          <option value="visible" {% if status_filter == "visible" %}selected{% endif %}>公开显示</option>
+          <option value="hidden" {% if status_filter == "hidden" %}selected{% endif %}>已隐藏</option>
+        </select>
+        <div class="category-filter-actions">
+          <button class="button button-primary button-small" type="submit">筛选</button>
+          <a class="text-button" href="{% url 'portal:category_manage' %}">重置</a>
+        </div>
+      </form>
+
+      <div class="category-summary">
+        <span>显示 {{ visible_count }}</span>
+        <span>隐藏 {{ hidden_count }}</span>
+      </div>
+
+      <nav class="category-tree" aria-label="栏目层级">
+        {% if filter_mode %}
+          <div class="category-filter-results">
+            {% for item in category_results %}
+              <a href="?selected={{ item.category.pk }}" class="{% if selected_category.pk == item.category.pk %}is-selected{% endif %}">
+                <strong>{{ item.category.name }}</strong>
+                <span>{{ item.path }}</span>
+              </a>
+            {% empty %}
+              <p class="tree-empty">没有符合条件的栏目。</p>
+            {% endfor %}
+          </div>
+        {% else %}
+          {% include "portal/partials/category_tree_nodes.html" with nodes=category_tree %}
+        {% endif %}
+      </nav>
+    </aside>
+
+    <section class="category-editor-panel" aria-labelledby="category-editor-title">
+      {% if category_form %}
+        <div class="category-panel-heading">
+          <div>
+            <p class="section-index">{% if form_mode == "create" %}新建栏目{% else %}编辑栏目{% endif %}</p>
+            <h2 id="category-editor-title">{{ page_title }}</h2>
+          </div>
+          {% if selected_category %}
+            <a class="text-button" href="?selected={{ selected_category.pk }}">取消编辑</a>
+          {% else %}
+            <a class="text-button" href="{% url 'portal:category_manage' %}">返回栏目列表</a>
+          {% endif %}
+        </div>
+
+        <form method="post" class="category-form" novalidate
+              data-slug-url="{% url 'portal:category_validate_slug' %}"
+              data-exclude-id="{{ category_form.instance.pk|default:'' }}">
+          {% csrf_token %}
+          {% if category_form.non_field_errors %}
+            <div class="form-alert" role="alert">
+              {% for error in category_form.non_field_errors %}<p>{{ error }}</p>{% endfor %}
+            </div>
+          {% endif %}
+
+          <div class="category-form-grid">
+            <div class="form-row">
+              <label for="{{ category_form.name.id_for_label }}">{{ category_form.name.label }}</label>
+              {{ category_form.name }}
+              {% for error in category_form.name.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+            </div>
+            <div class="form-row">
+              <label for="{{ category_form.slug.id_for_label }}">{{ category_form.slug.label }}</label>
+              {{ category_form.slug }}
+              <p class="field-help" id="slug-help">{{ category_form.slug.help_text }}</p>
+              <p class="field-feedback" id="slug-feedback" aria-live="polite"></p>
+              {% for error in category_form.slug.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+            </div>
+            <div class="form-row">
+              <label for="{{ category_form.parent.id_for_label }}">{{ category_form.parent.label }}</label>
+              {{ category_form.parent }}
+              <p class="field-help">最多支持三级栏目。</p>
+              {% for error in category_form.parent.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+            </div>
+            <div class="form-row visibility-field">
+              <label class="checkbox-label" for="{{ category_form.is_visible.id_for_label }}">
+                {{ category_form.is_visible }}
+                在门户导航中公开显示
+              </label>
+              {% for error in category_form.is_visible.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="{{ category_form.description.id_for_label }}">{{ category_form.description.label }}</label>
+            {{ category_form.description }}
+            {% for error in category_form.description.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+          </div>
+          <div class="form-actions">
+            <button class="button button-primary" type="submit">
+              {% if form_mode == "create" %}创建栏目{% else %}保存修改{% endif %}
+            </button>
+          </div>
+        </form>
+      {% elif selected_category %}
+        <div class="category-panel-heading">
+          <div>
+            <p class="section-index">栏目详情</p>
+            <h2 id="category-editor-title">{{ selected_category.name }}</h2>
+          </div>
+          <span class="state-pill {% if selected_category.is_visible %}state-active{% else %}state-inactive{% endif %}">
+            {% if selected_category.is_visible %}公开显示{% else %}已隐藏{% endif %}
+          </span>
+        </div>
+        <p class="category-description">
+          {{ selected_category.description|default:"该栏目尚未填写说明。" }}
+        </p>
+        <dl class="category-facts">
+          <div><dt>栏目标识</dt><dd>{{ selected_category.slug }}</dd></div>
+          <div><dt>上级栏目</dt><dd>{{ selected_category.parent.name|default:"一级栏目" }}</dd></div>
+          <div><dt>所在层级</dt><dd>第 {{ selected_depth }} 级</dd></div>
+          <div><dt>子栏目</dt><dd>{{ selected_category.children.count }} 项</dd></div>
+        </dl>
+        <div class="category-actions">
+          <a class="button button-primary button-small" href="{% url 'portal:category_edit' selected_category.pk %}">编辑栏目</a>
+          {% if selected_depth < 3 %}
+            <a class="button button-secondary button-small" href="{% url 'portal:category_create' %}?parent={{ selected_category.pk }}">新建子栏目</a>
+          {% endif %}
+          <form method="post" action="{% url 'portal:category_move' selected_category.pk %}">
+            {% csrf_token %}
+            <input type="hidden" name="direction" value="up">
+            <button class="button button-secondary button-small" type="submit">上移</button>
+          </form>
+          <form method="post" action="{% url 'portal:category_move' selected_category.pk %}">
+            {% csrf_token %}
+            <input type="hidden" name="direction" value="down">
+            <button class="button button-secondary button-small" type="submit">下移</button>
+          </form>
+          <form method="post" action="{% url 'portal:category_toggle_visibility' selected_category.pk %}"
+                onsubmit="return confirm('{% if selected_category.is_visible %}确认隐藏该栏目吗？隐藏后栏目及其子栏目不会在门户公开显示。{% else %}确认显示该栏目吗？{% endif %}');">
+            {% csrf_token %}
+            <button class="button button-secondary button-small" type="submit">
+              {% if selected_category.is_visible %}隐藏栏目{% else %}显示栏目{% endif %}
+            </button>
+          </form>
+          {% if not selected_has_children %}
+            <form method="post" action="{% url 'portal:category_delete' selected_category.pk %}"
+                  onsubmit="return confirm('确认删除该栏目吗？此操作不可撤销。');">
+              {% csrf_token %}
+              <button class="button danger-button button-small" type="submit">删除栏目</button>
+            </form>
+          {% else %}
+            <span class="protected-delete">存在子栏目，暂不可删除</span>
+          {% endif %}
+        </div>
+      {% else %}
+        <div class="category-editor-empty">
+          <svg class="empty-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-grid"></use></svg>
+          <h2 id="category-editor-title">选择一个栏目开始管理</h2>
+          <p>从左侧栏目树选择栏目，或先创建一级栏目。</p>
+          <a class="button button-primary" href="{% url 'portal:category_create' %}">新建一级栏目</a>
+        </div>
+      {% endif %}
+    </section>
+  </div>
+
+  <section class="category-audit-panel">
+    <div class="category-panel-heading">
+      <div>
+        <p class="section-index">操作记录</p>
+        <h2>最近栏目操作</h2>
+      </div>
+    </div>
+    {% if recent_category_actions %}
+      <div class="category-audit-list">
+        {% for entry in recent_category_actions %}
+          <article>
+            <time>{{ entry.created_at|date:"Y年n月j日 H:i" }}</time>
+            <strong>{{ entry.category_name }}</strong>
+            <span>{{ entry.get_action_display }}</span>
+            <p>{{ entry.summary }}</p>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="tree-empty">暂无栏目操作记录。</p>
+    {% endif %}
+  </section>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/category-management.js' %}" defer></script>
+{% endblock %}

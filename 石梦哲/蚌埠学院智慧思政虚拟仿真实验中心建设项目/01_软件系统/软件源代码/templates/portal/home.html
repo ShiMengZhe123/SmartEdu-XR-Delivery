@@ -1,0 +1,178 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}SmartEdu | 智慧思政教育教学中心平台{% endblock %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{% static 'css/public-portal.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="w03-hero" aria-labelledby="hero-title">
+  <div class="w03-hero-copy">
+    <p class="eyebrow">开放 · 融合 · 创新</p>
+    <h1 id="hero-title">在知识与实践之间，<br>打开更大的学习场域。</h1>
+    <p class="w03-hero-summary">
+      SmartEdu 汇集学院资讯、教学资源与虚拟仿真实训，
+      连接课堂学习、内容建设与教学服务，让每一次学习都更接近实践。
+    </p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="{{ account_cta_url }}">{{ account_cta_label }}</a>
+      <a class="hero-text-link" href="#resources">浏览教学资源</a>
+    </div>
+    <dl class="hero-service-points">
+      <div>
+        <dt>学院资讯</dt>
+        <dd>了解校园动态与重要通知</dd>
+      </div>
+      <div>
+        <dt>教学资源</dt>
+        <dd>连接课程学习与实践素材</dd>
+      </div>
+      <div>
+        <dt>虚拟实训</dt>
+        <dd>拓展沉浸式学习场景</dd>
+      </div>
+    </dl>
+  </div>
+  <figure class="w03-hero-visual">
+    <img src="{% static 'img/portal-hero.svg' %}" alt="学院数字教学空间概念插画">
+    <figcaption>开放融合的数字学习空间</figcaption>
+    <div class="hero-visual-index" aria-hidden="true">01</div>
+  </figure>
+</section>
+
+<section class="role-entry-section" id="services" aria-labelledby="role-entry-title">
+  {% include "portal/partials/section_heading.html" with eyebrow="服务入口" title="进入你的专属空间" description="统一身份认证将根据账号角色自动进入对应工作台。" heading_id="role-entry-title" %}
+  <div class="role-entry-grid">
+    {% for entry in role_entries %}
+      {% include "portal/partials/role_entry_card.html" with entry=entry %}
+    {% endfor %}
+  </div>
+  {% if request.user.is_authenticated %}
+    <div class="signed-in-note">
+      <span>当前身份</span>
+      <strong>{{ current_role_label }}</strong>
+      <a href="{{ current_workspace_url }}">进入我的工作台</a>
+    </div>
+  {% else %}
+    <p class="role-entry-note">
+      四个入口使用同一个 SmartEdu 登录页。系统会根据账号角色打开对应工作台，
+      前端不能自行选择或提升权限。
+    </p>
+  {% endif %}
+</section>
+
+<section class="public-content-section" id="news" aria-labelledby="news-title">
+  {% include "portal/partials/section_heading.html" with eyebrow="学院资讯" title="新闻与公告" description="集中呈现学院动态、教学成果与重要通知。" heading_id="news-title" %}
+  <div class="news-layout">
+    <div class="news-feature">
+      {% if news_items %}
+        {% for item in news_items %}
+          <article class="news-feature-item">
+            <p>{{ item.category.name }} · {{ item.published_at|date:"Y年n月j日" }}</p>
+            <h3><a href="{{ item.get_absolute_url }}">{{ item.title }}</a></h3>
+            <p>{{ item.summary }}</p>
+          </article>
+        {% endfor %}
+      {% else %}
+        {% include "portal/partials/empty_state.html" with class_name="empty-state-large" status="内容建设中" title="新闻资讯即将上线" description="正式新闻发布后，将在这里展示学院要闻、教学动态与校园故事。" %}
+      {% endif %}
+    </div>
+
+    <aside class="notice-panel" id="notices" aria-labelledby="notice-title">
+      <div class="notice-heading">
+        <div>
+          <p class="public-section-index">通知公告</p>
+          <h2 id="notice-title">重要信息</h2>
+        </div>
+        <span class="channel-status">{% if notice_items %}{{ notice_items|length }} 条{% else %}待发布{% endif %}</span>
+      </div>
+      {% if notice_items %}
+        <ul class="notice-list">
+          {% for item in notice_items %}
+            <li>
+              <time>{{ item.published_at|date:"m.d" }}</time>
+              <a href="{{ item.get_absolute_url }}">{{ item.title }}</a>
+            </li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        {% include "portal/partials/empty_state.html" with class_name="empty-state-compact" status="暂无公告" title="通知频道正在准备" description="正式通知将通过审核后在此统一发布。" %}
+      {% endif %}
+    </aside>
+  </div>
+</section>
+
+<section class="public-content-section resource-section" id="resources" aria-labelledby="resource-title">
+  {% include "portal/partials/section_heading.html" with eyebrow="教学资源" title="让优质内容触手可及" description="围绕课程学习、实践教学与自主学习，逐步汇集经审核发布的教学内容。" heading_id="resource-title" %}
+  {% if resource_items %}
+    <div class="resource-grid">
+      {% for item in resource_items %}
+        <article>
+          <p>{{ item.resource_type }}</p>
+          <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
+          <p>{{ item.summary }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="resource-empty-layout">
+      {% include "portal/partials/empty_state.html" with class_name="empty-state-wide" status="资源接入中" title="教学资源即将开放" description="课程课件、教学视频、实践案例等资源将在审核发布后按类型呈现。" %}
+      <div class="resource-principles" aria-label="资源展示规划">
+        <span>课程学习</span>
+        <span>实践案例</span>
+        <span>专题素材</span>
+      </div>
+    </div>
+  {% endif %}
+</section>
+
+<section class="virtual-section" id="virtual" aria-labelledby="virtual-title">
+  <figure class="virtual-visual">
+    {% with featured=simulation_items.0 %}
+      {% if featured.cover_url %}
+        <img src="{{ featured.cover_url }}" alt="{{ featured.title }}场景预览" loading="lazy">
+      {% else %}
+        <img src="{% static 'img/virtual-lab.svg' %}" alt="虚拟仿真实训空间概念插画">
+      {% endif %}
+    {% endwith %}
+  </figure>
+  <div class="virtual-copy">
+    <p class="public-section-index">虚拟仿真实训</p>
+    <h2 id="virtual-title">从知识理解走向沉浸实践</h2>
+    <p>
+      面向课程实践与专题教学，逐步连接虚拟场景、交互任务与学习记录，
+      为师生提供更直观、更投入的教学体验。
+    </p>
+    {% if simulation_items %}
+      <div class="simulation-list">
+        {% for item in simulation_items %}
+          <article>
+            <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
+            {% if item.recommendation %}<p><strong>{{ item.recommendation }}</strong></p>{% endif %}
+            <p>{{ item.summary }}</p>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="virtual-status">
+        <strong>实训资源接入中</strong>
+        <span>当前暂无已发布的虚拟仿真课程</span>
+      </div>
+      <p class="virtual-empty-note">
+        资源上线后将在此展示场景介绍、适用课程与进入条件。
+      </p>
+    {% endif %}
+  </div>
+</section>
+
+<section class="portal-help-strip" aria-labelledby="portal-help-title">
+  <div>
+    <p class="public-section-index">使用帮助</p>
+    <h2 id="portal-help-title">第一次使用 SmartEdu？</h2>
+  </div>
+  <p>使用学校分配的账号登录。忘记密码请联系平台管理员，系统不提供公开注册。</p>
+  <a class="hero-text-link" href="{% url 'accounts:login' %}">前往统一登录</a>
+</section>
+{% endblock %}

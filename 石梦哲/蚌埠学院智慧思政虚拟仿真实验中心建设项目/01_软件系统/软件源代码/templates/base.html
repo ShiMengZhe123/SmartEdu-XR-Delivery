@@ -1,0 +1,79 @@
+{% load static %}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SmartEdu 智慧思政教育教学中心平台">
+  <title>{% block title %}SmartEdu{% endblock %}</title>
+  <link rel="icon" href="{% static 'favicon.svg' %}" type="image/svg+xml">
+  {% if not offline_scene %}<link rel="alternate icon" href="{% url 'portal:favicon' %}" type="image/x-icon">{% endif %}
+  <link rel="stylesheet" href="{% static 'css/site.css' %}">
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand"{% if not offline_scene %} href="{% url 'portal:home' %}"{% endif %} aria-label="SmartEdu">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="{% static 'brand/smartedu-mark.svg' %}" alt="">
+        </span>
+        <span>
+          <strong>SmartEdu</strong>
+          <small>智慧思政教育教学中心平台</small>
+        </span>
+      </a>
+      {% block header_nav %}
+        <nav class="primary-nav public-nav" aria-label="公共门户导航">
+          <a class="{% if request.resolver_match.url_name == 'home' %}current{% endif %}" href="{% url 'portal:home' %}">首页</a>
+          {% for node in public_nav_tree %}
+            {% if node.has_children %}
+              <details class="public-nav-group {% if current_category_slug == node.category.slug %}is-current{% endif %}">
+                <summary>{{ node.category.name }}</summary>
+                <div class="public-nav-dropdown">
+                  <a href="{{ node.category.get_absolute_url }}">{{ node.category.name }}栏目</a>
+                  {% for child in node.children %}
+                    <a href="{{ child.category.get_absolute_url }}">{{ child.category.name }}</a>
+                    {% for grandchild in child.children %}
+                      <a class="grandchild" href="{{ grandchild.category.get_absolute_url }}">{{ grandchild.category.name }}</a>
+                    {% endfor %}
+                  {% endfor %}
+                </div>
+              </details>
+            {% else %}
+              <a class="{% if current_category_slug == node.category.slug %}current{% endif %}" href="{{ node.category.get_absolute_url }}">{{ node.category.name }}</a>
+            {% endif %}
+          {% endfor %}
+          {% if request.user.is_authenticated %}
+            <a class="nav-account" href="{% url 'accounts:workspace' %}">我的工作台</a>
+          {% else %}
+            <a class="nav-account" href="{% url 'accounts:login' %}">工作台登录</a>
+          {% endif %}
+        </nav>
+      {% endblock %}
+    </div>
+  </header>
+
+  {% if messages %}
+    <div class="message-stack" role="status" aria-live="polite">
+      {% for message in messages %}
+        <p class="message message-{{ message.tags }}">{{ message }}</p>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <main id="main-content">
+    {% block content %}{% endblock %}
+    {% if request.online_review and request.user.is_authenticated %}
+      <p class="container"><a href="{% url 'online_review' %}">返回阶段成果检查总入口</a></p>
+    {% endif %}
+  </main>
+
+  <footer class="site-footer">
+    <p>SmartEdu · 智慧思政教育教学中心平台 V1.0</p>
+    <p>教学、实践与数字资源一体化空间</p>
+  </footer>
+  {% block extra_scripts %}{% endblock %}
+</body>
+</html>

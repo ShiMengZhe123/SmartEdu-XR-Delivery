@@ -1,0 +1,28 @@
+{% extends "accounts/base_accounts.html" %}
+
+{% block title %}{{ page_title }} | SmartEdu{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading">
+    <p class="section-index">账号管理</p>
+    <h1>{{ page_title }}</h1>
+    <p>
+      {% if is_create %}
+        创建普通业务账号。技术超级管理员不能通过此业务表单创建或授予。
+      {% else %}
+        角色变更会同步标准业务权限组，并写入账号操作记录。
+      {% endif %}
+    </p>
+  </header>
+
+  <section class="form-card">
+    <form method="post" class="account-form" novalidate>
+      {% csrf_token %}
+      {% include "accounts/_form_fields.html" %}
+      <div class="form-actions">
+        <button class="button button-primary" type="submit">{% if is_create %}创建账号{% else %}保存修改{% endif %}</button>
+        <a class="text-button" href="{% url 'accounts:account_list' %}">取消并返回</a>
+      </div>
+    </form>
+  </section>
+{% endblock %}

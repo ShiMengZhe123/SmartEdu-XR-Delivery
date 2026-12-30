@@ -1,0 +1,1151 @@
+{
+  "scene_id": "SE-SCENE-007",
+  "title": "法治教育展馆",
+  "version": "V3",
+  "room_size_m": [
+    28,
+    6.0,
+    30
+  ],
+  "status": "production-candidate-unreviewed",
+  "shape": "court",
+  "units": "m",
+  "up_axis": "Y",
+  "source": "model-source\\SE-SCENE-007.ma",
+  "source_sha256": "636e39633fc9a18b395f3fb6e7e1d0663004bd08bdb4e8c3aa4c68d34cc7ea37",
+  "exports": [
+    {
+      "key": "Full",
+      "fbx": "fbx\\SE-SCENE-007-Full.fbx",
+      "bytes": 9643008,
+      "sha256": "a75dcb0141c087d7bff71ddc7b7d97aa4ed53aeb12406b2f9938fb829e2818ee",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-007-Full.glb",
+      "glb_sha256": "6e6cef44dd2d349f61845e59582aa800b6d7dd81be85c84a8744ce69f8d177d4",
+      "glb_bytes": 8887560
+    },
+    {
+      "key": "Architecture",
+      "fbx": "fbx\\SE-SCENE-007-Architecture.fbx",
+      "bytes": 2620976,
+      "sha256": "7d1a7d16d8b1a98d09d7c2221f8799c27356a239fcd674c0f506320922290338",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-007-Architecture.glb",
+      "glb_sha256": "89bb31074c77b4f8f1b83d430d9797405c8256cec9b0a827b4367ce0339fe14f",
+      "glb_bytes": 1991248
+    },
+    {
+      "key": "Exhibition",
+      "fbx": "fbx\\SE-SCENE-007-Exhibition.fbx",
+      "bytes": 7351328,
+      "sha256": "1989aa8bb5552ac55fd83b37734f0ef7e915a0ab1dc32cf295a4b7fae4112c52",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-007-Exhibition.glb",
+      "glb_sha256": "a454a41c7773cd9ac5138dd642953ab3b2cba65627c7480459e22d33823bdf1f",
+      "glb_bytes": 7192660
+    },
+    {
+      "key": "Central",
+      "fbx": "fbx\\SE-SCENE-007-Central.fbx",
+      "bytes": 3466384,
+      "sha256": "44e9f97458bda14c353f7eaea459f1008498b1323e89f05e23081a395161ec3d",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-007-Central.glb",
+      "glb_sha256": "30f2a04674232f316c8f3019ff2ef2bb8a87cb423958de9eae2154d0d8a29465",
+      "glb_bytes": 3409128
+    },
+    {
+      "key": "TeachingBoards",
+      "fbx": "fbx\\SE-SCENE-007-TeachingBoards.fbx",
+      "bytes": 4167264,
+      "sha256": "e141b4d235f862af1a1c5e5b626c84651276facaf8d63a14ac74f35358e7f81d",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-007-TeachingBoards.glb",
+      "glb_sha256": "334b9ef7cc9209638ff6fc3af6f8dc3e4c3270039582b4f7a7a35158988ab317",
+      "glb_bytes": 4036780
+    },
+    {
+      "key": "Courtroom",
+      "fbx": "fbx\\SE-SCENE-007-Courtroom.fbx",
+      "bytes": 814784,
+      "sha256": "7cdd029cccda92bdfd394d5e77173c552ac56b4e3a0302c99ef2685110e32d06",
+      "origin": [
+        0,
+        0,
+        -6.2
+      ],
+      "glb": "glb\\SE-SCENE-007-Courtroom.glb",
+      "glb_sha256": "6e64329bec1d2c90ba119970dbd2f81ad41921343d57ded4ed77794e44a985d4",
+      "glb_bytes": 774176
+    },
+    {
+      "key": "PartyBenchL",
+      "fbx": "fbx\\SE-SCENE-007-PartyBenchL.fbx",
+      "bytes": 561344,
+      "sha256": "5ba2660f5920922e61989f9356e5d15a3728203a2815a4fc5b4bfda6bd106ba5",
+      "origin": [
+        -3.72,
+        0,
+        -1.64
+      ],
+      "glb": "glb\\SE-SCENE-007-PartyBenchL.glb",
+      "glb_sha256": "688e4415ce3d08139445e2dd7f80868a8e2c0979771d9b3f07a09aaa7004f9ce",
+      "glb_bytes": 524784
+    },
+    {
+      "key": "PartyBenchR",
+      "fbx": "fbx\\SE-SCENE-007-PartyBenchR.fbx",
+      "bytes": 561344,
+      "sha256": "67dbf9dfdc3c3fc915ea5eee64b6fa0608dc6273aae7d6021d2a6180da951039",
+      "origin": [
+        3.72,
+        0,
+        -1.64
+      ],
+      "glb": "glb\\SE-SCENE-007-PartyBenchR.glb",
+      "glb_sha256": "ac089c6b7972a4e0985454b141a8ac068242ddfc557e75a2d2b3e95f3be5f3e5",
+      "glb_bytes": 524748
+    },
+    {
+      "key": "ClerkBench",
+      "fbx": "fbx\\SE-SCENE-007-ClerkBench.fbx",
+      "bytes": 467712,
+      "sha256": "02216b20e82a976e5b31b5b2a2505a89fdd911ce894cb869f1d4e84e698e311e",
+      "origin": [
+        -4.45,
+        0,
+        -4.8
+      ],
+      "glb": "glb\\SE-SCENE-007-ClerkBench.glb",
+      "glb_sha256": "330ff8655b4527d125c8a0b83bcbfd8ef6a1265745aa66374515bceaca9883b3",
+      "glb_bytes": 448444
+    },
+    {
+      "key": "PublicGallery",
+      "fbx": "fbx\\SE-SCENE-007-PublicGallery.fbx",
+      "bytes": 1313760,
+      "sha256": "fe3b6683571a8f13d76cc0a5fb1d7e39aed401ecce5764c9f6a573e72a0e497b",
+      "origin": [
+        0,
+        0,
+        3.2
+      ],
+      "glb": "glb\\SE-SCENE-007-PublicGallery.glb",
+      "glb_sha256": "6a89c6b7f9a06f8062ef48febe5c101fe763e13c06f4360e5b8d898a40a977ed",
+      "glb_bytes": 1362104
+    },
+    {
+      "key": "JusticeScales",
+      "fbx": "fbx\\SE-SCENE-007-JusticeScales.fbx",
+      "bytes": 258096,
+      "sha256": "55406368fe93649e5db5d5bdbceb9b02609a95a16d2884665dbc77d7601f7e26",
+      "origin": [
+        7.3,
+        0,
+        4.1
+      ],
+      "glb": "glb\\SE-SCENE-007-JusticeScales.glb",
+      "glb_sha256": "61f566b331a55b21f3da4ed989b1c7b112137a3883c268f2aee2165160885ae8",
+      "glb_bytes": 218104
+    },
+    {
+      "key": "Documents",
+      "fbx": "fbx\\SE-SCENE-007-Documents.fbx",
+      "bytes": 757984,
+      "sha256": "2e3880ad85049859f1023ca38aaf671c98a3a4eb787d489d1c0a1f578dcd4234",
+      "origin": [
+        10.1,
+        0,
+        -7.5
+      ],
+      "glb": "glb\\SE-SCENE-007-Documents.glb",
+      "glb_sha256": "cda31204623a0bb9be81ebd8b773d1a6eb4fa516632324d323e8ba2ef6f642f9",
+      "glb_bytes": 659476
+    },
+    {
+      "key": "DigitalStation",
+      "fbx": "fbx\\SE-SCENE-007-DigitalStation.fbx",
+      "bytes": 496288,
+      "sha256": "5ede4d97e4b5d8973f33a89d67de4c2c5fa780365c686a498d36c9fc0da8ea85",
+      "origin": [
+        -9.3,
+        0,
+        9.8
+      ],
+      "glb": "glb\\SE-SCENE-007-DigitalStation.glb",
+      "glb_sha256": "53c43ac49a64e12012288936d82dc978bc4c6f7d9c0e6e77c3122dd82a95865a",
+      "glb_bytes": 463148
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "se-scene-007-topic-01",
+      "label": "序厅与法治素养",
+      "position": [
+        -13.06,
+        1.65,
+        -13.4
+      ],
+      "content": "法治教育展馆以宪法意识、权利义务、程序规则、证据思维和案例研习为主线。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-02",
+      "label": "宪法基石",
+      "position": [
+        -13.06,
+        1.65,
+        -10.963636363636365
+      ],
+      "content": "现行宪法第五条规定国家实行依法治国，建设社会主义法治国家，并规定一切法律、行政法规和地方性法规都不得同宪法相抵触。 资料来源：全国人大·国家法律法规数据库 · 宪法第五条",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-03",
+      "label": "法律体系",
+      "position": [
+        -13.06,
+        1.65,
+        -8.527272727272727
+      ],
+      "content": "学习法律体系时需区分法律层级、调整对象、适用条件与效力范围。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-04",
+      "label": "公民权利义务",
+      "position": [
+        -13.06,
+        1.65,
+        -6.090909090909091
+      ],
+      "content": "宪法第三十三条规定，中华人民共和国公民在法律面前一律平等。结合第四十六条，讨论受教育权利与受教育义务如何同时存在。 资料来源：全国人大·国家法律法规数据库 · 宪法第三十三、四十六条",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-05",
+      "label": "合同规则",
+      "position": [
+        -13.06,
+        1.65,
+        -3.6545454545454543
+      ],
+      "content": "民法典第四百六十九条规定，当事人订立合同可以采用书面形式、口头形式或者其他形式。符合该条条件的数据电文视为书面形式。 资料来源：全国人大·国家法律法规数据库 · 民法典第四百六十九条",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-06",
+      "label": "劳动与就业",
+      "position": [
+        -13.06,
+        1.65,
+        -1.2181818181818187
+      ],
+      "content": "劳动合同法第十条规定，建立劳动关系应当订立书面劳动合同。已建立劳动关系且未同时订立书面劳动合同的，应当自用工之日起一个月内订立。 资料来源：全国人大·国家法律法规数据库 · 劳动合同法第十条",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-07",
+      "label": "网络法治",
+      "position": [
+        -13.06,
+        1.65,
+        1.2181818181818187
+      ],
+      "content": "个人信息保护法第六条要求处理个人信息应当具有明确、合理的目的，并与处理目的直接相关，采取对个人权益影响最小的方式。 资料来源：全国人大·国家法律法规数据库 · 个人信息保护法第六条",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-08",
+      "label": "校园法治",
+      "position": [
+        -13.06,
+        1.65,
+        3.6545454545454543
+      ],
+      "content": "校园案例应保护当事人隐私，突出规则意识、冲突化解和依法求助。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-09",
+      "label": "模拟法庭流程",
+      "position": [
+        -13.06,
+        1.65,
+        6.090909090909092
+      ],
+      "content": "本场模拟民事案件。依据民事诉讼法的审理程序，练习法庭调查、举证质证和法庭辩论。课堂角色与情节均为教学设置。 资料来源：全国人大·国家法律法规数据库 · 民事诉讼法·普通程序",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-10",
+      "label": "证据与程序",
+      "position": [
+        -13.06,
+        1.65,
+        8.52727272727273
+      ],
+      "content": "民事诉讼法第六十六条列举当事人陈述、书证、物证、视听资料、电子数据等证据类别，并要求证据查证属实方可作为认定事实的根据。 资料来源：全国人大·国家法律法规数据库 · 民事诉讼法第六十六条",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-11",
+      "label": "案例研判",
+      "position": [
+        -13.06,
+        1.65,
+        10.963636363636363
+      ],
+      "content": "案例研判应区分事实、争点、规则、推理和结论，并列出仍待核实的信息。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-12",
+      "label": "学习承诺",
+      "position": [
+        -13.06,
+        1.65,
+        13.4
+      ],
+      "content": "完成学习者可选择一项校园规则问题，提出依法讨论和解决的可执行建议。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-13",
+      "label": "法治序厅任务",
+      "position": [
+        13.06,
+        1.65,
+        -13.4
+      ],
+      "content": "选择宪法、民法、劳动保护或个人信息专题；在案例记录中列明拟查法律、条号和条文适用的事实。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-14",
+      "label": "合同案例材料",
+      "position": [
+        13.06,
+        1.65,
+        -10.963636363636365
+      ],
+      "content": "围绕虚构的校园物品借用，分别列出双方身份、意思表示、交付记录和仍有争议的事实。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-15",
+      "label": "劳动用工材料",
+      "position": [
+        13.06,
+        1.65,
+        -8.527272727272727
+      ],
+      "content": "为虚构兼职情境列出应核实的工作性质、主体、时间和报酬，随后查阅劳动合同法原文。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-16",
+      "label": "个人信息案例",
+      "position": [
+        13.06,
+        1.65,
+        -6.090909090909091
+      ],
+      "content": "课堂调查前检查每项拟采信息的用途、必要性和保留期限，用匿名样表替代真实个人数据开展讨论。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-17",
+      "label": "原告与被告席",
+      "position": [
+        13.06,
+        1.65,
+        -3.6545454545454543
+      ],
+      "content": "在模拟民事法庭中由两方分别陈述请求和理由，并针对核心争议准备材料，不使用真实同学信息。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-18",
+      "label": "书记员席",
+      "position": [
+        13.06,
+        1.65,
+        -1.2181818181818187
+      ],
+      "content": "按教师设置的模拟流程记录人员到场、争议事项、证据展示和课堂要点。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-19",
+      "label": "合议席",
+      "position": [
+        13.06,
+        1.65,
+        1.2181818181818187
+      ],
+      "content": "将研习材料按事实、争点、证据和拟引用规则整理，在评议中说明结论来自哪些材料。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-20",
+      "label": "旁听席记录",
+      "position": [
+        13.06,
+        1.65,
+        3.6545454545454543
+      ],
+      "content": "旁听学习者记录有待明确的事实和证据，课堂复盘时分别说明观察与推论。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-21",
+      "label": "证据材料索引",
+      "position": [
+        13.06,
+        1.65,
+        6.090909090909092
+      ],
+      "content": "给每份虚构材料编号，记录类型、来源、提供人、证明目的和拟核对的问题。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-22",
+      "label": "法律文献检索",
+      "position": [
+        13.06,
+        1.65,
+        8.52727272727273
+      ],
+      "content": "通过国家法律法规数据库核对效力级别、公布机关、修订时间和具体条文，并注明查阅版本。 资料来源：全国人大·国家法律法规数据库",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-23",
+      "label": "相似情境比较",
+      "position": [
+        13.06,
+        1.65,
+        10.963636363636363
+      ],
+      "content": "调整一项虚构场景事实，讨论规则适用可能如何变化。准确说明尚缺的材料和查证方式。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-007-topic-24",
+      "label": "法治课堂复盘",
+      "position": [
+        13.06,
+        1.65,
+        13.4
+      ],
+      "content": "整理规则引用、事实认定和证据讨论三栏记录，复盘时注明模拟程序和正式审理的教学边界。",
+      "target_url": ""
+    },
+    {
+      "id": "007-Courtroom",
+      "label": "模拟法庭审判席与书记员席",
+      "position": [
+        0,
+        1.56,
+        -4.15
+      ],
+      "content": "按民事课堂演练的角色分工观察审判席、书记员席和独立当事人席。",
+      "target_url": ""
+    },
+    {
+      "id": "007-PartyBenchL",
+      "label": "原告席",
+      "position": [
+        -3.72,
+        1.2,
+        -0.5349999999999999
+      ],
+      "content": "根据虚构案例完成陈述、证据展示和对核心争点的回应。",
+      "target_url": ""
+    },
+    {
+      "id": "007-PartyBenchR",
+      "label": "被告席",
+      "position": [
+        3.72,
+        1.2,
+        -0.5349999999999999
+      ],
+      "content": "根据虚构案例完成陈述、证据展示和对核心争点的回应。",
+      "target_url": ""
+    },
+    {
+      "id": "007-ClerkBench",
+      "label": "书记员记录区",
+      "position": [
+        -4.45,
+        1.2,
+        -3.71
+      ],
+      "content": "练习记录虚构案件的人员到场、争点、证据展示和课堂要点。",
+      "target_url": ""
+    },
+    {
+      "id": "007-JusticeScales",
+      "label": "法治主题天平艺术装置",
+      "position": [
+        7.3,
+        1.96,
+        5.09
+      ],
+      "content": "用天平说明课堂讨论为什么要求听取双方意见，并明确其作为艺术符号的边界。",
+      "target_url": ""
+    },
+    {
+      "id": "007-Documents",
+      "label": "法律文献展柜",
+      "position": [
+        10.1,
+        1.4,
+        -6.74
+      ],
+      "content": "查看封面、书脊和卷宗，用目录记录出处和版本。",
+      "target_url": ""
+    },
+    {
+      "id": "007-DigitalStation",
+      "label": "数字互动区",
+      "position": [
+        -9.3,
+        1.5,
+        10.620000000000001
+      ],
+      "content": "阅读主题展板并在课程中记录问题。",
+      "target_url": ""
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "position": [
+        -2.1,
+        1.78,
+        13.8
+      ],
+      "target": [
+        0,
+        1.7,
+        -3
+      ],
+      "focal_length": 22
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "position": [
+        8.68,
+        2.75,
+        9.9
+      ],
+      "target": [
+        0,
+        1.6,
+        -2
+      ],
+      "focal_length": 21
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "position": [
+        7.0,
+        2.08,
+        -3.5
+      ],
+      "target": [
+        10.1,
+        1.45,
+        -7.5
+      ],
+      "focal_length": 27
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "position": [
+        3.2,
+        2.25,
+        -1.1000000000000005
+      ],
+      "target": [
+        0,
+        1.55,
+        -6.2
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Digital",
+      "position": [
+        -6.6000000000000005,
+        2.05,
+        13.600000000000001
+      ],
+      "target": [
+        -9.3,
+        1.5,
+        9.8
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "position": [
+        35.0,
+        37,
+        41.4
+      ],
+      "target": [
+        0,
+        -0.1,
+        0
+      ],
+      "focal_length": 34
+    }
+  ],
+  "collision_proxies": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        6.0,
+        30
+      ],
+      "position": [
+        -14.0,
+        3.0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        6.0,
+        30
+      ],
+      "position": [
+        14.0,
+        3.0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_NorthWall_002",
+      "size": [
+        28,
+        6.0,
+        0.32
+      ],
+      "position": [
+        0,
+        3.0,
+        -15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        11.75,
+        6.0,
+        0.38
+      ],
+      "position": [
+        -8.125,
+        3.0,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        11.75,
+        6.0,
+        0.38
+      ],
+      "position": [
+        8.125,
+        3.0,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Courtroom_005",
+      "size": [
+        7.0,
+        1.65,
+        3.4
+      ],
+      "position": [
+        0,
+        0.825,
+        -6.2
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PartyBenchL_006",
+      "size": [
+        2.66,
+        1.08,
+        1.51
+      ],
+      "position": [
+        -3.72,
+        0.54,
+        -1.64
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PartyBenchR_007",
+      "size": [
+        2.66,
+        1.08,
+        1.51
+      ],
+      "position": [
+        3.72,
+        0.54,
+        -1.64
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ClerkBench_008",
+      "size": [
+        2.1,
+        1.35,
+        1.48
+      ],
+      "position": [
+        -4.45,
+        0.675,
+        -4.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_009",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.19,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_010",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.97,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_011",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -2.75,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_012",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -3.53,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_013",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.19,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_014",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.97,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_015",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        2.75,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_016",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        3.53,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_017",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.19,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_018",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.97,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_019",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -2.75,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_020",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -3.53,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_021",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.19,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_022",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.97,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_023",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        2.75,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_024",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        3.53,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_025",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.19,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_026",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.97,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_027",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -2.75,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_028",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -3.53,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_029",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.19,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_030",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.97,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_031",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        2.75,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_032",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        3.53,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_JusticeScales_033",
+      "size": [
+        2.55,
+        2.65,
+        1.28
+      ],
+      "position": [
+        7.3,
+        1.325,
+        4.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Documents_034",
+      "size": [
+        2.55,
+        1.68,
+        0.82
+      ],
+      "position": [
+        10.1,
+        0.84,
+        -7.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_035",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -9.3,
+        1.35,
+        9.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_036",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -9.3,
+        0.54,
+        10.610000000000001
+      ],
+      "rotation": 0
+    }
+  ],
+  "mesh_count": 991,
+  "license_note": "Original procedural geometry and approved project-local textures; sign/font licenses require final release review."
+}

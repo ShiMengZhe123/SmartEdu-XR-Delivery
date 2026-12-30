@@ -1,0 +1,118 @@
+{
+  "maya": "2025",
+  "renderer": "Viewport 2.0",
+  "textures": 47,
+  "previews": [
+    {
+      "camera": "CAM_Entrance",
+      "label": "入口序厅",
+      "path": "viewport-previews/01_入口效果图.png",
+      "bytes": 280015,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "label": "井冈山精神专题",
+      "path": "viewport-previews/03_重点展区效果图.png",
+      "bytes": 81714,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_march",
+      "label": "长征精神专题",
+      "path": "viewport-previews/长征精神专题.png",
+      "bytes": 90376,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_FeatureExhibit",
+      "label": "延安精神专题",
+      "path": "viewport-previews/04_特色展品效果图.png",
+      "bytes": 282848,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_science",
+      "label": "两弹一星精神专题",
+      "path": "viewport-previews/两弹一星精神专题.png",
+      "bytes": 73093,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_ecology",
+      "label": "抗洪及生态奉献专题",
+      "path": "viewport-previews/抗洪及生态奉献专题.png",
+      "bytes": 73096,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Digital",
+      "label": "精神传承实践区",
+      "path": "viewport-previews/05_数字互动区效果图.png",
+      "bytes": 83341,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "label": "精神谱系中央大厅",
+      "path": "viewport-previews/02_室内广角效果图.png",
+      "bytes": 356927,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_foundation",
+      "label": "伟大建党精神专题",
+      "path": "viewport-previews/伟大建党精神专题.png",
+      "bytes": 849533,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_xibaipo",
+      "label": "西柏坡精神专题",
+      "path": "viewport-previews/西柏坡精神专题.png",
+      "bytes": 733273,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_volunteer",
+      "label": "雷锋精神专题",
+      "path": "viewport-previews/雷锋精神专题.png",
+      "bytes": 670375,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_newera",
+      "label": "新时代精神专题",
+      "path": "viewport-previews/新时代精神专题.png",
+      "bytes": 736404,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "label": "原馆及北翼俯视",
+      "path": "viewport-previews/06_整体建筑俯视图.png",
+      "bytes": 132416,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_Detail",
+      "label": "两弹一星精神专题特写",
+      "path": "viewport-previews/07_精细展品特写.png",
+      "bytes": 186430,
+      "frame": 1,
+      "review_view": "Maya 2025 Viewport 2.0 · 本轮展品特写"
+    },
+    {
+      "camera": "CAM_Wing_Guide",
+      "label": "精神谱系讲解员",
+      "path": "viewport-previews/精神谱系讲解员.png",
+      "bytes": 724866,
+      "frame": 1
+    }
+  ],
+  "current_refinement_preview": {
+    "file": "viewport-previews/07_精细展品特写.png",
+    "sha256": "81e51ecb9551963bfd7ca72e23d3020afda1c87dbb4bce8a96c1d4417ec359ad",
+    "bytes": 186430
+  }
+}

@@ -1,0 +1,1 @@
+"""SmartEdu project configuration package."""

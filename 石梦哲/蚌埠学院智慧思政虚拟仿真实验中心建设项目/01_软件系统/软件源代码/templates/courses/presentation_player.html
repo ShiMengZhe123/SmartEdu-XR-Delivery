@@ -1,0 +1,68 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+{% block title %}{{ presentation.title }} · AI 交互课程{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/course-presentation.css' %}">{% endblock %}
+{% block account_content %}
+<div class="presentation" data-presentation-player
+     data-preview="{{ preview|yesno:'1,0' }}"
+     data-state="{% url 'courses:presentation_playback' course.slug %}"
+     data-image="{% url 'courses:presentation_image' course.slug 0 %}"
+     data-audio="{% url 'courses:presentation_audio' course.slug 0 %}"
+     data-favorite="{% url 'courses:presentation_favorite' course.slug %}"
+     data-transcribe="{% url 'courses:presentation_transcribe' course.slug %}"
+     data-ask="{% url 'courses:presentation_ask' course.slug %}">
+  <p><a href="{{ course.get_absolute_url }}">返回课程</a></p>
+  <h1>{{ presentation.title }}</h1>
+  <div class="presentation-toolbar">
+    {% if preview %}<span>教师预览</span>{% else %}
+    <button type="button" class="button button-secondary" data-lesson-favorite aria-pressed="false" disabled>收藏课程</button>
+    {% endif %}
+    <button type="button" class="button button-secondary" data-lesson-share>复制课程链接</button>
+    <span data-lesson-sharing role="status"></span>
+  </div>
+  <div class="presentation-layout">
+    <div class="content-block presentation-stack">
+      <div class="presentation-toolbar">
+        <label>章节与课件页 <select data-lesson-pages></select></label>
+        <span data-lesson-progress></span>
+      </div>
+      <h2 data-lesson-title></h2>
+      <img data-lesson-image hidden alt="">
+      <div data-lesson-text hidden class="presentation-text"></div>
+      <div data-lesson-caption class="presentation-caption" {% if not presentation.show_subtitles %}hidden{% endif %}></div>
+      <iframe data-lesson-avatar title="原创数字人预览" hidden data-src="{% url 'ai_workspace:digital_human' %}?mode=lesson"></iframe>
+      <audio data-lesson-audio preload="metadata"></audio>
+      <div class="presentation-toolbar">
+        <button class="button button-primary" type="button" data-lesson-play>开始播放</button>
+        <label>单页进度 <input data-lesson-seek type="range" min="0" max="1" value="0"></label>
+        <output data-lesson-time></output>
+        <button class="button button-secondary" type="button" data-lesson-next>下一页</button>
+        <label><input data-lesson-subtitles type="checkbox" {% if presentation.show_subtitles %}checked{% endif %}> 字幕</label>
+        <label><input data-lesson-avatar-toggle type="checkbox" {% if presentation.show_avatar %}checked{% endif %}> 数字人预览</label>
+      </div>
+      <form data-lesson-checkpoint hidden>
+        <fieldset><legend data-lesson-stem></legend><div data-lesson-answers></div></fieldset>
+        <button class="button button-primary" type="submit">提交课堂答案</button>
+      </form>
+      <p data-lesson-status role="status"></p>
+    </div>
+    <aside class="content-block presentation-stack">
+      <h2>课程资料问答</h2>
+      <form data-lesson-ask class="presentation-stack">
+        {% csrf_token %}
+        <label>问题 <textarea name="question" required maxlength="1000" rows="3"></textarea></label>
+        <button class="button button-secondary" type="submit">向本机 Qwen 提问</button>
+      </form>
+      <form data-lesson-transcribe class="presentation-stack">
+        <label>上传普通话提问录音（WAV） <input type="file" name="capture" accept=".wav,audio/wav" required></label>
+        <button class="button button-secondary" type="submit">本机转写</button>
+        <p data-lesson-transcript-status role="status"></p>
+      </form>
+      <p data-lesson-answer role="status"></p>
+      <ul data-lesson-citations></ul>
+      <a href="{% url 'courses:presentation_source' course.slug %}">下载课件原件</a>
+    </aside>
+  </div>
+</div>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'js/course-presentation.js' %}" defer></script>{% endblock %}

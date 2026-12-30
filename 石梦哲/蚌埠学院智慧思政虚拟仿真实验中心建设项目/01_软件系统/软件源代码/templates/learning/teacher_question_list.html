@@ -1,0 +1,28 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}课程答疑 | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/learning.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading learning-page-heading"><p class="section-index">教学互动</p><h1>课程答疑</h1><p>回复本人或协作课程中的学生问题，问题解决后自动归档为已解决。</p></header>
+  <form method="get" class="filter-bar learning-filter">
+    <div><label for="qa-query">搜索问题</label><input class="form-input" id="qa-query" name="q" value="{{ query }}" placeholder="标题、内容或学生"></div>
+    <div><label for="qa-status">解决状态</label><select class="form-input" id="qa-status" name="status"><option value="">全部状态</option><option value="open" {% if status_filter == "open" %}selected{% endif %}>待解决</option><option value="resolved" {% if status_filter == "resolved" %}selected{% endif %}>已解决</option></select></div>
+    <div class="filter-actions"><button class="button button-primary" type="submit">筛选</button><a class="text-button" href="{% url 'learning:teacher_question_list' %}">重置</a></div>
+  </form>
+  {% if questions %}
+    <div class="question-thread-list">
+      {% for question in questions %}
+        <article class="question-thread-card">
+          <div><span class="question-state {% if question.is_resolved %}is-resolved{% endif %}">{% if question.is_resolved %}已解决{% else %}待回复{% endif %}</span><span>{{ question.course.title }} · {{ question.student.display_name|default:question.student.username }}</span></div>
+          <h2><a href="{% url 'learning:question_detail' question.pk %}">{{ question.title }}</a></h2>
+          <p>{{ question.body|truncatechars:100 }}</p>
+          <footer><span>{{ question.created_at|date:"Y年n月j日 H:i" }}</span><strong>{{ question.replies.count }} 条回复</strong></footer>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="learning-empty"><h2>暂无学生提问</h2><p>当前筛选范围内没有课程问题。</p></section>
+  {% endif %}
+{% endblock %}

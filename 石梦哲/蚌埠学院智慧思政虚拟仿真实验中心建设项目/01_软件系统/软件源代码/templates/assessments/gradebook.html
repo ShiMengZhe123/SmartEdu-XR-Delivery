@@ -1,0 +1,30 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}成绩管理 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/assessments.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading heading-with-action assessment-page-heading">
+    <div><p class="section-index">教学测评</p><h1>成绩管理</h1><p>仅展示已由教师确认发布的真实成绩，可查看成绩来源与计算依据并导出 CSV。</p></div>
+    <a class="button button-secondary" href="{% url 'assessments:gradebook_export' %}{% if selected_course %}?course={{ selected_course.pk }}{% endif %}{% if selected_class %}{% if selected_course %}&{% else %}?{% endif %}class={{ selected_class.pk }}{% endif %}">导出当前成绩</a>
+  </header>
+  <form method="get" class="filter-bar assessment-filter">
+    <div><label for="grade-course">课程</label><select class="form-input" id="grade-course" name="course"><option value="">全部课程</option>{% for course in courses %}<option value="{{ course.pk }}" {% if selected_course.pk == course.pk %}selected{% endif %}>{{ course.title }}</option>{% endfor %}</select></div>
+    <div><label for="grade-class">班级</label><select class="form-input" id="grade-class" name="class"><option value="">全部班级</option>{% for item in classes %}<option value="{{ item.pk }}" {% if selected_class.pk == item.pk %}selected{% endif %}>{{ item.name }}</option>{% endfor %}</select></div>
+    <div class="filter-actions"><button class="button button-primary" type="submit">筛选</button><a class="text-button" href="{% url 'assessments:gradebook' %}">重置</a></div>
+  </form>
+  {% if records %}
+    <div class="table-wrap">
+      <table class="account-table grade-table">
+        <thead><tr><th>课程</th><th>学生</th><th>来源</th><th>成绩项目</th><th>得分</th><th>发布时间</th></tr></thead>
+        <tbody>{% for record in records %}<tr><td>{{ record.course.title }}</td><td><strong>{{ record.student.display_name|default:record.student.username }}</strong><span>{{ record.student.username }}</span></td><td>{{ record.get_source_type_display }}</td><td>{{ record.title }}</td><td><strong>{{ record.score }} / {{ record.max_score }}</strong></td><td>{{ record.published_at|date:"Y年n月j日 H:i" }}</td></tr>{% endfor %}</tbody>
+      </table>
+    </div>
+  {% else %}
+    <section class="assessment-empty"><h2>暂无已发布成绩</h2><p>教师完成批阅并发布成绩后，记录会显示在这里。</p></section>
+  {% endif %}
+{% endblock %}

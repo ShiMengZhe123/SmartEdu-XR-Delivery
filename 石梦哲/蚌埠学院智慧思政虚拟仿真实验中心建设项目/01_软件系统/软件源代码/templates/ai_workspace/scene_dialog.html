@@ -1,0 +1,43 @@
+<dialog data-scene-study aria-labelledby="scene-study-label"
+        data-answer="{% url 'ai_workspace:scene_answer' scene.slug %}"
+        data-voice="{% url 'ai_workspace:scene_voice' scene.slug %}"
+        style="width:min(620px,calc(100% - 2rem));max-height:85vh;padding:1.25rem;border:0;border-radius:.65rem;color:#142840;">
+  <form method="dialog"><button class="button button-secondary" type="submit">关闭</button></form>
+  <h2 id="scene-study-label">场馆学习助手</h2>
+  <p data-scene-study-scope>{{ scene.title }}</p>
+  <form data-scene-study-form>
+    {% csrf_token %}
+    <p><label>用途
+      <select name="mode">
+        <option value="ask">场馆问答</option>
+        {% if scene_ai_role %}<option value="role">历史情境对话</option>{% endif %}
+        <option value="summary">学习小结</option>
+        {% if scene_ai_manager %}
+          <option value="lesson">课堂教学小结</option>
+          <option value="minutes">研讨纪要</option>
+        {% endif %}
+      </select>
+    </label></p>
+    <label for="scene-study-message" data-scene-study-input-label>输入问题</label>
+    <textarea id="scene-study-message" name="message" maxlength="800" rows="4" style="width:100%"></textarea>
+    <p>
+      <button class="button" data-scene-study-send>生成</button>
+      <button class="button button-secondary" type="button" data-scene-study-record>录音</button>
+      <button class="button button-secondary" type="button" data-scene-study-cancel hidden>停止生成</button>
+    </p>
+    <p><label>上传已获同意使用的 WAV 录音 <input type="file" accept=".wav,audio/wav" data-scene-study-audio></label></p>
+  </form>
+  <p role="status" data-scene-study-status></p>
+  <p data-scene-study-reply style="white-space:pre-wrap;overflow-wrap:anywhere"></p>
+  <details data-scene-study-sources hidden>
+    <summary>本次检索资料</summary>
+    <ol></ol>
+  </details>
+  <p>
+    <button class="button button-secondary" type="button" data-scene-study-listen hidden>朗读回答</button>
+    <button class="button button-secondary" type="button" data-scene-study-save hidden>下载文稿</button>
+    <a href="{% url 'ai_workspace:home' %}?scene={{ scene.slug|urlencode }}">查看会话归档</a>
+  </p>
+  <audio controls hidden data-scene-study-playback></audio>
+  {% if scene_ai_manager %}<p><a href="{% url 'ai_workspace:scene_knowledge' scene.slug %}">管理场馆知识资料</a></p>{% endif %}
+</dialog>

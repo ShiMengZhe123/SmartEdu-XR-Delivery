@@ -1,0 +1,31 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ page_title }} | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/assessments.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading assessment-page-heading">
+    <p class="section-index">教学测评 · 题库</p>
+    <h1>{{ page_title }}</h1>
+    <p>客观题由系统自动评分；问答题保存参考答案，考试期间不会向学生显示答案或解析。</p>
+  </header>
+
+  <section class="form-card assessment-form-card">
+    <form method="post" class="account-form assessment-form" novalidate data-question-form>
+      {% csrf_token %}
+      {% include "accounts/_form_fields.html" %}
+      <div class="form-actions">
+        <button class="button button-primary" type="submit">保存题目</button>
+        <a class="text-button" href="{% url 'assessments:question_list' %}">取消并返回</a>
+      </div>
+    </form>
+  </section>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/assessments.js' %}" defer></script>
+{% endblock %}

@@ -1,0 +1,2 @@
+# Preserve the exact bytes of the delivered files on all platforms.
+* -text

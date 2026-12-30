@@ -1,0 +1,31 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ page_title }} | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/courses.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading teaching-page-heading">
+    <p class="section-index">课程设置</p>
+    <h1>{{ page_title }}</h1>
+    <p>课程标识用于稳定的访问地址。课程创建后仍需添加章节和资源，并提交管理员审核。</p>
+  </header>
+
+  <section class="form-card course-form-card">
+    <form method="post" enctype="multipart/form-data" class="account-form course-validated-form" novalidate>
+      {% csrf_token %}
+      {% include "accounts/_form_fields.html" %}
+      <div class="form-actions">
+        <button class="button button-primary" type="submit">{% if course %}保存修改{% else %}创建课程{% endif %}</button>
+        <a class="text-button" href="{% if course %}{{ course.get_absolute_url }}{% else %}{% url 'courses:course_list' %}{% endif %}">取消并返回</a>
+      </div>
+    </form>
+  </section>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/courses.js' %}" defer></script>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}我的成绩 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/assessments.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading assessment-page-heading"><p class="section-index">学生学习中心</p><h1>我的成绩</h1><p>成绩只在教师完成评分并确认发布后显示，各项记录均可追溯到真实作业或考试来源。</p></header>
+  {% if records %}
+    <div class="table-wrap">
+      <table class="account-table grade-table">
+        <thead><tr><th>课程</th><th>成绩来源</th><th>项目</th><th>得分</th><th>发布时间</th></tr></thead>
+        <tbody>{% for record in records %}<tr><td data-label="课程">{{ record.course.title }}</td><td data-label="成绩来源">{{ record.get_source_type_display }}</td><td data-label="项目">{{ record.title }}</td><td data-label="得分"><strong>{{ record.score }} / {{ record.max_score }}</strong></td><td data-label="发布时间">{{ record.published_at|date:"Y年n月j日 H:i" }}</td></tr>{% endfor %}</tbody>
+      </table>
+    </div>
+  {% else %}
+    <section class="assessment-empty"><h2>暂无已发布成绩</h2><p>完成作业或考试后，教师发布成绩会显示在这里。</p></section>
+  {% endif %}
+{% endblock %}

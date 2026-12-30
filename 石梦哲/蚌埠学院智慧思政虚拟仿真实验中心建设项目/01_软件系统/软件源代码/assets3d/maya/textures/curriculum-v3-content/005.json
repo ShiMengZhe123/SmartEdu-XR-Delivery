@@ -1,0 +1,105 @@
+{
+  "scene_id": "SE-SCENE-005",
+  "title": "科技创新实践馆",
+  "subtitle": "求真 · 实验 · 协作 · 创造",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创教学示意排版；正式史料、图片与文物资料须审核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-005-B01",
+      "title": "序厅与科学方法",
+      "subtitle": "科技创新实践馆 · 科学方法",
+      "body": "科技创新实践馆以观察、假设、实验、验证和协作为主线，所有装置均标注教学示意或可交互状态。",
+      "topic": "科学方法",
+      "hotspot_id": "se-scene-005-topic-01"
+    },
+    {
+      "id": "SE-SCENE-005-B02",
+      "title": "火箭结构",
+      "subtitle": "科技创新实践馆 · 航天结构",
+      "body": "火箭模型由整流罩、载荷舱、推进结构和支撑系统组成。展签说明结构功能，不虚构真实型号参数。",
+      "topic": "航天结构",
+      "hotspot_id": "se-scene-005-topic-02"
+    },
+    {
+      "id": "SE-SCENE-005-B03",
+      "title": "卫星与轨道",
+      "subtitle": "科技创新实践馆 · 卫星系统",
+      "body": "卫星展区通过本体、太阳翼、通信天线和姿态控制模块解释系统工程思想。",
+      "topic": "卫星系统",
+      "hotspot_id": "se-scene-005-topic-03"
+    },
+    {
+      "id": "SE-SCENE-005-B04",
+      "title": "高速铁路",
+      "subtitle": "科技创新实践馆 · 轨道交通",
+      "body": "列车模型用于理解车体、转向架、轨道、供电和信号系统的协同关系，不把示意模型等同于实物性能。",
+      "topic": "轨道交通",
+      "hotspot_id": "se-scene-005-topic-04"
+    },
+    {
+      "id": "SE-SCENE-005-B05",
+      "title": "机器人",
+      "subtitle": "科技创新实践馆 · 机器人",
+      "body": "机器人展区关注感知、控制、执行和人机协作。交互热点可展示任务流程与安全边界。",
+      "topic": "机器人",
+      "hotspot_id": "se-scene-005-topic-05"
+    },
+    {
+      "id": "SE-SCENE-005-B06",
+      "title": "机械臂",
+      "subtitle": "科技创新实践馆 · 机械臂",
+      "body": "机械臂由底座、关节、连杆和末端执行器组成，可用于演示路径规划、抓取与重复定位。",
+      "topic": "机械臂",
+      "hotspot_id": "se-scene-005-topic-06"
+    },
+    {
+      "id": "SE-SCENE-005-B07",
+      "title": "风力发电",
+      "subtitle": "科技创新实践馆 · 风能",
+      "body": "风力发电装置通过叶片、轮毂、机舱和塔架展示能量转换路径。比例模型不代表真实功率。",
+      "topic": "风能",
+      "hotspot_id": "se-scene-005-topic-07"
+    },
+    {
+      "id": "SE-SCENE-005-B08",
+      "title": "光伏设施",
+      "subtitle": "科技创新实践馆 · 太阳能",
+      "body": "光伏展区通过组件阵列、支架、汇流与储能示意解释发电、转换和管理过程。",
+      "topic": "太阳能",
+      "hotspot_id": "se-scene-005-topic-08"
+    },
+    {
+      "id": "SE-SCENE-005-B09",
+      "title": "实验室安全",
+      "subtitle": "科技创新实践馆 · 安全规范",
+      "body": "进入实验区域前需确认操作规范、设备边界、个体防护和紧急处理流程。",
+      "topic": "安全规范",
+      "hotspot_id": "se-scene-005-topic-09"
+    },
+    {
+      "id": "SE-SCENE-005-B10",
+      "title": "创新团队",
+      "subtitle": "科技创新实践馆 · 团队协作",
+      "body": "复杂工程需要机械、电子、软件、设计与安全等多专业协作，展区以任务分工和评审节点呈现。",
+      "topic": "团队协作",
+      "hotspot_id": "se-scene-005-topic-10"
+    },
+    {
+      "id": "SE-SCENE-005-B11",
+      "title": "实验记录",
+      "subtitle": "科技创新实践馆 · 记录方法",
+      "body": "实验记录应包含目标、变量、过程、异常、结果与复盘，确保研究过程可追溯。",
+      "topic": "记录方法",
+      "hotspot_id": "se-scene-005-topic-11"
+    },
+    {
+      "id": "SE-SCENE-005-B12",
+      "title": "实践任务",
+      "subtitle": "科技创新实践馆 · 实践任务",
+      "body": "选择一个校园或社区问题，设计可验证的小型技术方案，记录测试结果并说明局限。",
+      "topic": "实践任务",
+      "hotspot_id": "se-scene-005-topic-12"
+    }
+  ]
+}

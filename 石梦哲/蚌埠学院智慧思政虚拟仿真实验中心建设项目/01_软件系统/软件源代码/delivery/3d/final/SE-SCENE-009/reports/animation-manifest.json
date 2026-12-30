@@ -1,0 +1,3316 @@
+{
+  "scene_id": "SE-SCENE-009",
+  "title": "乡村振兴实践馆",
+  "version": "Final-review",
+  "frame_rate": 24,
+  "unit": "m",
+  "model": {
+    "file": "model-source/SE-SCENE-009-Final.ma",
+    "sha256": "ad33e6292dfc504534bc69bd6bc115ec7dc876ae1baf97fd43709c35be0396ed",
+    "bytes": 21332083
+  },
+  "full_fbx": "fbx/SE-SCENE-009-Final-Full.fbx",
+  "runtime_glb": "glb/SE-SCENE-009-Final-Full.glb",
+  "runtime_sha256": "0fb534fb75585b13254842d5aedd232da0da84915c9ba23b1753b85b4d045f6c",
+  "static_split_source": "delivery/3d/SE-SCENE-009-V3-candidate",
+  "clips": [
+    {
+      "id": "farm_tractor_motion",
+      "title": "农机行驶与轮组",
+      "asset_id": "Tractor",
+      "type": "object",
+      "start_frame": 1,
+      "end_frame": 97,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "009-tractor",
+      "teaching": "观察车轮、车轴和行驶方向，讨论生产通行空间。",
+      "focus": {
+        "target": [
+          2.288,
+          0.912,
+          -3.9
+        ],
+        "position": [
+          3.09,
+          1.412,
+          -0.48
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "农业拖拉机",
+      "collision_nodes": [
+        "Tractor"
+      ]
+    },
+    {
+      "id": "irrigation_flow",
+      "title": "农田灌溉",
+      "asset_id": "CropField",
+      "type": "object",
+      "start_frame": 106,
+      "end_frame": 178,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "009-cropfield",
+      "teaching": "沿滴灌主管、支管和出水位置观察水路。",
+      "focus": {
+        "target": [
+          -7.1,
+          0.65,
+          4.22
+        ],
+        "position": [
+          -4.76,
+          2.054,
+          12.664
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "农田果树和灌溉设施"
+    },
+    {
+      "id": "crop_growth",
+      "title": "作物生长阶段",
+      "asset_id": "CropField",
+      "type": "object",
+      "start_frame": 187,
+      "end_frame": 283,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "009-cropfield",
+      "teaching": "观察苗期和冠层形成。时序为教学示意。",
+      "focus": {
+        "target": [
+          -7.1,
+          0.65,
+          4.22
+        ],
+        "position": [
+          -4.76,
+          2.054,
+          12.664
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "农田果树和灌溉设施"
+    },
+    {
+      "id": "rural_river",
+      "title": "乡村水面",
+      "asset_id": "RiverAndPlan",
+      "type": "object",
+      "start_frame": 292,
+      "end_frame": 364,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "009-riverandplan",
+      "teaching": "沿水面流向找出河道和桥梁关系。",
+      "focus": {
+        "target": [
+          4.2,
+          0.943,
+          4.45
+        ],
+        "position": [
+          6.0,
+          2.022,
+          11.13
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "河道与乡村规划沙盘"
+    },
+    {
+      "id": "rural_tree_wind",
+      "title": "果树风动",
+      "asset_id": "CropField",
+      "type": "object",
+      "start_frame": 373,
+      "end_frame": 445,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "009-cropfield",
+      "teaching": "辨认枝、冠和果实随风变化。",
+      "focus": {
+        "target": [
+          -7.1,
+          0.65,
+          4.22
+        ],
+        "position": [
+          -4.76,
+          2.054,
+          12.664
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "农田果树和灌溉设施"
+    },
+    {
+      "id": "greenhouse_vent",
+      "title": "温室通风开合",
+      "asset_id": "Greenhouse",
+      "type": "object",
+      "start_frame": 454,
+      "end_frame": 550,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "009-greenhouse",
+      "teaching": "观察围护转轴，讨论通风条件。",
+      "focus": {
+        "target": [
+          12.1,
+          1.303,
+          -6.447
+        ],
+        "position": [
+          13.776,
+          2.308,
+          -0.173
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "农业温室"
+    },
+    {
+      "id": "rural_solar",
+      "title": "乡村光伏转向",
+      "asset_id": "Greenhouse",
+      "type": "object",
+      "start_frame": 559,
+      "end_frame": 655,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "009-greenhouse",
+      "teaching": "观察小型设施倾角及与温室的布置关系。",
+      "focus": {
+        "target": [
+          12.1,
+          1.303,
+          -6.447
+        ],
+        "position": [
+          13.776,
+          2.308,
+          -0.173
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "农业温室"
+    },
+    {
+      "id": "rural_day_night",
+      "title": "乡村沙盘昼夜",
+      "asset_id": "RiverAndPlan",
+      "type": "object",
+      "start_frame": 664,
+      "end_frame": 760,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "009-riverandplan",
+      "teaching": "对比夜间的道路和公共设施照明。",
+      "focus": {
+        "target": [
+          4.2,
+          0.943,
+          4.45
+        ],
+        "position": [
+          6.0,
+          2.022,
+          11.13
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "河道与乡村规划沙盘"
+    },
+    {
+      "id": "rural_workflow",
+      "title": "乡村产业研习流程",
+      "asset_id": "Produce",
+      "type": "object",
+      "start_frame": 769,
+      "end_frame": 865,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "009-produce",
+      "teaching": "按种植、分级和储运三步整理课堂观察。",
+      "focus": {
+        "target": [
+          10.8,
+          0.827,
+          7.402
+        ],
+        "position": [
+          11.868,
+          1.468,
+          11.691
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "乡村农产品展柜"
+    },
+    {
+      "id": "rv_guide_idle",
+      "title": "待机",
+      "asset_id": "rv-guide",
+      "asset_title": "乡村技术讲解员",
+      "hotspot_id": "rv-guide",
+      "start_frame": 3136,
+      "end_frame": 3184,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          0.15,
+          1.65,
+          10.68
+        ],
+        "target": [
+          -2.7,
+          1.17,
+          8.75
+        ]
+      }
+    },
+    {
+      "id": "rv_guide_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "rv-guide",
+      "asset_title": "乡村技术讲解员",
+      "hotspot_id": "rv-guide",
+      "start_frame": 3193,
+      "end_frame": 3265,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          0.15,
+          1.65,
+          10.68
+        ],
+        "target": [
+          -2.7,
+          1.17,
+          8.75
+        ]
+      }
+    },
+    {
+      "id": "rv_guide_point",
+      "title": "指引展区",
+      "asset_id": "rv-guide",
+      "asset_title": "乡村技术讲解员",
+      "hotspot_id": "rv-guide",
+      "start_frame": 3274,
+      "end_frame": 3334,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          0.15,
+          1.65,
+          10.68
+        ],
+        "target": [
+          -2.7,
+          1.17,
+          8.75
+        ]
+      }
+    },
+    {
+      "id": "rv_guide_nod",
+      "title": "点头",
+      "asset_id": "rv-guide",
+      "asset_title": "乡村技术讲解员",
+      "hotspot_id": "rv-guide",
+      "start_frame": 3343,
+      "end_frame": 3383,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          0.15,
+          1.65,
+          10.68
+        ],
+        "target": [
+          -2.7,
+          1.17,
+          8.75
+        ]
+      }
+    },
+    {
+      "id": "rv_guide_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "rv-guide",
+      "asset_title": "乡村技术讲解员",
+      "hotspot_id": "rv-guide",
+      "start_frame": 3392,
+      "end_frame": 3464,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          0.15,
+          1.65,
+          10.68
+        ],
+        "target": [
+          -2.7,
+          1.17,
+          8.75
+        ]
+      }
+    },
+    {
+      "id": "rv_guide_finish",
+      "title": "结束讲解",
+      "asset_id": "rv-guide",
+      "asset_title": "乡村技术讲解员",
+      "hotspot_id": "rv-guide",
+      "start_frame": 3473,
+      "end_frame": 3521,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          0.15,
+          1.65,
+          10.68
+        ],
+        "target": [
+          -2.7,
+          1.17,
+          8.75
+        ]
+      }
+    },
+    {
+      "id": "rv_tech_idle",
+      "title": "待机",
+      "asset_id": "rv-tech",
+      "asset_title": "农业技术员",
+      "hotspot_id": "rv-tech",
+      "start_frame": 3586,
+      "end_frame": 3634,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -13,
+          1.9,
+          -39.61
+        ],
+        "target": [
+          -15.6,
+          1.17,
+          -41.03
+        ]
+      }
+    },
+    {
+      "id": "rv_tech_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "rv-tech",
+      "asset_title": "农业技术员",
+      "hotspot_id": "rv-tech",
+      "start_frame": 3643,
+      "end_frame": 3715,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -13,
+          1.9,
+          -39.61
+        ],
+        "target": [
+          -15.6,
+          1.17,
+          -41.03
+        ]
+      }
+    },
+    {
+      "id": "rv_tech_point",
+      "title": "指引展区",
+      "asset_id": "rv-tech",
+      "asset_title": "农业技术员",
+      "hotspot_id": "rv-tech",
+      "start_frame": 3724,
+      "end_frame": 3784,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -13,
+          1.9,
+          -39.61
+        ],
+        "target": [
+          -15.6,
+          1.17,
+          -41.03
+        ]
+      }
+    },
+    {
+      "id": "rv_tech_nod",
+      "title": "点头",
+      "asset_id": "rv-tech",
+      "asset_title": "农业技术员",
+      "hotspot_id": "rv-tech",
+      "start_frame": 3793,
+      "end_frame": 3833,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -13,
+          1.9,
+          -39.61
+        ],
+        "target": [
+          -15.6,
+          1.17,
+          -41.03
+        ]
+      }
+    },
+    {
+      "id": "rv_tech_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "rv-tech",
+      "asset_title": "农业技术员",
+      "hotspot_id": "rv-tech",
+      "start_frame": 3842,
+      "end_frame": 3914,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -13,
+          1.9,
+          -39.61
+        ],
+        "target": [
+          -15.6,
+          1.17,
+          -41.03
+        ]
+      }
+    },
+    {
+      "id": "rv_tech_finish",
+      "title": "结束讲解",
+      "asset_id": "rv-tech",
+      "asset_title": "农业技术员",
+      "hotspot_id": "rv-tech",
+      "start_frame": 3923,
+      "end_frame": 3971,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -13,
+          1.9,
+          -39.61
+        ],
+        "target": [
+          -15.6,
+          1.17,
+          -41.03
+        ]
+      }
+    },
+    {
+      "id": "rv_resident_idle",
+      "title": "待机",
+      "asset_id": "rv-resident",
+      "asset_title": "乡村村民",
+      "hotspot_id": "rv-resident",
+      "start_frame": 4036,
+      "end_frame": 4084,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -10.8,
+          1.76,
+          -49.5
+        ],
+        "target": [
+          -13,
+          1.17,
+          -51.15
+        ]
+      }
+    },
+    {
+      "id": "rv_resident_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "rv-resident",
+      "asset_title": "乡村村民",
+      "hotspot_id": "rv-resident",
+      "start_frame": 4093,
+      "end_frame": 4165,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -10.8,
+          1.76,
+          -49.5
+        ],
+        "target": [
+          -13,
+          1.17,
+          -51.15
+        ]
+      }
+    },
+    {
+      "id": "rv_resident_point",
+      "title": "指引展区",
+      "asset_id": "rv-resident",
+      "asset_title": "乡村村民",
+      "hotspot_id": "rv-resident",
+      "start_frame": 4174,
+      "end_frame": 4234,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -10.8,
+          1.76,
+          -49.5
+        ],
+        "target": [
+          -13,
+          1.17,
+          -51.15
+        ]
+      }
+    },
+    {
+      "id": "rv_resident_nod",
+      "title": "点头",
+      "asset_id": "rv-resident",
+      "asset_title": "乡村村民",
+      "hotspot_id": "rv-resident",
+      "start_frame": 4243,
+      "end_frame": 4283,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -10.8,
+          1.76,
+          -49.5
+        ],
+        "target": [
+          -13,
+          1.17,
+          -51.15
+        ]
+      }
+    },
+    {
+      "id": "rv_resident_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "rv-resident",
+      "asset_title": "乡村村民",
+      "hotspot_id": "rv-resident",
+      "start_frame": 4292,
+      "end_frame": 4364,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -10.8,
+          1.76,
+          -49.5
+        ],
+        "target": [
+          -13,
+          1.17,
+          -51.15
+        ]
+      }
+    },
+    {
+      "id": "rv_resident_finish",
+      "title": "结束讲解",
+      "asset_id": "rv-resident",
+      "asset_title": "乡村村民",
+      "hotspot_id": "rv-resident",
+      "start_frame": 4373,
+      "end_frame": 4421,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "观看本地导览动作，结合展区文字完成观察任务。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          -10.8,
+          1.76,
+          -49.5
+        ],
+        "target": [
+          -13,
+          1.17,
+          -51.15
+        ]
+      }
+    },
+    {
+      "id": "rv_door",
+      "title": "玻璃门开合",
+      "asset_id": "rv-doors",
+      "asset_title": "入口玻璃门",
+      "hotspot_id": "rv-doors",
+      "start_frame": 908,
+      "end_frame": 1004,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [
+        "LH_door_left",
+        "LH_door_right"
+      ],
+      "focus": {
+        "position": [
+          0,
+          1.8,
+          16.8
+        ],
+        "target": [
+          0.0,
+          1.7000000000000002,
+          12.36
+        ]
+      },
+      "teaching": "观察滑轨中两扇门的平移。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_home_door",
+      "title": "民居木门开合",
+      "asset_id": "rv-farmhouse",
+      "asset_title": "江淮木瓦民居",
+      "hotspot_id": "rv-farmhouse",
+      "start_frame": 1013,
+      "end_frame": 1109,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -18.5,
+          1.85,
+          -15.75
+        ],
+        "target": [
+          -18.5,
+          2.067750000476837,
+          -21.2
+        ]
+      },
+      "teaching": "可从院前进入，观察坡屋面、墙厚、厨房和客厅。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_water",
+      "title": "渠道水流",
+      "asset_id": "rv-waterway",
+      "asset_title": "河道与分层护岸",
+      "hotspot_id": "rv-waterway",
+      "start_frame": 1118,
+      "end_frame": 1214,
+      "duration_seconds": 4,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          19.7,
+          2.4,
+          -45.7
+        ],
+        "target": [
+          26.0,
+          -0.32100000020861624,
+          -37.0
+        ]
+      },
+      "teaching": "水面与河床独立，观察护岸坡度和流水方向。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_sluice",
+      "title": "水闸开合",
+      "asset_id": "rv-sluice",
+      "asset_title": "河道升降水闸",
+      "hotspot_id": "rv-sluice",
+      "start_frame": 1223,
+      "end_frame": 1319,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          20.2,
+          2.11,
+          -44.55
+        ],
+        "target": [
+          24.027500000000003,
+          0.5394999980926514,
+          -46.55
+        ]
+      },
+      "teaching": "升降板沿立柱导轨移动，可结合流量与水位练习。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_irrigation",
+      "title": "支渠供水",
+      "asset_id": "rv-irrigation",
+      "asset_title": "田间分水渠",
+      "hotspot_id": "rv-irrigation",
+      "start_frame": 1328,
+      "end_frame": 1424,
+      "duration_seconds": 4,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -12.2,
+          2.1,
+          -39.25
+        ],
+        "target": [
+          -20.0,
+          0.09725000011920928,
+          -38.265
+        ]
+      },
+      "teaching": "可在实验中选择两条有效支路，观察输水过程。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_rice_growth",
+      "title": "水稻生长阶段",
+      "asset_id": "rv-rice",
+      "asset_title": "水稻形态与生长示意",
+      "hotspot_id": "rv-rice",
+      "start_frame": 1433,
+      "end_frame": 1529,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -24.8,
+          1.85,
+          -30.17
+        ],
+        "target": [
+          -24.8,
+          0.44150000095367437,
+          -34.8
+        ]
+      },
+      "teaching": "比较茎、叶和穗部形态。阶段为教学示意，不代表真实种植周期。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_wheat_growth",
+      "title": "小麦生长阶段",
+      "asset_id": "rv-wheat",
+      "asset_title": "小麦形态与生长示意",
+      "hotspot_id": "rv-wheat",
+      "start_frame": 1538,
+      "end_frame": 1634,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -21.150000000000002,
+          1.85,
+          -30.17
+        ],
+        "target": [
+          -21.15,
+          0.4115000009536743,
+          -34.8
+        ]
+      },
+      "teaching": "比较茎、叶和穗部形态。阶段为教学示意，不代表真实种植周期。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_maize_growth",
+      "title": "玉米生长阶段",
+      "asset_id": "rv-maize",
+      "asset_title": "玉米形态与生长示意",
+      "hotspot_id": "rv-maize",
+      "start_frame": 1643,
+      "end_frame": 1739,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -17.5,
+          1.85,
+          -30.17
+        ],
+        "target": [
+          -17.5,
+          0.5765000009536745,
+          -34.8
+        ]
+      },
+      "teaching": "比较茎、叶和穗部形态。阶段为教学示意，不代表真实种植周期。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_leafy_growth",
+      "title": "叶菜生长阶段",
+      "asset_id": "rv-leafy",
+      "asset_title": "叶菜形态与生长示意",
+      "hotspot_id": "rv-leafy",
+      "start_frame": 1748,
+      "end_frame": 1844,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -13.850000000000001,
+          1.85,
+          -30.17
+        ],
+        "target": [
+          -13.850000000000001,
+          0.1774716625213623,
+          -34.8
+        ]
+      },
+      "teaching": "比较茎、叶和穗部形态。阶段为教学示意，不代表真实种植周期。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_fan",
+      "title": "温室风机",
+      "asset_id": "rv-fan",
+      "asset_title": "温室轴流通风风机",
+      "hotspot_id": "rv-fan",
+      "start_frame": 1853,
+      "end_frame": 1949,
+      "duration_seconds": 4,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -14.799999999999999,
+          2,
+          -47.650000000000006
+        ],
+        "target": [
+          -15.3,
+          2.05,
+          -50.91249999940396
+        ]
+      },
+      "teaching": "通风控制改变动画状态；温度为教学模拟。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_shade",
+      "title": "温室遮阳帘",
+      "asset_id": "rv-shade",
+      "asset_title": "温室活动遮阳帘",
+      "hotspot_id": "rv-shade",
+      "start_frame": 1958,
+      "end_frame": 2054,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -19,
+          1.83,
+          -44.01
+        ],
+        "target": [
+          -19.0,
+          2.92,
+          -46.815
+        ]
+      },
+      "teaching": "遮阳帘沿导轨移动，可比较展开前后的遮光面积。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_drip",
+      "title": "滴灌短周期",
+      "asset_id": "rv-drip",
+      "asset_title": "温室自动滴灌管路",
+      "hotspot_id": "rv-drip",
+      "start_frame": 2063,
+      "end_frame": 2159,
+      "duration_seconds": 4,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -19.05,
+          1.85,
+          -43.6
+        ],
+        "target": [
+          -19.0,
+          0.28500000000000003,
+          -44.5125
+        ]
+      },
+      "teaching": "观察主管与滴头，动画示意供水间歇。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_tiller",
+      "title": "旋耕器升降",
+      "asset_id": "rv-tiller",
+      "asset_title": "拖拉机后挂旋耕器",
+      "hotspot_id": "rv-tiller",
+      "start_frame": 2168,
+      "end_frame": 2264,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -0.3,
+          1.75,
+          -2.9
+        ],
+        "target": [
+          0.8307582187652588,
+          0.33416195154190065,
+          -3.9000000000000004
+        ]
+      },
+      "teaching": "观察牵引端和升降轴，拖拉机仍保留原有稳定动画。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_drone_lift",
+      "title": "巡田机起降",
+      "asset_id": "rv-drone",
+      "asset_title": "农业巡田多旋翼无人机",
+      "hotspot_id": "rv-drone",
+      "start_frame": 2273,
+      "end_frame": 2369,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          12.8,
+          2,
+          -36.6
+        ],
+        "target": [
+          14.867679490970637,
+          0.538,
+          -38.900000000000006
+        ]
+      },
+      "teaching": "教学模型用于视线巡查，观察机臂、电机、旋翼及起落架。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_drone_patrol",
+      "title": "巡田机航线",
+      "asset_id": "rv-drone",
+      "asset_title": "农业巡田多旋翼无人机",
+      "hotspot_id": "rv-drone",
+      "start_frame": 2378,
+      "end_frame": 2474,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          12.8,
+          2,
+          -36.6
+        ],
+        "target": [
+          14.867679490970637,
+          0.538,
+          -38.900000000000006
+        ]
+      },
+      "teaching": "教学模型用于视线巡查，观察机臂、电机、旋翼及起落架。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_belt",
+      "title": "周转筐输送",
+      "asset_id": "rv-belt",
+      "asset_title": "加工输送线和周转筐",
+      "hotspot_id": "rv-belt",
+      "start_frame": 2483,
+      "end_frame": 2579,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          12,
+          2.1,
+          -30.01
+        ],
+        "target": [
+          15.71,
+          0.59,
+          -32.010000000000005
+        ]
+      },
+      "teaching": "观察货筐与滚筒保持接触，随输送线传递。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_sort",
+      "title": "分拣拨臂动作",
+      "asset_id": "rv-sorter",
+      "asset_title": "分拣拨臂",
+      "hotspot_id": "rv-sorter",
+      "start_frame": 2588,
+      "end_frame": 2684,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          14.8,
+          1.9,
+          -30.1
+        ],
+        "target": [
+          15.4,
+          0.7000000000000001,
+          -31.835
+        ]
+      },
+      "teaching": "观察拨臂旋转如何引导筐由直线进入侧向。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_pack",
+      "title": "包装压板循环",
+      "asset_id": "rv-pack",
+      "asset_title": "包装压合设备",
+      "hotspot_id": "rv-pack",
+      "start_frame": 2693,
+      "end_frame": 2789,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          17.2,
+          1.83,
+          -30.35
+        ],
+        "target": [
+          18.48,
+          1.4659999990463257,
+          -32.19
+        ]
+      },
+      "teaching": "压板沿垂直导向下降，随后复位，流程由实验控制。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_orchard",
+      "title": "果实生长示意",
+      "asset_id": "rv-orchard",
+      "asset_title": "果园树形与果实示意",
+      "hotspot_id": "rv-orchard",
+      "start_frame": 2798,
+      "end_frame": 2894,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -12,
+          2.8,
+          -51.8
+        ],
+        "target": [
+          -19.8,
+          1.345,
+          -56.2
+        ]
+      },
+      "teaching": "同类树形作为环境实例，目录按一组资产计。远近比较树干、分枝与果实位置。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_solar",
+      "title": "光伏支架角度",
+      "asset_id": "rv-solar",
+      "asset_title": "单轴可调光伏支架",
+      "hotspot_id": "rv-solar",
+      "start_frame": 2903,
+      "end_frame": 2999,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          11,
+          2.37,
+          -47.4
+        ],
+        "target": [
+          14.055,
+          0.9557500000000001,
+          -49.71
+        ]
+      },
+      "teaching": "从轴筒、立柱和电池板观察朝向变化。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    },
+    {
+      "id": "rv_wind",
+      "title": "三叶片风力机",
+      "asset_id": "rv-wind",
+      "asset_title": "乡村小型风力机",
+      "hotspot_id": "rv-wind",
+      "start_frame": 3008,
+      "end_frame": 3104,
+      "duration_seconds": 4,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          15.4,
+          2.3,
+          -47.3
+        ],
+        "target": [
+          18.550881742512665,
+          3.463347543951341,
+          -51.35790451812744
+        ]
+      },
+      "teaching": "三叶片围绕机舱前端轴心旋转。模型不预测真实功率。",
+      "steps": [
+        "观察初始状态",
+        "播放或调整观察时间",
+        "停止并复原"
+      ]
+    }
+  ],
+  "split_fbx": [
+    {
+      "file": "fbx/SE-SCENE-009-Final-Full.fbx",
+      "key": "Full",
+      "takes": [
+        "farm_tractor_motion",
+        "irrigation_flow",
+        "crop_growth",
+        "rural_river",
+        "rural_tree_wind",
+        "greenhouse_vent",
+        "rural_solar",
+        "rural_day_night",
+        "rural_workflow",
+        "rv_guide_idle",
+        "rv_guide_welcome",
+        "rv_guide_point",
+        "rv_guide_nod",
+        "rv_guide_speak",
+        "rv_guide_finish",
+        "rv_tech_idle",
+        "rv_tech_welcome",
+        "rv_tech_point",
+        "rv_tech_nod",
+        "rv_tech_speak",
+        "rv_tech_finish",
+        "rv_resident_idle",
+        "rv_resident_welcome",
+        "rv_resident_point",
+        "rv_resident_nod",
+        "rv_resident_speak",
+        "rv_resident_finish",
+        "rv_door",
+        "rv_home_door",
+        "rv_water",
+        "rv_sluice",
+        "rv_irrigation",
+        "rv_rice_growth",
+        "rv_wheat_growth",
+        "rv_maize_growth",
+        "rv_leafy_growth",
+        "rv_fan",
+        "rv_shade",
+        "rv_drip",
+        "rv_tiller",
+        "rv_drone_lift",
+        "rv_drone_patrol",
+        "rv_belt",
+        "rv_sort",
+        "rv_pack",
+        "rv_orchard",
+        "rv_solar",
+        "rv_wind"
+      ],
+      "sha256": "8181e84d5c59d9b18eb2f0ffe2b7c0c3d700e6e288b466bc790f29914b6a15a2",
+      "bytes": 47079472
+    },
+    {
+      "file": "fbx/SE-SCENE-009-Architecture.fbx",
+      "key": "Architecture",
+      "takes": [],
+      "sha256": "423b2510993f6660694b9a242fdf3730b7a299656b289f372ec139991ccca2b1",
+      "bytes": 3008512
+    },
+    {
+      "file": "fbx/SE-SCENE-009-Exhibition.fbx",
+      "key": "Exhibition",
+      "takes": [],
+      "sha256": "7483c3de057e41cb0f12294efe8435e36c5facbf078cf522513ea3b36ad70675",
+      "bytes": 20648336
+    },
+    {
+      "file": "fbx/SE-SCENE-009-Tractor.fbx",
+      "key": "Tractor",
+      "takes": [
+        "farm_tractor_motion"
+      ],
+      "sha256": "f768bc7812afda562256166c2f14157cfe3e786869de974c1cd4c158bb513895",
+      "bytes": 997856
+    },
+    {
+      "file": "fbx/SE-SCENE-009-CropField.fbx",
+      "key": "CropField",
+      "takes": [
+        "irrigation_flow",
+        "crop_growth",
+        "rural_tree_wind"
+      ],
+      "sha256": "08ddf2a4b504b9d6a837030c2bc535eac66935c9b66981464c87d3c4386d46b9",
+      "bytes": 3490624
+    },
+    {
+      "file": "fbx/SE-SCENE-009-RiverAndPlan.fbx",
+      "key": "RiverAndPlan",
+      "takes": [
+        "rural_river",
+        "rural_day_night"
+      ],
+      "sha256": "78e729ec43404b059477b998f57f665c23d0265e575696c8c4e51e8d729db4ee",
+      "bytes": 1157040
+    },
+    {
+      "file": "fbx/SE-SCENE-009-Greenhouse.fbx",
+      "key": "Greenhouse",
+      "takes": [
+        "greenhouse_vent",
+        "rural_solar"
+      ],
+      "sha256": "e412e7cb79a691749f6f1728510ad4635bbb923b30b918635661ac88d1d0f79a",
+      "bytes": 1569904
+    },
+    {
+      "file": "fbx/SE-SCENE-009-Produce.fbx",
+      "key": "Produce",
+      "takes": [
+        "rural_workflow"
+      ],
+      "sha256": "760c4a06d5dcb6acd3c7ce63b6f673af12f81421180d07faf1dd49cbf43db67b",
+      "bytes": 737424
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "title": "入口序厅",
+      "position": [
+        0,
+        2.1,
+        19.5
+      ],
+      "target": [
+        0,
+        3.2,
+        12.45
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "title": "乡村振兴成果馆",
+      "position": [
+        -0.6,
+        2.35,
+        9.5
+      ],
+      "target": [
+        4.25,
+        1.1,
+        4.32
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "title": "美丽乡村民居区",
+      "position": [
+        -11,
+        3.1,
+        -18.1
+      ],
+      "target": [
+        -19,
+        1.5,
+        -21.7
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "title": "乡村治理及公共服务区",
+      "position": [
+        8,
+        3.0,
+        -18
+      ],
+      "target": [
+        15.5,
+        1.9,
+        -22
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Digital",
+      "title": "特色产业区",
+      "position": [
+        8,
+        3,
+        -28
+      ],
+      "target": [
+        15.7,
+        1.32,
+        -31
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_RV_field",
+      "title": "农田生产实践区",
+      "position": [
+        -9,
+        3,
+        -31.5
+      ],
+      "target": [
+        -18,
+        1.0,
+        -34.4
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_RV_greenhouse",
+      "title": "智慧农业温室",
+      "position": [
+        -10.1,
+        2.8,
+        -40.5
+      ],
+      "target": [
+        -19,
+        1.6,
+        -46.5
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_RV_machines",
+      "title": "现代农业机械区",
+      "position": [
+        7.2,
+        2.8,
+        -36.1
+      ],
+      "target": [
+        14.6,
+        1.45,
+        -39.0
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_RV_orchard",
+      "title": "生态农业及果园区",
+      "position": [
+        -10,
+        3.1,
+        -51.8
+      ],
+      "target": [
+        -19,
+        1.0,
+        -55.5
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_RV_energy",
+      "title": "新能源示范区",
+      "position": [
+        8.2,
+        3.1,
+        -46.0
+      ],
+      "target": [
+        15.0,
+        2.2,
+        -50.2
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_RV_river",
+      "title": "河道生态治理区",
+      "position": [
+        20,
+        2.8,
+        -41
+      ],
+      "target": [
+        26,
+        1,
+        -46.2
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_RV_practice",
+      "title": "综合实践教学区",
+      "position": [
+        6.4,
+        2.9,
+        -54.5
+      ],
+      "target": [
+        14.45,
+        1.32,
+        -57.85
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "title": "室内外总览",
+      "position": [
+        82,
+        85,
+        66
+      ],
+      "target": [
+        0,
+        0.13,
+        -22.2
+      ],
+      "focal_length": 36
+    },
+    {
+      "name": "CAM_RV_detail",
+      "title": "温室风机设备特写",
+      "position": [
+        -18.6,
+        2.01,
+        -47.3
+      ],
+      "target": [
+        -15.3,
+        2.05,
+        -50.98
+      ],
+      "focal_length": 34
+    },
+    {
+      "name": "CAM_RV_role1",
+      "title": "乡村讲解员",
+      "position": [
+        0.15,
+        1.65,
+        10.68
+      ],
+      "target": [
+        -2.7,
+        1.07,
+        8.75
+      ],
+      "focal_length": 34
+    },
+    {
+      "name": "CAM_RV_role2",
+      "title": "农业技术员",
+      "position": [
+        -13,
+        1.9,
+        -39.61
+      ],
+      "target": [
+        -15.6,
+        1.09,
+        -41.03
+      ],
+      "focal_length": 34
+    },
+    {
+      "name": "CAM_RV_role3",
+      "title": "乡村村民",
+      "position": [
+        -10.8,
+        1.76,
+        -49.5
+      ],
+      "target": [
+        -13.0,
+        1.1,
+        -51.15
+      ],
+      "focal_length": 34
+    },
+    {
+      "name": "CAM_RV_walk",
+      "title": "室内外连接通道",
+      "position": [
+        0,
+        1.73,
+        -8.22
+      ],
+      "target": [
+        0,
+        1.2,
+        -32
+      ],
+      "focal_length": 23
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        5.0,
+        24
+      ],
+      "position": [
+        -16.0,
+        2.5,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        5.0,
+        24
+      ],
+      "position": [
+        16.0,
+        2.5,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_NorthWall_002",
+      "size": [
+        32,
+        5.0,
+        0.32
+      ],
+      "position": [
+        0,
+        2.5,
+        -12.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        13.75,
+        5.0,
+        0.38
+      ],
+      "position": [
+        -9.125,
+        2.5,
+        12.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        13.75,
+        5.0,
+        0.38
+      ],
+      "position": [
+        9.125,
+        2.5,
+        12.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_VillageHome_005",
+      "size": [
+        3.93,
+        2.94,
+        3.32
+      ],
+      "position": [
+        -10.3,
+        1.47,
+        -6.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_VillageHome_006",
+      "size": [
+        3.93,
+        2.94,
+        3.32
+      ],
+      "position": [
+        -5.5,
+        1.47,
+        -6.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_CourtFence_007",
+      "size": [
+        0.14,
+        0.88,
+        2.3
+      ],
+      "position": [
+        -12.0,
+        0.44,
+        -2.9
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_CourtFence_008",
+      "size": [
+        0.14,
+        0.88,
+        2.3
+      ],
+      "position": [
+        -3.78,
+        0.44,
+        -2.9
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Greenhouse_009",
+      "size": [
+        4.58,
+        2.69,
+        5.15
+      ],
+      "position": [
+        12.1,
+        1.345,
+        -6.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_CropField_010",
+      "size": [
+        7.8,
+        1.35,
+        4.9
+      ],
+      "position": [
+        -7.1,
+        0.675,
+        4.22
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_RiverAndPlan_011",
+      "size": [
+        6.02,
+        1.72,
+        4.45
+      ],
+      "position": [
+        4.2,
+        0.86,
+        4.45
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Tractor_012",
+      "size": [
+        3.52,
+        1.92,
+        1.96
+      ],
+      "position": [
+        2.3,
+        0.96,
+        -3.9
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Produce_013",
+      "size": [
+        2.48,
+        1.68,
+        0.95
+      ],
+      "position": [
+        10.8,
+        0.84,
+        6.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_014",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -11.3,
+        1.35,
+        6.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_015",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -11.3,
+        0.54,
+        7.609999999999999
+      ],
+      "rotation": 0
+    }
+  ],
+  "fbx_reimport": {
+    "takes": [
+      "Take 001",
+      "farm_tractor_motion",
+      "irrigation_flow",
+      "crop_growth",
+      "rural_river",
+      "rural_tree_wind",
+      "greenhouse_vent",
+      "rural_solar",
+      "rural_day_night",
+      "rural_workflow",
+      "rv_guide_idle",
+      "rv_guide_welcome",
+      "rv_guide_point",
+      "rv_guide_nod",
+      "rv_guide_speak",
+      "rv_guide_finish",
+      "rv_tech_idle",
+      "rv_tech_welcome",
+      "rv_tech_point",
+      "rv_tech_nod",
+      "rv_tech_speak",
+      "rv_tech_finish",
+      "rv_resident_idle",
+      "rv_resident_welcome",
+      "rv_resident_point",
+      "rv_resident_nod",
+      "rv_resident_speak",
+      "rv_resident_finish",
+      "rv_door",
+      "rv_home_door",
+      "rv_water",
+      "rv_sluice",
+      "rv_irrigation",
+      "rv_rice_growth",
+      "rv_wheat_growth",
+      "rv_maize_growth",
+      "rv_leafy_growth",
+      "rv_fan",
+      "rv_shade",
+      "rv_drip",
+      "rv_tiller",
+      "rv_drone_lift",
+      "rv_drone_patrol",
+      "rv_belt",
+      "rv_sort",
+      "rv_pack",
+      "rv_orchard",
+      "rv_solar",
+      "rv_wind"
+    ],
+    "mesh_count": 2795,
+    "uv_count": 2795,
+    "curve_count": 1,
+    "bounds_m": [
+      -31.0,
+      -1.125,
+      -62.0,
+      31.0,
+      6.926695091717379,
+      16.12
+    ]
+  },
+  "glb_validation": {
+    "animations": {
+      "farm_tractor_motion": {
+        "channels": 5,
+        "duration_seconds": 4.0
+      },
+      "irrigation_flow": {
+        "channels": 6,
+        "duration_seconds": 3.0
+      },
+      "crop_growth": {
+        "channels": 120,
+        "duration_seconds": 4.0
+      },
+      "rural_river": {
+        "channels": 13,
+        "duration_seconds": 3.0
+      },
+      "rural_tree_wind": {
+        "channels": 60,
+        "duration_seconds": 3.0
+      },
+      "greenhouse_vent": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rural_solar": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rural_day_night": {
+        "channels": 18,
+        "duration_seconds": 4.0
+      },
+      "rural_workflow": {
+        "channels": 18,
+        "duration_seconds": 4.0
+      },
+      "rv_guide_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "rv_guide_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "rv_guide_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "rv_guide_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "rv_guide_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "rv_guide_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      },
+      "rv_tech_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "rv_tech_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "rv_tech_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "rv_tech_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "rv_tech_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "rv_tech_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      },
+      "rv_resident_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "rv_resident_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "rv_resident_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "rv_resident_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "rv_resident_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "rv_resident_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      },
+      "rv_door": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "rv_home_door": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_water": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_sluice": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_irrigation": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_rice_growth": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_wheat_growth": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_maize_growth": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_leafy_growth": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_fan": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_shade": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_drip": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_tiller": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_drone_lift": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_drone_patrol": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_belt": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_sort": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_pack": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_orchard": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_solar": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "rv_wind": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      }
+    },
+    "nodes": 3010,
+    "meshes": 2792,
+    "materials": 114,
+    "images": 44,
+    "pbr_materials": 114,
+    "bytes": 19521984
+  },
+  "motion_validation": {
+    "farm_tractor_motion": {
+      "channels": 5,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "irrigation_flow": {
+      "channels": 6,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "crop_growth": {
+      "channels": 120,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rural_river": {
+      "channels": 13,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "rural_tree_wind": {
+      "channels": 60,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "greenhouse_vent": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rural_solar": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rural_day_night": {
+      "channels": 18,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rural_workflow": {
+      "channels": 18,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_guide_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "rv_guide_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "rv_guide_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "rv_guide_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "rv_guide_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "rv_guide_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "rv_tech_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "rv_tech_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "rv_tech_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "rv_tech_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "rv_tech_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "rv_tech_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "rv_resident_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "rv_resident_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "rv_resident_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "rv_resident_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "rv_resident_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "rv_resident_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "rv_door": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_home_door": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_water": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_sluice": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_irrigation": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_rice_growth": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_wheat_growth": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_maize_growth": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_leafy_growth": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_fan": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_shade": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_drip": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_tiller": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_drone_lift": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_drone_patrol": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_belt": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_sort": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_pack": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_orchard": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_solar": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "rv_wind": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    }
+  },
+  "mobile": {
+    "bytes": 18083020,
+    "textures_reduced": 39,
+    "desktop_texture_pixels": 61210624,
+    "mobile_texture_pixels": 17480704,
+    "geometry_profile": "same_meshes",
+    "max_texture_edge": 1024,
+    "file": "glb/SE-SCENE-009-Final-Mobile.glb",
+    "sha256": "544c894db663a4bdfdd0e7c5bc1b8c127250252340444510ab3176e6c683b4f5"
+  },
+  "final_art": {
+    "shaders": [
+      "ADV_M_Black",
+      "ADV_M_Brass",
+      "ADV_M_CeilingWarm",
+      "ADV_M_Oak",
+      "ADV_M_Stone",
+      "MAT_black_009",
+      "MAT_blue_009",
+      "MAT_board_01_009",
+      "MAT_board_02_009",
+      "MAT_board_03_009",
+      "MAT_board_04_009",
+      "MAT_board_05_009",
+      "MAT_board_06_009",
+      "MAT_board_07_009",
+      "MAT_board_08_009",
+      "MAT_board_09_009",
+      "MAT_board_10_009",
+      "MAT_board_11_009",
+      "MAT_board_12_009",
+      "MAT_board_13_009",
+      "MAT_board_14_009",
+      "MAT_board_15_009",
+      "MAT_board_16_009",
+      "MAT_board_17_009",
+      "MAT_board_18_009",
+      "MAT_board_19_009",
+      "MAT_board_20_009",
+      "MAT_board_21_009",
+      "MAT_board_22_009",
+      "MAT_board_23_009",
+      "MAT_board_24_009",
+      "MAT_brass_009",
+      "MAT_bronze_009",
+      "MAT_ceiling_009",
+      "MAT_clay_009",
+      "MAT_floor_009",
+      "MAT_green_009",
+      "MAT_hero_009",
+      "MAT_ink_009",
+      "MAT_light_009",
+      "MAT_orange_009",
+      "MAT_paper_009",
+      "MAT_porcelain_009",
+      "MAT_red_009",
+      "MAT_steel_009",
+      "MAT_stone_009",
+      "MAT_tile_009",
+      "MAT_timeline_009",
+      "MAT_wall_009",
+      "MAT_white_009",
+      "MAT_wood_009"
+    ],
+    "board_faces": [
+      "Board_01Face_0404",
+      "Board_02Face_0411",
+      "Board_03Face_0418",
+      "Board_04Face_0425",
+      "Board_05Face_0432",
+      "Board_06Face_0439",
+      "Board_07Face_0446",
+      "Board_08Face_0453",
+      "Board_09Face_0460",
+      "Board_10Face_0467",
+      "Board_11Face_0474",
+      "Board_12Face_0481",
+      "Board_13Face_0488",
+      "Board_14Face_0495",
+      "Board_15Face_0502",
+      "Board_16Face_0509",
+      "Board_17Face_0516",
+      "Board_18Face_0523",
+      "Board_19Face_0530",
+      "Board_20Face_0537",
+      "Board_21Face_0544",
+      "Board_22Face_0551",
+      "Board_23Face_0558",
+      "Board_24Face_0565"
+    ],
+    "featured_object": "Greenhouse",
+    "feature_bounds": {
+      "center": [
+        12.1,
+        1.3026377256123336,
+        -6.447000002861023
+      ],
+      "extent": [
+        4.251559286591032,
+        2.606275487368924,
+        5.585999994277954
+      ]
+    },
+    "motion_changes": {
+      "ADV_Tractor_Wheel0": {
+        "radius_m": 0.5299999046325683,
+        "method": "distance / radius"
+      },
+      "ADV_Tractor_Wheel1": {
+        "radius_m": 0.3399999427795408,
+        "method": "distance / radius"
+      },
+      "ADV_Tractor_Wheel2": {
+        "radius_m": 0.5299999046325683,
+        "method": "distance / radius"
+      },
+      "ADV_Tractor_Wheel3": {
+        "radius_m": 0.3399999427795408,
+        "method": "distance / radius"
+      }
+    }
+  },
+  "independent_fbx": [
+    {
+      "key": "entry",
+      "file": "中文独立模型/入口序厅_乡村振兴实践馆中文门楼.fbx",
+      "sha256": "9551f835d3bcfd935d8f14dd386cfc2c21c55118c33382a14467a34c5ab01ce8",
+      "bytes": 140480,
+      "takes": []
+    },
+    {
+      "key": "doors",
+      "file": "中文独立模型/入口序厅_入口玻璃门.fbx",
+      "sha256": "032dec906125b3b322423b323bd9fb5fc80c572cf247686f0a7db2d078182f9b",
+      "bytes": 82672,
+      "takes": [
+        "rv_door"
+      ]
+    },
+    {
+      "key": "reception",
+      "file": "中文独立模型/入口序厅_接待台与电子导览.fbx",
+      "sha256": "af3ddd6f24e6bddbf64f409f3007b29f82a97280fffeb3470b6688f60ab93efc",
+      "bytes": 96688,
+      "takes": []
+    },
+    {
+      "key": "waterway",
+      "file": "中文独立模型/河道生态治理区_河道与分层护岸.fbx",
+      "sha256": "52841c9ce92eeb059e0e5abb85f3b14fc0ac47a5b847a284f1fa902bbe61233e",
+      "bytes": 179392,
+      "takes": [
+        "rv_water"
+      ]
+    },
+    {
+      "key": "bridge",
+      "file": "中文独立模型/河道生态治理区_河道石桥.fbx",
+      "sha256": "777a34a8b2e0a5dea5b1c59e320576fb591ca6254092b1888c36d275db5a420b",
+      "bytes": 188096,
+      "takes": []
+    },
+    {
+      "key": "streetlight",
+      "file": "中文独立模型/乡村治理及公共服务区_乡村道路照明设施.fbx",
+      "sha256": "95ea900db5812d8d7497cf9df173ea31fa8508837d1f54d77679f302bef9bfe9",
+      "bytes": 41728,
+      "takes": []
+    },
+    {
+      "key": "kitchen",
+      "file": "中文独立模型/美丽乡村民居区_民居厨房台案.fbx",
+      "sha256": "93f5fa6ca032ae87143877d908578b3b40329309130dbb2ff97d07903d346a42",
+      "bytes": 47136,
+      "takes": []
+    },
+    {
+      "key": "farmhouse",
+      "file": "中文独立模型/美丽乡村民居区_江淮木瓦民居.fbx",
+      "sha256": "6e2d6fc121a124ef853f0ee2b39cea099aef4b74e0d95f7aca33776c19d7caac",
+      "bytes": 648848,
+      "takes": [
+        "rv_home_door"
+      ]
+    },
+    {
+      "key": "furniture",
+      "file": "中文独立模型/美丽乡村民居区_民居桌椅组.fbx",
+      "sha256": "a4d7af8e5b3964ebae9451ea32383c9feec30c9ed61d68277400f79ebbccc0fe",
+      "bytes": 102528,
+      "takes": []
+    },
+    {
+      "key": "service",
+      "file": "中文独立模型/乡村治理及公共服务区_党群服务与议事厅.fbx",
+      "sha256": "fe32e8512509712fcc0433a4365223e8602c9a2c501b6fe984d06b3fd077f304",
+      "bytes": 614608,
+      "takes": []
+    },
+    {
+      "key": "discussion",
+      "file": "中文独立模型/乡村治理及公共服务区_村民议事桌椅.fbx",
+      "sha256": "f119bb1c6f0d9a9b7f87d5c13ebf1bbeb23a143f4b57a7f4c11cfe28eefce8d2",
+      "bytes": 102528,
+      "takes": []
+    },
+    {
+      "key": "notice",
+      "file": "中文独立模型/乡村治理及公共服务区_乡村治理公告栏.fbx",
+      "sha256": "e055e39b5f55ab56c029d41b4634a0b4da994b7c55aece98b24514e58d2790bb",
+      "bytes": 92544,
+      "takes": []
+    },
+    {
+      "key": "rice",
+      "file": "中文独立模型/农田生产实践区_水稻形态与生长示意.fbx",
+      "sha256": "fbea074af20064cb8974b27c75a4fccbcae600ce6f4b078e1bf98e83b5177255",
+      "bytes": 544304,
+      "takes": [
+        "rv_rice_growth"
+      ]
+    },
+    {
+      "key": "wheat",
+      "file": "中文独立模型/农田生产实践区_小麦形态与生长示意.fbx",
+      "sha256": "2fba3c02c780e09175c20cc12fbe7265e56a6c49b26a89ea04a50af86364f21d",
+      "bytes": 547024,
+      "takes": [
+        "rv_wheat_growth"
+      ]
+    },
+    {
+      "key": "maize",
+      "file": "中文独立模型/农田生产实践区_玉米形态与生长示意.fbx",
+      "sha256": "ee48163da10c8cd11bc71d49368eb48a856da4b4d0942477d0e3e64de0ef469f",
+      "bytes": 546976,
+      "takes": [
+        "rv_maize_growth"
+      ]
+    },
+    {
+      "key": "leafy",
+      "file": "中文独立模型/农田生产实践区_叶菜形态与生长示意.fbx",
+      "sha256": "21c16bb8c58fe37fc8ea69c54ba8a304f212cbb10bbcc9a4c02d5dd90e6f0947",
+      "bytes": 860336,
+      "takes": [
+        "rv_leafy_growth"
+      ]
+    },
+    {
+      "key": "irrigation",
+      "file": "中文独立模型/农田生产实践区_田间分水渠.fbx",
+      "sha256": "61c2731ee61609dc6a2f2fe4f5977d53149f928bfa1204ae8065694c72da04f9",
+      "bytes": 88992,
+      "takes": [
+        "rv_irrigation"
+      ]
+    },
+    {
+      "key": "outdoors-greenhouse",
+      "file": "中文独立模型/智慧农业温室_可进入玻璃温室.fbx",
+      "sha256": "4b48a7ae707b2d51783e7327cb34500c7f467e8b4e5ba0a810c27d6846b4240b",
+      "bytes": 942672,
+      "takes": []
+    },
+    {
+      "key": "hydro",
+      "file": "中文独立模型/智慧农业温室_水培种植架.fbx",
+      "sha256": "295ebed2b88c58383c9d41cd27a3d6598f1abbd5140e5706698b5ae2e5145bfb",
+      "bytes": 546176,
+      "takes": []
+    },
+    {
+      "key": "fan",
+      "file": "中文独立模型/智慧农业温室_温室轴流通风风机.fbx",
+      "sha256": "fc3594a49fdb7a72d4d8304e425037dae7a1fc44e87aa97f85771da5466b0a55",
+      "bytes": 83152,
+      "takes": [
+        "rv_fan"
+      ]
+    },
+    {
+      "key": "shade",
+      "file": "中文独立模型/智慧农业温室_温室活动遮阳帘.fbx",
+      "sha256": "1ec6e756911689871b51f4ff81ab35db3dbd19a7abe946be05feb3ff06776319",
+      "bytes": 48224,
+      "takes": [
+        "rv_shade"
+      ]
+    },
+    {
+      "key": "sensor",
+      "file": "中文独立模型/智慧农业温室_温湿度传感器与控制入口.fbx",
+      "sha256": "c358a45c084e02ae031e474f263c71251eced64b3213a671ab563a1a92ad3787",
+      "bytes": 55920,
+      "takes": []
+    },
+    {
+      "key": "drip",
+      "file": "中文独立模型/智慧农业温室_温室自动滴灌管路.fbx",
+      "sha256": "dcd55c9259520b569dd7ddf23d7bcddf7c2178ff19dee1967c4319de75d57bd8",
+      "bytes": 74736,
+      "takes": [
+        "rv_drip"
+      ]
+    },
+    {
+      "key": "growlight",
+      "file": "中文独立模型/智慧农业温室_温室独立补光条.fbx",
+      "sha256": "176fc72f547dd5aa04e08e80ce8cbf8b6c79195f773c1c39ab5311033ebbbc82",
+      "bytes": 40720,
+      "takes": []
+    },
+    {
+      "key": "orchard",
+      "file": "中文独立模型/生态农业及果园区_果园树形与果实示意.fbx",
+      "sha256": "eb823ab952bd1e3c0d73bf2f02da732cc02ee9bc28693d610712ef1f15da41cb",
+      "bytes": 744144,
+      "takes": [
+        "rv_orchard"
+      ]
+    },
+    {
+      "key": "orchard-walk",
+      "file": "中文独立模型/生态农业及果园区_果园休闲木栈道.fbx",
+      "sha256": "11c982d5d9f620d12e65e421dba711d3152febd5d5f1995b17b3792b14c43188",
+      "bytes": 262432,
+      "takes": []
+    },
+    {
+      "key": "compost",
+      "file": "中文独立模型/生态农业及果园区_通风式有机堆肥槽.fbx",
+      "sha256": "58fac20a79ad9468dd50eb65ad975346f6a87d5b3f290dc049917b2717969159",
+      "bytes": 81696,
+      "takes": []
+    },
+    {
+      "key": "belt",
+      "file": "中文独立模型/特色产业区_加工输送线和周转筐.fbx",
+      "sha256": "29e2b4783069f85bac0d65eed108c195596312ce92f282ca607a67b240c446b9",
+      "bytes": 275264,
+      "takes": [
+        "rv_belt"
+      ]
+    },
+    {
+      "key": "washer",
+      "file": "中文独立模型/特色产业区_农产品喷淋清洗槽.fbx",
+      "sha256": "32662a6b6904a30195bf4a2bdaa17cf4c86095e76714a1d7a507910d36f1667e",
+      "bytes": 58416,
+      "takes": []
+    },
+    {
+      "key": "sorter",
+      "file": "中文独立模型/特色产业区_分拣拨臂.fbx",
+      "sha256": "17f927e526523f71f0db42d94d848e0f89f293ba55dfb1703c270eccc18a5c9d",
+      "bytes": 58816,
+      "takes": [
+        "rv_sort"
+      ]
+    },
+    {
+      "key": "pack",
+      "file": "中文独立模型/特色产业区_包装压合设备.fbx",
+      "sha256": "05e98ad9c06780f48e9cab68c2ffe8c0a8f98167bdef1a465fa6772ec6644927",
+      "bytes": 65648,
+      "takes": [
+        "rv_pack"
+      ]
+    },
+    {
+      "key": "scale",
+      "file": "中文独立模型/特色产业区_电子称重示意台.fbx",
+      "sha256": "295f7f941bf3bc682301f00a828c72c45ef501ca481bd8cafac67babd5c0b42a",
+      "bytes": 43520,
+      "takes": []
+    },
+    {
+      "key": "storage",
+      "file": "中文独立模型/特色产业区_生产线仓储货架.fbx",
+      "sha256": "74dc3f2d8e1accdc2449b3fc04e31e440ee9cd58a80c3676373afe6a9660a79a",
+      "bytes": 88640,
+      "takes": []
+    },
+    {
+      "key": "tiller",
+      "file": "中文独立模型/现代农业机械区_拖拉机后挂旋耕器.fbx",
+      "sha256": "c909f854d6e4e7fcd2891bafc5eae3c34a81e925b5ea278da8c388389caec6ea",
+      "bytes": 80656,
+      "takes": [
+        "rv_tiller"
+      ]
+    },
+    {
+      "key": "drone",
+      "file": "中文独立模型/现代农业机械区_农业巡田多旋翼无人机.fbx",
+      "sha256": "91ebd8e1db0ab74b2f34684a64553bf6a1c7bbfdccf5ee1900755e442d11e7c0",
+      "bytes": 198576,
+      "takes": [
+        "rv_drone_lift",
+        "rv_drone_patrol"
+      ]
+    },
+    {
+      "key": "pad",
+      "file": "中文独立模型/现代农业机械区_巡田起降坪.fbx",
+      "sha256": "d9e9d1a7f5ed5cb47c3eeaed5ebf0f7e1ceed3dfaa7f8bd4c96202f8e1d72f0b",
+      "bytes": 206576,
+      "takes": []
+    },
+    {
+      "key": "repair",
+      "file": "中文独立模型/现代农业机械区_农机维修工作台.fbx",
+      "sha256": "400f64db74becc4d7f40c8096b99aac4b769019b843aecbcc969dd34a004b276",
+      "bytes": 48848,
+      "takes": []
+    },
+    {
+      "key": "solar",
+      "file": "中文独立模型/新能源示范区_单轴可调光伏支架.fbx",
+      "sha256": "ea28e13822bfcf90342b2d72eab8a6856f7b88254fa384543275e3d8ecfb4d06",
+      "bytes": 447888,
+      "takes": [
+        "rv_solar"
+      ]
+    },
+    {
+      "key": "wind",
+      "file": "中文独立模型/新能源示范区_乡村小型风力机.fbx",
+      "sha256": "248a3edca23f37fb60daac4d509a052a97fd09adef511204587c1311905c3ee7",
+      "bytes": 87056,
+      "takes": [
+        "rv_wind"
+      ]
+    },
+    {
+      "key": "battery",
+      "file": "中文独立模型/新能源示范区_新能源储能与配电柜.fbx",
+      "sha256": "a4f35867780b7cd4ec9d2728d88e41a4699b107c4ee6aa1d011084a63e5be4fa",
+      "bytes": 69072,
+      "takes": []
+    },
+    {
+      "key": "sluice",
+      "file": "中文独立模型/河道生态治理区_河道升降水闸.fbx",
+      "sha256": "5d1fa209cda360d87e36d34852144cc6aa2dacdf5153898db64eab80fb347917",
+      "bytes": 86416,
+      "takes": [
+        "rv_sluice"
+      ]
+    },
+    {
+      "key": "wetland",
+      "file": "中文独立模型/河道生态治理区_河岸生态湿地.fbx",
+      "sha256": "f270dfc615563d4c5fa5daabb621d78e0124d49dac2f79e920627a2d717fdb8b",
+      "bytes": 378592,
+      "takes": []
+    },
+    {
+      "key": "monitor",
+      "file": "中文独立模型/河道生态治理区_水质监测教学探头.fbx",
+      "sha256": "f3be338093aead5748dcdf2200717c52cc84cdbce814bfaf861b0d6a6bc0c4b2",
+      "bytes": 42336,
+      "takes": []
+    },
+    {
+      "key": "plan",
+      "file": "中文独立模型/综合实践教学区_综合村庄规划操作台.fbx",
+      "sha256": "ea504a3c160e73ec1b10d80ff2d4445dae924144e3da517f8afc446ba4c2a531",
+      "bytes": 96496,
+      "takes": []
+    },
+    {
+      "key": "old-plan",
+      "file": "中文独立模型/乡村振兴成果馆_振兴成果规划沙盘.fbx",
+      "sha256": "5676c692c8d2778ac59f3ead6cac7b7a146de50b3c5c0b1bb789dbe9efa84226",
+      "bytes": 1156944,
+      "takes": [
+        "rural_river",
+        "rural_day_night"
+      ]
+    },
+    {
+      "key": "old-homes",
+      "file": "中文独立模型/美丽乡村民居区_原民居与院落缩比组.fbx",
+      "sha256": "7bcbfb4fb6a6befffd68697fe9a10cc3738dbae869096b9e10ccabc18190d9b9",
+      "bytes": 1452096,
+      "takes": []
+    },
+    {
+      "key": "old-tractor",
+      "file": "中文独立模型/现代农业机械区_拖拉机.fbx",
+      "sha256": "d0b7a553d74391022526b5ec607dcd7d9c01ad3bdb1e69d9c112c599a9a7d869",
+      "bytes": 1010624,
+      "takes": [
+        "farm_tractor_motion",
+        "rv_tiller"
+      ]
+    },
+    {
+      "key": "old-greenhouse",
+      "file": "中文独立模型/智慧农业温室_原温室结构对照模型.fbx",
+      "sha256": "6f376a47fc455f3e4efdb019d08c37ac878b9c9516414aaab700b54290f6aa9d",
+      "bytes": 1496224,
+      "takes": [
+        "greenhouse_vent",
+        "rural_solar"
+      ]
+    },
+    {
+      "key": "old-field",
+      "file": "中文独立模型/农田生产实践区_室内果树与作物沙盘.fbx",
+      "sha256": "57b046c3ade18a178d1f70f1c2fea6010309074396f305517a350ea9d528e6bd",
+      "bytes": 3490560,
+      "takes": [
+        "irrigation_flow",
+        "crop_growth",
+        "rural_tree_wind"
+      ]
+    },
+    {
+      "key": "old-produce",
+      "file": "中文独立模型/乡村振兴成果馆_原农产品与产业展柜.fbx",
+      "sha256": "6a357ef3e8354cf1fb088a83f1a200a2f4352514d8b892d50ea96285c9d354f0",
+      "bytes": 737360,
+      "takes": [
+        "rural_workflow"
+      ]
+    },
+    {
+      "key": "old-console",
+      "file": "中文独立模型/乡村振兴成果馆_振兴成果数字查询台.fbx",
+      "sha256": "652a5a889cf5f48eaf3a64d55fda9a90b14c389d3bb5c5a80575839b205e6acf",
+      "bytes": 499280,
+      "takes": []
+    },
+    {
+      "key": "guide",
+      "file": "中文独立模型/入口序厅_乡村技术讲解员.fbx",
+      "sha256": "69597ffd2e8004ae5236dedf4580a73be156638f76560f40864ed4927ff6be88",
+      "bytes": 690336,
+      "takes": [
+        "rv_guide_idle",
+        "rv_guide_welcome",
+        "rv_guide_point",
+        "rv_guide_nod",
+        "rv_guide_speak",
+        "rv_guide_finish"
+      ]
+    },
+    {
+      "key": "tech",
+      "file": "中文独立模型/智慧农业温室_农业技术员.fbx",
+      "sha256": "e4f32fb6a7493bf92b85a3063328e51ad1c07ea7ff94e08021d66128d4f47f17",
+      "bytes": 689072,
+      "takes": [
+        "rv_tech_idle",
+        "rv_tech_welcome",
+        "rv_tech_point",
+        "rv_tech_nod",
+        "rv_tech_speak",
+        "rv_tech_finish"
+      ]
+    },
+    {
+      "key": "resident",
+      "file": "中文独立模型/生态农业及果园区_乡村村民.fbx",
+      "sha256": "ce08d298ca80d677196aa6d6ea4630659d7eff785ee662210f2e48be423e5679",
+      "bytes": 690848,
+      "takes": [
+        "rv_resident_idle",
+        "rv_resident_welcome",
+        "rv_resident_point",
+        "rv_resident_nod",
+        "rv_resident_speak",
+        "rv_resident_finish"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "guide",
+      "maya": "model-source/SE-SCENE-009-guide.ma",
+      "maya_sha256": "e4cec416582bcf48db0a7df43f3d8512c404c8eef64270a7a979a5b45bca8a8b",
+      "glb": "glb/SE-SCENE-009-guide.glb",
+      "glb_sha256": "ed19e89e4170c228466259dd60d257df5515c91448c1aaf5bd3551c0ff5968d6",
+      "clips": [
+        "rv_guide_idle",
+        "rv_guide_welcome",
+        "rv_guide_point",
+        "rv_guide_nod",
+        "rv_guide_speak",
+        "rv_guide_finish"
+      ]
+    },
+    {
+      "id": "tech",
+      "maya": "model-source/SE-SCENE-009-tech.ma",
+      "maya_sha256": "dee12d287a7c329e8ee80b291d0e93d71607e6dbd425a1506a4a83f140f6083c",
+      "glb": "glb/SE-SCENE-009-tech.glb",
+      "glb_sha256": "558ea34360e41d6b429d6d0a0d479ffa007a7f1b1ce4285d14d90aa84878ddbc",
+      "clips": [
+        "rv_tech_idle",
+        "rv_tech_welcome",
+        "rv_tech_point",
+        "rv_tech_nod",
+        "rv_tech_speak",
+        "rv_tech_finish"
+      ]
+    },
+    {
+      "id": "resident",
+      "maya": "model-source/SE-SCENE-009-resident.ma",
+      "maya_sha256": "d7c6030a3ae0f7ae613a93444dc35fcc51a66cb4cb733ddbd42abd12bb0b5053",
+      "glb": "glb/SE-SCENE-009-resident.glb",
+      "glb_sha256": "6f611f952d9091106d67e61f847ccb96818441380aaebe5c5a9b3a7fe574b941",
+      "clips": [
+        "rv_resident_idle",
+        "rv_resident_welcome",
+        "rv_resident_point",
+        "rv_resident_nod",
+        "rv_resident_speak",
+        "rv_resident_finish"
+      ]
+    }
+  ],
+  "footprint": {
+    "indoor_m2": 768,
+    "outdoor_m2": 3100,
+    "total_m2": 3868
+  },
+  "teaching_exhibits": 54
+}

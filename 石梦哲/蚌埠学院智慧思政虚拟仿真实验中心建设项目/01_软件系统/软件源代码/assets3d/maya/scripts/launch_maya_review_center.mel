@@ -1,0 +1,1 @@
+python("import os, sys; sys.path.insert(0, os.path.join(os.environ['SMARTEDU_MAYA_ROOT'], 'assets3d', 'maya', 'scripts')); import maya.cmds as c; import maya_review_center as review; c.evalDeferred(review.launch)");

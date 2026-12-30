@@ -1,0 +1,237 @@
+{
+  "source": {
+    "file": "model-source/SE-SCENE-007-Final.ma",
+    "sha256": "306daf51336414ff175d4e4b8ad8dcd4258980e5b5b88bc79950ded6ce5a6792",
+    "bytes": 9872188
+  },
+  "exports": [
+    {
+      "key": "Architecture",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-007-Final-Architecture.fbx",
+      "glb": "components/SE-SCENE-007-Final-Architecture.glb",
+      "sha256": "dd57ccab64a17a970346953b08286fa276874d40be72c955488085e250193ee4",
+      "bytes": 2763904,
+      "glb_sha256": "6cfb6b65f1f7aa6af05eceec9543c9ab62a117c93d4270cf2526b89a30c1ea3c",
+      "glb_bytes": 2073500,
+      "reimport_meshes": 404,
+      "reimport_uv_meshes": 404,
+      "glb_meshes": 404,
+      "material_corrections": 10,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-Architecture.fbx"
+    },
+    {
+      "key": "Exhibition",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-007-Final-Exhibition.fbx",
+      "glb": "components/SE-SCENE-007-Final-Exhibition.glb",
+      "sha256": "d44e44460aa51655e0ed2044edbb82304bf99d158298ff23a7f96afa11aaa6ce",
+      "bytes": 9249488,
+      "glb_sha256": "8203c2cc1128490179dfbe06f9b2a609ebe9536c2cc1f4c22ef00b5e47a051c8",
+      "glb_bytes": 7318092,
+      "reimport_meshes": 861,
+      "reimport_uv_meshes": 861,
+      "glb_meshes": 642,
+      "material_corrections": 36,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-Exhibition.fbx"
+    },
+    {
+      "key": "Central",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-007-Final-Central.fbx",
+      "glb": "components/SE-SCENE-007-Final-Central.glb",
+      "sha256": "74cc302c2389408c20181c451bd917ae730059c08fc0f7093bfcc379d1b4b314",
+      "bytes": 3788144,
+      "glb_sha256": "21f0d5e7fd991fce881a9234d80bf6b3f03c91edcf4b9855b288a6081e841c1d",
+      "glb_bytes": 3563596,
+      "reimport_meshes": 467,
+      "reimport_uv_meshes": 467,
+      "glb_meshes": 467,
+      "material_corrections": 12,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-Central.fbx"
+    },
+    {
+      "key": "TeachingBoards",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-007-Final-TeachingBoards.fbx",
+      "glb": "components/SE-SCENE-007-Final-TeachingBoards.glb",
+      "sha256": "e820157ed189761cbed4bbb9ea9481b6eaee8d26b1212eb0eb3c70711a27ac09",
+      "bytes": 4173296,
+      "glb_sha256": "0790a2a6cba4697cbccc0ceef682a04fa84adee0d23d3fd442a79d7efac5f7d0",
+      "glb_bytes": 4008472,
+      "reimport_meshes": 168,
+      "reimport_uv_meshes": 168,
+      "glb_meshes": 168,
+      "material_corrections": 27,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-TeachingBoards.fbx"
+    },
+    {
+      "key": "Courtroom",
+      "origin": [
+        0,
+        0,
+        -6.2
+      ],
+      "fbx": "components/SE-SCENE-007-Final-Courtroom.fbx",
+      "glb": "components/SE-SCENE-007-Final-Courtroom.glb",
+      "sha256": "e1e56bd645e105ad952b0cc4a38d6ddc90d82309edcf216dce17e2fef450079b",
+      "bytes": 1064192,
+      "glb_sha256": "24416d64780a4e8921362ec0d5ca52babab854464312a740b9235ef347374b99",
+      "glb_bytes": 952552,
+      "reimport_meshes": 90,
+      "reimport_uv_meshes": 90,
+      "glb_meshes": 90,
+      "material_corrections": 10,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-Courtroom.fbx"
+    },
+    {
+      "key": "PartyBenchL",
+      "origin": [
+        -3.72,
+        0,
+        -1.64
+      ],
+      "fbx": "components/SE-SCENE-007-Final-PartyBenchL.fbx",
+      "glb": "components/SE-SCENE-007-Final-PartyBenchL.glb",
+      "sha256": "a651fb3fac53ba05625a1b6c66633fa8e4aaccfa5bacda10b179c6e3b2da0ac3",
+      "bytes": 562544,
+      "glb_sha256": "1bf2a98d9d1e6aaf17bb684b5455b8a058560d0aa86e9fdbc50978825f19f5e9",
+      "glb_bytes": 519156,
+      "reimport_meshes": 36,
+      "reimport_uv_meshes": 36,
+      "glb_meshes": 36,
+      "material_corrections": 6,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-PartyBenchL.fbx"
+    },
+    {
+      "key": "PartyBenchR",
+      "origin": [
+        3.72,
+        0,
+        -1.64
+      ],
+      "fbx": "components/SE-SCENE-007-Final-PartyBenchR.fbx",
+      "glb": "components/SE-SCENE-007-Final-PartyBenchR.glb",
+      "sha256": "432e33db6a5e4574602fe56fde58573be46caa89a6740c1c983c2b2feca2ce3f",
+      "bytes": 562544,
+      "glb_sha256": "39b053e839f8b43402e1387401570a3e394ac63222167d9d9e53c44eb2d200e0",
+      "glb_bytes": 519120,
+      "reimport_meshes": 36,
+      "reimport_uv_meshes": 36,
+      "glb_meshes": 36,
+      "material_corrections": 6,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-PartyBenchR.fbx"
+    },
+    {
+      "key": "ClerkBench",
+      "origin": [
+        -4.45,
+        0,
+        -4.8
+      ],
+      "fbx": "components/SE-SCENE-007-Final-ClerkBench.fbx",
+      "glb": "components/SE-SCENE-007-Final-ClerkBench.glb",
+      "sha256": "8585dcd66210005c75f49d30d41bbe6ed73d39f45f0d20a24dd743168fb71807",
+      "bytes": 538080,
+      "glb_sha256": "234ca1852b0ace5c830522742422c22853a0af027978c5000ff9ed66907092ee",
+      "glb_bytes": 475144,
+      "reimport_meshes": 42,
+      "reimport_uv_meshes": 42,
+      "glb_meshes": 42,
+      "material_corrections": 5,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-ClerkBench.fbx"
+    },
+    {
+      "key": "PublicGallery",
+      "origin": [
+        0,
+        0,
+        3.2
+      ],
+      "fbx": "components/SE-SCENE-007-Final-PublicGallery.fbx",
+      "glb": "components/SE-SCENE-007-Final-PublicGallery.glb",
+      "sha256": "c3516502498c1425bfd5357c6c0ff9043fa0d24e0eda746f3507b5d3d7912f9c",
+      "bytes": 1314512,
+      "glb_sha256": "ffa1e26426003165c9aeb569ccb6e8c803f2b7f3f5c82955fb05b8b41268054d",
+      "glb_bytes": 1333016,
+      "reimport_meshes": 192,
+      "reimport_uv_meshes": 192,
+      "glb_meshes": 192,
+      "material_corrections": 2,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-PublicGallery.fbx"
+    },
+    {
+      "key": "JusticeScales",
+      "origin": [
+        7.3,
+        0,
+        4.1
+      ],
+      "fbx": "components/SE-SCENE-007-Final-JusticeScales.fbx",
+      "glb": "components/SE-SCENE-007-Final-JusticeScales.glb",
+      "sha256": "ae704192d40bd6f6670b1b4c2d6cde0d8c39101cacb4f123649ce075a344899e",
+      "bytes": 257984,
+      "glb_sha256": "aed2aa5ac624f994ce84e4ef2d9c3b6d730d485bac016ef7292762d7eb3c9ee1",
+      "glb_bytes": 216668,
+      "reimport_meshes": 10,
+      "reimport_uv_meshes": 10,
+      "glb_meshes": 10,
+      "material_corrections": 2,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-JusticeScales.fbx"
+    },
+    {
+      "key": "Documents",
+      "origin": [
+        10.1,
+        0,
+        -7.5
+      ],
+      "fbx": "components/SE-SCENE-007-Final-Documents.fbx",
+      "glb": "components/SE-SCENE-007-Final-Documents.glb",
+      "sha256": "5d71c8c7a6f24f9eec11f375b073ef5d53a7976aca55d107b9453b1dadb0e61b",
+      "bytes": 759008,
+      "glb_sha256": "4ab5871cf20001ac6a61b2230d9ac1ea94cd59ff0dac55281e54828af60d72e8",
+      "glb_bytes": 652056,
+      "reimport_meshes": 46,
+      "reimport_uv_meshes": 46,
+      "glb_meshes": 46,
+      "material_corrections": 7,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-Documents.fbx"
+    },
+    {
+      "key": "DigitalStation",
+      "origin": [
+        -9.3,
+        0,
+        9.8
+      ],
+      "fbx": "components/SE-SCENE-007-Final-DigitalStation.fbx",
+      "glb": "components/SE-SCENE-007-Final-DigitalStation.glb",
+      "sha256": "aa229c76c6ca687a5102d804aea3a7b2476262d686412797ffc909dfcb0ebbd6",
+      "bytes": 495040,
+      "glb_sha256": "3e9905a1da59ca06d4f3108a82630811ec4efdafcc9c085d9481b486fa894cb4",
+      "glb_bytes": 460408,
+      "reimport_meshes": 15,
+      "reimport_uv_meshes": 15,
+      "glb_meshes": 15,
+      "material_corrections": 4,
+      "historical_fbx": "delivery/3d/SE-SCENE-007-V3-candidate/fbx/SE-SCENE-007-DigitalStation.fbx"
+    }
+  ]
+}

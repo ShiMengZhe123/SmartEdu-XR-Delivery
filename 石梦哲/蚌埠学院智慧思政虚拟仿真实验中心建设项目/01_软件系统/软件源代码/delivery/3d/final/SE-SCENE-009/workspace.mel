@@ -1,0 +1,2 @@
+workspace -fr "scene" "model-source";
+workspace -fr "sourceImages" "textures";

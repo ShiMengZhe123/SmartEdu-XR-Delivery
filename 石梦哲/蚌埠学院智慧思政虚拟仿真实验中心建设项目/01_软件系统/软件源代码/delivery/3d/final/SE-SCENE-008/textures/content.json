@@ -1,0 +1,74 @@
+{
+  "scene_id": "SE-SCENE-008",
+  "title": "沉浸式思政课堂",
+  "subtitle": "问题导向 · 互动研讨 · 数字协同",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创图形与教学示意。引述的法律和地方史条目附资料来源，正式课程出版前由负责人复核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-008-B01",
+      "title": "课程目标",
+      "subtitle": "沉浸式思政课堂 · 学习目标",
+      "body": "本课堂用于主题讲授、小组研讨、数字人互动与成果展示。所有学习数据来自真实课堂行为。",
+      "topic": "学习目标",
+      "hotspot_id": "se-scene-008-topic-01"
+    },
+    {
+      "id": "SE-SCENE-008-B02",
+      "title": "沉浸课堂导览",
+      "subtitle": "沉浸式思政课堂 · 课堂导览",
+      "body": "课堂采用教师主控、小组协作和多屏展示布局，支持投屏、问答与成果保存。",
+      "topic": "课堂导览",
+      "hotspot_id": "se-scene-008-topic-02"
+    },
+    {
+      "id": "SE-SCENE-008-B03",
+      "title": "主题讲授区",
+      "subtitle": "沉浸式思政课堂 · 主题讲授",
+      "body": "讲授区配置主讲台、大屏、摄像与音频设备，教师可切换课件、板书和场景资源。",
+      "topic": "主题讲授",
+      "hotspot_id": "se-scene-008-topic-03"
+    },
+    {
+      "id": "SE-SCENE-008-B04",
+      "title": "小组研讨",
+      "subtitle": "沉浸式思政课堂 · 小组研讨",
+      "body": "分组桌均配置共享屏和记录工具，用于任务分工、证据交流与结论复盘。",
+      "topic": "小组研讨",
+      "hotspot_id": "se-scene-008-topic-04"
+    },
+    {
+      "id": "SE-SCENE-008-B05",
+      "title": "数字人互动",
+      "subtitle": "沉浸式思政课堂 · 数字人",
+      "body": "数字人用于课程导览和知识提示。未配置真实语音服务时，仅显示明确的离线状态。",
+      "topic": "数字人",
+      "hotspot_id": "se-scene-008-topic-05"
+    },
+    {
+      "id": "SE-SCENE-008-B06",
+      "title": "学习成果展示",
+      "subtitle": "沉浸式思政课堂 · 成果展示",
+      "body": "学生可将小组讨论、调查报告和实践成果投屏展示，并接受同伴反馈。",
+      "topic": "成果展示",
+      "hotspot_id": "se-scene-008-topic-06"
+    },
+    {
+      "id": "SE-SCENE-008-B07",
+      "title": "AI使用规范",
+      "subtitle": "沉浸式思政课堂 · AI规范",
+      "body": "AI生成内容必须标注来源与审核状态，不得代替学生作答、教师评分或正式史料核验。",
+      "topic": "AI规范",
+      "hotspot_id": "se-scene-008-topic-07"
+    },
+    {
+      "id": "SE-SCENE-008-B08",
+      "title": "课堂总结",
+      "subtitle": "沉浸式思政课堂 · 课堂总结",
+      "body": "课堂结束后自动汇总当前课程的真实学习记录，并由教师完成教学复盘。",
+      "topic": "课堂总结",
+      "hotspot_id": "se-scene-008-topic-08"
+    }
+  ],
+  "licensing": "项目原创纹样和示意图。中文字体来自本机 Microsoft YaHei，未随资产分发字体文件。"
+}

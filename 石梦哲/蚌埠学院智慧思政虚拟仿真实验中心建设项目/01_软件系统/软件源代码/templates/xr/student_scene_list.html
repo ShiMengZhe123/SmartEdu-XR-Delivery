@@ -1,0 +1,46 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}虚拟仿真实训 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/xr.css' %}?v=20261202-v2">
+{% endblock %}
+
+{% block account_content %}
+  <header class="xr-page-heading">
+    <div>
+      <p class="section-index">虚拟仿真实训 · 学习空间</p>
+      <h1>我的三维学习场景</h1>
+      <p>进入教师发布并授权到所在班级的三维教学空间。</p>
+    </div>
+    <div>
+      <a class="button button-primary" href="{% url 'xr:practice_index' %}">三维实训资源</a>
+      <a class="button button-secondary" href="{% url 'xr:equipment_index' %}">设备配套教学</a>
+    </div>
+  </header>
+  <section class="xr-student-grid">
+    {% for scene in scenes %}
+      <article class="xr-student-card">
+        <div class="xr-project-cover">
+          {% if scene.base_asset.preview_image %}
+            <img src="{% url 'xr:asset_preview' scene.base_asset.pk %}" alt="">
+          {% else %}
+            <span>三维教学空间</span>
+          {% endif %}
+        </div>
+        <div>
+          <span class="status-badge status-published">已发布</span>
+          <h2>{{ scene.title }}</h2>
+          <p>{{ scene.description|default:"进入场景查看教学内容与交互热点。" }}</p>
+          <a class="button button-primary" href="{% url 'xr:scene_player' scene.slug %}">进入实训场景</a>
+        </div>
+      </article>
+    {% empty %}
+      <div class="xr-empty-state">
+        <strong>暂无可进入的三维场景</strong>
+        <p>教师发布场景并授权到你的班级后，会在这里显示。</p>
+      </div>
+    {% endfor %}
+  </section>
+{% endblock %}

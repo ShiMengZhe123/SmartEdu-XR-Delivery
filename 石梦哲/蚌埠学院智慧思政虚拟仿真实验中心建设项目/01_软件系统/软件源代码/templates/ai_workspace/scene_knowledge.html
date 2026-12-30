@@ -1,0 +1,20 @@
+{% extends "accounts/base_accounts.html" %}
+{% block title %}场馆知识资料 | SmartEdu{% endblock %}
+{% block account_content %}
+  <h1>{{ scene.title }}知识资料</h1>
+  <p>请注明可核验的原文出处，仅录入获得教学使用授权的内容。开放后，场馆助手可检索这段资料。</p>
+  <form method="post">
+    {% csrf_token %}
+    {% if note %}<input type="hidden" name="note" value="{{ note.pk }}">{% endif %}
+    {{ form.as_p }}
+    <button type="submit" class="button">保存资料</button>
+  </form>
+  <h2>我的资料</h2>
+  <ul>
+    {% for item in notes %}
+      <li><a href="?note={{ item.pk }}">{{ item.title }}</a> {% if item.published %}已开放{% else %}草稿{% endif %}</li>
+    {% empty %}<li>暂无资料</li>{% endfor %}
+  </ul>
+  <p><a href="{% url 'ai_workspace:scene_knowledge' scene.slug %}">填写新资料</a></p>
+  <p><a href="{% url 'xr:scene_player' scene.slug %}">返回场馆</a></p>
+{% endblock %}

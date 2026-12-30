@@ -1,0 +1,13 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}实践批阅 | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/learning.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="record-heading learning-record-heading"><div><p class="section-index">{{ submission.task.title }}</p><h1>批阅 {{ submission.student.display_name|default:submission.student.username }}</h1><div class="record-meta"><span class="practice-status status-{{ submission.status }}">{{ submission.get_status_display }}</span><span>满分 {{ submission.task.max_score }}</span></div></div>{% if submission.status == "graded" %}<form method="post" action="{% url 'learning:practice_publish_grade' submission.pk %}" data-confirm="确认发布实践成绩吗？">{% csrf_token %}<button class="button button-primary" type="submit">确认发布实践成绩</button></form>{% elif submission.status == "published" %}<span class="practice-status status-published">成绩已发布</span>{% endif %}</header>
+  <div class="practice-review-grid">
+    <section class="content-block"><p class="section-index">学生报告</p><h2>提交内容</h2><div class="practice-report">{{ submission.content|default:"学生未填写文字报告。"|linebreaks }}</div>{% if submission.attachment %}<a class="button button-secondary" href="{% url 'learning:practice_attachment' submission.pk %}">下载实践附件</a>{% endif %}</section>
+    <section class="content-block"><p class="section-index">教师评分</p><h2>成绩与评语</h2><form method="post" class="account-form">{% csrf_token %}{% include "accounts/_form_fields.html" with form=form %}<button class="button button-primary" type="submit">保存评分</button></form></section>
+  </div>
+{% endblock %}

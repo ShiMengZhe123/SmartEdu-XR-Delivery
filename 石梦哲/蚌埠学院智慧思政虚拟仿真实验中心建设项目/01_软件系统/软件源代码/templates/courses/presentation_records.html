@@ -1,0 +1,18 @@
+{% extends "accounts/base_accounts.html" %}
+{% block title %}交互课程学习记录 · {{ course.title }}{% endblock %}
+{% block account_content %}
+<p><a href="{% url 'courses:presentation_editor' course.slug %}">返回交互课件</a></p>
+<h1>交互课程学习记录</h1>
+<p>{{ course.title }}</p>
+<p><a class="button button-primary" href="{% url 'courses:presentation_export' course.slug 'records' %}">导出学习数据 CSV</a></p>
+<section class="content-block">
+<table>
+  <thead><tr><th>学生</th><th>完成状态</th><th>最远页</th><th>有效秒数</th><th>答题节点</th><th>提问</th></tr></thead>
+  <tbody>{% for study in studies %}
+    <tr><td>{{ study.student }}</td><td>{{ study.completed|yesno:"已完成,学习中" }}</td>
+      <td>{{ study.furthest|add:1 }}</td><td>{{ study.seconds }}</td>
+      <td>{{ study.answers|length }}</td><td>{{ study.questions.all|length }}</td></tr>
+  {% empty %}<tr><td colspan="6">暂无学习记录。</td></tr>{% endfor %}</tbody>
+</table>
+</section>
+{% endblock %}

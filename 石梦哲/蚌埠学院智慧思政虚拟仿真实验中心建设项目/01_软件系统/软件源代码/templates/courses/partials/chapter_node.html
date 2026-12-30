@@ -1,0 +1,64 @@
+<details class="chapter-node" {% if node.depth == 1 %}open{% endif %}>
+  <summary>
+    <span class="chapter-level">第 {{ node.depth }} 级</span>
+    <strong>{{ node.chapter.title }}</strong>
+    <span class="chapter-count">{{ node.resources|length }} 个资源{% if node.children %} · {{ node.children|length }} 个子章节{% endif %}</span>
+    {% if node.is_completed %}<span class="chapter-complete-badge">已完成</span>{% endif %}
+    {% if not node.chapter.is_visible %}<span class="state-pill state-inactive">学生不可见</span>{% endif %}
+  </summary>
+  <div class="chapter-body">
+    {% if node.chapter.description %}<p class="chapter-description">{{ node.chapter.description }}</p>{% endif %}
+    {% if can_edit_course %}
+      <div class="chapter-tools">
+        <a class="text-link" href="{% url 'courses:chapter_edit' course.slug node.chapter.pk %}">编辑章节</a>
+        <form method="post" action="{% url 'courses:chapter_move' course.slug node.chapter.pk %}">
+          {% csrf_token %}<input type="hidden" name="direction" value="up">
+          <button class="link-button" type="submit">上移</button>
+        </form>
+        <form method="post" action="{% url 'courses:chapter_move' course.slug node.chapter.pk %}">
+          {% csrf_token %}<input type="hidden" name="direction" value="down">
+          <button class="link-button" type="submit">下移</button>
+        </form>
+        <form method="post" action="{% url 'courses:chapter_delete' course.slug node.chapter.pk %}" data-confirm="确认删除该章节吗？存在子章节或关联资源时系统会阻止删除。">
+          {% csrf_token %}<button class="link-button danger-link" type="submit">删除</button>
+        </form>
+      </div>
+    {% endif %}
+    {% if learning_progress and not node.is_completed %}
+      <div class="chapter-learning-tools">
+        <button class="button button-secondary button-small" type="button" data-complete-chapter data-url="{% url 'learning:complete_chapter' node.chapter.pk %}">标记本章已完成</button>
+      </div>
+    {% endif %}
+
+    {% if node.resources %}
+      <div class="chapter-resources">
+        {% for resource in node.resources %}
+          <article class="resource-row">
+            <span class="resource-type">{{ resource.original_filename|slice:"-4:"|upper }}</span>
+            <div>
+              <strong>{{ resource.title }}</strong>
+              <p>{{ resource.description|default:"未填写资源说明"|truncatechars:66 }}</p>
+              <small>{{ resource.original_filename }} · {{ resource.created_at|date:"Y年n月j日 H:i" }}{% if not resource.is_active %} · 已停用{% endif %}</small>
+            </div>
+            <div class="resource-actions">
+              <a class="text-link" href="{% url 'courses:resource_preview' resource.pk %}" target="_blank" rel="noopener">预览</a>
+              <a class="text-link" href="{% url 'courses:resource_download' resource.pk %}">下载</a>
+              {% if can_edit_course %}
+                <form method="post" action="{% url 'courses:resource_toggle_active' resource.pk %}" data-confirm="确认调整该教学资源的启用状态吗？停用后学生将无法访问。">
+                  {% csrf_token %}
+                  <button class="link-button {% if resource.is_active %}danger-link{% endif %}" type="submit">{% if resource.is_active %}停用{% else %}启用{% endif %}</button>
+                </form>
+              {% endif %}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="chapter-empty">该章节暂未添加教学资源。</p>
+    {% endif %}
+
+    {% for child in node.children %}
+      {% include "courses/partials/chapter_node.html" with node=child %}
+    {% endfor %}
+  </div>
+</details>

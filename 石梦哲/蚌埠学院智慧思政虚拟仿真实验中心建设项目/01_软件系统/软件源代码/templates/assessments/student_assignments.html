@@ -1,0 +1,28 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}我的作业 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/assessments.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading assessment-page-heading"><p class="section-index">学生学习中心</p><h1>我的作业</h1><p>只显示已发布且授权给你所在班级的课程作业。</p></header>
+  {% if rows %}
+    <div class="student-task-grid">
+      {% for row in rows %}
+        <article class="student-task-card">
+          <div class="task-card-meta"><span>{{ row.assessment.course.title }}</span><span class="assessment-status status-{{ row.assessment.status }}">{{ row.assessment.get_status_display }}</span></div>
+          <h2>{{ row.assessment.title }}</h2>
+          <p>{{ row.assessment.description|default:"教师未填写作业说明。"|truncatechars:90 }}</p>
+          <dl><div><dt>截止</dt><dd>{{ row.assessment.due_at|date:"n月j日 H:i" }}</dd></div><div><dt>总分</dt><dd>{{ row.assessment.total_score }}</dd></div><div><dt>状态</dt><dd>{% if row.submission %}{{ row.submission.get_status_display }}{% else %}未开始{% endif %}</dd></div></dl>
+          <div class="task-card-actions">
+            <a class="button button-secondary button-small" href="{% url 'assessments:student_assignment_detail' row.assessment.pk %}">查看作业</a>
+            {% if row.submission and row.submission.status != "in_progress" %}<a class="text-link" href="{% url 'assessments:student_submission_result' row.submission.pk %}">查看提交</a>{% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="assessment-empty"><h2>暂无作业任务</h2><p>教师发布并授权后，作业会出现在这里。</p></section>
+  {% endif %}
+{% endblock %}

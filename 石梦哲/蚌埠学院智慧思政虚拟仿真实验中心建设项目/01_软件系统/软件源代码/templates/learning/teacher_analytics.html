@@ -1,0 +1,37 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}教学学情分析 | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/learning.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading learning-page-heading"><p class="section-index">教学数据</p><h1>教学学情分析</h1><p>所有指标来自课程、学习会话、作业考试、实践任务和已发布成绩记录。</p></header>
+  <section class="learning-metric-grid">
+    <article><span>负责课程</span><strong>{{ analytics.course_count }}</strong><p>当前教学课程</p></article>
+    <article><span>教学班级</span><strong>{{ analytics.class_count }}</strong><p>负责或协作班级</p></article>
+    <article><span>学生人数</span><strong>{{ analytics.student_count }}</strong><p>班级成员去重</p></article>
+    <article><span>平均学习进度</span><strong>{{ analytics.average_progress|floatformat:1 }}%</strong><p>已完成章节占可见章节</p></article>
+    <article><span>待批阅任务</span><strong>{{ analytics.pending_grading }}</strong><p>作业、考试与实践合计</p></article>
+  </section>
+  <div class="learning-analytics-grid">
+    <section class="content-block analytics-chart-card">
+      <div class="block-heading"><div><p class="section-index">学习趋势</p><h2>近 7 天有效学习分钟</h2></div><span class="record-count">真实心跳累计</span></div>
+      {{ analytics.learning_trend|json_script:"learning-trend-data" }}
+      <div class="learning-line-chart" data-line-chart="learning-trend-data"><svg viewBox="0 0 700 240" role="img" aria-label="近七天有效学习分钟折线图"></svg></div>
+    </section>
+    <section class="content-block analytics-chart-card">
+      <div class="block-heading"><div><p class="section-index">成绩分布</p><h2>已发布成绩区间</h2></div></div>
+      <div class="grade-bar-chart">
+        {% for bucket in analytics.grade_distribution %}<div><span>{{ bucket.label }}</span><div><i style="width: {{ bucket.percent }}%"></i></div><strong>{{ bucket.count }}</strong></div>{% endfor %}
+      </div>
+    </section>
+  </div>
+  <section class="content-block">
+    <div class="block-heading"><div><p class="section-index">学习进度</p><h2>最近学习记录</h2></div></div>
+    {% if analytics.recent_progress %}
+      <div class="table-wrap"><table class="account-table"><thead><tr><th>学生</th><th>课程</th><th>当前章节</th><th>进度</th><th>累计有效时长</th><th>最近学习</th></tr></thead><tbody>{% for record in analytics.recent_progress %}<tr><td><strong>{{ record.student.display_name|default:record.student.username }}</strong><span>{{ record.student.username }}</span></td><td>{{ record.course.title }}</td><td>{{ record.current_chapter.title|default:"尚未开始章节" }}</td><td>{{ record.progress_percent }}%</td><td>{{ record.total_seconds }} 秒</td><td>{{ record.last_activity_at|date:"Y年n月j日 H:i" }}</td></tr>{% endfor %}</tbody></table></div>
+    {% else %}<div class="mini-empty-state"><strong>暂无学习记录</strong><span>学生开始课程并产生有效心跳后会显示。</span></div>{% endif %}
+  </section>
+{% endblock %}
+
+{% block extra_scripts %}<script src="{% static 'js/learning.js' %}" defer></script>{% endblock %}

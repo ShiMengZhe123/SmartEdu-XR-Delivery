@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "SE-DIGITAL-HUMAN-001",
+  "name": "SmartEdu 思政课堂原创数字人",
+  "status": "technical-candidate-unreviewed",
+  "modelPath": "glb\\SE-DIGITAL-HUMAN-001-Full.glb",
+  "sourcePath": "model-source\\SE-DIGITAL-HUMAN-001.ma",
+  "fbxPath": "fbx\\SE-DIGITAL-HUMAN-001-Full.fbx",
+  "sourceSha256": "8f513365f4e06d3f043cd596ea127572e2c13d10f1d4433cbf60e6b598000f1d",
+  "fbxSha256": "5ae4bbcb9993b9018f7755b8ba2609d5b00a6c8d6ba66a006aeb2ac581e52dd7",
+  "glbSha256": "7a2d031e133950397fe50d4ee1ab830fdd19a9ba80f4ecbb364842e75d1d19f8",
+  "units": "m",
+  "upAxis": "Y",
+  "forwardAxis": "-Z",
+  "jointCount": 18,
+  "meshCount": 32,
+  "animations": {
+    "idle": {
+      "start": 1,
+      "end": 40,
+      "description": "轻微待机摇摆"
+    },
+    "walk": {
+      "start": 50,
+      "end": 90,
+      "description": "基础行走循环"
+    },
+    "talk": {
+      "start": 100,
+      "end": 140,
+      "description": "讲解手势与头部动作"
+    },
+    "lip_flap": {
+      "start": 150,
+      "end": 166,
+      "description": "下颌基础口型"
+    }
+  },
+  "license": "项目原创程序化技术角色；商用前需完成美术、肖像与声音授权复核。",
+  "renders": [
+    {
+      "camera": "DH_CAM_Portrait",
+      "path": "renders\\digital-human-portrait.png",
+      "bytes": 43096
+    }
+  ]
+}

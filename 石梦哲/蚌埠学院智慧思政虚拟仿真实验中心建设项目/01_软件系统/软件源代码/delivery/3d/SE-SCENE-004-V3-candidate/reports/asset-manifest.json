@@ -1,0 +1,762 @@
+{
+  "scene_id": "SE-SCENE-004",
+  "title": "改革开放成就馆",
+  "version": "V3",
+  "room_size_m": [
+    30,
+    6.0,
+    30
+  ],
+  "status": "production-candidate-unreviewed",
+  "shape": "atrium",
+  "units": "m",
+  "up_axis": "Y",
+  "source": "model-source\\SE-SCENE-004.ma",
+  "source_sha256": "737a96d760f5162778c181092a14b4ba2a9b2ddd8a309ba00ec247267b8c3613",
+  "exports": [
+    {
+      "key": "Full",
+      "fbx": "fbx\\SE-SCENE-004-Full.fbx",
+      "bytes": 8593728,
+      "sha256": "f049f8d9e569e01314e1bdca2dba865bf093c01094527e0f4e57c4f8611b5d50",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-004-Full.glb",
+      "glb_sha256": "c7d453e0ae5f63dcda2f70da4e9b3a36f58f915dc6bc459ca68433fe9be06ac5",
+      "glb_bytes": 7415352
+    },
+    {
+      "key": "Architecture",
+      "fbx": "fbx\\SE-SCENE-004-Architecture.fbx",
+      "bytes": 2692352,
+      "sha256": "e0048034fac62e62573f6cea3eafac2e219adf6ce55c35ad70e4268c8c3370ef",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-004-Architecture.glb",
+      "glb_sha256": "2a34650d0df51e6272685e7009c10c2b4a4ddfc6cac7452192c4a270fcd7fc4b",
+      "glb_bytes": 2020956
+    },
+    {
+      "key": "Exhibition",
+      "fbx": "fbx\\SE-SCENE-004-Exhibition.fbx",
+      "bytes": 6384224,
+      "sha256": "802b52d208dba54b091170651e738df00cfc43e99bf48fb9e783ff1e0daf3feb",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-004-Exhibition.glb",
+      "glb_sha256": "8a3cb1f214ee8b732371e4f4b6396e8ac88c7ad4128ee0ebfbb213648d813b39",
+      "glb_bytes": 5841528
+    },
+    {
+      "key": "Central",
+      "fbx": "fbx\\SE-SCENE-004-Central.fbx",
+      "bytes": 2531264,
+      "sha256": "176d721cbd15ce641faf83ff019804b4058d1dde8787177d7d60ec0f5ab9bbdf",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-004-Central.glb",
+      "glb_sha256": "5164603b4b1b505f9b19d83801dcf28ed9f9110e7b85876b0be3c16eebe03738",
+      "glb_bytes": 2092776
+    },
+    {
+      "key": "TeachingBoards",
+      "fbx": "fbx\\SE-SCENE-004-TeachingBoards.fbx",
+      "bytes": 4080912,
+      "sha256": "cc4a63c57fe889b5714c9584900906e7897db28a373cedfaeff285b739919799",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-004-TeachingBoards.glb",
+      "glb_sha256": "238cb36134f14d37fd2b81674c38fa88e27433e6bda17fe1ed2ed4e375d8ab8d",
+      "glb_bytes": 3950436
+    },
+    {
+      "key": "PeriodHome",
+      "fbx": "fbx\\SE-SCENE-004-PeriodHome.fbx",
+      "bytes": 1025440,
+      "sha256": "286253a26d3d43e7bec273f65e69aeb97b0c01ef097845893ecfbca0af9bbcd5",
+      "origin": [
+        -6.2,
+        0,
+        -4.8
+      ],
+      "glb": "glb\\SE-SCENE-004-PeriodHome.glb",
+      "glb_sha256": "7d0432661f1688132f1efded2f36037e2656409f109ad0c38a9358d049d057fb",
+      "glb_bytes": 922204
+    },
+    {
+      "key": "TreadleSewing",
+      "fbx": "fbx\\SE-SCENE-004-TreadleSewing.fbx",
+      "bytes": 337648,
+      "sha256": "955a43e4f12978fe72650b73f79fcafe844c3a6ef4517ced06b21a4b5075ade6",
+      "origin": [
+        -6.0,
+        0,
+        1.5
+      ],
+      "glb": "glb\\SE-SCENE-004-TreadleSewing.glb",
+      "glb_sha256": "d4360dcfc53eff91565dabd06ba3943cea5c01394be75d6fe2317efea58c22ac",
+      "glb_bytes": 308048
+    },
+    {
+      "key": "Bicycle",
+      "fbx": "fbx\\SE-SCENE-004-Bicycle.fbx",
+      "bytes": 270048,
+      "sha256": "93b9c5d167681a130a54f69a3b4a57baaafaf4f322464a52e7fc6fe251763368",
+      "origin": [
+        0,
+        0,
+        2.9
+      ],
+      "glb": "glb\\SE-SCENE-004-Bicycle.glb",
+      "glb_sha256": "11744354f915dd3b7805a75fdcd250185376bf238ac25a484f8d671d3a154e1a",
+      "glb_bytes": 201884
+    },
+    {
+      "key": "IndustrialWorkcell",
+      "fbx": "fbx\\SE-SCENE-004-IndustrialWorkcell.fbx",
+      "bytes": 202240,
+      "sha256": "394f0b75da775e06050778ea277f82fba8c378b2214aef016e669d9aca29d68f",
+      "origin": [
+        11.1,
+        0,
+        -7.5
+      ],
+      "glb": "glb\\SE-SCENE-004-IndustrialWorkcell.glb",
+      "glb_sha256": "556edbfa59997cb9fa374f118ff268b6c483e17de5bea0e3adbc7d28e1c235ef",
+      "glb_bytes": 175048
+    },
+    {
+      "key": "FutureCity",
+      "fbx": "fbx\\SE-SCENE-004-FutureCity.fbx",
+      "bytes": 1004912,
+      "sha256": "24ca7706f95401bf184ac01be72de473452530db48d40a5a7af24c3d845302f4",
+      "origin": [
+        6.8,
+        0,
+        5.4
+      ],
+      "glb": "glb\\SE-SCENE-004-FutureCity.glb",
+      "glb_sha256": "dfc6963cb4a0eb82d11e57d9a0690c1e508e3c1d98eae5733e8072dd3f508c3b",
+      "glb_bytes": 695108
+    },
+    {
+      "key": "DigitalStation",
+      "fbx": "fbx\\SE-SCENE-004-DigitalStation.fbx",
+      "bytes": 495968,
+      "sha256": "18e1937e0a3d9d38be1eadbe7231ea5605d415d4cc514f1344787b7523be2928",
+      "origin": [
+        -10.3,
+        0,
+        9.8
+      ],
+      "glb": "glb\\SE-SCENE-004-DigitalStation.glb",
+      "glb_sha256": "439e346f5ee8d0b963e85301cfb54cd81f086792cef19aac854028f497fc567d",
+      "glb_bytes": 462832
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "se-scene-004-topic-01",
+      "label": "序厅与时代坐标",
+      "position": [
+        -14.06,
+        1.65,
+        -13.4
+      ],
+      "content": "改革开放成就馆以生活变迁、产业升级、基础设施、科技发展和公共服务为学习线索。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-02",
+      "label": "改革开放历史背景",
+      "position": [
+        -14.06,
+        1.65,
+        -10.963636363636365
+      ],
+      "content": "学习改革开放需结合当时的经济社会条件、人民期待和发展任务，理解制度探索与实践创新的关系。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-03",
+      "label": "家庭生活变迁",
+      "position": [
+        -14.06,
+        1.65,
+        -8.527272727272727
+      ],
+      "content": "家庭生活展区以老式家具和日常生活器物为教学示意，不把复制品表述为真实历史原件。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-04",
+      "label": "乡镇工业与产业升级",
+      "position": [
+        -14.06,
+        1.65,
+        -6.090909090909091
+      ],
+      "content": "展区通过生产工具、产品样品和产业链图示，呈现产业组织和技术能力的变化。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-05",
+      "label": "交通基础设施",
+      "position": [
+        -14.06,
+        1.65,
+        -3.6545454545454543
+      ],
+      "content": "公路、铁路、港口和城市交通改变空间联系。模型用于解释网络结构与通行效率。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-06",
+      "label": "城市更新",
+      "position": [
+        -14.06,
+        1.65,
+        -1.2181818181818187
+      ],
+      "content": "城市更新涉及居住、公共服务、生态和历史文化保护。展区以规划模型和讨论任务组织学习。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-07",
+      "label": "科技创新",
+      "position": [
+        -14.06,
+        1.65,
+        1.2181818181818187
+      ],
+      "content": "科技创新展区聚焦研发流程、试验验证、成果转化和协同合作，不虚构产品参数。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-08",
+      "label": "对外开放",
+      "position": [
+        -14.06,
+        1.65,
+        3.6545454545454543
+      ],
+      "content": "对外开放展区从贸易往来、产业协作、人才交流和规则学习理解开放发展的多重影响。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-09",
+      "label": "生态与民生",
+      "position": [
+        -14.06,
+        1.65,
+        6.090909090909092
+      ],
+      "content": "生态治理和公共服务共同影响生活质量。展陈使用系统图而非无来源统计数字。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-10",
+      "label": "区域协调发展",
+      "position": [
+        -14.06,
+        1.65,
+        8.52727272727273
+      ],
+      "content": "通过交通网络、产业链和公共服务布局，观察区域之间如何形成协作关系。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-11",
+      "label": "数据阅读方法",
+      "position": [
+        -14.06,
+        1.65,
+        10.963636363636363
+      ],
+      "content": "阅读经济社会发展数据时需确认指标定义、时间范围、统计口径和来源，避免断章取义。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-12",
+      "label": "未来展望",
+      "position": [
+        -14.06,
+        1.65,
+        13.4
+      ],
+      "content": "结合课程主题提出面向未来的学习计划、技术方案或公共服务改进建议。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-13",
+      "label": "改革的时间坐标",
+      "position": [
+        14.06,
+        1.65,
+        -13.4
+      ],
+      "content": "以党的十一届三中全会为学习起点，通过正式历史资料梳理改革开放以来的政策探索与地方实践。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-14",
+      "label": "一间年代客厅",
+      "position": [
+        14.06,
+        1.65,
+        -10.963636363636365
+      ],
+      "content": "比较家具尺度、日常用具和家庭活动方式，尝试从生活记录中判断变化发生的先后顺序。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-15",
+      "label": "电视和收音机",
+      "position": [
+        14.06,
+        1.65,
+        -8.527272727272727
+      ],
+      "content": "观察频道旋钮、扬声器格栅与天线，比较广播和电视如何改变家庭获取公共信息的方式。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-16",
+      "label": "缝纫与家庭生产",
+      "position": [
+        14.06,
+        1.65,
+        -6.090909090909091
+      ],
+      "content": "辨认踏板、传动带、飞轮和机头，解释踏力如何传到针杆，并讨论器物在家庭生活中的用途。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-17",
+      "label": "自行车的日常交通",
+      "position": [
+        14.06,
+        1.65,
+        -3.6545454545454543
+      ],
+      "content": "找出车架、轮组、链传动、车把和脚踏，比较短距离出行方式与道路使用的变化。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-18",
+      "label": "拨号电话与通信",
+      "position": [
+        14.06,
+        1.65,
+        -1.2181818181818187
+      ],
+      "content": "观察听筒、拨号盘和机座，比较固定电话和移动通信在使用环境与接入方式上的差异。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-19",
+      "label": "工厂生产组织",
+      "position": [
+        14.06,
+        1.65,
+        1.2181818181818187
+      ],
+      "content": "将进料、加工、检测和交付画成流程图，解释改变一个设备工位可能对整条生产线带来的变化。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-20",
+      "label": "铁路与公路对比",
+      "position": [
+        14.06,
+        1.65,
+        3.6545454545454543
+      ],
+      "content": "在城市沙盘中寻找客流和货流线路，用出行目的、容量、距离与转运成本比较两类网络。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-21",
+      "label": "现代城市天际线",
+      "position": [
+        14.06,
+        1.65,
+        6.090909090909092
+      ],
+      "content": "从住宅、公共机构和产业建筑观察城市用地；提出可通过正式规划文件验证的假设。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-22",
+      "label": "城市生活配套",
+      "position": [
+        14.06,
+        1.65,
+        8.52727272727273
+      ],
+      "content": "在沙盘配置学校、医疗点和公共交通，说明设施服务范围如何随人口密度和道路条件变化。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-23",
+      "label": "对比资料任务",
+      "position": [
+        14.06,
+        1.65,
+        10.963636363636363
+      ],
+      "content": "选一件年代器物和一项现代基础设施，用时间、功能、材料和使用者四项指标制作对照表。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-004-topic-24",
+      "label": "发展讨论",
+      "position": [
+        14.06,
+        1.65,
+        13.4
+      ],
+      "content": "以绿色出行或社区公共服务为例，提出改进措施，并明确可验证的指标及所需证据。",
+      "target_url": ""
+    },
+    {
+      "id": "004-PeriodHome",
+      "label": "年代家庭生活复原示意",
+      "position": [
+        -6.2,
+        1.42,
+        -2.8249999999999997
+      ],
+      "content": "找出收音机、电视、座机、缝纫机和年代家具，比较其在家庭生活中的用途。",
+      "target_url": ""
+    },
+    {
+      "id": "004-TreadleSewing",
+      "label": "脚踏缝纫机",
+      "position": [
+        -6.0,
+        1.27,
+        2.35
+      ],
+      "content": "观察机头、飞轮、传动带与脚踏，描述踩踏如何带动针杆。",
+      "target_url": ""
+    },
+    {
+      "id": "004-Bicycle",
+      "label": "链传动自行车",
+      "position": [
+        0,
+        0.9,
+        3.61
+      ],
+      "content": "寻找链轮、脚踏、前叉和车架，比较两轮接地点与骑行重心。",
+      "target_url": ""
+    },
+    {
+      "id": "004-IndustrialWorkcell",
+      "label": "制造工位示意",
+      "position": [
+        11.1,
+        1.45,
+        -5.775
+      ],
+      "content": "用材料上料、设备加工、尺寸检测和产出整理生产链条。",
+      "target_url": ""
+    },
+    {
+      "id": "004-FutureCity",
+      "label": "铁路公路与城市沙盘",
+      "position": [
+        6.8,
+        1.55,
+        7.550000000000001
+      ],
+      "content": "辨别铁路、公路、公共设施和现代建筑，比较城市服务如何覆盖不同街区。",
+      "target_url": ""
+    },
+    {
+      "id": "004-DigitalStation",
+      "label": "数字互动区",
+      "position": [
+        -10.3,
+        1.5,
+        10.620000000000001
+      ],
+      "content": "阅读主题展板并在课程中记录问题。",
+      "target_url": ""
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "position": [
+        -2.1,
+        1.78,
+        13.8
+      ],
+      "target": [
+        0,
+        1.7,
+        -3
+      ],
+      "focal_length": 22
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "position": [
+        9.3,
+        2.75,
+        9.9
+      ],
+      "target": [
+        0,
+        1.6,
+        -2
+      ],
+      "focal_length": 21
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "position": [
+        8.0,
+        2.08,
+        -3.5
+      ],
+      "target": [
+        11.1,
+        1.45,
+        -7.5
+      ],
+      "focal_length": 27
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "position": [
+        10.0,
+        2.25,
+        10.5
+      ],
+      "target": [
+        6.8,
+        1.55,
+        5.4
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Digital",
+      "position": [
+        -7.6000000000000005,
+        2.05,
+        13.600000000000001
+      ],
+      "target": [
+        -10.3,
+        1.5,
+        9.8
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "position": [
+        37.5,
+        37,
+        41.4
+      ],
+      "target": [
+        0,
+        -0.1,
+        0
+      ],
+      "focal_length": 34
+    }
+  ],
+  "collision_proxies": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        6.0,
+        30
+      ],
+      "position": [
+        -15.0,
+        3.0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        6.0,
+        30
+      ],
+      "position": [
+        15.0,
+        3.0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_NorthWall_002",
+      "size": [
+        30,
+        6.0,
+        0.32
+      ],
+      "position": [
+        0,
+        3.0,
+        -15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        12.75,
+        6.0,
+        0.38
+      ],
+      "position": [
+        -8.625,
+        3.0,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        12.75,
+        6.0,
+        0.38
+      ],
+      "position": [
+        8.625,
+        3.0,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PeriodHome_005",
+      "size": [
+        6.7,
+        1.55,
+        3.25
+      ],
+      "position": [
+        -6.2,
+        0.775,
+        -4.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_TreadleSewing_006",
+      "size": [
+        2.35,
+        1.55,
+        1
+      ],
+      "position": [
+        -6.0,
+        0.775,
+        1.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Bicycle_007",
+      "size": [
+        2.4,
+        1.4,
+        0.72
+      ],
+      "position": [
+        0,
+        0.7,
+        2.9
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_IndustrialWorkcell_008",
+      "size": [
+        3.4,
+        2.1,
+        2.75
+      ],
+      "position": [
+        11.1,
+        1.05,
+        -7.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_FutureCity_009",
+      "size": [
+        6.3,
+        2.2,
+        3.6
+      ],
+      "position": [
+        6.8,
+        1.1,
+        5.4
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_010",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -10.3,
+        1.35,
+        9.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_011",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -10.3,
+        0.54,
+        10.610000000000001
+      ],
+      "rotation": 0
+    }
+  ],
+  "mesh_count": 868,
+  "license_note": "Original procedural geometry and approved project-local textures; sign/font licenses require final release review."
+}

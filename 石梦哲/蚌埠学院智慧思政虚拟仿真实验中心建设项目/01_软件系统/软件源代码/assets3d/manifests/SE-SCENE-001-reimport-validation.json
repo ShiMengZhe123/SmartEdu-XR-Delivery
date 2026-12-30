@@ -1,0 +1,141 @@
+{
+  "sceneId": "SE-SCENE-001",
+  "checkedAt": "2026-12-02T02:02:09.776636+00:00",
+  "mayaVersion": "2025",
+  "status": "passed",
+  "files": [
+    {
+      "file": "SE-ASSET-Bench-001.fbx",
+      "bytes": 88016,
+      "sha256": "0aafabd52297e77e0a5c7cd479ca0ffa0a8301e3692cab2c5a18a95727e15174",
+      "imported": true,
+      "transformCount": 8,
+      "meshCount": 5,
+      "uvMeshCount": 5,
+      "materialCount": 4,
+      "cameraCount": 0,
+      "lightCount": 0,
+      "boundsSizeMeters": [
+        2.5,
+        0.8,
+        0.7
+      ],
+      "hierarchyDepth": 4,
+      "passed": true
+    },
+    {
+      "file": "SE-ASSET-Cabinet-001.fbx",
+      "bytes": 223312,
+      "sha256": "9df6f16cf93269cd4a500b7eddfac2bf95c8e7a3073e08ab4faeaa506b740fde",
+      "imported": true,
+      "transformCount": 16,
+      "meshCount": 12,
+      "uvMeshCount": 12,
+      "materialCount": 6,
+      "cameraCount": 0,
+      "lightCount": 0,
+      "boundsSizeMeters": [
+        1.58,
+        2.31,
+        1.12
+      ],
+      "hierarchyDepth": 4,
+      "passed": true
+    },
+    {
+      "file": "SE-ASSET-DisplayPanel-001.fbx",
+      "bytes": 70832,
+      "sha256": "7d201cedfff2508dc0fcd5c984046438f08b9c41ff761604d3e672235c5160f3",
+      "imported": true,
+      "transformCount": 8,
+      "meshCount": 4,
+      "uvMeshCount": 4,
+      "materialCount": 4,
+      "cameraCount": 0,
+      "lightCount": 0,
+      "boundsSizeMeters": [
+        0.181,
+        1.74,
+        2.67
+      ],
+      "hierarchyDepth": 4,
+      "passed": true
+    },
+    {
+      "file": "SE-ASSET-Sculpture-001.fbx",
+      "bytes": 393696,
+      "sha256": "a09f3a9b0e205c1e1e24a6405ec16e08325f149b189c45e9ad7ceacd1c55bf62",
+      "imported": true,
+      "transformCount": 11,
+      "meshCount": 7,
+      "uvMeshCount": 7,
+      "materialCount": 3,
+      "cameraCount": 0,
+      "lightCount": 0,
+      "boundsSizeMeters": [
+        3.9702,
+        3.663,
+        2.56
+      ],
+      "hierarchyDepth": 4,
+      "passed": true
+    },
+    {
+      "file": "SE-SCENE-001-Architecture.fbx",
+      "bytes": 2217232,
+      "sha256": "6d04e16cf430a354ff36ad236c5bca15507bf5f22d926ce8fa36bc9bc36bdb7f",
+      "imported": true,
+      "transformCount": 211,
+      "meshCount": 196,
+      "uvMeshCount": 196,
+      "materialCount": 13,
+      "cameraCount": 0,
+      "lightCount": 0,
+      "boundsSizeMeters": [
+        23.01,
+        6.75,
+        15.38
+      ],
+      "hierarchyDepth": 5,
+      "passed": true
+    },
+    {
+      "file": "SE-SCENE-001-Exhibition-A.fbx",
+      "bytes": 1550528,
+      "sha256": "e56e9e436bb8d3985f2dc8567863a4c6c607d6ec8de38c096f05f0bda568c28c",
+      "imported": true,
+      "transformCount": 79,
+      "meshCount": 63,
+      "uvMeshCount": 63,
+      "materialCount": 6,
+      "cameraCount": 0,
+      "lightCount": 0,
+      "boundsSizeMeters": [
+        16.38,
+        3.663,
+        11.99
+      ],
+      "hierarchyDepth": 4,
+      "passed": true
+    },
+    {
+      "file": "SE-SCENE-001-Full.fbx",
+      "bytes": 4773536,
+      "sha256": "c9f28bf00ed4d0e97a8acf634a8d38949a9219c721d2c8bf75487b2cd7e337f2",
+      "imported": true,
+      "transformCount": 428,
+      "meshCount": 348,
+      "uvMeshCount": 348,
+      "materialCount": 27,
+      "cameraCount": 4,
+      "lightCount": 27,
+      "boundsSizeMeters": [
+        23.04,
+        6.75,
+        15.39
+      ],
+      "hierarchyDepth": 5,
+      "passed": true
+    }
+  ]
+}

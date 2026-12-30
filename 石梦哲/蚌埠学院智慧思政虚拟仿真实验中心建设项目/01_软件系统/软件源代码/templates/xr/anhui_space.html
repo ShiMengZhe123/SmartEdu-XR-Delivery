@@ -1,0 +1,74 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+{% block title %}{{ title }} | SmartEdu{% endblock %}
+{% block account_extra_head %}
+<link rel="stylesheet" href="{% static 'css/xr.css' %}">
+<link rel="stylesheet" href="{% static 'css/xr-equipment.css' %}">
+<link rel="stylesheet" href="{% static 'css/xr-anhui-space.css' %}">
+<script type="importmap">
+  {"imports":{"three":"{% static 'vendor/three/build/three.module.js' %}","three/addons/":"{% static 'vendor/three/examples/jsm/' %}"}}
+</script>
+{% endblock %}
+{% block account_content %}
+<header class="xr-page-heading">
+  <div><h1>{{ title }}</h1><p>{{ row.objective }}</p></div>
+  <a class="button button-secondary" href="{% url 'xr:anhui_detail' row.key %}">返回专题导读</a>
+</header>
+<section class="equipment-panel" data-topic-space>
+  <div class="topic-grid">
+    <div>
+      <div class="equipment-stage">
+        <canvas data-topic-canvas tabindex="0" aria-label="{{ title }}三维空间"></canvas>
+      </div>
+      <p data-topic-status role="status">正在加载三维空间。</p>
+      <p>在视口拖动转向，使用方向键或下方按钮漫游。可直接选择并查看任一展项。</p>
+      <div class="equipment-controls" aria-label="漫游控制">
+        <button class="button button-secondary" type="button" data-topic-move="ahead">前进</button>
+        <button class="button button-secondary" type="button" data-topic-move="back">后退</button>
+        <button class="button button-secondary" type="button" data-topic-move="left">左移</button>
+        <button class="button button-secondary" type="button" data-topic-move="right">右移</button>
+        <button class="button button-secondary" type="button" data-topic-reset>回到入口</button>
+      </div>
+    </div>
+    <div>
+      <nav class="topic-stations" aria-label="专题展项">
+        {% for stop in space_config.stops %}
+        <button type="button" class="button button-secondary" data-topic-stop="{{ forloop.counter0 }}" aria-pressed="false">{{ stop.title }}</button>
+        {% endfor %}
+      </nav>
+      <section class="equipment-station" data-topic-station hidden>
+        <h2 data-topic-title></h2>
+        <p data-topic-evidence></p>
+        <button type="button" class="button button-secondary" data-topic-voice>播放讲解</button>
+        <button type="button" class="button button-secondary" data-topic-animation hidden>播放展项演示</button>
+        <audio controls hidden data-topic-audio></audio>
+        <form data-topic-form action="{{ request.path }}" method="post">
+          {% csrf_token %}
+          <p data-topic-question></p>
+          <fieldset class="topic-options">
+            <legend class="visually-hidden">选择正确选项</legend>
+            <div data-topic-answers></div>
+          </fieldset>
+          <button type="submit" class="button button-primary">核对答案</button>
+        </form>
+        <p data-topic-feedback role="status"></p>
+      </section>
+      <p data-topic-progress aria-live="polite"></p>
+    </div>
+  </div>
+  <details>
+    <summary>地方史料与教学边界</summary>
+    <p>场馆及展项为教学示意，正式内容审校待完成。</p>
+    <ul>
+    {% for label, url, evidence, compare in sources %}
+      <li><a href="{{ url }}" target="_blank" rel="noopener noreferrer">{{ label }}</a><p>{{ evidence }}</p><p>{{ compare }}</p></li>
+    {% endfor %}
+    </ul>
+  </details>
+  <p><a class="button button-secondary" href="{{ exercise_url }}">进入关联实训</a></p>
+</section>
+{{ space_config|json_script:"anhui-space-config" }}
+{% endblock %}
+{% block extra_scripts %}
+<script type="module" src="{% static 'js/xr-anhui-space.js' %}"></script>
+{% endblock %}

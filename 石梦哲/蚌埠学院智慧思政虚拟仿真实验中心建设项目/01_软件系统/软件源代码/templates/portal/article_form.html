@@ -1,0 +1,57 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ page_title }} | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/article-system.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading heading-with-action article-page-heading">
+    <div><p class="section-index">门户内容</p><h1>{{ page_title }}</h1><p>本地富文本编辑器仅允许安全的标题、段落、列表、强调与链接。正文提交时由服务端再次净化。</p></div>
+    {% if article %}<a class="button button-secondary" href="{% url 'portal:article_preview' article.pk %}">预览当前保存版本</a>{% endif %}
+  </header>
+  <section class="form-card article-form-card">
+    <form method="post" enctype="multipart/form-data" class="account-form article-form" id="article-form">
+      {% csrf_token %}
+      {% if form.non_field_errors %}<div class="form-alert" role="alert">{% for error in form.non_field_errors %}<p>{{ error }}</p>{% endfor %}</div>{% endif %}
+      <div class="article-form-grid">
+        {% for field in form %}
+          {% if field.name != "content_html" and field.name != "is_featured" %}
+            <div class="form-row"><label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}{% if field.help_text %}<p class="field-help">{{ field.help_text }}</p>{% endif %}{% for error in field.errors %}<p class="field-error">{{ error }}</p>{% endfor %}</div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      <div class="form-row article-editor-row">
+        <label for="article-editor">正文内容</label>
+        <div class="article-editor" data-article-editor>
+          <div class="article-editor-toolbar" role="toolbar" aria-label="正文格式工具">
+            <button type="button" data-command="formatBlock" data-value="h2">标题</button>
+            <button type="button" data-command="formatBlock" data-value="p">正文</button>
+            <button type="button" data-command="bold"><strong>加粗</strong></button>
+            <button type="button" data-command="italic"><em>斜体</em></button>
+            <button type="button" data-command="insertUnorderedList">无序列表</button>
+            <button type="button" data-command="insertOrderedList">有序列表</button>
+            <button type="button" data-command="formatBlock" data-value="blockquote">引用</button>
+            <button type="button" data-command="createLink">插入链接</button>
+            <button type="button" data-command="removeFormat">清除格式</button>
+          </div>
+          <div id="article-editor" class="article-editor-surface" contenteditable="true" role="textbox" aria-multiline="true" data-editor-surface></div>
+        </div>
+        {{ form.content_html }}
+        {% for error in form.content_html.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+        <p class="field-help">SmartEdu 自有编辑器，无外部 CDN 和第三方编辑器许可证依赖。</p>
+      </div>
+      <div class="editor-option-row"><label>{{ form.is_featured }} {{ form.is_featured.label }}</label>{% for error in form.is_featured.errors %}<p class="field-error">{{ error }}</p>{% endfor %}</div>
+      <div class="form-actions">
+        <button class="button button-primary" type="submit">保存草稿</button>
+        <a class="text-button" href="{% url 'portal:article_editor_list' %}">取消并返回</a>
+      </div>
+    </form>
+  </section>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/article-editor.js' %}" defer></script>
+{% endblock %}

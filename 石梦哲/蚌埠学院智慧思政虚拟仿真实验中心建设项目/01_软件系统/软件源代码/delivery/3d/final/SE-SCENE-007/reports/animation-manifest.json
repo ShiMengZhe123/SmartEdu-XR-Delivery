@@ -1,0 +1,2060 @@
+{
+  "scene_id": "SE-SCENE-007",
+  "title": "法治教育展馆",
+  "version": "Final-review",
+  "frame_rate": 24,
+  "unit": "m",
+  "model": {
+    "file": "model-source/SE-SCENE-007-Final.ma",
+    "sha256": "306daf51336414ff175d4e4b8ad8dcd4258980e5b5b88bc79950ded6ce5a6792",
+    "bytes": 9872188
+  },
+  "full_fbx": "fbx/SE-SCENE-007-Final-Full.fbx",
+  "runtime_glb": "glb/SE-SCENE-007-Final-Full.glb",
+  "runtime_sha256": "ad590f1116d7a342eee1cb2e2a51d43cf91fa26db5facdbafadf2add2aa93ade",
+  "static_split_source": "delivery/3d/SE-SCENE-007-V3-candidate",
+  "clips": [
+    {
+      "id": "law_book_turn",
+      "title": "法律文献翻页",
+      "asset_id": "Documents",
+      "type": "object",
+      "start_frame": 1,
+      "end_frame": 97,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "007-documents",
+      "teaching": "查找规则使⽤的条款位置，核对引用版本。",
+      "focus": {
+        "target": [
+          10.1,
+          0.827,
+          -7.5
+        ],
+        "position": [
+          10.865,
+          1.327,
+          -4.201
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "档案文献展柜"
+    },
+    {
+      "id": "case_evidence",
+      "title": "法治案例证据展示",
+      "asset_id": "Courtroom",
+      "type": "object",
+      "start_frame": 106,
+      "end_frame": 202,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "007-courtroom",
+      "teaching": "按事实、争点、证据和规则四步组织模拟案例。",
+      "focus": {
+        "target": [
+          0.0,
+          1.873,
+          -3.913
+        ],
+        "position": [
+          2.48,
+          3.361,
+          4.987
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "模拟法庭审判席"
+    },
+    {
+      "id": "mock_court_roles",
+      "title": "模拟法庭角色入席",
+      "asset_id": "Courtroom",
+      "type": "skeletal",
+      "start_frame": 211,
+      "end_frame": 307,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "007-courtroom",
+      "teaching": "观察发言示意位置，并区分审判席、当事人席和书记员席。",
+      "focus": {
+        "target": [
+          0.0,
+          1.873,
+          -3.913
+        ],
+        "position": [
+          2.48,
+          3.361,
+          4.987
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "模拟法庭审判席",
+      "collision_nodes": [
+        "ADV_CourtRole"
+      ]
+    },
+    {
+      "id": "mock_court_procedure",
+      "title": "模拟法庭教学流程",
+      "asset_id": "ClerkBench",
+      "type": "object",
+      "start_frame": 316,
+      "end_frame": 412,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "007-clerkbench",
+      "teaching": "按法庭调查、质证、辩论和复盘顺序活动。",
+      "focus": {
+        "target": [
+          -4.45,
+          0.654,
+          -4.58
+        ],
+        "position": [
+          -3.931,
+          1.154,
+          -2.084
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "书记员席"
+    },
+    {
+      "id": "justice_scales",
+      "title": "案例观点比较",
+      "asset_id": "JusticeScales",
+      "type": "object",
+      "start_frame": 421,
+      "end_frame": 517,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "007-justicescales",
+      "teaching": "天平是讨论符号。判断仍应依据核实的证据和规则。",
+      "focus": {
+        "target": [
+          7.3,
+          1.115,
+          4.1
+        ],
+        "position": [
+          7.99,
+          1.615,
+          7.154
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "法治天平装置"
+    },
+    {
+      "id": "wing_007_door",
+      "title": "玻璃门开合",
+      "asset_id": "wg-doors",
+      "asset_title": "入口玻璃滑门",
+      "hotspot_id": "wg-doors",
+      "start_frame": 537,
+      "end_frame": 633,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [
+        "LH_007_door_west",
+        "LH_007_door_east"
+      ],
+      "focus": {
+        "position": [
+          0,
+          1.78,
+          18.65
+        ],
+        "target": [
+          0,
+          2.2,
+          15.19
+        ]
+      },
+      "teaching": "观察两扇玻璃门沿导轨分开并复位。",
+      "steps": [
+        "播放滑门",
+        "观察两侧导轨",
+        "复原门扇"
+      ]
+    },
+    {
+      "id": "wing_007_civil",
+      "title": "民事法律教育区结构演示",
+      "asset_id": "wg-civil",
+      "asset_title": "民事法律教育区",
+      "hotspot_id": "wg-civil",
+      "start_frame": 645,
+      "end_frame": 741,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.21,
+          1.79,
+          -15.4975
+        ],
+        "target": [
+          -8.21,
+          1.52,
+          -18.1975
+        ]
+      },
+      "teaching": "观察空间构件及陈设，可在导览面板打开教学活动。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_007_criminal",
+      "title": "刑事法律教育区结构演示",
+      "asset_id": "wg-criminal",
+      "asset_title": "刑事法律教育区",
+      "hotspot_id": "wg-criminal",
+      "start_frame": 753,
+      "end_frame": 849,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.21,
+          1.79,
+          -15.4975
+        ],
+        "target": [
+          8.21,
+          1.52,
+          -18.1975
+        ]
+      },
+      "teaching": "观察空间构件及陈设，可在导览面板打开教学活动。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_007_evidence",
+      "title": "证据教学区结构演示",
+      "asset_id": "wg-evidence",
+      "asset_title": "证据教学区",
+      "hotspot_id": "wg-evidence",
+      "start_frame": 861,
+      "end_frame": 957,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.21,
+          1.79,
+          -22.247500000000002
+        ],
+        "target": [
+          8.21,
+          1.52,
+          -24.9475
+        ]
+      },
+      "teaching": "打开编号材料，比较纸质文书、支付记录与聊天记录的来源和内容。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_007_privacy",
+      "title": "网络法治与权益区结构演示",
+      "asset_id": "wg-privacy",
+      "asset_title": "网络法治与权益区",
+      "hotspot_id": "wg-privacy",
+      "start_frame": 969,
+      "end_frame": 1065,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.21,
+          1.79,
+          -35.7475
+        ],
+        "target": [
+          -8.21,
+          1.52,
+          -38.4475
+        ]
+      },
+      "teaching": "观察空间构件及陈设，可在导览面板打开教学活动。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_007_guide_idle",
+      "title": "待机",
+      "asset_id": "wg-guide",
+      "asset_title": "法治教学讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1089,
+      "end_frame": 1137,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先看证据教学台，再加入模拟庭审。教学房间可切换席位与材料讨论阶段。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    },
+    {
+      "id": "wing_007_guide_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "wg-guide",
+      "asset_title": "法治教学讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1146,
+      "end_frame": 1218,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先看证据教学台，再加入模拟庭审。教学房间可切换席位与材料讨论阶段。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    },
+    {
+      "id": "wing_007_guide_point",
+      "title": "指引展区",
+      "asset_id": "wg-guide",
+      "asset_title": "法治教学讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1227,
+      "end_frame": 1287,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先看证据教学台，再加入模拟庭审。教学房间可切换席位与材料讨论阶段。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    },
+    {
+      "id": "wing_007_guide_nod",
+      "title": "点头",
+      "asset_id": "wg-guide",
+      "asset_title": "法治教学讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1296,
+      "end_frame": 1336,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先看证据教学台，再加入模拟庭审。教学房间可切换席位与材料讨论阶段。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    },
+    {
+      "id": "wing_007_guide_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "wg-guide",
+      "asset_title": "法治教学讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1345,
+      "end_frame": 1417,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先看证据教学台，再加入模拟庭审。教学房间可切换席位与材料讨论阶段。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    },
+    {
+      "id": "wing_007_guide_finish",
+      "title": "结束讲解",
+      "asset_id": "wg-guide",
+      "asset_title": "法治教学讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1426,
+      "end_frame": 1474,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "先看证据教学台，再加入模拟庭审。教学房间可切换席位与材料讨论阶段。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.71,
+          1.6,
+          14.370000000000001
+        ],
+        "target": [
+          3.86,
+          1.25,
+          11.72
+        ]
+      }
+    }
+  ],
+  "split_fbx": [
+    {
+      "file": "fbx/SE-SCENE-007-Final-Full.fbx",
+      "key": "Full",
+      "takes": [
+        "law_book_turn",
+        "case_evidence",
+        "mock_court_roles",
+        "mock_court_procedure",
+        "justice_scales",
+        "wing_007_door",
+        "wing_007_civil",
+        "wing_007_criminal",
+        "wing_007_evidence",
+        "wing_007_privacy",
+        "wing_007_guide_idle",
+        "wing_007_guide_welcome",
+        "wing_007_guide_point",
+        "wing_007_guide_nod",
+        "wing_007_guide_speak",
+        "wing_007_guide_finish"
+      ],
+      "sha256": "aa927e0c9ebf353d69add2fa0659b44097354c0b74b8f08b86a5f3a5f1f7f081",
+      "bytes": 14305408
+    },
+    {
+      "file": "fbx/SE-SCENE-007-Architecture.fbx",
+      "key": "Architecture",
+      "takes": [],
+      "sha256": "4273b9f699d4c6930976ebc7b54bb4e989841ed15f7d32c729e4a3ce0f41b018",
+      "bytes": 3131600
+    },
+    {
+      "file": "fbx/SE-SCENE-007-Exhibition.fbx",
+      "key": "Exhibition",
+      "takes": [],
+      "sha256": "68de43e35b929b4750b6bfed1d0aed58d2e2e25f265c60a294f062a2e5d64450",
+      "bytes": 9841888
+    },
+    {
+      "file": "fbx/SE-SCENE-007-Documents.fbx",
+      "key": "Documents",
+      "takes": [
+        "law_book_turn"
+      ],
+      "sha256": "a0312fcbb50a476f17fc12ed14a63d6c9ce5123c878dd99bbda2c52781d4545a",
+      "bytes": 779408
+    },
+    {
+      "file": "fbx/SE-SCENE-007-Courtroom.fbx",
+      "key": "Courtroom",
+      "takes": [
+        "case_evidence",
+        "mock_court_roles"
+      ],
+      "sha256": "edb958b1973560ae56c4c66bb0be6b5c046fea3d0675cf956fe934990391e1d1",
+      "bytes": 1490560
+    },
+    {
+      "file": "fbx/SE-SCENE-007-ClerkBench.fbx",
+      "key": "ClerkBench",
+      "takes": [
+        "mock_court_procedure"
+      ],
+      "sha256": "6f1d018729e63f1afb8622e934570f52f6f191736c0776d309165fa7efe79a72",
+      "bytes": 573744
+    },
+    {
+      "file": "fbx/SE-SCENE-007-JusticeScales.fbx",
+      "key": "JusticeScales",
+      "takes": [
+        "justice_scales"
+      ],
+      "sha256": "2c1ed245b73689538d0aab3fe3ec5e25c96e9c174346d95e538f734d0399f1d4",
+      "bytes": 270736
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "title": "入口序厅",
+      "position": [
+        0,
+        2.05,
+        21.35
+      ],
+      "target": [
+        0,
+        3.61,
+        15.51
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "title": "民事法律教育区",
+      "position": [
+        -8.21,
+        1.79,
+        -15.4975
+      ],
+      "target": [
+        -8.21,
+        1.44,
+        -18.5775
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_criminal",
+      "title": "刑事法律教育区",
+      "position": [
+        8.21,
+        1.79,
+        -15.4975
+      ],
+      "target": [
+        8.21,
+        1.44,
+        -18.5775
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "title": "行政法律教育区",
+      "position": [
+        -8.21,
+        1.79,
+        -22.247500000000002
+      ],
+      "target": [
+        -8.21,
+        1.44,
+        -25.3275
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_evidence",
+      "title": "证据教学区",
+      "position": [
+        8.21,
+        1.79,
+        -22.247500000000002
+      ],
+      "target": [
+        8.21,
+        1.44,
+        -25.3275
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_mediation",
+      "title": "人民调解室",
+      "position": [
+        -8.21,
+        1.79,
+        -28.997500000000002
+      ],
+      "target": [
+        -8.21,
+        1.44,
+        -32.0775
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_campus",
+      "title": "校园法治区",
+      "position": [
+        8.21,
+        1.79,
+        -28.997500000000002
+      ],
+      "target": [
+        8.21,
+        1.44,
+        -32.0775
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Digital",
+      "title": "网络法治与权益区",
+      "position": [
+        -8.21,
+        1.79,
+        -35.7475
+      ],
+      "target": [
+        -8.21,
+        1.44,
+        -38.8275
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "title": "模拟法庭",
+      "position": [
+        0.0,
+        1.85,
+        -9.595
+      ],
+      "target": [
+        0.0,
+        1.8730000007152559,
+        -3.9125
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_constitution",
+      "title": "宪法教育厅",
+      "position": [
+        7.100000000000001,
+        1.85,
+        -5.6899999999999995
+      ],
+      "target": [
+        10.100000000000001,
+        0.8267500001192093,
+        -7.5
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_history",
+      "title": "法治历史长廊",
+      "position": [
+        4.3,
+        1.85,
+        5.97000030517578
+      ],
+      "target": [
+        7.3,
+        1.115,
+        4.10000015258789
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_practice",
+      "title": "综合法治实践区",
+      "position": [
+        -12.300000000000002,
+        1.85,
+        12.320000000000002
+      ],
+      "target": [
+        -9.300000000000002,
+        1.35,
+        10.260000000000002
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "title": "原馆及北翼俯视",
+      "position": [
+        54,
+        83,
+        80
+      ],
+      "target": [
+        0,
+        0,
+        -13.5
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Wing_Detail",
+      "title": "证据教学区特写",
+      "position": [
+        9.06,
+        2.14,
+        -21.5575
+      ],
+      "target": [
+        8.21,
+        1.52,
+        -24.9475
+      ],
+      "focal_length": 31
+    },
+    {
+      "name": "CAM_Wing_Guide",
+      "title": "法治教学讲解员",
+      "position": [
+        4.71,
+        1.6,
+        14.370000000000001
+      ],
+      "target": [
+        3.86,
+        1.25,
+        11.72
+      ],
+      "focal_length": 40
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        6.0,
+        30
+      ],
+      "position": [
+        -14.0,
+        3.0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        6.0,
+        30
+      ],
+      "position": [
+        14.0,
+        3.0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        11.75,
+        6.0,
+        0.38
+      ],
+      "position": [
+        -8.125,
+        3.0,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        11.75,
+        6.0,
+        0.38
+      ],
+      "position": [
+        8.125,
+        3.0,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Courtroom_005",
+      "size": [
+        7.0,
+        1.65,
+        3.4
+      ],
+      "position": [
+        0,
+        0.825,
+        -6.2
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PartyBenchL_006",
+      "size": [
+        2.66,
+        1.08,
+        1.51
+      ],
+      "position": [
+        -3.72,
+        0.54,
+        -1.64
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PartyBenchR_007",
+      "size": [
+        2.66,
+        1.08,
+        1.51
+      ],
+      "position": [
+        3.72,
+        0.54,
+        -1.64
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_ClerkBench_008",
+      "size": [
+        2.1,
+        1.35,
+        1.48
+      ],
+      "position": [
+        -4.45,
+        0.675,
+        -4.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_009",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.19,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_010",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.97,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_011",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -2.75,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_012",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -3.53,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_013",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.19,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_014",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.97,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_015",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        2.75,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_016",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        3.53,
+        0.43,
+        2.08
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_017",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.19,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_018",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.97,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_019",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -2.75,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_020",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -3.53,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_021",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.19,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_022",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.97,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_023",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        2.75,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_024",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        3.53,
+        0.43,
+        3.34
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_025",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.19,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_026",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -1.97,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_027",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -2.75,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_028",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        -3.53,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_029",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.19,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_030",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        1.97,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_031",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        2.75,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_GallerySeat_032",
+      "size": [
+        0.53,
+        0.86,
+        0.54
+      ],
+      "position": [
+        3.53,
+        0.43,
+        4.6
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_JusticeScales_033",
+      "size": [
+        2.55,
+        2.65,
+        1.28
+      ],
+      "position": [
+        7.3,
+        1.325,
+        4.1
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Documents_034",
+      "size": [
+        2.55,
+        1.68,
+        0.82
+      ],
+      "position": [
+        10.1,
+        0.84,
+        -7.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_035",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -9.3,
+        1.35,
+        9.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_036",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -9.3,
+        0.54,
+        10.610000000000001
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_LH_WingOuterSide-14.0",
+      "position": [
+        -14.0,
+        2.4,
+        -28.5
+      ],
+      "size": [
+        0.32,
+        4.8,
+        27
+      ]
+    },
+    {
+      "name": "COL_LH_WingOuterSide14.0",
+      "position": [
+        14.0,
+        2.4,
+        -28.5
+      ],
+      "size": [
+        0.32,
+        4.8,
+        27
+      ]
+    },
+    {
+      "name": "COL_LH_WingNorth",
+      "position": [
+        0,
+        2.4,
+        -42.0
+      ],
+      "size": [
+        28,
+        4.8,
+        0.31
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier0",
+      "position": [
+        0,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        9.15,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier-13.05",
+      "position": [
+        -13.05,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier13.05",
+      "position": [
+        13.05,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_LH_007_civil",
+      "position": [
+        -8.21,
+        0.45,
+        -18.5775
+      ],
+      "size": [
+        4.5,
+        0.96,
+        1.4
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition0",
+      "position": [
+        -8.275,
+        1.65,
+        -21.75
+      ],
+      "size": [
+        11.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_007_criminal",
+      "position": [
+        8.21,
+        0.45,
+        -18.5775
+      ],
+      "size": [
+        4.5,
+        0.96,
+        1.4
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition1",
+      "position": [
+        8.275,
+        1.65,
+        -21.75
+      ],
+      "size": [
+        11.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_007_administrative",
+      "position": [
+        -8.21,
+        0.45,
+        -25.3275
+      ],
+      "size": [
+        4.84,
+        0.96,
+        1.19
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition2",
+      "position": [
+        -8.275,
+        1.65,
+        -28.5
+      ],
+      "size": [
+        11.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_007_evidence",
+      "position": [
+        8.21,
+        0.45,
+        -25.3275
+      ],
+      "size": [
+        4.5,
+        0.96,
+        1.4
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition3",
+      "position": [
+        8.275,
+        1.65,
+        -28.5
+      ],
+      "size": [
+        11.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_007_mediation",
+      "position": [
+        -8.21,
+        0.45,
+        -32.0775
+      ],
+      "size": [
+        3.7,
+        0.96,
+        1.13
+      ]
+    },
+    {
+      "name": "COL_LH_mediation-0.99",
+      "position": [
+        -8.21,
+        0.47,
+        -33.0675
+      ],
+      "size": [
+        2.68,
+        0.93,
+        0.53
+      ]
+    },
+    {
+      "name": "COL_LH_mediation0.99",
+      "position": [
+        -8.21,
+        0.47,
+        -31.087500000000002
+      ],
+      "size": [
+        2.68,
+        0.93,
+        0.53
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition4",
+      "position": [
+        -8.275,
+        1.65,
+        -35.25
+      ],
+      "size": [
+        11.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_007_campus",
+      "position": [
+        8.21,
+        0.45,
+        -32.0775
+      ],
+      "size": [
+        4.8,
+        0.96,
+        1.73
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition5",
+      "position": [
+        8.275,
+        1.65,
+        -35.25
+      ],
+      "size": [
+        11.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_007_privacy",
+      "position": [
+        -8.21,
+        0.45,
+        -38.8275
+      ],
+      "size": [
+        4.6,
+        0.96,
+        1.15
+      ]
+    }
+  ],
+  "fbx_reimport": {
+    "takes": [
+      "Take 001",
+      "law_book_turn",
+      "case_evidence",
+      "mock_court_roles",
+      "mock_court_procedure",
+      "justice_scales",
+      "wing_007_door",
+      "wing_007_civil",
+      "wing_007_criminal",
+      "wing_007_evidence",
+      "wing_007_privacy",
+      "wing_007_guide_idle",
+      "wing_007_guide_welcome",
+      "wing_007_guide_point",
+      "wing_007_guide_nod",
+      "wing_007_guide_speak",
+      "wing_007_guide_finish"
+    ],
+    "mesh_count": 1320,
+    "uv_count": 1320,
+    "curve_count": 2,
+    "bounds_m": [
+      -14.3,
+      -0.2889999866485596,
+      -42.155,
+      14.3,
+      6.1000000000000005,
+      21.875
+    ]
+  },
+  "glb_validation": {
+    "animations": {
+      "law_book_turn": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "case_evidence": {
+        "channels": 8,
+        "duration_seconds": 4.0
+      },
+      "mock_court_roles": {
+        "channels": 7,
+        "duration_seconds": 4.0
+      },
+      "mock_court_procedure": {
+        "channels": 8,
+        "duration_seconds": 4.0
+      },
+      "justice_scales": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_007_door": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_007_civil": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_007_criminal": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_007_evidence": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_007_privacy": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_007_guide_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "wing_007_guide_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_007_guide_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "wing_007_guide_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "wing_007_guide_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_007_guide_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      }
+    },
+    "nodes": 1437,
+    "meshes": 1319,
+    "materials": 88,
+    "images": 38,
+    "pbr_materials": 88,
+    "bytes": 10891744
+  },
+  "motion_validation": {
+    "law_book_turn": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "case_evidence": {
+      "channels": 8,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "mock_court_roles": {
+      "channels": 7,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "mock_court_procedure": {
+      "channels": 8,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "justice_scales": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_007_door": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_007_civil": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_007_criminal": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_007_evidence": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_007_privacy": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_007_guide_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "wing_007_guide_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_007_guide_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "wing_007_guide_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "wing_007_guide_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_007_guide_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    }
+  },
+  "mobile": {
+    "bytes": 9483688,
+    "textures_reduced": 34,
+    "desktop_texture_pixels": 58339328,
+    "mobile_texture_pixels": 16080896,
+    "geometry_profile": "same_meshes",
+    "max_texture_edge": 1024,
+    "file": "glb/SE-SCENE-007-Final-Mobile.glb",
+    "sha256": "4bf2604617946059c7e3f841484c1591e7ab90ed78a97cfc86f3f712519b4f21"
+  },
+  "final_art": {
+    "shaders": [
+      "ADV_M_Black",
+      "ADV_M_Brass",
+      "ADV_M_CeilingBaffle",
+      "ADV_M_CeilingWarm",
+      "ADV_M_Ivory",
+      "ADV_M_Oak",
+      "MAT_black_007",
+      "MAT_blue_007",
+      "MAT_board_01_007",
+      "MAT_board_02_007",
+      "MAT_board_03_007",
+      "MAT_board_04_007",
+      "MAT_board_05_007",
+      "MAT_board_06_007",
+      "MAT_board_07_007",
+      "MAT_board_08_007",
+      "MAT_board_09_007",
+      "MAT_board_10_007",
+      "MAT_board_11_007",
+      "MAT_board_12_007",
+      "MAT_board_13_007",
+      "MAT_board_14_007",
+      "MAT_board_15_007",
+      "MAT_board_16_007",
+      "MAT_board_17_007",
+      "MAT_board_18_007",
+      "MAT_board_19_007",
+      "MAT_board_20_007",
+      "MAT_board_21_007",
+      "MAT_board_22_007",
+      "MAT_board_23_007",
+      "MAT_board_24_007",
+      "MAT_brass_007",
+      "MAT_bronze_007",
+      "MAT_ceiling_007",
+      "MAT_clay_007",
+      "MAT_floor_007",
+      "MAT_green_007",
+      "MAT_hero_007",
+      "MAT_ink_007",
+      "MAT_light_007",
+      "MAT_orange_007",
+      "MAT_paper_007",
+      "MAT_porcelain_007",
+      "MAT_red_007",
+      "MAT_steel_007",
+      "MAT_stone_007",
+      "MAT_tile_007",
+      "MAT_timeline_007",
+      "MAT_wall_007",
+      "MAT_white_007",
+      "MAT_wood_007"
+    ],
+    "board_faces": [
+      "Board_01Face_0422",
+      "Board_02Face_0429",
+      "Board_03Face_0436",
+      "Board_04Face_0443",
+      "Board_05Face_0450",
+      "Board_06Face_0457",
+      "Board_07Face_0464",
+      "Board_08Face_0471",
+      "Board_09Face_0478",
+      "Board_10Face_0485",
+      "Board_11Face_0492",
+      "Board_12Face_0499",
+      "Board_13Face_0506",
+      "Board_14Face_0513",
+      "Board_15Face_0520",
+      "Board_16Face_0527",
+      "Board_17Face_0534",
+      "Board_18Face_0541",
+      "Board_19Face_0548",
+      "Board_20Face_0555",
+      "Board_21Face_0562",
+      "Board_22Face_0569",
+      "Board_23Face_0576",
+      "Board_24Face_0583"
+    ],
+    "featured_object": "Courtroom",
+    "feature_bounds": {
+      "center": [
+        0.0,
+        1.8730000007152559,
+        -3.9125
+      ],
+      "extent": [
+        7.1000000000000005,
+        3.7460000014305117,
+        8.265
+      ]
+    },
+    "motion_changes": {}
+  },
+  "independent_fbx": [
+    {
+      "key": "LH_007_portal",
+      "file": "中文独立模型/入口系统_法治教育展馆立体门头.fbx",
+      "sha256": "2828b62e3e6aa52e1e47de38243d7736a67db1893c19c4fd5fea572a5fcc7d9c",
+      "bytes": 95584,
+      "takes": []
+    },
+    {
+      "key": "LH_007_doors",
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "sha256": "a55bcef4fcb6563277afac52389ed8778c7bdac482455660f82176fe2eea4eab",
+      "bytes": 91152,
+      "takes": [
+        "wing_007_door"
+      ]
+    },
+    {
+      "key": "LH_007_civil",
+      "file": "中文独立模型/民事法律教育区.fbx",
+      "sha256": "db38cd0c9c68a479498ec333b1ac761ab1dcc625f1bf10a5b38ec1b7ec42cafb",
+      "bytes": 172768,
+      "takes": [
+        "wing_007_civil"
+      ]
+    },
+    {
+      "key": "LH_007_criminal",
+      "file": "中文独立模型/刑事法律教育区.fbx",
+      "sha256": "02be3117b407d4d4f8049161c636e0de10bfd3f30a75408b6b873e3bee824574",
+      "bytes": 172224,
+      "takes": [
+        "wing_007_criminal"
+      ]
+    },
+    {
+      "key": "LH_007_administrative",
+      "file": "中文独立模型/行政法律教育区.fbx",
+      "sha256": "5931dad043e0f996ecd486e08973235c6a34a5642951a4256c4cffbc9480a5cd",
+      "bytes": 152704,
+      "takes": []
+    },
+    {
+      "key": "LH_007_evidence",
+      "file": "中文独立模型/证据教学区.fbx",
+      "sha256": "44a62592fca7cd1680e0aa951dcedfbe3bdbfab4734027da45b68f000a73d8b9",
+      "bytes": 192368,
+      "takes": [
+        "wing_007_evidence"
+      ]
+    },
+    {
+      "key": "LH_007_mediation",
+      "file": "中文独立模型/人民调解室.fbx",
+      "sha256": "ba4b35690004b1e257565355d870d95eb7cd8fdaa7538ce12ed578c23a8cafee",
+      "bytes": 276896,
+      "takes": []
+    },
+    {
+      "key": "LH_007_campus",
+      "file": "中文独立模型/校园法治区.fbx",
+      "sha256": "04090d1b0108d8c06302d823e9d4d130cc79cb707574498bd69a4727fe4aee9f",
+      "bytes": 286224,
+      "takes": []
+    },
+    {
+      "key": "LH_007_privacy",
+      "file": "中文独立模型/网络法治与权益区.fbx",
+      "sha256": "720dd25d50cd66a46f12ec4cbb5d50102606149a0114309a686608cf509258b0",
+      "bytes": 265648,
+      "takes": [
+        "wing_007_privacy"
+      ]
+    },
+    {
+      "key": "Courtroom",
+      "file": "中文独立模型/模拟法庭.fbx",
+      "sha256": "d9c6e23b2b55a9abc7e87a57ae6257ad273170aef67d012293ae172e9f107437",
+      "bytes": 1490480,
+      "takes": [
+        "case_evidence",
+        "mock_court_roles"
+      ]
+    },
+    {
+      "key": "Documents",
+      "file": "中文独立模型/宪法教育厅.fbx",
+      "sha256": "af126b59b7a4705ac488b863befcf7f57b41efef849748d93118ac93410348f5",
+      "bytes": 779344,
+      "takes": [
+        "law_book_turn"
+      ]
+    },
+    {
+      "key": "JusticeScales",
+      "file": "中文独立模型/法治历史长廊.fbx",
+      "sha256": "77c764ab2561229bef93feb429fdcc370aa94ea7abab0698acc7ba47924ac077",
+      "bytes": 270672,
+      "takes": [
+        "justice_scales"
+      ]
+    },
+    {
+      "key": "DigitalStation",
+      "file": "中文独立模型/综合法治实践区.fbx",
+      "sha256": "97a1f8705af4a2708750f36ed5bc5ba3834aafee0cb77ff803c7a4265aad339d",
+      "bytes": 496624,
+      "takes": []
+    },
+    {
+      "key": "ADV_WingGuide007",
+      "file": "中文独立模型/数字人_法治教学讲解员.fbx",
+      "sha256": "2d7305f6f891f1e09eaf8bfafbda93ba851cca7263efdeb446034c16331a432b",
+      "bytes": 690784,
+      "takes": [
+        "wing_007_guide_idle",
+        "wing_007_guide_welcome",
+        "wing_007_guide_point",
+        "wing_007_guide_nod",
+        "wing_007_guide_speak",
+        "wing_007_guide_finish"
+      ]
+    }
+  ],
+  "guide": {
+    "file": "model-source/SE-SCENE-007-Guide.ma",
+    "sha256": "d097f40eb7c501995efff83628249b60719a96266af5b341e4043b25e44ab122",
+    "bytes": 453657
+  },
+  "footprint": {
+    "base_m2": 840,
+    "annex_m2": 756,
+    "total_m2": 1596
+  }
+}

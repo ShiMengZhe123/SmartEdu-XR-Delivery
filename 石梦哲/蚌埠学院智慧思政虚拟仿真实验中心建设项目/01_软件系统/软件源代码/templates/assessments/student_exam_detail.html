@@ -1,0 +1,27 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ assessment.title }} | SmartEdu{% endblock %}
+
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/assessments.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="record-heading assessment-record-heading">
+    <div><p class="section-index">课程考试 · {{ assessment.course.title }}</p><h1>{{ assessment.title }}</h1><p>{{ assessment.description|default:"教师未填写考试说明。" }}</p><div class="record-meta"><span>{{ assessment.items.count }} 题</span><span>总分 {{ assessment.total_score }}</span><span>{{ assessment.duration_minutes }} 分钟</span><span>最多 {{ assessment.max_attempts }} 次</span></div></div>
+    <a class="button button-secondary" href="{% url 'assessments:student_exams' %}">返回考试列表</a>
+  </header>
+  <section class="content-block student-assessment-intro">
+    <div class="block-heading"><div><p class="section-index">考试须知</p><h2>开始前请确认</h2></div></div>
+    <ul class="assessment-rules"><li>开始后计时不可暂停，页面失焦不会延长考试时间。</li><li>草稿答案会自动保存；到达截止时间后系统按已保存答案提交。</li><li>正式提交后不能重复计分，成绩由教师确认发布。</li></ul>
+    <dl class="assessment-facts"><div><dt>开放时间</dt><dd>{{ assessment.open_at|date:"Y年n月j日 H:i" }}</dd></div><div><dt>最终截止</dt><dd>{{ assessment.due_at|date:"Y年n月j日 H:i" }}</dd></div></dl>
+    {% if submission and submission.status == "in_progress" %}
+      <a class="button button-primary" href="{% url 'assessments:student_take_assessment' submission.pk %}">继续答题</a>
+    {% elif submission %}
+      <a class="button button-primary" href="{% url 'assessments:student_submission_result' submission.pk %}">查看本次结果</a>
+    {% elif assessment.status == "published" %}
+      <form method="post" action="{% url 'assessments:student_start_assessment' 'exam' assessment.pk %}" data-confirm="开始后将立即计时，确认进入考试吗？">{% csrf_token %}<button class="button button-primary" type="submit">开始考试</button></form>
+    {% else %}
+      <span class="assessment-status status-closed">考试已关闭，不能开始新作答</span>
+    {% endif %}
+  </section>
+{% endblock %}

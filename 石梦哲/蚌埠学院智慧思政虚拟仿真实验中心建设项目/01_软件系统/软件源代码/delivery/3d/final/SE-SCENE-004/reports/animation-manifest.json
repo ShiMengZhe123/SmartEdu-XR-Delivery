@@ -1,0 +1,1997 @@
+{
+  "scene_id": "SE-SCENE-004",
+  "title": "改革开放成就馆",
+  "version": "Final-review",
+  "frame_rate": 24,
+  "unit": "m",
+  "model": {
+    "file": "model-source/SE-SCENE-004-Final.ma",
+    "sha256": "c220ad9d946c4277b8ab0be6f2c036e2d639159b1f4b3ce4301d9d880f15b43d",
+    "bytes": 8490245
+  },
+  "full_fbx": "fbx/SE-SCENE-004-Final-Full.fbx",
+  "runtime_glb": "glb/SE-SCENE-004-Final-Full.glb",
+  "runtime_sha256": "e53fec7c15976f93cc0e4af5e768de4fa3233a33c7b81167c06c3cbbed7b0f27",
+  "static_split_source": "delivery/3d/SE-SCENE-004-V3-candidate",
+  "clips": [
+    {
+      "id": "bicycle_drive",
+      "title": "自行车传动",
+      "asset_id": "Bicycle",
+      "type": "object",
+      "start_frame": 1,
+      "end_frame": 73,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "004-bicycle",
+      "teaching": "对比前后轮轴和链轮转向，找出动力传递路径。",
+      "focus": {
+        "target": [
+          0.0,
+          0.576,
+          2.9
+        ],
+        "position": [
+          0.66,
+          1.076,
+          5.856
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "年代链传动自行车"
+    },
+    {
+      "id": "sewing_motion",
+      "title": "脚踏缝纫机运动",
+      "asset_id": "TreadleSewing",
+      "type": "object",
+      "start_frame": 82,
+      "end_frame": 154,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "004-treadlesewing",
+      "teaching": "观察踏板、飞轮与针杆的往复关系。",
+      "focus": {
+        "target": [
+          -6.0,
+          0.688,
+          1.5
+        ],
+        "position": [
+          -5.415,
+          1.188,
+          4.211
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "脚踏缝纫机"
+    },
+    {
+      "id": "machine_cycle",
+      "title": "工业机床加工示意",
+      "asset_id": "IndustrialWorkcell",
+      "type": "object",
+      "start_frame": 163,
+      "end_frame": 259,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "004-industrialworkcell",
+      "teaching": "比较夹紧、加工行程和复位三步。",
+      "focus": {
+        "target": [
+          11.1,
+          1.18,
+          -7.5
+        ],
+        "position": [
+          12.06,
+          1.756,
+          -3.564
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "工业制造工位"
+    },
+    {
+      "id": "vehicle_route",
+      "title": "城市车辆路径",
+      "asset_id": "FutureCity",
+      "type": "object",
+      "start_frame": 268,
+      "end_frame": 340,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "004-futurecity",
+      "teaching": "对照同一沙盘上的道路与市区通行路线。",
+      "focus": {
+        "target": [
+          6.8,
+          1.052,
+          5.4
+        ],
+        "position": [
+          8.666,
+          2.172,
+          12.296
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "现代城市交通沙盘"
+    },
+    {
+      "id": "reform_rail",
+      "title": "铁路交通演进",
+      "asset_id": "FutureCity",
+      "type": "object",
+      "start_frame": 349,
+      "end_frame": 421,
+      "duration_seconds": 3.0,
+      "loop": true,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "004-futurecity",
+      "teaching": "观察沙盘铁路与公路各自的通行路线。模型为示意比例。",
+      "focus": {
+        "target": [
+          6.8,
+          1.052,
+          5.4
+        ],
+        "position": [
+          8.666,
+          2.172,
+          12.296
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "现代城市交通沙盘"
+    },
+    {
+      "id": "city_growth",
+      "title": "城市建筑发展",
+      "asset_id": "FutureCity",
+      "type": "object",
+      "start_frame": 430,
+      "end_frame": 526,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "004-futurecity",
+      "teaching": "观察楼群高度和公共空间的空间层次变化。",
+      "focus": {
+        "target": [
+          6.8,
+          1.052,
+          5.4
+        ],
+        "position": [
+          8.666,
+          2.172,
+          12.296
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": true,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "现代城市交通沙盘"
+    },
+    {
+      "id": "city_lighting",
+      "title": "城市沙盘昼夜",
+      "asset_id": "FutureCity",
+      "type": "object",
+      "start_frame": 535,
+      "end_frame": 631,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "004-futurecity",
+      "teaching": "对比交通节点与街区在昼夜环境下的视觉重点。",
+      "focus": {
+        "target": [
+          6.8,
+          1.052,
+          5.4
+        ],
+        "position": [
+          8.666,
+          2.172,
+          12.296
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "现代城市交通沙盘"
+    },
+    {
+      "id": "housing_comparison",
+      "title": "年代生活对照",
+      "asset_id": "PeriodHome",
+      "type": "object",
+      "start_frame": 640,
+      "end_frame": 736,
+      "duration_seconds": 4.0,
+      "loop": false,
+      "initial_state": "rest_pose",
+      "trigger": "on_demand",
+      "reset": "restore_rest_pose",
+      "hotspot_id": "004-periodhome",
+      "teaching": "依次观察电视、收音机与固定电话，比较获取信息的方式。",
+      "focus": {
+        "target": [
+          -6.2,
+          1.743,
+          -4.87
+        ],
+        "position": [
+          -4.19,
+          2.949,
+          2.496
+        ]
+      },
+      "platforms": [
+        "maya",
+        "web"
+      ],
+      "shared": false,
+      "steps": [
+        "定位展件",
+        "观察结构变化",
+        "结合场景完成教学提示"
+      ],
+      "asset_title": "年代家庭生活展区"
+    },
+    {
+      "id": "wing_004_door",
+      "title": "玻璃门开合",
+      "asset_id": "wg-doors",
+      "asset_title": "入口玻璃滑门",
+      "hotspot_id": "wg-doors",
+      "start_frame": 756,
+      "end_frame": 852,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [
+        "LH_004_door_west",
+        "LH_004_door_east"
+      ],
+      "focus": {
+        "position": [
+          0,
+          1.78,
+          18.65
+        ],
+        "target": [
+          0,
+          2.2,
+          15.19
+        ]
+      },
+      "teaching": "观察两扇玻璃门沿导轨分开并复位。",
+      "steps": [
+        "播放滑门",
+        "观察两侧导轨",
+        "复原门扇"
+      ]
+    },
+    {
+      "id": "wing_004_xiaogang",
+      "title": "小岗村专题区结构演示",
+      "asset_id": "wg-xiaogang",
+      "asset_title": "小岗村专题区",
+      "hotspot_id": "wg-xiaogang",
+      "start_frame": 864,
+      "end_frame": 960,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.750000000000002,
+          1.79,
+          -16.955
+        ],
+        "target": [
+          -8.750000000000002,
+          1.52,
+          -19.655
+        ]
+      },
+      "teaching": "分开等高层查看地形。建筑位置和比例为原创教学示意。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_004_rail",
+      "title": "交通发展展区结构演示",
+      "asset_id": "wg-rail",
+      "asset_title": "交通发展展区",
+      "hotspot_id": "wg-rail",
+      "start_frame": 972,
+      "end_frame": 1068,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.750000000000002,
+          1.79,
+          -26.455
+        ],
+        "target": [
+          -8.750000000000002,
+          1.52,
+          -29.155
+        ]
+      },
+      "teaching": "沿轨道观察车体、转向架和轮轴。运行速度及车体为教学示意。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_004_farming",
+      "title": "农业现代化展区结构演示",
+      "asset_id": "wg-farming",
+      "asset_title": "农业现代化展区",
+      "hotspot_id": "wg-farming",
+      "start_frame": 1080,
+      "end_frame": 1176,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.750000000000002,
+          1.79,
+          -26.455
+        ],
+        "target": [
+          8.750000000000002,
+          1.52,
+          -29.155
+        ]
+      },
+      "teaching": "分开等高层查看地形。建筑位置和比例为原创教学示意。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_004_bridge",
+      "title": "基础设施建设区结构演示",
+      "asset_id": "wg-bridge",
+      "asset_title": "基础设施建设区",
+      "hotspot_id": "wg-bridge",
+      "start_frame": 1188,
+      "end_frame": 1284,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.750000000000002,
+          1.79,
+          -35.955000000000005
+        ],
+        "target": [
+          -8.750000000000002,
+          1.52,
+          -38.655
+        ]
+      },
+      "teaching": "观察梁体落在双桥墩支承上，模型采用教学比例。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_004_trade",
+      "title": "对外开放及贸易区结构演示",
+      "asset_id": "wg-trade",
+      "asset_title": "对外开放及贸易区",
+      "hotspot_id": "wg-trade",
+      "start_frame": 1296,
+      "end_frame": 1392,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          8.750000000000002,
+          1.79,
+          -35.955000000000005
+        ],
+        "target": [
+          8.750000000000002,
+          1.52,
+          -38.655
+        ]
+      },
+      "teaching": "观察起升、横移和落位的先后关系，模型采用教学比例。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_004_digital",
+      "title": "科技及数字经济区结构演示",
+      "asset_id": "wg-digital",
+      "asset_title": "科技及数字经济区",
+      "hotspot_id": "wg-digital",
+      "start_frame": 1404,
+      "end_frame": 1500,
+      "duration_seconds": 4,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "focus": {
+        "position": [
+          -8.750000000000002,
+          1.79,
+          -45.455000000000005
+        ],
+        "target": [
+          -8.750000000000002,
+          1.52,
+          -48.155
+        ]
+      },
+      "teaching": "移动索引指针，按顺序观察五个节点的相对位置。",
+      "steps": [
+        "观察初始结构",
+        "播放并观察工作机构",
+        "复原到初始状态"
+      ]
+    },
+    {
+      "id": "wing_004_guide_idle",
+      "title": "待机",
+      "asset_id": "wg-guide",
+      "asset_title": "成就馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1524,
+      "end_frame": 1572,
+      "duration_seconds": 2.0,
+      "loop": true,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "可在年代生活区比较器物，在贸易区观察货箱起升、平移和落位。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.68,
+          1.6,
+          14.39
+        ],
+        "target": [
+          3.83,
+          1.25,
+          11.74
+        ]
+      }
+    },
+    {
+      "id": "wing_004_guide_welcome",
+      "title": "欢迎挥手",
+      "asset_id": "wg-guide",
+      "asset_title": "成就馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1581,
+      "end_frame": 1653,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "可在年代生活区比较器物，在贸易区观察货箱起升、平移和落位。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.68,
+          1.6,
+          14.39
+        ],
+        "target": [
+          3.83,
+          1.25,
+          11.74
+        ]
+      }
+    },
+    {
+      "id": "wing_004_guide_point",
+      "title": "指引展区",
+      "asset_id": "wg-guide",
+      "asset_title": "成就馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1662,
+      "end_frame": 1722,
+      "duration_seconds": 2.5,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "可在年代生活区比较器物，在贸易区观察货箱起升、平移和落位。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.68,
+          1.6,
+          14.39
+        ],
+        "target": [
+          3.83,
+          1.25,
+          11.74
+        ]
+      }
+    },
+    {
+      "id": "wing_004_guide_nod",
+      "title": "点头",
+      "asset_id": "wg-guide",
+      "asset_title": "成就馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1731,
+      "end_frame": 1771,
+      "duration_seconds": 1.6667,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "可在年代生活区比较器物，在贸易区观察货箱起升、平移和落位。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.68,
+          1.6,
+          14.39
+        ],
+        "target": [
+          3.83,
+          1.25,
+          11.74
+        ]
+      }
+    },
+    {
+      "id": "wing_004_guide_speak",
+      "title": "口型与讲解手势",
+      "asset_id": "wg-guide",
+      "asset_title": "成就馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1780,
+      "end_frame": 1852,
+      "duration_seconds": 3.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "可在年代生活区比较器物，在贸易区观察货箱起升、平移和落位。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.68,
+          1.6,
+          14.39
+        ],
+        "target": [
+          3.83,
+          1.25,
+          11.74
+        ]
+      }
+    },
+    {
+      "id": "wing_004_guide_finish",
+      "title": "结束讲解",
+      "asset_id": "wg-guide",
+      "asset_title": "成就馆讲解员",
+      "hotspot_id": "wg-guide",
+      "start_frame": 1861,
+      "end_frame": 1909,
+      "duration_seconds": 2.0,
+      "loop": false,
+      "shared": false,
+      "collision_nodes": [],
+      "teaching": "可在年代生活区比较器物，在贸易区观察货箱起升、平移和落位。",
+      "steps": [
+        "观察讲解动作",
+        "打开地图前往推荐展区"
+      ],
+      "focus": {
+        "position": [
+          4.68,
+          1.6,
+          14.39
+        ],
+        "target": [
+          3.83,
+          1.25,
+          11.74
+        ]
+      }
+    }
+  ],
+  "split_fbx": [
+    {
+      "file": "fbx/SE-SCENE-004-Final-Full.fbx",
+      "key": "Full",
+      "takes": [
+        "bicycle_drive",
+        "sewing_motion",
+        "machine_cycle",
+        "vehicle_route",
+        "reform_rail",
+        "city_growth",
+        "city_lighting",
+        "housing_comparison",
+        "wing_004_door",
+        "wing_004_xiaogang",
+        "wing_004_rail",
+        "wing_004_farming",
+        "wing_004_bridge",
+        "wing_004_trade",
+        "wing_004_digital",
+        "wing_004_guide_idle",
+        "wing_004_guide_welcome",
+        "wing_004_guide_point",
+        "wing_004_guide_nod",
+        "wing_004_guide_speak",
+        "wing_004_guide_finish"
+      ],
+      "sha256": "823eec80750fe389c0990dee90af423f9970159b27cd184aad90265fb57aae72",
+      "bytes": 18331184
+    },
+    {
+      "file": "fbx/SE-SCENE-004-Architecture.fbx",
+      "key": "Architecture",
+      "takes": [],
+      "sha256": "f09a1f94a865b0e42955fd54557b849b77579bc42d2816bd4c06f023c560ec29",
+      "bytes": 3203536
+    },
+    {
+      "file": "fbx/SE-SCENE-004-Exhibition.fbx",
+      "key": "Exhibition",
+      "takes": [],
+      "sha256": "7929565fb9ac51e7abe4ef7de9c13b889e09f86fc96f7f7b7d3320722058c31a",
+      "bytes": 9094912
+    },
+    {
+      "file": "fbx/SE-SCENE-004-Bicycle.fbx",
+      "key": "Bicycle",
+      "takes": [
+        "bicycle_drive"
+      ],
+      "sha256": "ead0308a287ff3e77e246bacebab8859420e428ff467d40e8fea1c7e23e0598e",
+      "bytes": 299504
+    },
+    {
+      "file": "fbx/SE-SCENE-004-TreadleSewing.fbx",
+      "key": "TreadleSewing",
+      "takes": [
+        "sewing_motion"
+      ],
+      "sha256": "37d805031ec9a639d1832c87fc2758099e96eccedd14492e3090cfac844f4f5b",
+      "bytes": 360224
+    },
+    {
+      "file": "fbx/SE-SCENE-004-IndustrialWorkcell.fbx",
+      "key": "IndustrialWorkcell",
+      "takes": [
+        "machine_cycle"
+      ],
+      "sha256": "3bee9aeb5d0cd89d24f5f96ba4184142a0a3d4669f31600bec6021c945d7e346",
+      "bytes": 220736
+    },
+    {
+      "file": "fbx/SE-SCENE-004-FutureCity.fbx",
+      "key": "FutureCity",
+      "takes": [
+        "vehicle_route",
+        "reform_rail",
+        "city_growth",
+        "city_lighting"
+      ],
+      "sha256": "f6a330d98f04c10443143e92716fe3bcc8b47ac69176864f65a95fbe7d74ae79",
+      "bytes": 2374464
+    },
+    {
+      "file": "fbx/SE-SCENE-004-PeriodHome.fbx",
+      "key": "PeriodHome",
+      "takes": [
+        "housing_comparison"
+      ],
+      "sha256": "451d52834098b8331a8cc7fbd5d0677554c2c5604318e10d8b3eb86dadda496a",
+      "bytes": 1160832
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "title": "入口序厅",
+      "position": [
+        0,
+        2.05,
+        21.35
+      ],
+      "target": [
+        0,
+        3.61,
+        15.51
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "title": "小岗村专题区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -16.955
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -20.035
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_market",
+      "title": "年代商业街区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -16.955
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -20.035
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "title": "交通发展展区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -26.455
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -29.535
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_farming",
+      "title": "农业现代化展区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -26.455
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -29.535
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_bridge",
+      "title": "基础设施建设区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -35.955000000000005
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -39.035000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_trade",
+      "title": "对外开放及贸易区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -35.955000000000005
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -39.035000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_digital",
+      "title": "科技及数字经济区",
+      "position": [
+        -8.750000000000002,
+        1.79,
+        -45.455000000000005
+      ],
+      "target": [
+        -8.750000000000002,
+        1.44,
+        -48.535000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Digital",
+      "title": "综合发展实践区",
+      "position": [
+        8.750000000000002,
+        1.79,
+        -45.455000000000005
+      ],
+      "target": [
+        8.750000000000002,
+        1.44,
+        -48.535000000000004
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "title": "年代家庭生活区",
+      "position": [
+        -9.2,
+        1.85,
+        -1.775
+      ],
+      "target": [
+        -6.2,
+        1.7430000007152557,
+        -4.87
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_industry",
+      "title": "工业发展展区",
+      "position": [
+        8.100000000000001,
+        1.85,
+        -5.1
+      ],
+      "target": [
+        11.100000000000001,
+        1.18,
+        -7.5
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_city",
+      "title": "城市发展展区",
+      "position": [
+        3.8,
+        1.85,
+        8.535
+      ],
+      "target": [
+        6.8,
+        1.0525,
+        5.4
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_livelihood",
+      "title": "人民生活成就区",
+      "position": [
+        -13.3,
+        1.85,
+        12.320000000000002
+      ],
+      "target": [
+        -10.3,
+        1.35,
+        10.260000000000002
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_Wing_history",
+      "title": "改革开放历史长廊",
+      "position": [
+        -10.8,
+        1.9,
+        -10
+      ],
+      "target": [
+        -14.1,
+        1.8,
+        -8.1
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "title": "原馆及北翼俯视",
+      "position": [
+        54,
+        83,
+        80
+      ],
+      "target": [
+        0,
+        0,
+        -19.0
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Wing_Detail",
+      "title": "对外开放及贸易区特写",
+      "position": [
+        9.600000000000001,
+        2.14,
+        -35.265
+      ],
+      "target": [
+        8.750000000000002,
+        1.52,
+        -38.655
+      ],
+      "focal_length": 31
+    },
+    {
+      "name": "CAM_Wing_Guide",
+      "title": "成就馆讲解员",
+      "position": [
+        4.68,
+        1.6,
+        14.39
+      ],
+      "target": [
+        3.83,
+        1.25,
+        11.74
+      ],
+      "focal_length": 40
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        6.0,
+        30
+      ],
+      "position": [
+        -15.0,
+        3.0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        6.0,
+        30
+      ],
+      "position": [
+        15.0,
+        3.0,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        12.75,
+        6.0,
+        0.38
+      ],
+      "position": [
+        -8.625,
+        3.0,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        12.75,
+        6.0,
+        0.38
+      ],
+      "position": [
+        8.625,
+        3.0,
+        15.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_PeriodHome_005",
+      "size": [
+        6.7,
+        1.55,
+        3.25
+      ],
+      "position": [
+        -6.2,
+        0.775,
+        -4.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_TreadleSewing_006",
+      "size": [
+        2.35,
+        1.55,
+        1
+      ],
+      "position": [
+        -6.0,
+        0.775,
+        1.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Bicycle_007",
+      "size": [
+        2.4,
+        1.4,
+        0.72
+      ],
+      "position": [
+        0,
+        0.7,
+        2.9
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_IndustrialWorkcell_008",
+      "size": [
+        3.4,
+        2.1,
+        2.75
+      ],
+      "position": [
+        11.1,
+        1.05,
+        -7.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_FutureCity_009",
+      "size": [
+        6.3,
+        2.2,
+        3.6
+      ],
+      "position": [
+        6.8,
+        1.1,
+        5.4
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_010",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -10.3,
+        1.35,
+        9.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_011",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -10.3,
+        0.54,
+        10.610000000000001
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_LH_WingOuterSide-15.0",
+      "position": [
+        -15.0,
+        2.4,
+        -34.0
+      ],
+      "size": [
+        0.32,
+        4.8,
+        38
+      ]
+    },
+    {
+      "name": "COL_LH_WingOuterSide15.0",
+      "position": [
+        15.0,
+        2.4,
+        -34.0
+      ],
+      "size": [
+        0.32,
+        4.8,
+        38
+      ]
+    },
+    {
+      "name": "COL_LH_WingNorth",
+      "position": [
+        0,
+        2.4,
+        -53.0
+      ],
+      "size": [
+        30,
+        4.8,
+        0.31
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier0",
+      "position": [
+        0,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        9.15,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier-14.05",
+      "position": [
+        -14.05,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_SplicePier14.05",
+      "position": [
+        14.05,
+        2.55,
+        -15.0
+      ],
+      "size": [
+        1.9,
+        5.1,
+        0.32
+      ]
+    },
+    {
+      "name": "COL_LH_LH_004_xiaogang",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -20.035
+      ],
+      "size": [
+        4.9,
+        0.96,
+        2.25
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition0",
+      "position": [
+        -8.775,
+        1.65,
+        -24.5
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_004_market",
+      "position": [
+        8.750000000000002,
+        0.45,
+        -20.035
+      ],
+      "size": [
+        4.4,
+        0.96,
+        1.0
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition1",
+      "position": [
+        8.775,
+        1.65,
+        -24.5
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_004_rail",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -29.535
+      ],
+      "size": [
+        6.4,
+        0.96,
+        1.58
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition2",
+      "position": [
+        -8.775,
+        1.65,
+        -34.0
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_004_farming",
+      "position": [
+        8.750000000000002,
+        0.45,
+        -29.535
+      ],
+      "size": [
+        4.9,
+        0.96,
+        2.25
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition3",
+      "position": [
+        8.775,
+        1.65,
+        -34.0
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_004_bridge",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -39.035000000000004
+      ],
+      "size": [
+        5.4,
+        0.96,
+        1.63
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition4",
+      "position": [
+        -8.775,
+        1.65,
+        -43.5
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_004_trade",
+      "position": [
+        8.750000000000002,
+        0.45,
+        -39.035000000000004
+      ],
+      "size": [
+        5.4,
+        0.96,
+        2.2
+      ]
+    },
+    {
+      "name": "COL_LH_RoomPartition5",
+      "position": [
+        8.775,
+        1.65,
+        -43.5
+      ],
+      "size": [
+        12.45,
+        3.3,
+        0.19
+      ]
+    },
+    {
+      "name": "COL_LH_LH_004_digital",
+      "position": [
+        -8.750000000000002,
+        0.45,
+        -48.535000000000004
+      ],
+      "size": [
+        4.2,
+        0.96,
+        1.15
+      ]
+    },
+    {
+      "name": "COL_LH_LH_004_practice",
+      "position": [
+        8.750000000000002,
+        0.45,
+        -48.535000000000004
+      ],
+      "size": [
+        4,
+        0.96,
+        1.15
+      ]
+    }
+  ],
+  "fbx_reimport": {
+    "takes": [
+      "Take 001",
+      "bicycle_drive",
+      "sewing_motion",
+      "machine_cycle",
+      "vehicle_route",
+      "reform_rail",
+      "city_growth",
+      "city_lighting",
+      "housing_comparison",
+      "wing_004_door",
+      "wing_004_xiaogang",
+      "wing_004_rail",
+      "wing_004_farming",
+      "wing_004_bridge",
+      "wing_004_trade",
+      "wing_004_digital",
+      "wing_004_guide_idle",
+      "wing_004_guide_welcome",
+      "wing_004_guide_point",
+      "wing_004_guide_nod",
+      "wing_004_guide_speak",
+      "wing_004_guide_finish"
+    ],
+    "mesh_count": 1288,
+    "uv_count": 1288,
+    "curve_count": 2,
+    "bounds_m": [
+      -15.3,
+      -0.2889999866485596,
+      -53.155,
+      15.3,
+      6.1000000000000005,
+      21.875
+    ]
+  },
+  "glb_validation": {
+    "animations": {
+      "bicycle_drive": {
+        "channels": 4,
+        "duration_seconds": 3.0
+      },
+      "sewing_motion": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "machine_cycle": {
+        "channels": 3,
+        "duration_seconds": 4.0
+      },
+      "vehicle_route": {
+        "channels": 4,
+        "duration_seconds": 3.0
+      },
+      "reform_rail": {
+        "channels": 1,
+        "duration_seconds": 3.0
+      },
+      "city_growth": {
+        "channels": 86,
+        "duration_seconds": 4.0
+      },
+      "city_lighting": {
+        "channels": 21,
+        "duration_seconds": 4.0
+      },
+      "housing_comparison": {
+        "channels": 18,
+        "duration_seconds": 4.0
+      },
+      "wing_004_door": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_004_xiaogang": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_004_rail": {
+        "channels": 3,
+        "duration_seconds": 4.0
+      },
+      "wing_004_farming": {
+        "channels": 2,
+        "duration_seconds": 4.0
+      },
+      "wing_004_bridge": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_004_trade": {
+        "channels": 3,
+        "duration_seconds": 4.0
+      },
+      "wing_004_digital": {
+        "channels": 1,
+        "duration_seconds": 4.0
+      },
+      "wing_004_guide_idle": {
+        "channels": 1,
+        "duration_seconds": 2.0
+      },
+      "wing_004_guide_welcome": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_004_guide_point": {
+        "channels": 3,
+        "duration_seconds": 2.5
+      },
+      "wing_004_guide_nod": {
+        "channels": 1,
+        "duration_seconds": 1.6666666666666667
+      },
+      "wing_004_guide_speak": {
+        "channels": 3,
+        "duration_seconds": 3.0
+      },
+      "wing_004_guide_finish": {
+        "channels": 2,
+        "duration_seconds": 2.0
+      }
+    },
+    "nodes": 1387,
+    "meshes": 1287,
+    "materials": 85,
+    "images": 40,
+    "pbr_materials": 85,
+    "bytes": 9844476
+  },
+  "motion_validation": {
+    "bicycle_drive": {
+      "channels": 4,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "sewing_motion": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "machine_cycle": {
+      "channels": 3,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "vehicle_route": {
+      "channels": 4,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "reform_rail": {
+      "channels": 1,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "city_growth": {
+      "channels": 86,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "city_lighting": {
+      "channels": 21,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "housing_comparison": {
+      "channels": 18,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_004_door": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_004_xiaogang": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_004_rail": {
+      "channels": 3,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_004_farming": {
+      "channels": 2,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_004_bridge": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_004_trade": {
+      "channels": 3,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_004_digital": {
+      "channels": 1,
+      "duration_seconds": 4.0,
+      "sample_count": 49
+    },
+    "wing_004_guide_idle": {
+      "channels": 1,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    },
+    "wing_004_guide_welcome": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_004_guide_point": {
+      "channels": 3,
+      "duration_seconds": 2.5,
+      "sample_count": 31
+    },
+    "wing_004_guide_nod": {
+      "channels": 1,
+      "duration_seconds": 1.6666666666666667,
+      "sample_count": 21
+    },
+    "wing_004_guide_speak": {
+      "channels": 3,
+      "duration_seconds": 3.0,
+      "sample_count": 37
+    },
+    "wing_004_guide_finish": {
+      "channels": 2,
+      "duration_seconds": 2.0,
+      "sample_count": 25
+    }
+  },
+  "mobile": {
+    "bytes": 8445268,
+    "textures_reduced": 36,
+    "desktop_texture_pixels": 60782080,
+    "mobile_texture_pixels": 16780288,
+    "geometry_profile": "same_meshes",
+    "max_texture_edge": 1024,
+    "file": "glb/SE-SCENE-004-Final-Mobile.glb",
+    "sha256": "b14814469695efc90c7119b328782b71350002bfd9e622578a09c5cfb1b85d3a"
+  },
+  "final_art": {
+    "shaders": [
+      "ADV_M_Black",
+      "ADV_M_Brass",
+      "ADV_M_CeilingBaffle",
+      "ADV_M_CeilingWarm",
+      "ADV_M_Ivory",
+      "ADV_M_Stone",
+      "MAT_black_004",
+      "MAT_blue_004",
+      "MAT_board_01_004",
+      "MAT_board_02_004",
+      "MAT_board_03_004",
+      "MAT_board_04_004",
+      "MAT_board_05_004",
+      "MAT_board_06_004",
+      "MAT_board_07_004",
+      "MAT_board_08_004",
+      "MAT_board_09_004",
+      "MAT_board_10_004",
+      "MAT_board_11_004",
+      "MAT_board_12_004",
+      "MAT_board_13_004",
+      "MAT_board_14_004",
+      "MAT_board_15_004",
+      "MAT_board_16_004",
+      "MAT_board_17_004",
+      "MAT_board_18_004",
+      "MAT_board_19_004",
+      "MAT_board_20_004",
+      "MAT_board_21_004",
+      "MAT_board_22_004",
+      "MAT_board_23_004",
+      "MAT_board_24_004",
+      "MAT_brass_004",
+      "MAT_bronze_004",
+      "MAT_ceiling_004",
+      "MAT_clay_004",
+      "MAT_floor_004",
+      "MAT_green_004",
+      "MAT_hero_004",
+      "MAT_ink_004",
+      "MAT_light_004",
+      "MAT_orange_004",
+      "MAT_paper_004",
+      "MAT_porcelain_004",
+      "MAT_red_004",
+      "MAT_steel_004",
+      "MAT_stone_004",
+      "MAT_tile_004",
+      "MAT_timeline_004",
+      "MAT_wall_004",
+      "MAT_white_004",
+      "MAT_wood_004"
+    ],
+    "board_faces": [
+      "Board_01Face_0437",
+      "Board_02Face_0444",
+      "Board_03Face_0451",
+      "Board_04Face_0458",
+      "Board_05Face_0465",
+      "Board_06Face_0472",
+      "Board_07Face_0479",
+      "Board_08Face_0486",
+      "Board_09Face_0493",
+      "Board_10Face_0500",
+      "Board_11Face_0507",
+      "Board_12Face_0514",
+      "Board_13Face_0521",
+      "Board_14Face_0528",
+      "Board_15Face_0535",
+      "Board_16Face_0542",
+      "Board_17Face_0549",
+      "Board_18Face_0556",
+      "Board_19Face_0563",
+      "Board_20Face_0570",
+      "Board_21Face_0577",
+      "Board_22Face_0584",
+      "Board_23Face_0591",
+      "Board_24Face_0598"
+    ],
+    "featured_object": "FutureCity",
+    "feature_bounds": {
+      "center": [
+        6.8,
+        1.0525,
+        5.4
+      ],
+      "extent": [
+        6.220000000000001,
+        2.105,
+        3.4699999999999998
+      ]
+    },
+    "motion_changes": {}
+  },
+  "independent_fbx": [
+    {
+      "key": "LH_004_portal",
+      "file": "中文独立模型/入口系统_改革开放成就馆立体门头.fbx",
+      "sha256": "89fb327c9e74f62b2b5462dfa2f8058a49200af55bff25fa896c823b61a8707e",
+      "bytes": 96496,
+      "takes": []
+    },
+    {
+      "key": "LH_004_doors",
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "sha256": "ba8ec783ad6bd5f2037d0ecdc404ab62ef70a4f612b92378f101640d3e5cf760",
+      "bytes": 91136,
+      "takes": [
+        "wing_004_door"
+      ]
+    },
+    {
+      "key": "LH_004_xiaogang",
+      "file": "中文独立模型/小岗村专题区.fbx",
+      "sha256": "1f095bd7c1ea421355a26193af0799f39c356f3ec1ee8ba08b1776bf630b57ac",
+      "bytes": 227840,
+      "takes": [
+        "wing_004_xiaogang"
+      ]
+    },
+    {
+      "key": "LH_004_market",
+      "file": "中文独立模型/年代商业街区.fbx",
+      "sha256": "97092c85882092bf4067e50662093afaadfc18a02d0b0c8942e4968ef2864bd5",
+      "bytes": 296896,
+      "takes": []
+    },
+    {
+      "key": "LH_004_rail",
+      "file": "中文独立模型/交通发展展区.fbx",
+      "sha256": "afe340742ac4b8bd64e140f12ec076043c46205c1d3a1f349d62f1227470229e",
+      "bytes": 429328,
+      "takes": [
+        "wing_004_rail"
+      ]
+    },
+    {
+      "key": "LH_004_farming",
+      "file": "中文独立模型/农业现代化展区.fbx",
+      "sha256": "afab5f35a5ecb22ff8810c8979e7a1195e1b0a797476407c6fa6b8c25a9f4384",
+      "bytes": 231648,
+      "takes": [
+        "wing_004_farming"
+      ]
+    },
+    {
+      "key": "LH_004_bridge",
+      "file": "中文独立模型/基础设施建设区.fbx",
+      "sha256": "5f3df25fdecff13205678b8237d3b1b5a46907a0d7a58f748c1036822fa9276c",
+      "bytes": 264784,
+      "takes": [
+        "wing_004_bridge"
+      ]
+    },
+    {
+      "key": "LH_004_trade",
+      "file": "中文独立模型/对外开放及贸易区.fbx",
+      "sha256": "c71741b8c733a48d988da1b9bc7a3725738bdb4941ce950038ede2f6c4e91485",
+      "bytes": 277072,
+      "takes": [
+        "wing_004_trade"
+      ]
+    },
+    {
+      "key": "LH_004_digital",
+      "file": "中文独立模型/科技及数字经济区.fbx",
+      "sha256": "b4e407ee928438b79d0c540c3c2debf73ad9f71dd1b4ad15f57cabb4dae7b020",
+      "bytes": 207008,
+      "takes": [
+        "wing_004_digital"
+      ]
+    },
+    {
+      "key": "LH_004_practice",
+      "file": "中文独立模型/综合发展实践区.fbx",
+      "sha256": "6f92b8470f3457e4fc8b36eebaec44d61b8458b8c8c25e02b317557818587198",
+      "bytes": 121488,
+      "takes": []
+    },
+    {
+      "key": "PeriodHome",
+      "file": "中文独立模型/年代家庭生活区.fbx",
+      "sha256": "3503a5212adf9e484cab48d34a1e044b37ab8949db01f31c4850cd80a0a218e5",
+      "bytes": 1160832,
+      "takes": [
+        "housing_comparison"
+      ]
+    },
+    {
+      "key": "IndustrialWorkcell",
+      "file": "中文独立模型/工业发展展区.fbx",
+      "sha256": "7d63465eb1c6891625de154284fb7b9cc2577b6c117accaccb54b4c6614a8683",
+      "bytes": 220656,
+      "takes": [
+        "machine_cycle"
+      ]
+    },
+    {
+      "key": "FutureCity",
+      "file": "中文独立模型/城市发展展区.fbx",
+      "sha256": "f642f2dc19a39900c38c8e4372a17143f27c00e5e40c1272bcc163d3699f0962",
+      "bytes": 2374400,
+      "takes": [
+        "vehicle_route",
+        "reform_rail",
+        "city_growth",
+        "city_lighting"
+      ]
+    },
+    {
+      "key": "DigitalStation",
+      "file": "中文独立模型/人民生活成就区.fbx",
+      "sha256": "adac3d4a0429c41a00b892e2dfcaf4d74f96e70d91dae08d9d77087cef1aa57b",
+      "bytes": 496288,
+      "takes": []
+    },
+    {
+      "key": "Bicycle",
+      "file": "中文独立模型/传统自行车.fbx",
+      "sha256": "38f4073644646a9084b32827b13d17c343ab9cfe11470e880328d9af18e75b75",
+      "bytes": 299456,
+      "takes": [
+        "bicycle_drive"
+      ]
+    },
+    {
+      "key": "TreadleSewing",
+      "file": "中文独立模型/脚踏缝纫机.fbx",
+      "sha256": "61e290a94c4e6ad9fddca5d1bd63c29683a37177b258cebca750974af6a7c44a",
+      "bytes": 360160,
+      "takes": [
+        "sewing_motion"
+      ]
+    },
+    {
+      "key": "ADV_WingGuide004",
+      "file": "中文独立模型/数字人_成就馆讲解员.fbx",
+      "sha256": "5e782508421d3754042dbf422c0e91187c26ad5630b528052d692c1f57af864f",
+      "bytes": 690768,
+      "takes": [
+        "wing_004_guide_idle",
+        "wing_004_guide_welcome",
+        "wing_004_guide_point",
+        "wing_004_guide_nod",
+        "wing_004_guide_speak",
+        "wing_004_guide_finish"
+      ]
+    }
+  ],
+  "guide": {
+    "file": "model-source/SE-SCENE-004-Guide.ma",
+    "sha256": "ec1722c525f06f677b0a8a69569370f5cd30d4fe91641b199917e8492e36fb89",
+    "bytes": 453651
+  },
+  "footprint": {
+    "base_m2": 900,
+    "annex_m2": 1140,
+    "total_m2": 2040
+  }
+}

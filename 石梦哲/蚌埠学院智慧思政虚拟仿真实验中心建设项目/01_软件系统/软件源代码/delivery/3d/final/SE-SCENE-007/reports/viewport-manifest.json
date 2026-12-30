@@ -1,0 +1,118 @@
+{
+  "maya": "2025",
+  "renderer": "Viewport 2.0",
+  "textures": 48,
+  "previews": [
+    {
+      "camera": "CAM_Entrance",
+      "label": "入口序厅",
+      "path": "viewport-previews/01_入口效果图.png",
+      "bytes": 282295,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "label": "民事法律教育区",
+      "path": "viewport-previews/03_重点展区效果图.png",
+      "bytes": 83624,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_criminal",
+      "label": "刑事法律教育区",
+      "path": "viewport-previews/刑事法律教育区.png",
+      "bytes": 83567,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_FeatureExhibit",
+      "label": "行政法律教育区",
+      "path": "viewport-previews/04_特色展品效果图.png",
+      "bytes": 58708,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_evidence",
+      "label": "证据教学区",
+      "path": "viewport-previews/证据教学区.png",
+      "bytes": 106045,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_mediation",
+      "label": "人民调解室",
+      "path": "viewport-previews/人民调解室.png",
+      "bytes": 78662,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_campus",
+      "label": "校园法治区",
+      "path": "viewport-previews/校园法治区.png",
+      "bytes": 61796,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Digital",
+      "label": "网络法治与权益区",
+      "path": "viewport-previews/05_数字互动区效果图.png",
+      "bytes": 97316,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "label": "模拟法庭",
+      "path": "viewport-previews/02_室内广角效果图.png",
+      "bytes": 514414,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_constitution",
+      "label": "宪法教育厅",
+      "path": "viewport-previews/宪法教育厅.png",
+      "bytes": 639494,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_history",
+      "label": "法治历史长廊",
+      "path": "viewport-previews/法治历史长廊.png",
+      "bytes": 821114,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_practice",
+      "label": "综合法治实践区",
+      "path": "viewport-previews/综合法治实践区.png",
+      "bytes": 879111,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "label": "原馆及北翼俯视",
+      "path": "viewport-previews/06_整体建筑俯视图.png",
+      "bytes": 122837,
+      "frame": 1
+    },
+    {
+      "camera": "CAM_Wing_Detail",
+      "label": "证据教学区特写",
+      "path": "viewport-previews/07_精细展品特写.png",
+      "bytes": 638967,
+      "frame": 1,
+      "review_view": "Maya 2025 Viewport 2.0 · 本轮展品特写"
+    },
+    {
+      "camera": "CAM_Wing_Guide",
+      "label": "法治教学讲解员",
+      "path": "viewport-previews/法治教学讲解员.png",
+      "bytes": 729111,
+      "frame": 1
+    }
+  ],
+  "current_refinement_preview": {
+    "file": "viewport-previews/07_精细展品特写.png",
+    "sha256": "eefbfab975161a16cf883e9e9dc19bce79655395cfa491b038d5ecaae13b881a",
+    "bytes": 638967
+  }
+}

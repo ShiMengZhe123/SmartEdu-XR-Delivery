@@ -1,0 +1,194 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block extra_head %}
+  <link rel="stylesheet" href="{% static 'css/accounts.css' %}?v=20261201-p03p05">
+  {% block account_extra_head %}{% endblock %}
+{% endblock %}
+
+{% block header_nav %}
+  <nav class="primary-nav account-top-nav" aria-label="账号导航">
+    <a href="{% url 'accounts:workspace' %}">工作台</a>
+    {% if request.user.is_superuser or request.user.role == "admin" %}
+      <a href="{% url 'accounts:account_list' %}">账号管理</a>
+    {% endif %}
+    <a href="{% url 'accounts:profile' %}">个人信息</a>
+    <form method="post" action="{% url 'accounts:logout' %}">
+      {% csrf_token %}
+      <button class="nav-button" type="submit">退出</button>
+    </form>
+  </nav>
+{% endblock %}
+
+{% block content %}
+  <button class="mobile-account-nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="account-sidebar"
+          data-account-nav-toggle>
+    <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-grid"></use></svg>
+    <span data-account-nav-label>展开账户与功能菜单</span>
+  </button>
+  <div class="account-shell">
+    <aside class="account-sidebar" id="account-sidebar" aria-label="账号区域导航">
+      {% firstof request.user.display_name request.user.username as account_display_name %}
+      <div class="account-identity">
+        <span class="account-avatar" aria-hidden="true">{{ account_display_name|slice:":1" }}</span>
+        <div>
+          <p class="account-role">当前身份</p>
+          <strong>{{ account_display_name }}</strong>
+          <span>{{ request.user.get_role_display }}</span>
+        </div>
+      </div>
+      {% if request.user.is_superuser %}
+        <span class="technical-badge">技术超级管理员</span>
+      {% endif %}
+      <nav class="side-nav">
+        <a class="{% if request.resolver_match.url_name == 'student_workspace' or request.resolver_match.url_name == 'editor_workspace' or request.resolver_match.url_name == 'admin_workspace' or request.resolver_match.url_name == 'teacher_workspace' %}is-active{% endif %}" href="{% url 'accounts:workspace' %}">
+          <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-home"></use></svg>
+          角色工作台
+        </a>
+        {% if request.user.role == "teacher" %}
+          <a class="{% if request.resolver_match.url_name == 'class_list' or request.resolver_match.url_name == 'class_create' or request.resolver_match.url_name == 'class_detail' or request.resolver_match.url_name == 'class_edit' %}is-active{% endif %}" href="{% url 'courses:class_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-users"></use></svg>
+            教学班级
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'course_list' or request.resolver_match.url_name == 'course_create' or request.resolver_match.url_name == 'course_detail' or request.resolver_match.url_name == 'course_edit' or request.resolver_match.url_name == 'chapter_edit' %}is-active{% endif %}" href="{% url 'courses:course_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-book"></use></svg>
+            课程与资源
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'question_list' or request.resolver_match.url_name == 'question_create' or request.resolver_match.url_name == 'question_edit' %}is-active{% endif %}" href="{% url 'assessments:question_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-clipboard"></use></svg>
+            题库管理
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'assignment_list' or request.resolver_match.url_name == 'assignment_create' or request.resolver_match.url_name == 'assignment_detail' or request.resolver_match.url_name == 'assignment_edit' %}is-active{% endif %}" href="{% url 'assessments:assignment_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-pen"></use></svg>
+            作业管理
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'exam_list' or request.resolver_match.url_name == 'exam_create' or request.resolver_match.url_name == 'exam_detail' or request.resolver_match.url_name == 'exam_edit' %}is-active{% endif %}" href="{% url 'assessments:exam_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-lock"></use></svg>
+            考试管理
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'gradebook' or request.resolver_match.url_name == 'submission_grade' %}is-active{% endif %}" href="{% url 'assessments:gradebook' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-grid"></use></svg>
+            成绩管理
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'teacher_question_list' or request.resolver_match.url_name == 'question_detail' %}is-active{% endif %}" href="{% url 'learning:teacher_question_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-clipboard"></use></svg>
+            课程答疑
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'practice_list' or request.resolver_match.url_name == 'practice_detail' or request.resolver_match.url_name == 'practice_create' or request.resolver_match.url_name == 'practice_edit' or request.resolver_match.url_name == 'practice_grade' %}is-active{% endif %}" href="{% url 'learning:practice_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-users"></use></svg>
+            实践教学
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'teacher_analytics' %}is-active{% endif %}" href="{% url 'learning:teacher_analytics' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-grid"></use></svg>
+            学情分析
+          </a>
+          <a class="{% if request.resolver_match.app_name == 'xr' and request.resolver_match.url_name != 'student_scene_list' and request.resolver_match.url_name != 'scene_player' %}is-active{% endif %}" href="{% url 'xr:scene_library' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-grid"></use></svg>
+            虚拟场馆
+          </a>
+        {% elif request.user.role == "student" %}
+          <a class="{% if request.resolver_match.url_name == 'student_class_list' or request.resolver_match.url_name == 'student_class_detail' %}is-active{% endif %}" href="{% url 'courses:student_class_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-users"></use></svg>
+            我的班级
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'student_course_list' or request.resolver_match.url_name == 'course_detail' %}is-active{% endif %}" href="{% url 'courses:student_course_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-book"></use></svg>
+            我的课程
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'student_assignments' or request.resolver_match.url_name == 'student_assignment_detail' %}is-active{% endif %}" href="{% url 'assessments:student_assignments' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-pen"></use></svg>
+            我的作业
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'student_exams' or request.resolver_match.url_name == 'student_exam_detail' %}is-active{% endif %}" href="{% url 'assessments:student_exams' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-clipboard"></use></svg>
+            我的考试
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'student_grades' %}is-active{% endif %}" href="{% url 'assessments:student_grades' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-grid"></use></svg>
+            我的成绩
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'student_practice_list' or request.resolver_match.url_name == 'student_practice_detail' %}is-active{% endif %}" href="{% url 'learning:student_practice_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-users"></use></svg>
+            实践任务
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'question_list' or request.resolver_match.url_name == 'question_create' or request.resolver_match.url_name == 'question_detail' %}is-active{% endif %}" href="{% url 'learning:question_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-pen"></use></svg>
+            课程问答
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'student_scene_list' or request.resolver_match.url_name == 'scene_player' %}is-active{% endif %}" href="{% url 'xr:student_scene_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-grid"></use></svg>
+            虚拟仿真实训
+          </a>
+        {% elif request.user.role == "editor" %}
+          <a class="{% if request.resolver_match.url_name == 'article_editor_list' or request.resolver_match.url_name == 'article_create' or request.resolver_match.url_name == 'article_edit' %}is-active{% endif %}" href="{% url 'portal:article_editor_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-pen"></use></svg>
+            门户文章
+          </a>
+        {% endif %}
+        <a class="{% if request.resolver_match.app_name == 'ai_workspace' %}is-active{% endif %}" href="{% url 'ai_workspace:home' %}">
+          <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-pen"></use></svg>
+          AI教学助手
+        </a>
+        <a class="{% if request.resolver_match.url_name == 'profile' %}is-active{% endif %}" href="{% url 'accounts:profile' %}">
+          <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-user"></use></svg>
+          个人信息
+        </a>
+        <a class="{% if request.resolver_match.url_name == 'notifications' %}is-active{% endif %}" href="{% url 'accounts:notifications' %}">
+          <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-clipboard"></use></svg>
+          消息通知{% if unread_notification_count %} · {{ unread_notification_count }}{% endif %}
+        </a>
+        <a class="{% if request.resolver_match.url_name == 'password_change' %}is-active{% endif %}" href="{% url 'accounts:password_change' %}">
+          <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-lock"></use></svg>
+          修改密码
+        </a>
+        {% if request.user.is_superuser or request.user.role == "admin" %}
+          <a class="{% if request.resolver_match.url_name == 'account_list' or request.resolver_match.url_name == 'account_create' or request.resolver_match.url_name == 'account_edit' or request.resolver_match.url_name == 'account_password_reset' %}is-active{% endif %}" href="{% url 'accounts:account_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-users"></use></svg>
+            业务账号管理
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'audit_log' %}is-active{% endif %}" href="{% url 'accounts:audit_log' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-clipboard"></use></svg>
+            账号操作记录
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'category_manage' or request.resolver_match.url_name == 'category_create' or request.resolver_match.url_name == 'category_edit' %}is-active{% endif %}" href="{% url 'portal:category_manage' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-grid"></use></svg>
+            栏目管理
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'admin_course_review' %}is-active{% endif %}" href="{% url 'courses:admin_course_review' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-clipboard"></use></svg>
+            课程审核
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'article_review_list' %}is-active{% endif %}" href="{% url 'portal:article_review_list' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-pen"></use></svg>
+            文章审核
+          </a>
+          <a class="{% if request.resolver_match.url_name == 'admin_analytics' %}is-active{% endif %}" href="{% url 'learning:admin_analytics' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-grid"></use></svg>
+            教学运营分析
+          </a>
+          <a class="{% if request.resolver_match.app_name == 'xr' %}is-active{% endif %}" href="{% url 'xr:scene_library' %}">
+            <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-grid"></use></svg>
+            三维场景管理
+          </a>
+        {% endif %}
+      </nav>
+      <a class="back-to-portal" href="{% url 'portal:home' %}">
+        <svg class="ui-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-arrow"></use></svg>
+        返回学院门户
+      </a>
+    </aside>
+    <section class="account-main">
+      <div class="account-breadcrumb" aria-label="面包屑">
+        <a href="{% url 'portal:home' %}">学院门户</a>
+        <span aria-hidden="true">/</span>
+        <span>个人工作空间</span>
+      </div>
+      {% block account_content %}{% endblock %}
+    </section>
+  </div>
+  <script src="{% static 'js/confirm-actions.js' %}" defer></script>
+  <script src="{% static 'js/account-navigation.js' %}?v=20261201-p03p05" defer></script>
+{% endblock %}

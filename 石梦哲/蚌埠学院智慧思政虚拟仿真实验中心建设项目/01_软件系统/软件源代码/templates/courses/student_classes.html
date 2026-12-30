@@ -1,0 +1,45 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}我的班级 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/courses.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading teaching-page-heading">
+    <div>
+      <p class="section-index">学生学习中心</p>
+      <h1>我的班级</h1>
+      <p>这里只显示你已加入的教学班级。进入班级可查看该班级已授权的课程。</p>
+    </div>
+    <a class="button button-secondary" href="{% url 'courses:student_course_list' %}">查看全部课程</a>
+  </header>
+
+  {% if classes %}
+    <div class="class-card-grid">
+      {% for teaching_class in classes %}
+        <article class="class-card">
+          <div class="class-card-top">
+            <span class="class-code">{{ teaching_class.code }}</span>
+            <span class="state-pill state-active">在学</span>
+          </div>
+          <h2><a href="{% url 'courses:student_class_detail' teaching_class.pk %}">{{ teaching_class.name }}</a></h2>
+          <p>{{ teaching_class.description|default:"任课教师暂未填写班级说明。"|truncatechars:70 }}</p>
+          <dl>
+            <div><dt>任课教师</dt><dd>{{ teaching_class.teacher.display_name|default:teaching_class.teacher.username }}</dd></div>
+            <div><dt>已发布课程</dt><dd>{{ teaching_class.courses.count }} 门</dd></div>
+          </dl>
+          <a class="card-link" href="{% url 'courses:student_class_detail' teaching_class.pk %}">进入班级</a>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="course-empty-state">
+      <svg class="empty-icon" aria-hidden="true"><use href="{% static 'img/ui-icons.svg' %}#icon-users"></use></svg>
+      <h2>尚未加入任何班级</h2>
+      <p>请联系任课教师将你的学生账号加入班级。</p>
+    </section>
+  {% endif %}
+{% endblock %}

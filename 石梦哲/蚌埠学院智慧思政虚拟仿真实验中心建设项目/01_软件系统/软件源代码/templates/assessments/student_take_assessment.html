@@ -1,0 +1,73 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}在线作答 | SmartEdu{% endblock %}
+
+{% block account_extra_head %}
+  <link rel="stylesheet" href="{% static 'css/assessments.css' %}">
+{% endblock %}
+
+{% block account_content %}
+  <header class="exam-taking-header">
+    <div>
+      <p class="section-index">{{ assessment.course.title }}</p>
+      <h1>{{ assessment.title }}</h1>
+      <p>第 {{ submission.attempt_number }} 次作答 · 满分 {{ assessment.total_score }} 分</p>
+    </div>
+    <div class="exam-timer" data-exam-timer data-remaining="{{ remaining_seconds }}">
+      <span>剩余时间</span>
+      <strong data-timer-value>--:--</strong>
+    </div>
+  </header>
+
+  <div class="exam-taking-layout">
+    <aside class="answer-card-panel" aria-label="答题卡">
+      <div class="answer-card-heading"><strong>答题卡</strong><span data-answer-progress>0 / {{ items|length }}</span></div>
+      <nav class="answer-card-grid">
+        {% for row in items %}<a href="#question-{{ row.item.pk }}" data-answer-nav="{{ row.item.pk }}" class="{% if row.answer %}is-answered{% endif %}">{{ forloop.counter }}</a>{% endfor %}
+      </nav>
+      <div class="autosave-state" data-autosave-state aria-live="polite">答案尚未修改</div>
+    </aside>
+
+    <form method="post"
+          action="{% url 'assessments:student_submit_assessment' submission.pk %}"
+          class="exam-answer-form"
+          id="assessment-answer-form"
+          data-save-url="{% url 'assessments:student_save_answer' submission.pk %}"
+          data-submit-confirm="确认提交吗？正式提交后不能继续修改答案。">
+      {% csrf_token %}
+      {% for row in items %}
+        <article class="exam-question" id="question-{{ row.item.pk }}" data-answer-question data-item-id="{{ row.item.pk }}">
+          <div class="exam-question-heading">
+            <span>{{ forloop.counter|stringformat:"02d" }}</span>
+            <div><p>{{ row.item.get_question_type_display }} · {{ row.item.score }} 分</p>{% if row.item.title|striptags != row.item.stem|striptags %}<h2>{{ row.item.title }}</h2>{% endif %}</div>
+          </div>
+          <div class="assessment-stem">{{ row.item.stem|linebreaks }}</div>
+          <div class="exam-answer-controls">
+            {% if row.item.question_type == "single_choice" or row.item.question_type == "true_false" %}
+              {% for option in row.item.options %}
+                <label><input type="radio" name="item_{{ row.item.pk }}" value="{{ option.key }}" {% if row.answer == option.key %}checked{% endif %}><span>{{ option.key }}</span>{{ option.text }}</label>
+              {% endfor %}
+            {% elif row.item.question_type == "multiple_choice" %}
+              {% for option in row.item.options %}
+                <label><input type="checkbox" name="item_{{ row.item.pk }}" value="{{ option.key }}" {% if option.key in row.answer %}checked{% endif %}><span>{{ option.key }}</span>{{ option.text }}</label>
+              {% endfor %}
+            {% elif row.item.question_type == "fill_blank" %}
+              <label class="blank-answer"><span>填写答案</span><input class="form-input" type="text" name="item_{{ row.item.pk }}" value="{{ row.answer }}" autocomplete="off"></label>
+            {% else %}
+              <label class="essay-answer"><span>作答内容</span><textarea class="form-input" name="item_{{ row.item.pk }}" rows="7" placeholder="请输入作答内容">{{ row.answer }}</textarea></label>
+            {% endif %}
+          </div>
+        </article>
+      {% endfor %}
+      <div class="exam-submit-bar">
+        <span>系统会保存最近答案，但最终提交仍由服务端时间校验。</span>
+        <button class="button button-primary" type="submit">确认提交</button>
+      </div>
+    </form>
+  </div>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script src="{% static 'js/assessments.js' %}" defer></script>
+{% endblock %}

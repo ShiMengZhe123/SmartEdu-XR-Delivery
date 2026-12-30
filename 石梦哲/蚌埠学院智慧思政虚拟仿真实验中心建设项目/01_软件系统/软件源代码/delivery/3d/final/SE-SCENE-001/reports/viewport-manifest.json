@@ -1,0 +1,142 @@
+{
+  "maya": "2025",
+  "renderer": "vp2Renderer",
+  "textures": 37,
+  "previews": [
+    {
+      "camera": "CAM_PH_entry",
+      "label": "入口序厅",
+      "path": "viewport-previews/08_入口序厅.png",
+      "frame": 1,
+      "bytes": 331030
+    },
+    {
+      "camera": "CAM_PH_theme",
+      "label": "中央主题展厅",
+      "path": "viewport-previews/09_中央主题展厅.png",
+      "frame": 1,
+      "bytes": 159219
+    },
+    {
+      "camera": "CAM_PH_founding",
+      "label": "建党历史展厅",
+      "path": "viewport-previews/10_建党历史展厅.png",
+      "frame": 1,
+      "bytes": 892244
+    },
+    {
+      "camera": "CAM_PH_revolution",
+      "label": "革命历程展厅",
+      "path": "viewport-previews/11_革命历程展厅.png",
+      "frame": 1,
+      "bytes": 867026
+    },
+    {
+      "camera": "CAM_PH_construction",
+      "label": "建设历程展厅",
+      "path": "viewport-previews/12_建设历程展厅.png",
+      "frame": 1,
+      "bytes": 753261
+    },
+    {
+      "camera": "CAM_PH_new_era",
+      "label": "新时代成就展厅",
+      "path": "viewport-previews/13_新时代成就展厅.png",
+      "frame": 1,
+      "bytes": 53323
+    },
+    {
+      "camera": "CAM_PH_theatre",
+      "label": "沉浸式教学厅",
+      "path": "viewport-previews/14_沉浸式教学厅.png",
+      "frame": 1,
+      "bytes": 105222
+    },
+    {
+      "camera": "CAM_PH_study",
+      "label": "专题学习区",
+      "path": "viewport-previews/15_专题学习区.png",
+      "frame": 1,
+      "bytes": 58529
+    },
+    {
+      "camera": "CAM_PH_interactive",
+      "label": "互动体验区",
+      "path": "viewport-previews/16_互动体验区.png",
+      "frame": 1,
+      "bytes": 495072
+    },
+    {
+      "camera": "CAM_Entrance",
+      "label": "主入口",
+      "path": "viewport-previews/17_主入口.png",
+      "frame": 1,
+      "bytes": 318235
+    },
+    {
+      "camera": "CAM_InteriorWide",
+      "label": "入口序厅",
+      "path": "viewport-previews/18_入口序厅.png",
+      "frame": 1,
+      "bytes": 943946
+    },
+    {
+      "camera": "CAM_KeyExhibit",
+      "label": "历史展区",
+      "path": "viewport-previews/19_历史展区.png",
+      "frame": 1,
+      "bytes": 828589
+    },
+    {
+      "camera": "CAM_FeatureExhibit",
+      "label": "中央主题书卷",
+      "path": "viewport-previews/20_中央主题书卷.png",
+      "frame": 1,
+      "bytes": 195435
+    },
+    {
+      "camera": "CAM_Digital",
+      "label": "互动体验区",
+      "path": "viewport-previews/21_互动体验区.png",
+      "frame": 1,
+      "bytes": 665955
+    },
+    {
+      "camera": "CAM_TopStructure",
+      "label": "整体场馆俯视",
+      "path": "viewport-previews/22_整体场馆俯视.png",
+      "frame": 1,
+      "bytes": 286047
+    },
+    {
+      "camera": "CAM_PH_firstperson",
+      "label": "第一人称主通道",
+      "path": "viewport-previews/23_第一人称主通道.png",
+      "frame": 1,
+      "bytes": 351966
+    },
+    {
+      "camera": "CAM_PH_detail",
+      "label": "电报码发报器特写",
+      "path": "viewport-previews/24_电报码发报器特写.png",
+      "frame": 1,
+      "bytes": 355167,
+      "review_view": "Maya 2025 Viewport 2.0 · 本轮展品特写"
+    },
+    {
+      "camera": "CAM_PH_avatar",
+      "label": "讲解员近景",
+      "path": "viewport-previews/25_讲解员近景.png",
+      "frame": 831,
+      "bytes": 536694
+    }
+  ],
+  "guide_joints": 19,
+  "guide_meshes": 31,
+  "keyed_curves": 54,
+  "current_refinement_preview": {
+    "file": "viewport-previews/24_电报码发报器特写.png",
+    "sha256": "81d60fade1793487fe68b4c5f49009557e3c1b4b9e9e0aa092fa50e8f10d4b76",
+    "bytes": 355167
+  }
+}

@@ -1,0 +1,23 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}实践教学 | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/learning.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading heading-with-action learning-page-heading"><div><p class="section-index">实践教学</p><h1>实践任务</h1><p>发布实践任务并批阅学生报告。实践成绩经确认发布后进入统一成绩记录。</p></div><a class="button button-primary" href="{% url 'learning:practice_create' %}">新建实践任务</a></header>
+  {% if tasks %}
+    <div class="practice-grid">
+      {% for task in tasks %}
+        <article class="practice-card">
+          <div class="practice-card-meta"><span class="practice-status status-{{ task.status }}">{{ task.get_status_display }}</span><span>{{ task.course.title }}</span></div>
+          <h2><a href="{% url 'learning:practice_detail' task.pk %}">{{ task.title }}</a></h2>
+          <p>{{ task.description|truncatechars:100 }}</p>
+          <dl><div><dt>截止</dt><dd>{{ task.due_at|date:"n月j日 H:i" }}</dd></div><div><dt>班级</dt><dd>{{ task.classes.count }} 个</dd></div><div><dt>提交</dt><dd>{{ task.submissions.count }} 份</dd></div></dl>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="learning-empty"><h2>暂无实践任务</h2><p>从已发布课程创建实践任务，授权后学生即可提交。</p></section>
+  {% endif %}
+{% endblock %}

@@ -1,0 +1,362 @@
+{
+  "passed": 20,
+  "results": [
+    {
+      "file": "fbx/SE-SCENE-003-Final-Full.fbx",
+      "takes": [
+        "Take 001",
+        "spirit_network",
+        "spirit_exhibit_layers",
+        "spirit_lighting",
+        "spirit_story",
+        "wing_003_door",
+        "wing_003_mountain",
+        "wing_003_march",
+        "wing_003_science",
+        "wing_003_ecology",
+        "wing_003_guide_idle",
+        "wing_003_guide_welcome",
+        "wing_003_guide_point",
+        "wing_003_guide_nod",
+        "wing_003_guide_speak",
+        "wing_003_guide_finish"
+      ],
+      "mesh_count": 1057,
+      "uv_count": 1057,
+      "curve_count": 2,
+      "bounds_m": [
+        -14.3,
+        -0.2889999866485596,
+        -45.155,
+        14.3,
+        6.3,
+        21.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-003-Architecture.fbx",
+      "takes": [],
+      "mesh_count": 481,
+      "uv_count": 481,
+      "curve_count": 0,
+      "bounds_m": [
+        -14.3,
+        -0.28899999618530275,
+        -45.155,
+        14.3,
+        6.3,
+        21.875
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-003-Exhibition.fbx",
+      "takes": [],
+      "mesh_count": 576,
+      "uv_count": 576,
+      "curve_count": 0,
+      "bounds_m": [
+        -13.805,
+        0.0,
+        -42.435,
+        13.805,
+        4.811000001430512,
+        15.030000000000001
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-003-SpiralLantern.fbx",
+      "takes": [
+        "Take 001",
+        "spirit_network",
+        "spirit_lighting"
+      ],
+      "mesh_count": 61,
+      "uv_count": 61,
+      "curve_count": 21,
+      "bounds_m": [
+        -1.9099993896484375,
+        0.0,
+        -3.3099989318847656,
+        1.9100000000000001,
+        2.995708478184631,
+        0.5099996948242188
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-003-SpiritAlcove1.fbx",
+      "takes": [
+        "Take 001",
+        "spirit_exhibit_layers"
+      ],
+      "mesh_count": 24,
+      "uv_count": 24,
+      "curve_count": 1,
+      "bounds_m": [
+        -9.5,
+        0.0,
+        -9.089999961853028,
+        -5.9,
+        2.845,
+        -7.910000038146973
+      ]
+    },
+    {
+      "file": "fbx/SE-SCENE-003-DigitalStation.fbx",
+      "takes": [
+        "Take 001",
+        "spirit_story"
+      ],
+      "mesh_count": 18,
+      "uv_count": 18,
+      "curve_count": 6,
+      "bounds_m": [
+        -10.845000000000002,
+        0.0,
+        9.600000000000001,
+        -7.755000000000002,
+        2.7,
+        10.920000000000002
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_中国精神谱系馆立体门头.fbx",
+      "takes": [],
+      "mesh_count": 7,
+      "uv_count": 7,
+      "curve_count": 0,
+      "bounds_m": [
+        -3.5,
+        -0.153,
+        14.924999999999997,
+        3.5,
+        5.035,
+        21.875
+      ]
+    },
+    {
+      "file": "中文独立模型/入口系统_玻璃滑门.fbx",
+      "takes": [
+        "Take 001",
+        "wing_003_door"
+      ],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 2,
+      "bounds_m": [
+        -2.021999969482422,
+        0.06,
+        14.97,
+        2.021999969482422,
+        2.9779999999999998,
+        15.030000000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/井冈山精神专题.fbx",
+      "takes": [
+        "Take 001",
+        "wing_003_mountain"
+      ],
+      "mesh_count": 27,
+      "uv_count": 27,
+      "curve_count": 2,
+      "bounds_m": [
+        -10.66,
+        0.0,
+        -22.435,
+        -5.760000000000002,
+        3.04,
+        -19.175
+      ]
+    },
+    {
+      "file": "中文独立模型/长征精神专题.fbx",
+      "takes": [
+        "Take 001",
+        "wing_003_march"
+      ],
+      "mesh_count": 21,
+      "uv_count": 21,
+      "curve_count": 1,
+      "bounds_m": [
+        6.110000000000001,
+        0.0,
+        -22.435,
+        10.31,
+        3.04,
+        -19.725
+      ]
+    },
+    {
+      "file": "中文独立模型/延安精神专题.fbx",
+      "takes": [],
+      "mesh_count": 25,
+      "uv_count": 25,
+      "curve_count": 0,
+      "bounds_m": [
+        -10.4598095703125,
+        0.0,
+        -32.435,
+        -5.96,
+        3.04,
+        -29.3
+      ]
+    },
+    {
+      "file": "中文独立模型/两弹一星精神专题.fbx",
+      "takes": [
+        "Take 001",
+        "wing_003_science"
+      ],
+      "mesh_count": 49,
+      "uv_count": 49,
+      "curve_count": 2,
+      "bounds_m": [
+        5.410000000000001,
+        0.0,
+        -32.435,
+        11.01,
+        3.04,
+        -29.725
+      ]
+    },
+    {
+      "file": "中文独立模型/抗洪及生态奉献专题.fbx",
+      "takes": [
+        "Take 001",
+        "wing_003_ecology"
+      ],
+      "mesh_count": 16,
+      "uv_count": 16,
+      "curve_count": 1,
+      "bounds_m": [
+        -10.31,
+        0.0,
+        -42.435,
+        -6.110000000000001,
+        3.04,
+        -39.540000000000006
+      ]
+    },
+    {
+      "file": "中文独立模型/精神传承实践区.fbx",
+      "takes": [],
+      "mesh_count": 10,
+      "uv_count": 10,
+      "curve_count": 0,
+      "bounds_m": [
+        6.210000000000001,
+        0.0,
+        -42.435,
+        10.21,
+        3.04,
+        -39.72500000000001
+      ]
+    },
+    {
+      "file": "中文独立模型/精神谱系中央大厅.fbx",
+      "takes": [
+        "Take 001",
+        "spirit_network",
+        "spirit_lighting"
+      ],
+      "mesh_count": 61,
+      "uv_count": 61,
+      "curve_count": 21,
+      "bounds_m": [
+        -1.9099993896484375,
+        0.0,
+        -3.3099989318847656,
+        1.9100000000000001,
+        2.995708478184631,
+        0.5099996948242188
+      ]
+    },
+    {
+      "file": "中文独立模型/伟大建党精神专题.fbx",
+      "takes": [
+        "Take 001",
+        "spirit_exhibit_layers"
+      ],
+      "mesh_count": 24,
+      "uv_count": 24,
+      "curve_count": 1,
+      "bounds_m": [
+        -9.5,
+        0.0,
+        -9.089999961853028,
+        -5.9,
+        2.845,
+        -7.910000038146973
+      ]
+    },
+    {
+      "file": "中文独立模型/西柏坡精神专题.fbx",
+      "takes": [],
+      "mesh_count": 24,
+      "uv_count": 24,
+      "curve_count": 0,
+      "bounds_m": [
+        -9.5,
+        0.0,
+        -3.989999961853028,
+        -5.9,
+        2.845,
+        -2.810000038146973
+      ]
+    },
+    {
+      "file": "中文独立模型/雷锋精神专题.fbx",
+      "takes": [],
+      "mesh_count": 24,
+      "uv_count": 24,
+      "curve_count": 0,
+      "bounds_m": [
+        5.9,
+        0.0,
+        -3.989999961853028,
+        9.5,
+        2.845,
+        -2.810000038146973
+      ]
+    },
+    {
+      "file": "中文独立模型/新时代精神专题.fbx",
+      "takes": [],
+      "mesh_count": 24,
+      "uv_count": 24,
+      "curve_count": 0,
+      "bounds_m": [
+        -9.5,
+        0.0,
+        1.1100000381469721,
+        -5.9,
+        2.845,
+        2.289999961853027
+      ]
+    },
+    {
+      "file": "中文独立模型/数字人_精神谱系讲解员.fbx",
+      "takes": [
+        "Take 001",
+        "wing_003_guide_idle",
+        "wing_003_guide_welcome",
+        "wing_003_guide_point",
+        "wing_003_guide_nod",
+        "wing_003_guide_speak",
+        "wing_003_guide_finish"
+      ],
+      "mesh_count": 20,
+      "uv_count": 20,
+      "curve_count": 2,
+      "bounds_m": [
+        3.0193576793566566,
+        0.005,
+        11.511344597429765,
+        4.4806383543891615,
+        1.8266005912780763,
+        11.993319662313136
+      ]
+    }
+  ]
+}

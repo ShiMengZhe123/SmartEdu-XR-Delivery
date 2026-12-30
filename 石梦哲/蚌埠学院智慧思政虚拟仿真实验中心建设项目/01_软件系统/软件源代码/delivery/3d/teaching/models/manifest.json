@@ -1,0 +1,309 @@
+{
+  "format": 1,
+  "license_status": "项目内教学技术包。素材权属及正式分发范围待校方核验。",
+  "exhibits": {
+    "archive-preservation": {
+      "file": "archive-preservation.glb",
+      "bytes": 715388,
+      "sha256": "9e9cc6b72cf430f9455ee59a04d5912e15d0728e7e8880acf4104f3f8e6291e6",
+      "source_glb": "delivery/3d/final/SE-SCENE-001/glb/SE-SCENE-001-Final-Full.glb",
+      "source_sha256": "4a17c9841f47bdd1c5b8ea3b171fdb0c21a52298c3aa1a7ce0bbd7e4a2ec5d3d",
+      "source_maya": "delivery/3d/final/SE-SCENE-001/model-source/SE-SCENE-001-Final.ma",
+      "roots": [
+        "ASSET_OPEN_BOOK"
+      ],
+      "meshes": 23,
+      "animations": [
+        "book_page_turn"
+      ]
+    },
+    "press-transmission": {
+      "file": "press-transmission.glb",
+      "bytes": 560672,
+      "sha256": "c995fd95551bb3f426360e23f2ad800dd5bddc77d292c36205b84100f38d9348",
+      "source_glb": "delivery/3d/final/SE-SCENE-002/glb/SE-SCENE-002-Final-Full.glb",
+      "source_sha256": "37cabad484f2ab783b141b17024e04177dd51ac99aff0ec02418d61a5de012af",
+      "source_maya": "delivery/3d/final/SE-SCENE-002/model-source/SE-SCENE-002-Final.ma",
+      "roots": [
+        "CommunicationAndLight"
+      ],
+      "meshes": 45,
+      "animations": [
+        "printing_press"
+      ]
+    },
+    "long-march-route": {
+      "file": "long-march-route.glb",
+      "bytes": 144320,
+      "sha256": "ae2ea1c8ccb3aba6705bed090ea68e805da7143d243af1976c744cc0dd3d2884",
+      "source_glb": "delivery/3d/final/SE-SCENE-003/glb/SE-SCENE-003-Final-Full.glb",
+      "source_sha256": "8e53003d368609ec5e241fc6bed0e7353d074afac81e7b380d8affb0f2077b99",
+      "source_maya": "delivery/3d/final/SE-SCENE-003/model-source/SE-SCENE-003-Final.ma",
+      "roots": [
+        "LH_003_march"
+      ],
+      "meshes": 21,
+      "animations": [
+        "wing_003_march"
+      ]
+    },
+    "spirit-evidence": {
+      "file": "spirit-evidence.glb",
+      "bytes": 1989512,
+      "sha256": "832a1904de243f505f7b8b017890edbbd2d73e1a9f49fb7802adc120efad3cfd",
+      "source_glb": "delivery/3d/final/SE-SCENE-003/glb/SE-SCENE-003-Final-Full.glb",
+      "source_sha256": "8e53003d368609ec5e241fc6bed0e7353d074afac81e7b380d8affb0f2077b99",
+      "source_maya": "delivery/3d/final/SE-SCENE-003/model-source/SE-SCENE-003-Final.ma",
+      "roots": [
+        "SpiritAlcove1",
+        "SpiritAlcove2",
+        "SpiritAlcove3",
+        "SpiritAlcove4",
+        "SpiritAlcove5",
+        "SpiritAlcove6"
+      ],
+      "meshes": 144,
+      "animations": [
+        "spirit_exhibit_layers"
+      ]
+    },
+    "industry-reform": {
+      "file": "industry-reform.glb",
+      "bytes": 175644,
+      "sha256": "7af2f455bc87e688f59d23cc87056107ea04cd73e772f272eaefe617aa884b99",
+      "source_glb": "delivery/3d/final/SE-SCENE-004/glb/SE-SCENE-004-Final-Full.glb",
+      "source_sha256": "e53fec7c15976f93cc0e4af5e768de4fa3233a33c7b81167c06c3cbbed7b0f27",
+      "source_maya": "delivery/3d/final/SE-SCENE-004/model-source/SE-SCENE-004-Final.ma",
+      "roots": [
+        "IndustrialWorkcell"
+      ],
+      "meshes": 16,
+      "animations": [
+        "machine_cycle"
+      ]
+    },
+    "rail-modernization": {
+      "file": "rail-modernization.glb",
+      "bytes": 339108,
+      "sha256": "76bc1aff1319a7b5f09a0d675a40e1e48d0aa2ddff7c81186bb21d44cf84b7dc",
+      "source_glb": "delivery/3d/final/SE-SCENE-004/glb/SE-SCENE-004-Final-Full.glb",
+      "source_sha256": "e53fec7c15976f93cc0e4af5e768de4fa3233a33c7b81167c06c3cbbed7b0f27",
+      "source_maya": "delivery/3d/final/SE-SCENE-004/model-source/SE-SCENE-004-Final.ma",
+      "roots": [
+        "LH_004_rail"
+      ],
+      "meshes": 57,
+      "animations": [
+        "wing_004_rail"
+      ]
+    },
+    "national-rejuvenation": {
+      "file": "national-rejuvenation.glb",
+      "bytes": 456852,
+      "sha256": "514d70c97e8114db47de2de53964263211c57c5e2afb3ab75b742e031da2c3de",
+      "source_glb": "delivery/3d/final/SE-SCENE-005/glb/SE-SCENE-005-Final-Full.glb",
+      "source_sha256": "13d6d96ca55aa78f371305e16311e23a8bb1888b1052911111b3915e69a37914",
+      "source_maya": "delivery/3d/final/SE-SCENE-005/model-source/SE-SCENE-005-Final.ma",
+      "roots": [
+        "OrbitalStation"
+      ],
+      "meshes": 71,
+      "animations": [
+        "satellite_deploy"
+      ]
+    },
+    "automation": {
+      "file": "automation.glb",
+      "bytes": 333036,
+      "sha256": "ef9b6c27d3bb3adfa8051645af1a85631156278d18026afe9d6d6b812c319f78",
+      "source_glb": "delivery/3d/final/SE-SCENE-005/glb/SE-SCENE-005-Final-Full.glb",
+      "source_sha256": "13d6d96ca55aa78f371305e16311e23a8bb1888b1052911111b3915e69a37914",
+      "source_maya": "delivery/3d/final/SE-SCENE-005/model-source/SE-SCENE-005-Final.ma",
+      "roots": [
+        "RobotCell"
+      ],
+      "meshes": 60,
+      "animations": [
+        "robot_pick_place"
+      ]
+    },
+    "timber-craft": {
+      "file": "timber-craft.glb",
+      "bytes": 487440,
+      "sha256": "9a02763490f5c142924dd3cd0e63b0e573f979cbfe12b4f4f162a1824df336a9",
+      "source_glb": "delivery/3d/final/SE-SCENE-006/glb/SE-SCENE-006-Final-Full.glb",
+      "source_sha256": "822ebdc562a23e39fb245c5d4ce15aba6119664895d25f8fd71dc7253d5f4def",
+      "source_maya": "delivery/3d/final/SE-SCENE-006/model-source/SE-SCENE-006-Final.ma",
+      "roots": [
+        "JoineryWorkshop"
+      ],
+      "meshes": 27,
+      "animations": [
+        "mortise_tenon_assembly"
+      ]
+    },
+    "textile-craft": {
+      "file": "textile-craft.glb",
+      "bytes": 278216,
+      "sha256": "a8674fb7312db8529ff941436f399a74fd598b10fa1f1baf349b7e8e459d87b8",
+      "source_glb": "delivery/3d/final/SE-SCENE-006/glb/SE-SCENE-006-Final-Full.glb",
+      "source_sha256": "822ebdc562a23e39fb245c5d4ce15aba6119664895d25f8fd71dc7253d5f4def",
+      "source_maya": "delivery/3d/final/SE-SCENE-006/model-source/SE-SCENE-006-Final.ma",
+      "roots": [
+        "LH_006_weaving"
+      ],
+      "meshes": 58,
+      "animations": [
+        "wing_006_weaving"
+      ]
+    },
+    "court-evidence": {
+      "file": "court-evidence.glb",
+      "bytes": 1082676,
+      "sha256": "8844f59f9f45990c3afa18d3c1156b52effc248a9d9a0c31dbe4b7abfc01ed39",
+      "source_glb": "delivery/3d/final/SE-SCENE-007/glb/SE-SCENE-007-Final-Full.glb",
+      "source_sha256": "ad590f1116d7a342eee1cb2e2a51d43cf91fa26db5facdbafadf2add2aa93ade",
+      "source_maya": "delivery/3d/final/SE-SCENE-007/model-source/SE-SCENE-007-Final.ma",
+      "roots": [
+        "Courtroom"
+      ],
+      "meshes": 90,
+      "animations": [
+        "case_evidence"
+      ]
+    },
+    "guardian-rules": {
+      "file": "guardian-rules.glb",
+      "bytes": 169108,
+      "sha256": "41a3bceae1160ab12f88f0f385cab02d543e3979c2befdf20e0db888d46a1b3b",
+      "source_glb": "delivery/3d/final/SE-SCENE-007/glb/SE-SCENE-007-Final-Full.glb",
+      "source_sha256": "ad590f1116d7a342eee1cb2e2a51d43cf91fa26db5facdbafadf2add2aa93ade",
+      "source_maya": "delivery/3d/final/SE-SCENE-007/model-source/SE-SCENE-007-Final.ma",
+      "roots": [
+        "LH_007_privacy"
+      ],
+      "meshes": 35,
+      "animations": [
+        "wing_007_privacy"
+      ]
+    },
+    "rural-water": {
+      "file": "rural-water.glb",
+      "bytes": 46704,
+      "sha256": "15227683dc3e618f5a8719677e6dd7d2df17564aa3c6571c7365ab68ace3d711",
+      "source_glb": "delivery/3d/final/SE-SCENE-009/glb/SE-SCENE-009-Final-Full.glb",
+      "source_sha256": "0fb534fb75585b13254842d5aedd232da0da84915c9ba23b1753b85b4d045f6c",
+      "source_maya": "delivery/3d/final/SE-SCENE-009/model-source/SE-SCENE-009-Final.ma",
+      "roots": [
+        "LH_irrigation"
+      ],
+      "meshes": 10,
+      "animations": [
+        "rv_irrigation"
+      ]
+    },
+    "greenhouse": {
+      "file": "greenhouse.glb",
+      "bytes": 1312288,
+      "sha256": "cdf0cb505d8d79150ecad887e71c43f35ed7d2366bcada93b8e394dd2c4d0a6c",
+      "source_glb": "delivery/3d/final/SE-SCENE-009/glb/SE-SCENE-009-Final-Full.glb",
+      "source_sha256": "0fb534fb75585b13254842d5aedd232da0da84915c9ba23b1753b85b4d045f6c",
+      "source_maya": "delivery/3d/final/SE-SCENE-009/model-source/SE-SCENE-009-Final.ma",
+      "roots": [
+        "Greenhouse"
+      ],
+      "meshes": 201,
+      "animations": [
+        "greenhouse_vent"
+      ]
+    },
+    "huai-river-culture": {
+      "file": "huai-river-culture.glb",
+      "bytes": 44676,
+      "sha256": "2a45aede1a906d0b5a23f90f6ad0643e64ec2ceece4e9a671612cc33fd9cf410",
+      "source_glb": "delivery/3d/final/SE-SCENE-010/glb/SE-SCENE-010-Final-Full.glb",
+      "source_sha256": "c6b38ec7b7876fdd90effdf03eaef230a8201b7df354c08b7ca3b783f073283e",
+      "source_maya": "delivery/3d/final/SE-SCENE-010/model-source/SE-SCENE-010-Final.ma",
+      "roots": [
+        "LH_sherds"
+      ],
+      "meshes": 19,
+      "animations": [
+        "lh_sherds"
+      ]
+    },
+    "anhui-technology": {
+      "file": "anhui-technology.glb",
+      "bytes": 148924,
+      "sha256": "43f35de61e5c6b2cee11568532b381b4d2cb2484e6ad6e3807f9a16cb5c70b42",
+      "source_glb": "delivery/3d/final/SE-SCENE-005/glb/SE-SCENE-005-Final-Full.glb",
+      "source_sha256": "13d6d96ca55aa78f371305e16311e23a8bb1888b1052911111b3915e69a37914",
+      "source_maya": "delivery/3d/final/SE-SCENE-005/model-source/SE-SCENE-005-Final.ma",
+      "roots": [
+        "LH_005_timeline"
+      ],
+      "meshes": 21,
+      "animations": [
+        "wing_005_timeline"
+      ]
+    },
+    "anhui-xiaogang": {
+      "file": "anhui-xiaogang.glb",
+      "bytes": 145508,
+      "sha256": "79c59006615e8ee60be0bd6e2d7f49049649c118753d7d5b2087cd47dc366408",
+      "source_glb": "delivery/3d/final/SE-SCENE-004/glb/SE-SCENE-004-Final-Full.glb",
+      "source_sha256": "e53fec7c15976f93cc0e4af5e768de4fa3233a33c7b81167c06c3cbbed7b0f27",
+      "source_maya": "delivery/3d/final/SE-SCENE-004/model-source/SE-SCENE-004-Final.ma",
+      "roots": [
+        "LH_004_xiaogang"
+      ],
+      "meshes": 27,
+      "animations": [
+        "wing_004_xiaogang"
+      ]
+    },
+    "anhui-dabie": {
+      "file": "anhui-dabie.glb",
+      "bytes": 263816,
+      "sha256": "2023fa56455364bb43b2d128d6d2704ef0f01d82a480651e8a6b2f8e10a3f3e6",
+      "source_glb": "delivery/3d/final/SE-SCENE-002/glb/SE-SCENE-002-Final-Full.glb",
+      "source_sha256": "37cabad484f2ab783b141b17024e04177dd51ac99aff0ec02418d61a5de012af",
+      "source_maya": "delivery/3d/final/SE-SCENE-002/model-source/SE-SCENE-002-Final.ma",
+      "roots": [
+        "LH_002_dabie"
+      ],
+      "meshes": 44,
+      "animations": [
+        "wing_002_dabie"
+      ]
+    },
+    "anhui-liuchixiang": {
+      "file": "anhui-liuchixiang.glb",
+      "bytes": 283044,
+      "sha256": "87a105532a111daf86eaa15ce7bf328e228bec9e9462cd89e4ac40b27ae9a879",
+      "source_glb": "delivery/3d/final/SE-SCENE-006/glb/SE-SCENE-006-Final-Full.glb",
+      "source_sha256": "822ebdc562a23e39fb245c5d4ce15aba6119664895d25f8fd71dc7253d5f4def",
+      "source_maya": "delivery/3d/final/SE-SCENE-006/model-source/SE-SCENE-006-Final.ma",
+      "roots": [
+        "LH_006_liuchixiang"
+      ],
+      "meshes": 86,
+      "animations": []
+    },
+    "anhui-jianghuai": {
+      "file": "anhui-jianghuai.glb",
+      "bytes": 827864,
+      "sha256": "d90999735766cfec9c39af6ede2d8964c8b0a645c6f5e81067a84b9acaf7a7f4",
+      "source_glb": "delivery/3d/final/SE-SCENE-010/glb/SE-SCENE-010-Final-Full.glb",
+      "source_sha256": "c6b38ec7b7876fdd90effdf03eaef230a8201b7df354c08b7ca3b783f073283e",
+      "source_maya": "delivery/3d/final/SE-SCENE-010/model-source/SE-SCENE-010-Final.ma",
+      "roots": [
+        "HuaiNavigation"
+      ],
+      "meshes": 71,
+      "animations": [
+        "huai_river_flow"
+      ]
+    }
+  }
+}

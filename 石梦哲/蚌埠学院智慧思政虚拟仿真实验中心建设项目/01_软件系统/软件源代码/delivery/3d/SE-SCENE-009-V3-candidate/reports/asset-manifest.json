@@ -1,0 +1,843 @@
+{
+  "scene_id": "SE-SCENE-009",
+  "title": "乡村振兴实践馆",
+  "version": "V3",
+  "room_size_m": [
+    32,
+    5.0,
+    24
+  ],
+  "status": "production-candidate-unreviewed",
+  "shape": "village",
+  "units": "m",
+  "up_axis": "Y",
+  "source": "model-source\\SE-SCENE-009.ma",
+  "source_sha256": "437f848d8774c6707de93878e530edcedcca2f2d0f4c8806f697ee40d068c27e",
+  "exports": [
+    {
+      "key": "Full",
+      "fbx": "fbx\\SE-SCENE-009-Full.fbx",
+      "bytes": 12191040,
+      "sha256": "a2474cc470676900b8f97af60f8ac6f8381015a7385633d4a3968df6001b5a9f",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-009-Full.glb",
+      "glb_sha256": "5346f618eee0cb533d2fb55a5d48d7acea864cd67b0cca290e14ee98f067abbb",
+      "glb_bytes": 11707248
+    },
+    {
+      "key": "Architecture",
+      "fbx": "fbx\\SE-SCENE-009-Architecture.fbx",
+      "bytes": 2535792,
+      "sha256": "f0b452ccd2b5e5e11d1fc9fa4f2b9ddae5b9fa74df433dac70a4b72085172cd2",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-009-Architecture.glb",
+      "glb_sha256": "5740ad7da24d6c3321201d2d0432680da81ea5784419b93dbc40ad6ddcd0367e",
+      "glb_bytes": 1955348
+    },
+    {
+      "key": "Exhibition",
+      "fbx": "fbx\\SE-SCENE-009-Exhibition.fbx",
+      "bytes": 9984544,
+      "sha256": "02899f7b513c2ab4f9eef2ba5eb87a282c265110d1380f4161583ad81836e3fe",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-009-Exhibition.glb",
+      "glb_sha256": "6e890100857954dd20e62a17ea6fbe3c0e7a8ead47f4080e5ef1323c9926233a",
+      "glb_bytes": 10047468
+    },
+    {
+      "key": "Central",
+      "fbx": "fbx\\SE-SCENE-009-Central.fbx",
+      "bytes": 6235216,
+      "sha256": "2e004d4dcf504a0392f3c0bd0f218d26d32592554fa93aea52ef8d62afef5776",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-009-Central.glb",
+      "glb_sha256": "dae809dba4f0991972fe01a043dd1a584b28fbfedc3c38291f6c4a036dae4a60",
+      "glb_bytes": 6403640
+    },
+    {
+      "key": "TeachingBoards",
+      "fbx": "fbx\\SE-SCENE-009-TeachingBoards.fbx",
+      "bytes": 3970976,
+      "sha256": "c27b3d06b6596b084f6411e7588d0757ee1676af8ea3a763a60d60fd5de66511",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "glb": "glb\\SE-SCENE-009-TeachingBoards.glb",
+      "glb_sha256": "60baeacd3b12659acbb71e73a21a3b163e8695cad9de86ab9fba83b5e246ea1b",
+      "glb_bytes": 3838996
+    },
+    {
+      "key": "VillageCourt",
+      "fbx": "fbx\\SE-SCENE-009-VillageCourt.fbx",
+      "bytes": 1451392,
+      "sha256": "573971abae5c8c367f283fb27b9701842e7de801704cf3ad0d19edd76c4d3016",
+      "origin": [
+        -7.7,
+        0,
+        -6.0
+      ],
+      "glb": "glb\\SE-SCENE-009-VillageCourt.glb",
+      "glb_sha256": "144fde549bd0596ad7636e195cf2bbaad1126c29ae3c6ebc137c3071059ec22f",
+      "glb_bytes": 1171232
+    },
+    {
+      "key": "Greenhouse",
+      "fbx": "fbx\\SE-SCENE-009-Greenhouse.fbx",
+      "bytes": 1340720,
+      "sha256": "83fb8111c8e9163b9381bafe05176e2972e5d828c3777df73015a55cd9e2e4f7",
+      "origin": [
+        12.1,
+        0,
+        -6.0
+      ],
+      "glb": "glb\\SE-SCENE-009-Greenhouse.glb",
+      "glb_sha256": "a04ebcdefec196afaae7ee7b8c680edc34de5da1af44ea8f91de2725f3845979",
+      "glb_bytes": 1271032
+    },
+    {
+      "key": "CropField",
+      "fbx": "fbx\\SE-SCENE-009-CropField.fbx",
+      "bytes": 2071152,
+      "sha256": "7f6f1bbb8c10242adc0d2462bb2aba3488e5432f95cf201e71b170426479b761",
+      "origin": [
+        -7.1,
+        0,
+        4.22
+      ],
+      "glb": "glb\\SE-SCENE-009-CropField.glb",
+      "glb_sha256": "dd07478bc7dec6534f98798d5b2e07f1b58e9827df9a668edaa71a703cc20c79",
+      "glb_bytes": 2543232
+    },
+    {
+      "key": "RiverAndPlan",
+      "fbx": "fbx\\SE-SCENE-009-RiverAndPlan.fbx",
+      "bytes": 868512,
+      "sha256": "5feb357d5f04f40525ca78b8a902a81a01b7090e165d70ac8b81eb62f379bbf8",
+      "origin": [
+        4.2,
+        0,
+        4.45
+      ],
+      "glb": "glb\\SE-SCENE-009-RiverAndPlan.glb",
+      "glb_sha256": "8009b984be91980b544e394953a28b49733d1650ccb110df03d9c4035afcc143",
+      "glb_bytes": 845892
+    },
+    {
+      "key": "Tractor",
+      "fbx": "fbx\\SE-SCENE-009-Tractor.fbx",
+      "bytes": 816736,
+      "sha256": "96d315c9571601415d72c94990d2e27a30bf2ccb3b47769edcf313fecf3d1a7a",
+      "origin": [
+        2.3,
+        0,
+        -3.9
+      ],
+      "glb": "glb\\SE-SCENE-009-Tractor.glb",
+      "glb_sha256": "a9cd78feb529c5bcd3d65d888421f57d7f78d1b8edb7c553a9fe1cad1328b163",
+      "glb_bytes": 743704
+    },
+    {
+      "key": "Produce",
+      "fbx": "fbx\\SE-SCENE-009-Produce.fbx",
+      "bytes": 627776,
+      "sha256": "94c5a11961165a9d06e84f894c5b3cc647209ef5b66aae7b593a5f479b29ee26",
+      "origin": [
+        10.8,
+        0,
+        6.5
+      ],
+      "glb": "glb\\SE-SCENE-009-Produce.glb",
+      "glb_sha256": "8250628d466a234031dfa6e4bf5d5dc4e6114540d805a5de252573e75482cca2",
+      "glb_bytes": 630708
+    },
+    {
+      "key": "DigitalStation",
+      "fbx": "fbx\\SE-SCENE-009-DigitalStation.fbx",
+      "bytes": 498992,
+      "sha256": "9271e9c0e863cbdd84a10bda84837eb6f6043ea816c9c925128d613e54168005",
+      "origin": [
+        -11.3,
+        0,
+        6.8
+      ],
+      "glb": "glb\\SE-SCENE-009-DigitalStation.glb",
+      "glb_sha256": "d58b68495c5951f353ae56ff7fe34599a11a82f94837158c91cf5fff8beb4ac9",
+      "glb_bytes": 465856
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "se-scene-009-topic-01",
+      "label": "序厅与实践图谱",
+      "position": [
+        -15.06,
+        1.65,
+        -10.4
+      ],
+      "content": "乡村振兴实践馆从产业、人才、文化、生态和组织五个维度建立学习框架。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-02",
+      "label": "乡村振兴总览",
+      "position": [
+        -15.06,
+        1.65,
+        -8.50909090909091
+      ],
+      "content": "乡村发展需要结合资源条件、人口结构、公共服务和生态环境进行系统分析。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-03",
+      "label": "产业振兴",
+      "position": [
+        -15.06,
+        1.65,
+        -6.618181818181819
+      ],
+      "content": "产业展区通过种植、加工、流通和服务链条，讨论产品价值、组织方式与市场风险。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-04",
+      "label": "人才振兴",
+      "position": [
+        -15.06,
+        1.65,
+        -4.7272727272727275
+      ],
+      "content": "人才展区关注本地培养、返乡创业、技术服务和持续学习。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-05",
+      "label": "文化振兴",
+      "position": [
+        -15.06,
+        1.65,
+        -2.836363636363637
+      ],
+      "content": "乡村文化保护应尊重地方记忆、社区意愿和非遗权益，正式资料待审核。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-06",
+      "label": "生态振兴",
+      "position": [
+        -15.06,
+        1.65,
+        -0.9454545454545453
+      ],
+      "content": "生态展区围绕水资源、土壤、废弃物和能源利用建立环境观察任务。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-07",
+      "label": "农田系统",
+      "position": [
+        -15.06,
+        1.65,
+        0.9454545454545453
+      ],
+      "content": "农田模型用于观察地块、灌排、道路、防护与作物布局之间的关系。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-08",
+      "label": "温室设施",
+      "position": [
+        -15.06,
+        1.65,
+        2.836363636363636
+      ],
+      "content": "温室通过采光、通风、温湿度控制和灌溉支持生产，模型参数不代表实际设备性能。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-09",
+      "label": "道路与桥梁",
+      "position": [
+        -15.06,
+        1.65,
+        4.727272727272727
+      ],
+      "content": "道路和桥梁改善通行与公共服务覆盖，展区以真实空间关系组织讨论。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-10",
+      "label": "农业设备",
+      "position": [
+        -15.06,
+        1.65,
+        6.618181818181819
+      ],
+      "content": "农业设备展区展示动力、作业、运输和检测装置，并设置安全操作提示。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-11",
+      "label": "村庄规划",
+      "position": [
+        -15.06,
+        1.65,
+        8.50909090909091
+      ],
+      "content": "村庄规划需统筹居住、产业、公共服务、生态和防灾，并通过沙盘比较不同方案。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-12",
+      "label": "实践调查",
+      "position": [
+        -15.06,
+        1.65,
+        10.4
+      ],
+      "content": "学生可选择一项乡村议题完成访谈提纲、现场观察、资料核验和改进建议。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-13",
+      "label": "院落与民居",
+      "position": [
+        15.06,
+        1.65,
+        -10.4
+      ],
+      "content": "观察屋面排水、门窗方向和院落动线，讨论住宅使用、生产储藏与公共通行之间的关系。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-14",
+      "label": "瓦屋面",
+      "position": [
+        15.06,
+        1.65,
+        -8.50909090909091
+      ],
+      "content": "跟踪降水沿坡面、檐口、沟槽到庭院的路径，并判断排水出口附近有哪些维护需求。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-15",
+      "label": "农田分区",
+      "position": [
+        15.06,
+        1.65,
+        -6.618181818181819
+      ],
+      "content": "观察种植行、田埂、通道与进水口，说明管理分区如何影响巡检与灌溉。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-16",
+      "label": "温室结构",
+      "position": [
+        15.06,
+        1.65,
+        -4.7272727272727275
+      ],
+      "content": "辨认支架、采光围护、侧窗、通风口和栽培床，列出调节作物环境常用的观测项目。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-17",
+      "label": "果园管理",
+      "position": [
+        15.06,
+        1.65,
+        -2.836363636363637
+      ],
+      "content": "比较株间距离与作业路径，说明树冠生长、采收和灌溉维护对果园布置的影响。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-18",
+      "label": "农业设备",
+      "position": [
+        15.06,
+        1.65,
+        -0.9454545454545453
+      ],
+      "content": "观察教学示意拖拉机的轮组、驾驶位、牵引连接与安全围护，讨论设施与道路宽度的配合。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-19",
+      "label": "灌溉路径",
+      "position": [
+        15.06,
+        1.65,
+        0.9454545454545453
+      ],
+      "content": "由水源、泵站、主管、分支和出水点绘制水流路线，找出巡检时应记录的节点。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-20",
+      "label": "道路与桥梁",
+      "position": [
+        15.06,
+        1.65,
+        2.836363636363636
+      ],
+      "content": "比较农机、居民和服务车辆的通行需求，在沙盘中标出会车、过桥和到达公共设施的路线。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-21",
+      "label": "村级服务设施",
+      "position": [
+        15.06,
+        1.65,
+        4.727272727272727
+      ],
+      "content": "以村级公共服务点为例，比较不同人群的到达路径、服务时段与无障碍需求。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-22",
+      "label": "农产品流通",
+      "position": [
+        15.06,
+        1.65,
+        6.618181818181819
+      ],
+      "content": "把生产、分级、包装、储藏和运输排成流程，讨论保鲜与质量追溯会在哪些节点发生。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-23",
+      "label": "乡村规划沙盘",
+      "position": [
+        15.06,
+        1.65,
+        8.50909090909091
+      ],
+      "content": "结合人口、地形、水系和产业用地，提出一项公共设施布点方案，并列出需实地核对的条件。",
+      "target_url": ""
+    },
+    {
+      "id": "se-scene-009-topic-24",
+      "label": "治理实践作业",
+      "position": [
+        15.06,
+        1.65,
+        10.4
+      ],
+      "content": "围绕水资源、公共设施或环境维护，制定一份可执行的调查提纲，安排记录与反馈分工。",
+      "target_url": ""
+    },
+    {
+      "id": "009-VillageCourt",
+      "label": "乡村民居、院落与村级服务点",
+      "position": [
+        -7.7,
+        1.6,
+        -5.4
+      ],
+      "content": "查看屋面排水、院门、村道和公共服务布点。民居为教学示意。",
+      "target_url": ""
+    },
+    {
+      "id": "009-Greenhouse",
+      "label": "农业温室与作物种植",
+      "position": [
+        12.1,
+        1.62,
+        -3.0749999999999997
+      ],
+      "content": "描述采光围护、通风、作物床与水路如何配合维持种植环境。",
+      "target_url": ""
+    },
+    {
+      "id": "009-CropField",
+      "label": "农田、果树与灌溉设施",
+      "position": [
+        -7.1,
+        1.32,
+        7.02
+      ],
+      "content": "从主管、分支和出水点绘制灌溉路线；观察果树和作物通行间距。",
+      "target_url": ""
+    },
+    {
+      "id": "009-RiverAndPlan",
+      "label": "河道、道路与乡村规划沙盘",
+      "position": [
+        4.2,
+        1.34,
+        7.025
+      ],
+      "content": "沿水路与桥梁检查跨河交通和服务设施的可达性。",
+      "target_url": ""
+    },
+    {
+      "id": "009-Tractor",
+      "label": "农业机械与乡村道路",
+      "position": [
+        2.3,
+        1.26,
+        -2.57
+      ],
+      "content": "辨别驱动轮、操作座与牵引部位，比较农机和普通道路通行需求。",
+      "target_url": ""
+    },
+    {
+      "id": "009-Produce",
+      "label": "地方农产品与产业展示",
+      "position": [
+        10.8,
+        1.4,
+        7.325
+      ],
+      "content": "按生产、分级、储藏和运输排列示意展品，讨论质量追溯节点。",
+      "target_url": ""
+    },
+    {
+      "id": "009-DigitalStation",
+      "label": "数字互动区",
+      "position": [
+        -11.3,
+        1.5,
+        7.62
+      ],
+      "content": "阅读主题展板并在课程中记录问题。",
+      "target_url": ""
+    }
+  ],
+  "cameras": [
+    {
+      "name": "CAM_Entrance",
+      "position": [
+        -2.1,
+        1.78,
+        10.8
+      ],
+      "target": [
+        0,
+        1.7,
+        -3
+      ],
+      "focal_length": 22
+    },
+    {
+      "name": "CAM_InteriorWide",
+      "position": [
+        9.92,
+        2.75,
+        7.92
+      ],
+      "target": [
+        0,
+        1.6,
+        -2
+      ],
+      "focal_length": 21
+    },
+    {
+      "name": "CAM_KeyExhibit",
+      "position": [
+        9.0,
+        2.08,
+        -2.0
+      ],
+      "target": [
+        12.1,
+        1.45,
+        -6.0
+      ],
+      "focal_length": 27
+    },
+    {
+      "name": "CAM_FeatureExhibit",
+      "position": [
+        -4.6,
+        2.29,
+        -0.8000000000000007
+      ],
+      "target": [
+        -7.8,
+        1.59,
+        -5.9
+      ],
+      "focal_length": 28
+    },
+    {
+      "name": "CAM_Digital",
+      "position": [
+        -8.600000000000001,
+        2.05,
+        10.6
+      ],
+      "target": [
+        -11.3,
+        1.5,
+        6.8
+      ],
+      "focal_length": 25
+    },
+    {
+      "name": "CAM_TopStructure",
+      "position": [
+        40.0,
+        37,
+        33.12
+      ],
+      "target": [
+        0,
+        -0.1,
+        0
+      ],
+      "focal_length": 34
+    }
+  ],
+  "collision_proxies": [
+    {
+      "name": "COL_WestWall_000",
+      "size": [
+        0.32,
+        5.0,
+        24
+      ],
+      "position": [
+        -16.0,
+        2.5,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_EastWall_001",
+      "size": [
+        0.32,
+        5.0,
+        24
+      ],
+      "position": [
+        16.0,
+        2.5,
+        0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_NorthWall_002",
+      "size": [
+        32,
+        5.0,
+        0.32
+      ],
+      "position": [
+        0,
+        2.5,
+        -12.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_003",
+      "size": [
+        13.75,
+        5.0,
+        0.38
+      ],
+      "position": [
+        -9.125,
+        2.5,
+        12.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_SouthWing_004",
+      "size": [
+        13.75,
+        5.0,
+        0.38
+      ],
+      "position": [
+        9.125,
+        2.5,
+        12.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_VillageHome_005",
+      "size": [
+        3.93,
+        2.94,
+        3.32
+      ],
+      "position": [
+        -10.3,
+        1.47,
+        -6.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_VillageHome_006",
+      "size": [
+        3.93,
+        2.94,
+        3.32
+      ],
+      "position": [
+        -5.5,
+        1.47,
+        -6.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_CourtFence_007",
+      "size": [
+        0.14,
+        0.88,
+        2.3
+      ],
+      "position": [
+        -12.0,
+        0.44,
+        -2.9
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_CourtFence_008",
+      "size": [
+        0.14,
+        0.88,
+        2.3
+      ],
+      "position": [
+        -3.78,
+        0.44,
+        -2.9
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Greenhouse_009",
+      "size": [
+        4.58,
+        2.69,
+        5.15
+      ],
+      "position": [
+        12.1,
+        1.345,
+        -6.0
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_CropField_010",
+      "size": [
+        7.8,
+        1.35,
+        4.9
+      ],
+      "position": [
+        -7.1,
+        0.675,
+        4.22
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_RiverAndPlan_011",
+      "size": [
+        6.02,
+        1.72,
+        4.45
+      ],
+      "position": [
+        4.2,
+        0.86,
+        4.45
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Tractor_012",
+      "size": [
+        3.52,
+        1.92,
+        1.96
+      ],
+      "position": [
+        2.3,
+        0.96,
+        -3.9
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_Produce_013",
+      "size": [
+        2.48,
+        1.68,
+        0.95
+      ],
+      "position": [
+        10.8,
+        0.84,
+        6.5
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalStation_014",
+      "size": [
+        3.2,
+        2.7,
+        0.94
+      ],
+      "position": [
+        -11.3,
+        1.35,
+        6.8
+      ],
+      "rotation": 0
+    },
+    {
+      "name": "COL_DigitalConsole_015",
+      "size": [
+        1.32,
+        1.08,
+        0.62
+      ],
+      "position": [
+        -11.3,
+        0.54,
+        7.609999999999999
+      ],
+      "rotation": 0
+    }
+  ],
+  "mesh_count": 1292,
+  "license_note": "Original procedural geometry and approved project-local textures; sign/font licenses require final release review."
+}

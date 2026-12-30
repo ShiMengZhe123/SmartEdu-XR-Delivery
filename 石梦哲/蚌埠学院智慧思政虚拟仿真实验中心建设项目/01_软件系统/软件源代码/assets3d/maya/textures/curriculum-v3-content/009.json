@@ -1,0 +1,105 @@
+{
+  "scene_id": "SE-SCENE-009",
+  "title": "乡村振兴实践馆",
+  "subtitle": "产业 · 人才 · 文化 · 生态 · 组织",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创教学示意排版；正式史料、图片与文物资料须审核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-009-B01",
+      "title": "序厅与实践图谱",
+      "subtitle": "乡村振兴实践馆 · 实践导览",
+      "body": "乡村振兴实践馆从产业、人才、文化、生态和组织五个维度建立学习框架。",
+      "topic": "实践导览",
+      "hotspot_id": "se-scene-009-topic-01"
+    },
+    {
+      "id": "SE-SCENE-009-B02",
+      "title": "乡村振兴总览",
+      "subtitle": "乡村振兴实践馆 · 总体认识",
+      "body": "乡村发展需要结合资源条件、人口结构、公共服务和生态环境进行系统分析。",
+      "topic": "总体认识",
+      "hotspot_id": "se-scene-009-topic-02"
+    },
+    {
+      "id": "SE-SCENE-009-B03",
+      "title": "产业振兴",
+      "subtitle": "乡村振兴实践馆 · 产业",
+      "body": "产业展区通过种植、加工、流通和服务链条，讨论产品价值、组织方式与市场风险。",
+      "topic": "产业",
+      "hotspot_id": "se-scene-009-topic-03"
+    },
+    {
+      "id": "SE-SCENE-009-B04",
+      "title": "人才振兴",
+      "subtitle": "乡村振兴实践馆 · 人才",
+      "body": "人才展区关注本地培养、返乡创业、技术服务和持续学习。",
+      "topic": "人才",
+      "hotspot_id": "se-scene-009-topic-04"
+    },
+    {
+      "id": "SE-SCENE-009-B05",
+      "title": "文化振兴",
+      "subtitle": "乡村振兴实践馆 · 文化",
+      "body": "乡村文化保护应尊重地方记忆、社区意愿和非遗权益，正式资料待审核。",
+      "topic": "文化",
+      "hotspot_id": "se-scene-009-topic-05"
+    },
+    {
+      "id": "SE-SCENE-009-B06",
+      "title": "生态振兴",
+      "subtitle": "乡村振兴实践馆 · 生态",
+      "body": "生态展区围绕水资源、土壤、废弃物和能源利用建立环境观察任务。",
+      "topic": "生态",
+      "hotspot_id": "se-scene-009-topic-06"
+    },
+    {
+      "id": "SE-SCENE-009-B07",
+      "title": "农田系统",
+      "subtitle": "乡村振兴实践馆 · 农田",
+      "body": "农田模型用于观察地块、灌排、道路、防护与作物布局之间的关系。",
+      "topic": "农田",
+      "hotspot_id": "se-scene-009-topic-07"
+    },
+    {
+      "id": "SE-SCENE-009-B08",
+      "title": "温室设施",
+      "subtitle": "乡村振兴实践馆 · 温室",
+      "body": "温室通过采光、通风、温湿度控制和灌溉支持生产，模型参数不代表实际设备性能。",
+      "topic": "温室",
+      "hotspot_id": "se-scene-009-topic-08"
+    },
+    {
+      "id": "SE-SCENE-009-B09",
+      "title": "道路与桥梁",
+      "subtitle": "乡村振兴实践馆 · 交通设施",
+      "body": "道路和桥梁改善通行与公共服务覆盖，展区以真实空间关系组织讨论。",
+      "topic": "交通设施",
+      "hotspot_id": "se-scene-009-topic-09"
+    },
+    {
+      "id": "SE-SCENE-009-B10",
+      "title": "农业设备",
+      "subtitle": "乡村振兴实践馆 · 农业设备",
+      "body": "农业设备展区展示动力、作业、运输和检测装置，并设置安全操作提示。",
+      "topic": "农业设备",
+      "hotspot_id": "se-scene-009-topic-10"
+    },
+    {
+      "id": "SE-SCENE-009-B11",
+      "title": "村庄规划",
+      "subtitle": "乡村振兴实践馆 · 村庄规划",
+      "body": "村庄规划需统筹居住、产业、公共服务、生态和防灾，并通过沙盘比较不同方案。",
+      "topic": "村庄规划",
+      "hotspot_id": "se-scene-009-topic-11"
+    },
+    {
+      "id": "SE-SCENE-009-B12",
+      "title": "实践调查",
+      "subtitle": "乡村振兴实践馆 · 调查任务",
+      "body": "学生可选择一项乡村议题完成访谈提纲、现场观察、资料核验和改进建议。",
+      "topic": "调查任务",
+      "hotspot_id": "se-scene-009-topic-12"
+    }
+  ]
+}

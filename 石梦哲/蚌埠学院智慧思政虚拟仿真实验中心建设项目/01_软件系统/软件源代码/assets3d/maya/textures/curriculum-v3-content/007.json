@@ -1,0 +1,105 @@
+{
+  "scene_id": "SE-SCENE-007",
+  "title": "法治教育展馆",
+  "subtitle": "尊法 · 学法 · 守法 · 用法",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创教学示意排版；正式史料、图片与文物资料须审核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-007-B01",
+      "title": "序厅与法治素养",
+      "subtitle": "法治教育展馆 · 法治导览",
+      "body": "法治教育展馆以宪法意识、权利义务、程序规则、证据思维和案例研习为主线。",
+      "topic": "法治导览",
+      "hotspot_id": "se-scene-007-topic-01"
+    },
+    {
+      "id": "SE-SCENE-007-B02",
+      "title": "宪法基石",
+      "subtitle": "法治教育展馆 · 宪法",
+      "body": "宪法是国家根本法。展陈以课程审核后的权威法律文本为依据，正式条文以发布机关版本为准。",
+      "topic": "宪法",
+      "hotspot_id": "se-scene-007-topic-02"
+    },
+    {
+      "id": "SE-SCENE-007-B03",
+      "title": "法律体系",
+      "subtitle": "法治教育展馆 · 法律体系",
+      "body": "学习法律体系时需区分法律层级、调整对象、适用条件与效力范围。",
+      "topic": "法律体系",
+      "hotspot_id": "se-scene-007-topic-03"
+    },
+    {
+      "id": "SE-SCENE-007-B04",
+      "title": "公民权利义务",
+      "subtitle": "法治教育展馆 · 权利义务",
+      "body": "理解权利与义务时需结合具体法律关系、行为边界和救济渠道。",
+      "topic": "权利义务",
+      "hotspot_id": "se-scene-007-topic-04"
+    },
+    {
+      "id": "SE-SCENE-007-B05",
+      "title": "合同规则",
+      "subtitle": "法治教育展馆 · 合同",
+      "body": "合同学习关注主体、意思表示、主要条款、履行、违约和责任承担。",
+      "topic": "合同",
+      "hotspot_id": "se-scene-007-topic-05"
+    },
+    {
+      "id": "SE-SCENE-007-B06",
+      "title": "劳动与就业",
+      "subtitle": "法治教育展馆 · 劳动法治",
+      "body": "劳动法案例需以事实、证据和法律条文为基础，不虚构真实劳动争议。",
+      "topic": "劳动法治",
+      "hotspot_id": "se-scene-007-topic-06"
+    },
+    {
+      "id": "SE-SCENE-007-B07",
+      "title": "网络法治",
+      "subtitle": "法治教育展馆 · 网络法治",
+      "body": "网络空间行为同样受法律约束。展区围绕个人信息、网络言论、交易安全与证据留存组织任务。",
+      "topic": "网络法治",
+      "hotspot_id": "se-scene-007-topic-07"
+    },
+    {
+      "id": "SE-SCENE-007-B08",
+      "title": "校园法治",
+      "subtitle": "法治教育展馆 · 校园法治",
+      "body": "校园案例应保护当事人隐私，突出规则意识、冲突化解和依法求助。",
+      "topic": "校园法治",
+      "hotspot_id": "se-scene-007-topic-08"
+    },
+    {
+      "id": "SE-SCENE-007-B09",
+      "title": "模拟法庭流程",
+      "subtitle": "法治教育展馆 · 模拟法庭",
+      "body": "模拟法庭按角色、阶段和程序组织，包括陈述、举证、质证、辩论和评议示意。",
+      "topic": "模拟法庭",
+      "hotspot_id": "se-scene-007-topic-09"
+    },
+    {
+      "id": "SE-SCENE-007-B10",
+      "title": "证据与程序",
+      "subtitle": "法治教育展馆 · 证据程序",
+      "body": "证据需具备真实、合法和关联基础；程序保障影响事实认定和权利实现。",
+      "topic": "证据程序",
+      "hotspot_id": "se-scene-007-topic-10"
+    },
+    {
+      "id": "SE-SCENE-007-B11",
+      "title": "案例研判",
+      "subtitle": "法治教育展馆 · 案例研习",
+      "body": "案例研判应区分事实、争点、规则、推理和结论，并列出仍待核实的信息。",
+      "topic": "案例研习",
+      "hotspot_id": "se-scene-007-topic-11"
+    },
+    {
+      "id": "SE-SCENE-007-B12",
+      "title": "学习承诺",
+      "subtitle": "法治教育展馆 · 行动任务",
+      "body": "完成学习者可选择一项校园规则问题，提出依法讨论和解决的可执行建议。",
+      "topic": "行动任务",
+      "hotspot_id": "se-scene-007-topic-12"
+    }
+  ]
+}

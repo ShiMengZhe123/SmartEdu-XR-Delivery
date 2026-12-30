@@ -1,0 +1,29 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}{{ question.title }} | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/learning.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="record-heading learning-record-heading">
+    <div><p class="section-index">{{ question.course.title }} · 课程问答</p><h1>{{ question.title }}</h1><div class="record-meta"><span class="question-state {% if question.is_resolved %}is-resolved{% endif %}">{% if question.is_resolved %}已解决{% else %}待解决{% endif %}</span><span>{{ question.student.display_name|default:question.student.username }}</span><span>{{ question.created_at|date:"Y年n月j日 H:i" }}</span></div></div>
+    <a class="button button-secondary" href="{% if request.user.role == 'teacher' %}{% url 'learning:teacher_question_list' %}{% else %}{% url 'learning:question_list' %}{% endif %}">返回问答列表</a>
+  </header>
+  <section class="qa-conversation">
+    <article class="qa-original"><span>学生提问</span><div>{{ question.body|linebreaks }}</div></article>
+    {% for reply in replies %}
+      <article class="qa-reply"><span>教师回复 · {{ reply.author.display_name|default:reply.author.username }} · {{ reply.created_at|date:"Y年n月j日 H:i" }}</span><div>{{ reply.body|linebreaks }}</div></article>
+    {% empty %}
+      <div class="learning-empty compact-learning-empty"><h2>教师尚未回复</h2><p>回复后会在这里显示。</p></div>
+    {% endfor %}
+    {% if reply_form %}
+      <form method="post" action="{% url 'learning:question_reply' question.pk %}" class="qa-reply-form">
+        {% csrf_token %}
+        <label for="{{ reply_form.body.id_for_label }}">回复学生</label>
+        {{ reply_form.body }}
+        <label class="checkbox-label">{{ reply_form.resolve }} {{ reply_form.resolve.label }}</label>
+        <button class="button button-primary" type="submit">发布回复</button>
+      </form>
+    {% endif %}
+  </section>
+{% endblock %}

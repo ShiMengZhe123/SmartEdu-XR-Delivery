@@ -1,0 +1,209 @@
+{
+  "source": {
+    "file": "model-source/SE-SCENE-010-Final.ma",
+    "sha256": "a5e583bc3bc3248b168ddbc78200b5785bc6f75a162d2a4197123e8ee4a83228",
+    "bytes": 10973792
+  },
+  "exports": [
+    {
+      "key": "Architecture",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-010-Final-Architecture.fbx",
+      "glb": "components/SE-SCENE-010-Final-Architecture.glb",
+      "sha256": "dba3b18282f1b78deeb889f32a04234660a4708c2e45a546e6ed49df2e924bbd",
+      "bytes": 3894544,
+      "glb_sha256": "c5a413a83766ff414d079b5001c8004caef7a006e00901db097006f273a6c9d8",
+      "glb_bytes": 2968180,
+      "reimport_meshes": 590,
+      "reimport_uv_meshes": 590,
+      "glb_meshes": 590,
+      "material_corrections": 14,
+      "historical_fbx": "delivery/3d/SE-SCENE-010-V3-candidate/fbx/SE-SCENE-010-Architecture.fbx"
+    },
+    {
+      "key": "Exhibition",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-010-Final-Exhibition.fbx",
+      "glb": "components/SE-SCENE-010-Final-Exhibition.glb",
+      "sha256": "3d759e6885ccc0b7efad1d4142204e83ca6070c623ec7fb17f17945a2e74aac8",
+      "bytes": 10914288,
+      "glb_sha256": "575b6c7a7584118e9e55c8c1dde646fdb33c89bf20b9a694ed10b73351dfc91b",
+      "glb_bytes": 8978420,
+      "reimport_meshes": 1106,
+      "reimport_uv_meshes": 1106,
+      "glb_meshes": 1105,
+      "material_corrections": 49,
+      "historical_fbx": "delivery/3d/SE-SCENE-010-V3-candidate/fbx/SE-SCENE-010-Exhibition.fbx",
+      "transparent_materials": [
+        "MAT_glass_010",
+        "ADV_M_Glass001"
+      ]
+    },
+    {
+      "key": "Central",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-010-Final-Central.fbx",
+      "glb": "components/SE-SCENE-010-Final-Central.glb",
+      "sha256": "7fa5cedae872e1a34cab8b8b1d1bb298d94bf3c927198a6ecc7fc248b7067c6d",
+      "bytes": 3430816,
+      "glb_sha256": "72ad47d2bce1912be4775ef417194092a2575acb966f30f4d24aade47e984530",
+      "glb_bytes": 2669704,
+      "reimport_meshes": 403,
+      "reimport_uv_meshes": 403,
+      "glb_meshes": 403,
+      "material_corrections": 19,
+      "historical_fbx": "delivery/3d/SE-SCENE-010-V3-candidate/fbx/SE-SCENE-010-Central.fbx",
+      "transparent_materials": [
+        "MAT_glass_010"
+      ]
+    },
+    {
+      "key": "TeachingBoards",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "fbx": "components/SE-SCENE-010-Final-TeachingBoards.fbx",
+      "glb": "components/SE-SCENE-010-Final-TeachingBoards.glb",
+      "sha256": "af789cdd4b2480f32bdf0ee55f7798188dd0faff0a9a032bec5549d486d87ee7",
+      "bytes": 4035696,
+      "glb_sha256": "48dfd55c337e031938ace31d49e573a1f3e35c1de5b843e55f4bab91ca001ce1",
+      "glb_bytes": 3870916,
+      "reimport_meshes": 168,
+      "reimport_uv_meshes": 168,
+      "glb_meshes": 168,
+      "material_corrections": 27,
+      "historical_fbx": "delivery/3d/SE-SCENE-010-V3-candidate/fbx/SE-SCENE-010-TeachingBoards.fbx"
+    },
+    {
+      "key": "Archaeology",
+      "origin": [
+        11.1,
+        0,
+        -7.5
+      ],
+      "fbx": "components/SE-SCENE-010-Final-Archaeology.fbx",
+      "glb": "components/SE-SCENE-010-Final-Archaeology.glb",
+      "sha256": "823482e79c79c4ad4d323f04864b858fc60cc534481264ac61b2873c2f8b15f9",
+      "bytes": 776816,
+      "glb_sha256": "90adaff0411721d932534405b9e9057a665252b5f77ee5409e56cbaf66eb11cc",
+      "glb_bytes": 600740,
+      "reimport_meshes": 64,
+      "reimport_uv_meshes": 64,
+      "glb_meshes": 64,
+      "material_corrections": 10,
+      "historical_fbx": "delivery/3d/SE-SCENE-010-V3-candidate/fbx/SE-SCENE-010-Archaeology.fbx",
+      "transparent_materials": [
+        "MAT_glass_010"
+      ]
+    },
+    {
+      "key": "HuaiHistoryWall",
+      "origin": [
+        -7.5,
+        0,
+        -8.0
+      ],
+      "fbx": "components/SE-SCENE-010-Final-HuaiHistoryWall.fbx",
+      "glb": "components/SE-SCENE-010-Final-HuaiHistoryWall.glb",
+      "sha256": "ff16ac7b8facbeb284775628b64f41010de4e051f284184fcb0aac9dd13aceb4",
+      "bytes": 566624,
+      "glb_sha256": "6e82d8f1eb89719842b9ebaca12513de0709e3bf8f83d245c87f16e29d0a32b5",
+      "glb_bytes": 512892,
+      "reimport_meshes": 18,
+      "reimport_uv_meshes": 18,
+      "glb_meshes": 18,
+      "material_corrections": 5,
+      "historical_fbx": "delivery/3d/SE-SCENE-010-V3-candidate/fbx/SE-SCENE-010-HuaiHistoryWall.fbx"
+    },
+    {
+      "key": "HuaiTimberHouse",
+      "origin": [
+        -8.5,
+        0,
+        1.1
+      ],
+      "fbx": "components/SE-SCENE-010-Final-HuaiTimberHouse.fbx",
+      "glb": "components/SE-SCENE-010-Final-HuaiTimberHouse.glb",
+      "sha256": "67847719abf475a19300676859f293b48c0ea0d0fadf838ac51e2eb7460a2e8b",
+      "bytes": 1243440,
+      "glb_sha256": "c68a252272ae36bf6afbda4e3ee3d4d19857da6f7fa5f5d21c7b7e5b161087a4",
+      "glb_bytes": 1040868,
+      "reimport_meshes": 97,
+      "reimport_uv_meshes": 97,
+      "glb_meshes": 97,
+      "material_corrections": 8,
+      "historical_fbx": "delivery/3d/SE-SCENE-010-V3-candidate/fbx/SE-SCENE-010-HuaiTimberHouse.fbx"
+    },
+    {
+      "key": "HuaiNavigation",
+      "origin": [
+        0,
+        0,
+        3.22
+      ],
+      "fbx": "components/SE-SCENE-010-Final-HuaiNavigation.fbx",
+      "glb": "components/SE-SCENE-010-Final-HuaiNavigation.glb",
+      "sha256": "313d3b980ab7a271a8ce2f22093a6a39536c2ac718d945cd8c41743704e81a74",
+      "bytes": 927680,
+      "glb_sha256": "05bbdcaab766d8cd501ab8c3b987bb39f5ca35e9b43a823ec4988c2beedd0c02",
+      "glb_bytes": 814608,
+      "reimport_meshes": 71,
+      "reimport_uv_meshes": 71,
+      "glb_meshes": 71,
+      "material_corrections": 5,
+      "historical_fbx": "delivery/3d/SE-SCENE-010-V3-candidate/fbx/SE-SCENE-010-HuaiNavigation.fbx"
+    },
+    {
+      "key": "BengbuTransport",
+      "origin": [
+        8.0,
+        0,
+        4.6
+      ],
+      "fbx": "components/SE-SCENE-010-Final-BengbuTransport.fbx",
+      "glb": "components/SE-SCENE-010-Final-BengbuTransport.glb",
+      "sha256": "ec384f791b4510c8337bc79a065f6ae2c3ff5e7f4a1c5e633e77556fef1ddfea",
+      "bytes": 1220368,
+      "glb_sha256": "465e3e1d65a6d58aec1f20f2d52d63e8e2d71229a33f15414e5c24537aae4a2b",
+      "glb_bytes": 887664,
+      "reimport_meshes": 138,
+      "reimport_uv_meshes": 138,
+      "glb_meshes": 138,
+      "material_corrections": 10,
+      "historical_fbx": "delivery/3d/SE-SCENE-010-V3-candidate/fbx/SE-SCENE-010-BengbuTransport.fbx"
+    },
+    {
+      "key": "DigitalStation",
+      "origin": [
+        -10.3,
+        0,
+        9.8
+      ],
+      "fbx": "components/SE-SCENE-010-Final-DigitalStation.fbx",
+      "glb": "components/SE-SCENE-010-Final-DigitalStation.glb",
+      "sha256": "5dd921b0f941c348096f2909ae280ac9b015953b999834f70e45aaf3d054304a",
+      "bytes": 493856,
+      "glb_sha256": "457324f145b5523eadb4e6e3b89415d460f34d640ba6d6b3a29615809b5eb097",
+      "glb_bytes": 459268,
+      "reimport_meshes": 15,
+      "reimport_uv_meshes": 15,
+      "glb_meshes": 15,
+      "material_corrections": 4,
+      "historical_fbx": "delivery/3d/SE-SCENE-010-V3-candidate/fbx/SE-SCENE-010-DigitalStation.fbx"
+    }
+  ]
+}

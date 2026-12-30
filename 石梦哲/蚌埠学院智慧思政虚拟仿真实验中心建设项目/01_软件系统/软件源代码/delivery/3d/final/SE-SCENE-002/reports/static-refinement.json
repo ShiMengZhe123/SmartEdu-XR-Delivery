@@ -1,0 +1,665 @@
+{
+  "scene_id": "SE-SCENE-002",
+  "maya": "2025",
+  "zones": {
+    "entry": {
+      "owner": "LH_002_portal",
+      "assembly": "REFINE_002_Revolution_entry",
+      "bounds_m": [
+        -2.7439999389648437,
+        -0.038499999046325686,
+        16.965,
+        2.7439999389648437,
+        4.708999938964844,
+        17.616500244140624
+      ],
+      "meshes": 7
+    },
+    "memorial": {
+      "owner": "MemorialRelief",
+      "assembly": "REFINE_002_Revolution_memorial",
+      "bounds_m": [
+        -2.36,
+        0.0,
+        5.2699999923706065,
+        2.36,
+        2.63,
+        5.944000007629395
+      ],
+      "meshes": 22
+    },
+    "conference": {
+      "owner": "MeetingRoom",
+      "assembly": "REFINE_002_Revolution_conference",
+      "bounds_m": [
+        2.47,
+        0.0,
+        -5.954000244140625,
+        7.33,
+        1.2580000305175782,
+        -2.236999969482422
+      ],
+      "meshes": 19
+    },
+    "lane": {
+      "owner": "BrickLane",
+      "assembly": "REFINE_002_Revolution_lane",
+      "bounds_m": [
+        -8.859500122070314,
+        0.08149999618530274,
+        -6.257999877929688,
+        -1.46,
+        3.5009997558593753,
+        -4.761999816894531
+      ],
+      "meshes": 8
+    },
+    "chronicle": {
+      "owner": "LH_002_chronicle",
+      "assembly": "REFINE_002_Revolution_chronicle",
+      "bounds_m": [
+        -9.455,
+        0.0,
+        -23.8060009765625,
+        -5.885,
+        1.6784999084472656,
+        -22.8847998046875
+      ],
+      "meshes": 11
+    },
+    "base": {
+      "owner": "LH_002_base",
+      "assembly": "REFINE_002_Revolution_base",
+      "bounds_m": [
+        5.605211181640625,
+        0.0,
+        -25.35550048828125,
+        9.65,
+        2.1771533203125,
+        -22.46
+      ],
+      "meshes": 10
+    },
+    "dabie": {
+      "owner": "LH_002_dabie",
+      "assembly": "REFINE_002_Revolution_dabie",
+      "bounds_m": [
+        -9.734788818359375,
+        0.0,
+        -37.42949951171875,
+        -5.67,
+        2.196500000476837,
+        -34.38
+      ],
+      "meshes": 17
+    },
+    "life": {
+      "owner": "LH_002_life",
+      "assembly": "REFINE_002_Revolution_life",
+      "bounds_m": [
+        6.1450000000000005,
+        0.0,
+        -36.398999023437504,
+        9.062999877929688,
+        1.000999984741211,
+        -34.8010009765625
+      ],
+      "meshes": 10
+    },
+    "signals": {
+      "owner": "LH_002_signals",
+      "assembly": "REFINE_002_Revolution_signals",
+      "bounds_m": [
+        -8.915,
+        0.8830000004768372,
+        -47.665,
+        -6.245,
+        1.0094121513366698,
+        -46.887998046875
+      ],
+      "meshes": 8
+    },
+    "practice": {
+      "owner": "LH_002_practice",
+      "assembly": "REFINE_002_Revolution_practice",
+      "bounds_m": [
+        6.3175,
+        0.855,
+        -47.53349609375,
+        9.0225,
+        1.6955000305175782,
+        -46.925999996185304
+      ],
+      "meshes": 9
+    },
+    "archive": {
+      "owner": "Documents",
+      "assembly": "REFINE_002_Revolution_archive",
+      "bounds_m": [
+        10.64608030319214,
+        0.0,
+        6.42,
+        12.68,
+        0.8930000004768371,
+        8.08
+      ],
+      "meshes": 4
+    },
+    "printing": {
+      "owner": "CommunicationAndLight",
+      "assembly": "REFINE_002_Revolution_printing",
+      "bounds_m": [
+        8.935,
+        1.006500015258789,
+        -8.375999996185302,
+        10.565999755859375,
+        1.086999969482422,
+        -8.138000003814696
+      ],
+      "meshes": 6
+    },
+    "digital": {
+      "owner": "DigitalStation",
+      "assembly": "REFINE_002_Revolution_digital",
+      "bounds_m": [
+        -9.750499877929688,
+        0.0,
+        11.455999999046325,
+        -6.849500122070313,
+        1.088499984741211,
+        11.93449951171875
+      ],
+      "meshes": 4
+    }
+  },
+  "clips": [
+    "timber_door",
+    "oil_lamp",
+    "printing_press",
+    "historic_map_route",
+    "archive_open",
+    "memorial_guide",
+    "wing_002_door",
+    "wing_002_chronicle",
+    "wing_002_base",
+    "wing_002_dabie",
+    "wing_002_signals",
+    "wing_002_guide_idle",
+    "wing_002_guide_welcome",
+    "wing_002_guide_point",
+    "wing_002_guide_nod",
+    "wing_002_guide_speak",
+    "wing_002_guide_finish"
+  ],
+  "reimported_fbx": {
+    "fbx/SE-SCENE-002-Final-Full.fbx": {
+      "takes": [
+        "Take 001",
+        "timber_door",
+        "oil_lamp",
+        "printing_press",
+        "historic_map_route",
+        "archive_open",
+        "memorial_guide",
+        "wing_002_door",
+        "wing_002_chronicle",
+        "wing_002_base",
+        "wing_002_dabie",
+        "wing_002_signals",
+        "wing_002_guide_idle",
+        "wing_002_guide_welcome",
+        "wing_002_guide_point",
+        "wing_002_guide_nod",
+        "wing_002_guide_speak",
+        "wing_002_guide_finish"
+      ],
+      "mesh_count": 1357,
+      "uv_count": 1357,
+      "curve_count": 2,
+      "bounds_m": [
+        -13.3,
+        -0.2889999866485596,
+        -53.155,
+        13.3,
+        5.9,
+        23.875
+      ]
+    },
+    "fbx/SE-SCENE-002-Architecture.fbx": {
+      "takes": [],
+      "mesh_count": 469,
+      "uv_count": 469,
+      "curve_count": 0,
+      "bounds_m": [
+        -13.3,
+        -0.2889999866485596,
+        -53.155,
+        13.3,
+        5.9,
+        23.875
+      ]
+    },
+    "fbx/SE-SCENE-002-Exhibition.fbx": {
+      "takes": [],
+      "mesh_count": 888,
+      "uv_count": 888,
+      "curve_count": 0,
+      "bounds_m": [
+        -12.805,
+        0.0,
+        -49.495000000000005,
+        12.820999755859376,
+        4.811000001430512,
+        17.03
+      ]
+    },
+    "fbx/SE-SCENE-002-BrickLane.fbx": {
+      "takes": [
+        "Take 001",
+        "timber_door"
+      ],
+      "mesh_count": 148,
+      "uv_count": 148,
+      "curve_count": 1,
+      "bounds_m": [
+        -8.890000610351562,
+        0.0,
+        -7.547170495409111,
+        -1.2149999999999996,
+        3.5009997558593753,
+        -4.245000000000001
+      ]
+    },
+    "fbx/SE-SCENE-002-CommunicationAndLight.fbx": {
+      "takes": [
+        "Take 001",
+        "oil_lamp",
+        "printing_press"
+      ],
+      "mesh_count": 45,
+      "uv_count": 45,
+      "curve_count": 2,
+      "bounds_m": [
+        7.525,
+        8.881784197001253e-18,
+        -8.96,
+        10.675,
+        1.6535000002384186,
+        -8.040000000000001
+      ]
+    },
+    "fbx/SE-SCENE-002-MeetingRoom.fbx": {
+      "takes": [
+        "Take 001",
+        "historic_map_route"
+      ],
+      "mesh_count": 147,
+      "uv_count": 147,
+      "curve_count": 8,
+      "bounds_m": [
+        2.425000152587891,
+        0.0,
+        -6.015000000000001,
+        7.374999847412109,
+        3.5060000014305115,
+        -2.224
+      ]
+    },
+    "fbx/SE-SCENE-002-Documents.fbx": {
+      "takes": [
+        "Take 001",
+        "archive_open"
+      ],
+      "mesh_count": 74,
+      "uv_count": 74,
+      "curve_count": 1,
+      "bounds_m": [
+        6.825,
+        0.0,
+        4.6899999999999995,
+        12.820999755859376,
+        1.6535000002384186,
+        8.245000000000001
+      ]
+    },
+    "fbx/SE-SCENE-002-MemorialRelief.fbx": {
+      "takes": [
+        "Take 001",
+        "memorial_guide"
+      ],
+      "mesh_count": 42,
+      "uv_count": 42,
+      "curve_count": 18,
+      "bounds_m": [
+        -2.4000001525878907,
+        0.0,
+        5.2699999923706065,
+        2.4000001525878907,
+        3.45,
+        7.950872080912451
+      ]
+    },
+    "中文独立模型/入口系统_革命历史纪念馆立体门头.fbx": {
+      "takes": [],
+      "mesh_count": 14,
+      "uv_count": 14,
+      "curve_count": 0,
+      "bounds_m": [
+        -3.5,
+        -0.15300000476837158,
+        16.924999999999997,
+        3.5,
+        5.035,
+        23.875
+      ]
+    },
+    "中文独立模型/革命历史长廊.fbx": {
+      "takes": [
+        "Take 001",
+        "wing_002_chronicle"
+      ],
+      "mesh_count": 32,
+      "uv_count": 32,
+      "curve_count": 1,
+      "bounds_m": [
+        -9.769999847412112,
+        0.0,
+        -25.495,
+        -5.570000152587893,
+        3.04,
+        -22.785
+      ]
+    },
+    "中文独立模型/红色根据地专题.fbx": {
+      "takes": [
+        "Take 001",
+        "wing_002_base"
+      ],
+      "mesh_count": 37,
+      "uv_count": 37,
+      "curve_count": 2,
+      "bounds_m": [
+        5.220000000000002,
+        0.0,
+        -25.495,
+        10.120000000000003,
+        3.04,
+        -22.235
+      ]
+    },
+    "中文独立模型/大别山精神专题区.fbx": {
+      "takes": [
+        "Take 001",
+        "wing_002_dabie"
+      ],
+      "mesh_count": 44,
+      "uv_count": 44,
+      "curve_count": 2,
+      "bounds_m": [
+        -10.120000000000003,
+        0.0,
+        -37.495,
+        -5.220000000000002,
+        3.04,
+        -34.235
+      ]
+    },
+    "中文独立模型/历史生活复原区.fbx": {
+      "takes": [],
+      "mesh_count": 35,
+      "uv_count": 35,
+      "curve_count": 0,
+      "bounds_m": [
+        5.4201898193359375,
+        0.0,
+        -37.495,
+        9.92,
+        3.04,
+        -34.36
+      ]
+    },
+    "中文独立模型/历史通信展区.fbx": {
+      "takes": [
+        "Take 001",
+        "wing_002_signals"
+      ],
+      "mesh_count": 41,
+      "uv_count": 41,
+      "curve_count": 1,
+      "bounds_m": [
+        -9.420000000000002,
+        0.0,
+        -49.495000000000005,
+        -5.920000000000003,
+        3.04,
+        -46.785000000000004
+      ]
+    },
+    "中文独立模型/沉浸式实践教学区.fbx": {
+      "takes": [],
+      "mesh_count": 19,
+      "uv_count": 19,
+      "curve_count": 0,
+      "bounds_m": [
+        5.670000000000003,
+        0.0,
+        -49.495000000000005,
+        9.670000000000002,
+        3.04,
+        -46.785000000000004
+      ]
+    },
+    "中文独立模型/历史会议室.fbx": {
+      "takes": [
+        "Take 001",
+        "historic_map_route"
+      ],
+      "mesh_count": 147,
+      "uv_count": 147,
+      "curve_count": 8,
+      "bounds_m": [
+        2.425000152587891,
+        0.0,
+        -6.015000000000001,
+        7.374999847412109,
+        3.5060000014305115,
+        -2.224
+      ]
+    },
+    "中文独立模型/历史街巷.fbx": {
+      "takes": [
+        "Take 001",
+        "timber_door"
+      ],
+      "mesh_count": 148,
+      "uv_count": 148,
+      "curve_count": 1,
+      "bounds_m": [
+        -8.890000610351562,
+        0.0,
+        -7.547170495409111,
+        -1.2149999999999996,
+        3.5009997558593753,
+        -4.245000000000001
+      ]
+    },
+    "中文独立模型/历史文献档案区.fbx": {
+      "takes": [
+        "Take 001",
+        "archive_open"
+      ],
+      "mesh_count": 74,
+      "uv_count": 74,
+      "curve_count": 1,
+      "bounds_m": [
+        6.825,
+        0.0,
+        4.6899999999999995,
+        12.820999755859376,
+        1.6535000002384186,
+        8.245000000000001
+      ]
+    },
+    "中文独立模型/革命文化传播区.fbx": {
+      "takes": [
+        "Take 001",
+        "oil_lamp",
+        "printing_press"
+      ],
+      "mesh_count": 45,
+      "uv_count": 45,
+      "curve_count": 2,
+      "bounds_m": [
+        7.525,
+        8.881784197001253e-18,
+        -8.96,
+        10.675,
+        1.6535000002384186,
+        -8.040000000000001
+      ]
+    },
+    "中文独立模型/英模事迹纪念区.fbx": {
+      "takes": [
+        "Take 001",
+        "memorial_guide"
+      ],
+      "mesh_count": 42,
+      "uv_count": 42,
+      "curve_count": 18,
+      "bounds_m": [
+        -2.4000001525878907,
+        0.0,
+        5.2699999923706065,
+        2.4000001525878907,
+        3.45,
+        7.950872080912451
+      ]
+    },
+    "components/SE-SCENE-002-Final-Architecture.fbx": {
+      "takes": [],
+      "mesh_count": 469,
+      "uv_count": 469,
+      "curve_count": 0,
+      "bounds_m": [
+        -13.3,
+        -0.2889999866485596,
+        -53.155,
+        13.3,
+        5.9,
+        23.875
+      ]
+    },
+    "components/SE-SCENE-002-Final-Exhibition.fbx": {
+      "takes": [],
+      "mesh_count": 888,
+      "uv_count": 888,
+      "curve_count": 0,
+      "bounds_m": [
+        -12.805,
+        0.0,
+        -49.495000000000005,
+        12.820999755859376,
+        4.811000001430512,
+        17.03
+      ]
+    },
+    "components/SE-SCENE-002-Final-Central.fbx": {
+      "takes": [],
+      "mesh_count": 475,
+      "uv_count": 475,
+      "curve_count": 0,
+      "bounds_m": [
+        -9.845,
+        0.0,
+        -8.96,
+        12.820999755859376,
+        3.5060000014305115,
+        12.920000000000002
+      ]
+    },
+    "components/SE-SCENE-002-Final-MeetingRoom.fbx": {
+      "takes": [],
+      "mesh_count": 147,
+      "uv_count": 147,
+      "curve_count": 0,
+      "bounds_m": [
+        -2.4749998474121093,
+        0.0,
+        -2.415,
+        2.4749998474121093,
+        3.5060000014305115,
+        1.376
+      ]
+    },
+    "components/SE-SCENE-002-Final-BrickLane.fbx": {
+      "takes": [],
+      "mesh_count": 148,
+      "uv_count": 148,
+      "curve_count": 0,
+      "bounds_m": [
+        -3.8900006103515627,
+        0.0,
+        -1.4471704954091105,
+        3.785,
+        3.5009997558593753,
+        1.8549999999999995
+      ]
+    },
+    "components/SE-SCENE-002-Final-Documents.fbx": {
+      "takes": [],
+      "mesh_count": 74,
+      "uv_count": 74,
+      "curve_count": 0,
+      "bounds_m": [
+        -1.2750000000000001,
+        0.0,
+        -0.41000000000000003,
+        4.720999755859375,
+        1.6535000002384186,
+        3.1450000000000005
+      ]
+    },
+    "components/SE-SCENE-002-Final-CommunicationAndLight.fbx": {
+      "takes": [],
+      "mesh_count": 45,
+      "uv_count": 45,
+      "curve_count": 0,
+      "bounds_m": [
+        -1.575,
+        8.881784197001253e-18,
+        -0.46,
+        1.575,
+        1.6535000002384186,
+        0.46
+      ]
+    },
+    "components/SE-SCENE-002-Final-MemorialRelief.fbx": {
+      "takes": [],
+      "mesh_count": 42,
+      "uv_count": 42,
+      "curve_count": 0,
+      "bounds_m": [
+        -2.4000001525878907,
+        0.0,
+        -0.3300000076293941,
+        2.4000001525878907,
+        3.45,
+        2.350872080912451
+      ]
+    },
+    "components/SE-SCENE-002-Final-DigitalStation.fbx": {
+      "takes": [],
+      "mesh_count": 19,
+      "uv_count": 19,
+      "curve_count": 0,
+      "bounds_m": [
+        -1.545,
+        0.0,
+        -0.34400000095367433,
+        1.545,
+        2.7,
+        1.1200000000000023
+      ]
+    }
+  }
+}

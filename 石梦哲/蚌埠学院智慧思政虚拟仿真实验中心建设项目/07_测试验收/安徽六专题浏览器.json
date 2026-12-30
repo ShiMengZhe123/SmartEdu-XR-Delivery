@@ -1,0 +1,203 @@
+{
+  "topics": [
+    {
+      "key": "technology",
+      "meshBytes": 635884,
+      "motionStart": [
+        0,
+        1.65,
+        6.2
+      ],
+      "motionEnd": [
+        0,
+        1.65,
+        4.175
+      ],
+      "collisionStart": [
+        -2.35,
+        1.65,
+        -3.07
+      ],
+      "collisionEnd": [
+        -3.646,
+        1.65,
+        -4.368
+      ],
+      "quizWrongRejected": 3,
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "persisted": true,
+      "wavBytes": 546906,
+      "motionDisplayed": true
+    },
+    {
+      "key": "xiaogang",
+      "meshBytes": 425220,
+      "motionStart": [
+        0,
+        1.65,
+        6.2
+      ],
+      "motionEnd": [
+        0,
+        1.65,
+        4.175
+      ],
+      "collisionStart": [
+        -1.95,
+        1.65,
+        -2.97
+      ],
+      "collisionEnd": [
+        -3.249,
+        1.65,
+        -4.175
+      ],
+      "quizWrongRejected": 3,
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "persisted": true,
+      "wavBytes": 527064,
+      "motionDisplayed": true
+    },
+    {
+      "key": "dabie",
+      "meshBytes": 356300,
+      "motionStart": [
+        0,
+        1.65,
+        6.2
+      ],
+      "motionEnd": [
+        0,
+        1.65,
+        4.212
+      ],
+      "collisionStart": [
+        -1.8,
+        1.65,
+        -2.97
+      ],
+      "collisionEnd": [
+        -3.084,
+        1.65,
+        -4.156
+      ],
+      "quizWrongRejected": 3,
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "persisted": true,
+      "wavBytes": 554592,
+      "motionDisplayed": true
+    },
+    {
+      "key": "rural",
+      "meshBytes": 452136,
+      "motionStart": [
+        0,
+        1.65,
+        6.2
+      ],
+      "motionEnd": [
+        0,
+        1.65,
+        4.175
+      ],
+      "collisionStart": [
+        -0.8,
+        1.65,
+        -3.37
+      ],
+      "collisionEnd": [
+        -2.089,
+        1.65,
+        -4.45
+      ],
+      "quizWrongRejected": 3,
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "persisted": true,
+      "wavBytes": 483606,
+      "motionDisplayed": true
+    },
+    {
+      "key": "liuchixiang",
+      "meshBytes": 452652,
+      "motionStart": [
+        0,
+        1.65,
+        6.2
+      ],
+      "motionEnd": [
+        0,
+        1.65,
+        4.213
+      ],
+      "collisionStart": [
+        0,
+        1.65,
+        4.213
+      ],
+      "collisionEnd": [
+        -2.387,
+        1.65,
+        -3.997
+      ],
+      "quizWrongRejected": 3,
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "persisted": true,
+      "wavBytes": 584128,
+      "motionDisplayed": false
+    },
+    {
+      "key": "jianghuai",
+      "meshBytes": 484668,
+      "motionStart": [
+        0,
+        1.65,
+        6.2
+      ],
+      "motionEnd": [
+        0,
+        1.65,
+        4.157
+      ],
+      "collisionStart": [
+        -1.55,
+        1.65,
+        -2.87
+      ],
+      "collisionEnd": [
+        -2.847,
+        1.65,
+        -4.014
+      ],
+      "quizWrongRejected": 3,
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "persisted": true,
+      "wavBytes": 456076,
+      "motionDisplayed": true
+    }
+  ],
+  "errors": []
+}

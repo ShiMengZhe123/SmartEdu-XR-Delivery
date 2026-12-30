@@ -1,0 +1,22 @@
+{% extends "accounts/base_accounts.html" %}
+{% load static %}
+
+{% block title %}全站教学运营 | SmartEdu{% endblock %}
+{% block account_extra_head %}<link rel="stylesheet" href="{% static 'css/learning.css' %}">{% endblock %}
+
+{% block account_content %}
+  <header class="page-heading learning-page-heading"><p class="section-index">平台管理中心</p><h1>全站教学运营</h1><p>汇总真实账号、已发布课程、实践任务、学习时长和成绩数据，不使用模拟指标。</p></header>
+  <section class="learning-metric-grid">
+    <article><span>启用教师</span><strong>{{ analytics.teacher_count }}</strong><p>教师业务账号</p></article>
+    <article><span>启用学生</span><strong>{{ analytics.student_count }}</strong><p>学生业务账号</p></article>
+    <article><span>已发布课程</span><strong>{{ analytics.course_count }}</strong><p>审核通过课程</p></article>
+    <article><span>实践任务</span><strong>{{ analytics.practice_count }}</strong><p>全站任务总数</p></article>
+  </section>
+  <div class="learning-analytics-grid">
+    <section class="content-block analytics-chart-card"><div class="block-heading"><div><p class="section-index">平台学习趋势</p><h2>近 7 天有效学习分钟</h2></div></div>{{ analytics.learning_trend|json_script:"learning-trend-data" }}<div class="learning-line-chart" data-line-chart="learning-trend-data"><svg viewBox="0 0 700 240" role="img" aria-label="全站近七天有效学习分钟折线图"></svg></div></section>
+    <section class="content-block analytics-chart-card"><div class="block-heading"><div><p class="section-index">成绩分布</p><h2>全站已发布成绩区间</h2></div></div><div class="grade-bar-chart">{% for bucket in analytics.grade_distribution %}<div><span>{{ bucket.label }}</span><div><i style="width: {{ bucket.percent }}%"></i></div><strong>{{ bucket.count }}</strong></div>{% endfor %}</div></section>
+  </div>
+  <section class="content-block"><div class="block-heading"><div><p class="section-index">最近学习</p><h2>全站学习活动</h2></div></div>{% if analytics.recent_learning %}<div class="table-wrap"><table class="account-table"><thead><tr><th>学生</th><th>课程</th><th>进度</th><th>累计时长</th><th>最近活动</th></tr></thead><tbody>{% for record in analytics.recent_learning %}<tr><td>{{ record.student.display_name|default:record.student.username }}</td><td>{{ record.course.title }}</td><td>{{ record.progress_percent }}%</td><td>{{ record.total_seconds }} 秒</td><td>{{ record.last_activity_at|date:"Y年n月j日 H:i" }}</td></tr>{% endfor %}</tbody></table></div>{% else %}<div class="mini-empty-state"><strong>暂无全站学习记录</strong><span>学生产生真实学习行为后会显示。</span></div>{% endif %}</section>
+{% endblock %}
+
+{% block extra_scripts %}<script src="{% static 'js/learning.js' %}" defer></script>{% endblock %}

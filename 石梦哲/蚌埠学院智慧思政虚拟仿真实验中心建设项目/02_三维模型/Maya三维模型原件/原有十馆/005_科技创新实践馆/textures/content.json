@@ -1,0 +1,194 @@
+{
+  "scene_id": "SE-SCENE-005",
+  "title": "科技创新实践馆",
+  "subtitle": "求真 · 实验 · 协作 · 创造",
+  "review_status": "teaching-draft-pending-review",
+  "source_policy": "原创图形与教学示意。引述的法律和地方史条目附资料来源，正式课程出版前由负责人复核。",
+  "boards": [
+    {
+      "id": "SE-SCENE-005-B01",
+      "title": "序厅与科学方法",
+      "subtitle": "科技创新实践馆 · 科学方法",
+      "body": "科技创新实践馆以观察、假设、实验、验证和协作为主线，所有装置均标注教学示意或可交互状态。",
+      "topic": "科学方法",
+      "hotspot_id": "se-scene-005-topic-01"
+    },
+    {
+      "id": "SE-SCENE-005-B02",
+      "title": "火箭结构",
+      "subtitle": "科技创新实践馆 · 航天结构",
+      "body": "火箭模型由整流罩、载荷舱、推进结构和支撑系统组成。展签说明结构功能，不虚构真实型号参数。",
+      "topic": "航天结构",
+      "hotspot_id": "se-scene-005-topic-02"
+    },
+    {
+      "id": "SE-SCENE-005-B03",
+      "title": "卫星与轨道",
+      "subtitle": "科技创新实践馆 · 卫星系统",
+      "body": "卫星展区通过本体、太阳翼、通信天线和姿态控制模块解释系统工程思想。",
+      "topic": "卫星系统",
+      "hotspot_id": "se-scene-005-topic-03"
+    },
+    {
+      "id": "SE-SCENE-005-B04",
+      "title": "高速铁路",
+      "subtitle": "科技创新实践馆 · 轨道交通",
+      "body": "列车模型用于理解车体、转向架、轨道、供电和信号系统的协同关系，不把示意模型等同于实物性能。",
+      "topic": "轨道交通",
+      "hotspot_id": "se-scene-005-topic-04"
+    },
+    {
+      "id": "SE-SCENE-005-B05",
+      "title": "机器人",
+      "subtitle": "科技创新实践馆 · 机器人",
+      "body": "机器人展区关注感知、控制、执行和人机协作。交互热点可展示任务流程与安全边界。",
+      "topic": "机器人",
+      "hotspot_id": "se-scene-005-topic-05"
+    },
+    {
+      "id": "SE-SCENE-005-B06",
+      "title": "机械臂",
+      "subtitle": "科技创新实践馆 · 机械臂",
+      "body": "机械臂由底座、关节、连杆和末端执行器组成，可用于演示路径规划、抓取与重复定位。",
+      "topic": "机械臂",
+      "hotspot_id": "se-scene-005-topic-06"
+    },
+    {
+      "id": "SE-SCENE-005-B07",
+      "title": "风力发电",
+      "subtitle": "科技创新实践馆 · 风能",
+      "body": "风力发电装置通过叶片、轮毂、机舱和塔架展示能量转换路径。比例模型不代表真实功率。",
+      "topic": "风能",
+      "hotspot_id": "se-scene-005-topic-07"
+    },
+    {
+      "id": "SE-SCENE-005-B08",
+      "title": "光伏设施",
+      "subtitle": "科技创新实践馆 · 太阳能",
+      "body": "光伏展区通过组件阵列、支架、汇流与储能示意解释发电、转换和管理过程。",
+      "topic": "太阳能",
+      "hotspot_id": "se-scene-005-topic-08"
+    },
+    {
+      "id": "SE-SCENE-005-B09",
+      "title": "实验室安全",
+      "subtitle": "科技创新实践馆 · 安全规范",
+      "body": "进入实验区域前需确认操作规范、设备边界、个体防护和紧急处理流程。",
+      "topic": "安全规范",
+      "hotspot_id": "se-scene-005-topic-09"
+    },
+    {
+      "id": "SE-SCENE-005-B10",
+      "title": "创新团队",
+      "subtitle": "科技创新实践馆 · 团队协作",
+      "body": "复杂工程需要机械、电子、软件、设计与安全等多专业协作，展区以任务分工和评审节点呈现。",
+      "topic": "团队协作",
+      "hotspot_id": "se-scene-005-topic-10"
+    },
+    {
+      "id": "SE-SCENE-005-B11",
+      "title": "实验记录",
+      "subtitle": "科技创新实践馆 · 记录方法",
+      "body": "实验记录应包含目标、变量、过程、异常、结果与复盘，确保研究过程可追溯。",
+      "topic": "记录方法",
+      "hotspot_id": "se-scene-005-topic-11"
+    },
+    {
+      "id": "SE-SCENE-005-B12",
+      "title": "实践任务",
+      "subtitle": "科技创新实践馆 · 实践任务",
+      "body": "选择一个校园或社区问题，设计可验证的小型技术方案，记录测试结果并说明局限。",
+      "topic": "实践任务",
+      "hotspot_id": "se-scene-005-topic-12"
+    },
+    {
+      "id": "SE-SCENE-005-B13",
+      "title": "整流罩与载荷舱",
+      "body": "从发射阶段的气动外形出发，说明整流罩在穿过稠密大气时为何保护载荷；展品为结构示意。",
+      "topic": "整流罩与载荷舱",
+      "hotspot_id": "se-scene-005-topic-13"
+    },
+    {
+      "id": "SE-SCENE-005-B14",
+      "title": "推进与级间结构",
+      "body": "辨别箱段、分离接口、喷管与外部支撑。讨论分级减重的工程思路，展件未采用真实型号参数。",
+      "topic": "推进与级间结构",
+      "hotspot_id": "se-scene-005-topic-14"
+    },
+    {
+      "id": "SE-SCENE-005-B15",
+      "title": "卫星本体与太阳翼",
+      "body": "识别本体承载框架、电源阵列、天线与推进器。比较入轨后展开状态与发射收拢状态。",
+      "topic": "卫星本体与太阳翼",
+      "hotspot_id": "se-scene-005-topic-15"
+    },
+    {
+      "id": "SE-SCENE-005-B16",
+      "title": "空间站模块接口",
+      "body": "辨认舱段、对接口、外部扶手和太阳翼。中国空间站由天和核心舱、问天实验舱和梦天实验舱等组成，模型为通用结构示意。",
+      "topic": "空间站模块接口",
+      "hotspot_id": "se-scene-005-topic-16",
+      "source": {
+        "title": "中国载人航天工程办公室",
+        "url": "https://www.cmse.gov.cn/"
+      }
+    },
+    {
+      "id": "SE-SCENE-005-B17",
+      "title": "高铁车头外形",
+      "body": "观察流线形鼻锥、驾驶窗、车身侧窗与转向架位置，说明造型和轨道系统各承担什么任务。",
+      "topic": "高铁车头外形",
+      "hotspot_id": "se-scene-005-topic-17"
+    },
+    {
+      "id": "SE-SCENE-005-B18",
+      "title": "工业机器人安全",
+      "body": "在展区识别围栏、状态灯与停止按钮。讨论为什么维护和示教应由授权人员按工位规程进行。",
+      "topic": "工业机器人安全",
+      "hotspot_id": "se-scene-005-topic-18"
+    },
+    {
+      "id": "SE-SCENE-005-B19",
+      "title": "末端执行器",
+      "body": "比较平行夹爪与吸盘的适用形状和表面，按物料、速度、位置公差完成选型说明。",
+      "topic": "末端执行器",
+      "hotspot_id": "se-scene-005-topic-19"
+    },
+    {
+      "id": "SE-SCENE-005-B20",
+      "title": "自动输送与传感",
+      "body": "寻找辊道、载物托盘与检测支架，描述物料经过传感节点后如何触发分拣或停止。",
+      "topic": "自动输送与传感",
+      "hotspot_id": "se-scene-005-topic-20"
+    },
+    {
+      "id": "SE-SCENE-005-B21",
+      "title": "风机支撑与传动",
+      "body": "从塔架到机舱再到轮毂与叶片，追踪载荷和机械能的传递路线。",
+      "topic": "风机支撑与传动",
+      "hotspot_id": "se-scene-005-topic-21"
+    },
+    {
+      "id": "SE-SCENE-005-B22",
+      "title": "光伏阵列",
+      "body": "从组件、支架、线路和设备箱解释光伏系统的结构，讨论遮挡、朝向与维护空间。",
+      "topic": "光伏阵列",
+      "hotspot_id": "se-scene-005-topic-22"
+    },
+    {
+      "id": "SE-SCENE-005-B23",
+      "title": "科研工作台",
+      "body": "按测量、记录、复核三个步骤布置实验，并为异常数据写出可重现的查证方法。",
+      "topic": "科研工作台",
+      "hotspot_id": "se-scene-005-topic-23"
+    },
+    {
+      "id": "SE-SCENE-005-B24",
+      "title": "协作式系统研习",
+      "body": "以卫星或机器人为题绘制结构图，将子系统功能与接口对应到展品中的可见部件。",
+      "topic": "协作式系统研习",
+      "hotspot_id": "se-scene-005-topic-24"
+    }
+  ],
+  "licensing": "项目原创纹样和示意图。中文字体来自本机 Microsoft YaHei，未随资产分发字体文件。"
+}

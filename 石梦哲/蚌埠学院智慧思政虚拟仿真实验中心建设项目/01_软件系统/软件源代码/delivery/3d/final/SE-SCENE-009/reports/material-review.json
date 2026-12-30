@@ -1,0 +1,673 @@
+{
+  "source_sha256": "42bcad2da450b7084ab5461ebd9ce0adfe98b22bf85708baa0ce5c5147c17866",
+  "sha256": "2cefbc4ca507c7c8bc393e5c2c5eae59b6500f35726dcba6bd6e613a26d40028",
+  "bytes": 19432288,
+  "changes": [
+    {
+      "index": 0,
+      "name": "MAT_black_009",
+      "before": [
+        0.400000005960464,
+        0.680000007152557
+      ],
+      "after": [
+        0.0,
+        0.68
+      ]
+    },
+    {
+      "index": 1,
+      "name": "MAT_floor_009",
+      "before": [
+        0.400000005960464,
+        0.629999995231628
+      ],
+      "after": [
+        0.0,
+        0.63
+      ]
+    },
+    {
+      "index": 2,
+      "name": "MAT_brass_009",
+      "before": [
+        0.400000005960464,
+        0.340000003576279
+      ],
+      "after": [
+        0.85,
+        0.34
+      ]
+    },
+    {
+      "index": 3,
+      "name": "MAT_wall_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.82
+      ]
+    },
+    {
+      "index": 4,
+      "name": "MAT_wood_009",
+      "before": [
+        0.400000005960464,
+        0.550000011920929
+      ],
+      "after": [
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "index": 5,
+      "name": "ADV_M_CeilingWarm",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.85
+      ]
+    },
+    {
+      "index": 6,
+      "name": "ADV_M_Oak",
+      "before": [
+        0.400000005960464,
+        0.579999983310699
+      ],
+      "after": [
+        0.0,
+        0.58
+      ]
+    },
+    {
+      "index": 7,
+      "name": "MAT_light_009",
+      "before": [
+        0.400000005960464,
+        0.480000019073486
+      ],
+      "after": [
+        0.0,
+        0.48
+      ]
+    },
+    {
+      "index": 8,
+      "name": "ADV_M_Brass",
+      "before": [
+        0.400000005960464,
+        0.340000003576279
+      ],
+      "after": [
+        0.85,
+        0.34
+      ]
+    },
+    {
+      "index": 9,
+      "name": "ADV_M_Black",
+      "before": [
+        0.400000005960464,
+        0.680000007152557
+      ],
+      "after": [
+        0.0,
+        0.68
+      ]
+    },
+    {
+      "index": 11,
+      "name": "ADV_M_Ivory",
+      "before": [
+        0.400000005960464,
+        0.31622776389122
+      ],
+      "after": [
+        0.0,
+        0.65
+      ]
+    },
+    {
+      "index": 14,
+      "name": "ADV_M_Green",
+      "before": [
+        0.400000005960464,
+        0.31622776389122
+      ],
+      "after": [
+        0.0,
+        0.66
+      ]
+    },
+    {
+      "index": 16,
+      "name": "ADV_M_Light",
+      "before": [
+        0.400000005960464,
+        0.31622776389122
+      ],
+      "after": [
+        0.0,
+        0.48
+      ]
+    },
+    {
+      "index": 21,
+      "name": "MAT_stone_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.72
+      ]
+    },
+    {
+      "index": 23,
+      "name": "MAT_tile_009",
+      "before": [
+        0.400000005960464,
+        0.490000009536743
+      ],
+      "after": [
+        0.0,
+        0.49
+      ]
+    },
+    {
+      "index": 25,
+      "name": "MAT_steel_009",
+      "before": [
+        0.400000005960464,
+        0.370000004768372
+      ],
+      "after": [
+        0.85,
+        0.37
+      ]
+    },
+    {
+      "index": 28,
+      "name": "MAT_green_009",
+      "before": [
+        0.400000005960464,
+        0.660000026226044
+      ],
+      "after": [
+        0.0,
+        0.66
+      ]
+    },
+    {
+      "index": 32,
+      "name": "ADV_M_Stone",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.72
+      ]
+    },
+    {
+      "index": 33,
+      "name": "MAT_clay_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.82
+      ]
+    },
+    {
+      "index": 34,
+      "name": "MAT_blue_009",
+      "before": [
+        0.400000005960464,
+        0.579999983310699
+      ],
+      "after": [
+        0.0,
+        0.58
+      ]
+    },
+    {
+      "index": 35,
+      "name": "MAT_orange_009",
+      "before": [
+        0.400000005960464,
+        0.560000002384186
+      ],
+      "after": [
+        0.0,
+        0.56
+      ]
+    },
+    {
+      "index": 38,
+      "name": "MAT_white_009",
+      "before": [
+        0.400000005960464,
+        0.620000004768372
+      ],
+      "after": [
+        0.0,
+        0.62
+      ]
+    },
+    {
+      "index": 43,
+      "name": "MAT_paper_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.88
+      ]
+    },
+    {
+      "index": 44,
+      "name": "MAT_board_01_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 45,
+      "name": "MAT_board_02_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 46,
+      "name": "MAT_board_03_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 47,
+      "name": "MAT_board_04_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 48,
+      "name": "MAT_board_05_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 49,
+      "name": "MAT_board_06_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 50,
+      "name": "MAT_board_07_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 51,
+      "name": "MAT_board_08_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 52,
+      "name": "MAT_board_09_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 53,
+      "name": "MAT_board_10_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 54,
+      "name": "MAT_board_11_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 55,
+      "name": "MAT_board_12_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 56,
+      "name": "MAT_board_13_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 57,
+      "name": "MAT_board_14_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 58,
+      "name": "MAT_board_15_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 59,
+      "name": "MAT_board_16_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 60,
+      "name": "MAT_board_17_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 61,
+      "name": "MAT_board_18_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 62,
+      "name": "MAT_board_19_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 63,
+      "name": "MAT_board_20_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 64,
+      "name": "MAT_board_21_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 65,
+      "name": "MAT_board_22_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 66,
+      "name": "MAT_board_23_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 67,
+      "name": "MAT_board_24_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.78
+      ]
+    },
+    {
+      "index": 68,
+      "name": "MAT_hero_009",
+      "before": [
+        0.400000005960464,
+        0.70710676908493
+      ],
+      "after": [
+        0.0,
+        0.74
+      ]
+    },
+    {
+      "index": 71,
+      "name": "ADV_M_Blue",
+      "before": [
+        0.400000005960464,
+        0.31622776389122
+      ],
+      "after": [
+        0.0,
+        0.58
+      ]
+    },
+    {
+      "index": 86,
+      "name": "ADV_M_Red",
+      "before": [
+        0.400000005960464,
+        0.31622776389122
+      ],
+      "after": [
+        0.0,
+        0.65
+      ]
+    }
+  ],
+  "skipped": [
+    "ADV_M_Guide",
+    "ADV_M_Oak1",
+    "ADV_M_Stone1",
+    "ADV_M_LHSign_entry",
+    "ADV_M_Pasture",
+    "ADV_M_TilledSoil",
+    "ADV_M_Clay",
+    "ADV_M_Slate",
+    "MAT_brick_009",
+    "MAT_digital_009",
+    "MAT_glass_009",
+    "MAT_soil_009",
+    "MAT_leaf_009",
+    "ADV_M_MiniSolar",
+    "ADV_M_Teal",
+    "ADV_M_Water",
+    "MAT_river_009",
+    "ADV_M_Black1",
+    "ADV_M_Steel",
+    "ADV_M_Glass001",
+    "ADV_M_Black2",
+    "ADV_M_Brass1",
+    "ADV_M_LHSign_map",
+    "ADV_M_WaterFoam",
+    "ADV_M_LHSign_results",
+    "ADV_M_LHSign_homes",
+    "ADV_M_LHSign_services",
+    "ADV_M_LHSign_industry",
+    "ADV_M_LHSign_field",
+    "ADV_M_LHSign_greenhouse",
+    "ADV_M_LHSign_machines",
+    "ADV_M_LHSign_orchard",
+    "ADV_M_LHSign_energy",
+    "ADV_M_LHSign_river",
+    "ADV_M_LHSign_practice",
+    "ADV_M_Leaf",
+    "ADV_M_Maize",
+    "PHGuide:DH_HAIR",
+    "ADV_M_VillageJacket",
+    "ADV_M_VillageJacket",
+    "PHGuide:DH_SKIN",
+    "PHGuide:DH_HAIR",
+    "PHGuide:DH_EYE",
+    "ADV_M_Black2",
+    "PHGuide:DH_SHOE",
+    "PHGuideTech:DH_HAIR",
+    "ADV_M_TechJacket",
+    "ADV_M_TechJacket",
+    "PHGuideTech:DH_SKIN",
+    "PHGuideTech:DH_HAIR",
+    "PHGuideTech:DH_EYE",
+    "PHGuideTech:DH_SHOE",
+    "PHGuideResident:DH_HAIR",
+    "ADV_M_ResidentJacket",
+    "ADV_M_BrownScarf",
+    "ADV_M_ResidentJacket",
+    "PHGuideResident:DH_SKIN",
+    "PHGuideResident:DH_HAIR",
+    "PHGuideResident:DH_EYE",
+    "PHGuideResident:DH_SHOE"
+  ],
+  "glass": [
+    "MAT_glass_009",
+    "ADV_M_Glass001"
+  ]
+}
